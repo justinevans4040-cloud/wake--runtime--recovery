@@ -126,3 +126,50 @@ artifacts:
     recovered_path: recovered/google-drive/.py we need to learn.txt
     recovery_status: RECOVERED
     notes: Text export records historical Houston runtime paths for vanguard_agent_roster.py, deploy_vanguard.py, WAKE_OPERATOR/wake_operator_v2.py, smoke_test.py, and the WAKE_Launchers directory. It documents deploy_vanguard.py as the CLI orchestrator parsing --agent_id and --task and wake_operator_v2.py as the CrewAI/SEP-1686/gear-shifting base engine.
+
+  - artifact_id: drive-work-road-playbook-doc
+    name: work-the-road-playbook.md
+    source_id: drive-work-road-playbook
+    source_location: 1wsv4KPeUBbnwEFpEQU6r7wd64JD2kz91
+    recovered_path: recovered/google-drive/work-the-road-playbook.md
+    recovery_status: RECOVERED
+    notes: Existing operating cadence explicitly directs a Day-6 targeted campaign using Sales Hunter Super and tracking response quality and lead-stage velocity.
+
+  - artifact_id: drive-qra-barracks-doc
+    name: Copy of QRA_BARRACKS_UPGRADED.md
+    source_id: drive-qra-barracks
+    source_location: 1W_BnMhRPAEiLl9quF7-ojSSXVP9iP_CE6k8jVG0h8Ms
+    recovered_path: recovered/google-drive/Copy of QRA_BARRACKS_UPGRADED.md.txt
+    recovery_status: RECOVERED
+    notes: Preserves Sales Hunter role, prime directive, rules, handshake, original profile root, and historical agent_builder.py deployment note.
+
+  - artifact_id: drive-wake-agent-paths-doc
+    name: WAKE_AGENT_PATHS.md
+    source_id: drive-wake-agent-paths
+    source_location: 16OFOncwOz_ntVZx6R2ynP1zQH5AwywRA
+    recovered_path: recovered/google-drive/WAKE_AGENT_PATHS.md
+    recovery_status: RECOVERED
+    notes: Earlier April path reference records Desktop Agent Inventory and Desktop Houston roots plus Houston A2A protocol and team manifest paths.
+
+  - artifact_id: drive-cursor-session-bootstrap-doc
+    name: CURSOR_SESSION_BOOTSTRAP.txt
+    source_id: drive-cursor-session-bootstrap
+    source_location: 1AmcSqWEPaBLZQQrWd0um7uZSezola8gA
+    recovered_path: recovered/google-drive/CURSOR_SESSION_BOOTSTRAP.txt
+    recovery_status: RECOVERED
+    notes: Records Wake/agent-framework as containing profiles, EXECUTION_CONTRACT, and agent_builder.py with list/render/export/list-tiers/render-tier commands.
+
+  - artifact_id: drive-agent-backstories-doc
+    name: agent_backstories.json.docx
+    source_id: drive-agent-backstories
+    source_location: 1okfGIMUxQjDatoWmrFExWMZpo2huhHjo
+    recovered_path: recovered/google-drive/agent_backstories.json.docx.txt
+    recovery_status: DOCUMENTED_ONLY
+    notes: Persona-overlay source explicitly defines sales_hunter_super in EXECUTION_LAYER as The Pathbreaker with precision_strike mode. Source text is not valid JSON as written and is not runtime evidence.
+
+  - artifact_id: drive-evans-master-report-framework-reference
+    name: EVANS_MASTER_REPORT_2026.pdf
+    source_id: drive-evans-master-report-2026
+    source_location: 13VJgRqZkq71V4YN74OUOuxB5GkPKBn6y
+    recovery_status: DOCUMENTED_ONLY
+    notes: Reference-only due to broad founder-private content. Relevant system evidence identifies C:\Users\justi\Downloads\Wake\Wake\agent-framework, profiles root, tools\agent_builder.py, and describes that framework as local/separate from wakecodex at the time.
