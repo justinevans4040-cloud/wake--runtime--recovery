@@ -2,23 +2,32 @@
 
 These items remain open until direct source recovery or machine execution resolves them. No item is closed by inference.
 
-## U-001 — Houston root path conflict
+## U-001 — Houston root lineage / path conflict
 
 **Status:** BLOCKED — Lenovo machine verification required.
 
-Current `apps/wake-dashboard/service/server.mjs` defaults `HOUSTON_ROOT` to:
+Three distinct Houston roots are now supported by source evidence from different points in the system's history:
+
+### A. Earlier path reference — `WAKE_AGENT_PATHS.md` (last updated 2026-04-26)
 
 ```text
-C:/Users/justi/Documents/WAKE_HQ/02_SYSTEMS/HOUSTON/Houston
+C:\Users\justi\Desktop\Houston\
 ```
 
-Google Drive document `.py we need to learn` records the historical runtime files under:
+This source also identifies:
+
+```text
+C:\Users\justi\Desktop\Houston\WAKE_OPERATOR\wake_a2a_protocol_v1.py
+C:\Users\justi\Desktop\Houston\HOUSTON_TEAM_MANIFEST.md
+```
+
+### B. Later Python runtime inventory — `.py we need to learn`
 
 ```text
 C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston
 ```
 
-Files explicitly recorded at the historical path:
+Files explicitly recorded there:
 
 ```text
 vanguard_agent_roster.py
@@ -27,13 +36,19 @@ WAKE_OPERATOR\wake_operator_v2.py
 smoke_test.py
 ```
 
-**Do not resolve by changing either path yet.** When `justinlenovo` is reachable, check both exact roots and record file hashes before any move, copy, or configuration change.
+### C. Current dashboard default — `apps/wake-dashboard/service/server.mjs`
+
+```text
+C:/Users/justi/Documents/WAKE_HQ/02_SYSTEMS/HOUSTON/Houston
+```
+
+**Do not choose, move, copy, rename, or rewrite any of these roots by inference.** When `justinlenovo` is reachable, check all three exact roots, inventory matching filenames, and record file hashes before any integration decision. Multiple roots may represent legitimate generations rather than one incorrect path.
 
 ## U-002 — Sales Hunter executable binding
 
 **Status:** OPEN.
 
-`Sales Hunter` and `Sales Hunter Super` are documented in the current roster/inventory, but the inspected current dashboard snapshot exposes them as inventory placeholders rather than deployable workers. Determine whether either agent exists in the historical Python roster under the same ID, an alias, or a separate profile before creating a new implementation.
+`Sales Hunter` and `Sales Hunter Super` are documented in the current roster/inventory, but the inspected current dashboard snapshot exposes them as inventory placeholders rather than deployable workers. Determine whether either agent exists in the historical Python roster, original `agent-framework/profiles`, `AGENT INVENTORY`, or another recovered source under the same ID or an explicit alias before creating a new implementation.
 
 ## U-003 — Full immutable GitHub recovery copies
 
@@ -56,4 +71,4 @@ These files have been inspected where noted, but inspection snippets are not a s
 
 **Status:** OPEN.
 
-The Drive inventory proves documented paths and intended roles for `vanguard_agent_roster.py`, `deploy_vanguard.py`, `wake_operator_v2.py`, and `smoke_test.py`; the actual source bytes have not yet been recovered into this repository. Search Drive/local sources before rebuilding anything.
+Drive evidence proves documented paths and intended roles for `vanguard_agent_roster.py`, `deploy_vanguard.py`, `wake_operator_v2.py`, `smoke_test.py`, `wake_a2a_protocol_v1.py`, and `HOUSTON_TEAM_MANIFEST.md`; the actual source bytes for those runtime files have not yet all been recovered into this repository. Search Drive and later all three Lenovo roots before rebuilding anything.
