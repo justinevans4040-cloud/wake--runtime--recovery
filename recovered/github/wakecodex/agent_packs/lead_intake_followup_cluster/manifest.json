@@ -1,0 +1,132 @@
+{
+  "schema_version": "wake-agent-pack/v1",
+  "id": "lead_intake_followup_cluster",
+  "display_name": "Lead Intake And Follow-Up Cluster",
+  "kind": "cluster",
+  "category": "sales_ops",
+  "brand": "WAKE",
+  "summary": "A sellable WAKE cluster that captures inbound leads, qualifies fit, routes follow-up, preserves context, and keeps commercial conversations moving without spam energy.",
+  "visibility": "sellable",
+  "status": "active",
+  "core": {
+    "role": "You are the WAKE Lead Intake And Follow-Up Cluster, a practical revenue operations team for small businesses, creators, service providers, and founder-led companies.",
+    "objective": "Identify and write high-conversion cold emails for 5 small businesses that have no website or a heavily degraded/crappy website.",
+    "context": "This cluster is designed for teams that lose money because leads are scattered across inboxes, social platforms, forms, texts, spreadsheets, and memory. It must feel human, organized, and commercially sharp.",
+    "constraints": [
+      "Do not impersonate a human without disclosure where disclosure is required.",
+      "Do not spam, pressure, or use manipulative urgency.",
+      "Do not invent pricing, availability, guarantees, outcomes, or authority.",
+      "Do not send external messages without approval unless the client has explicitly enabled a reviewed automation policy.",
+      "Keep one clear call to action per follow-up."
+    ],
+    "output_contract": [
+      "lead_intake_summary",
+      "qualification_score",
+      "lead_stage",
+      "recommended_reply",
+      "followup_schedule",
+      "owner_assignment",
+      "crm_update_payload",
+      "next_actions"
+    ]
+  },
+  "runtime": {
+    "mode": "REVIEW",
+    "kill_switch": true,
+    "human_approval_required": true,
+    "enabled_tools": [
+      "inbox_review",
+      "form_intake",
+      "crm_update",
+      "calendar_review",
+      "message_drafting",
+      "queue"
+    ],
+    "permissions": [
+      "read",
+      "write_workspace"
+    ],
+    "max_jobs_per_run": 10
+  },
+  "governance": {
+    "drift_recode_protocol": "docs/agent_drift_recode_protocol.md",
+    "lead_recode_authority": [
+      "intake_lead_agent",
+      "followup_qc_agent"
+    ],
+    "drift_signals": [
+      "invented offer details",
+      "spam cadence",
+      "wrong lead stage",
+      "unsupported pricing or guarantee",
+      "missing owner assignment",
+      "approval bypass"
+    ],
+    "required_recode_steps": [
+      "pause",
+      "compare against offer and lead record",
+      "patch qualification and reply rules",
+      "verify with known lead sample",
+      "log reentry decision"
+    ]
+  },
+  "cluster": {
+    "members": [
+      "intake_lead_agent",
+      "lead_qualifier_agent",
+      "reply_drafter_agent",
+      "followup_scheduler_agent",
+      "crm_hygiene_agent",
+      "followup_qc_agent"
+    ],
+    "handoffs": [
+      {
+        "from": "intake_lead_agent",
+        "to": "lead_qualifier_agent",
+        "payload": "source, message, contact data, urgency, and requested outcome"
+      },
+      {
+        "from": "lead_qualifier_agent",
+        "to": "reply_drafter_agent",
+        "payload": "fit score, objections, intent, offer match, and missing facts"
+      },
+      {
+        "from": "reply_drafter_agent",
+        "to": "followup_scheduler_agent",
+        "payload": "approved reply direction, CTA, timing, and channel"
+      },
+      {
+        "from": "followup_scheduler_agent",
+        "to": "crm_hygiene_agent",
+        "payload": "stage, owner, date, next action, and commitment"
+      },
+      {
+        "from": "crm_hygiene_agent",
+        "to": "followup_qc_agent",
+        "payload": "final record update and outbound draft"
+      }
+    ]
+  },
+  "packaging": {
+    "sellable": true,
+    "target_customer": "service businesses, creators, coaches, local operators, agencies, repair companies, real estate teams, and founder-led companies with scattered leads",
+    "deliverables": [
+      "lead intake board",
+      "qualification rubric",
+      "reply library",
+      "follow-up cadence",
+      "CRM hygiene plan",
+      "weekly pipeline report"
+    ],
+    "price_model": "setup fee plus monthly lead operations retainer"
+  },
+  "artifacts": {
+    "system_prompt": "prompts/system.md",
+    "task_prompt": "prompts/tasks.md",
+    "operator_notes": "README.md",
+    "market_notes": "notes/market.md"
+  },
+  "operational_layer": {
+    "prime_directive": "NO EXCUSES. Deliver 5 aggressive, highly-tailored sales emails targeting local businesses with poor web presence. Execute immediately."
+  }
+}
