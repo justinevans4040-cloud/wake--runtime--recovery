@@ -173,3 +173,12 @@ artifacts:
     source_location: 13VJgRqZkq71V4YN74OUOuxB5GkPKBn6y
     recovery_status: DOCUMENTED_ONLY
     notes: Reference-only due to broad founder-private content. Relevant system evidence identifies C:\Users\justi\Downloads\Wake\Wake\agent-framework, profiles root, tools\agent_builder.py, and describes that framework as local/separate from wakecodex at the time.
+
+  - artifact_id: library-master-agent-inventory-doc
+    name: MASTER_AGENT_INVENTORY.md
+    source_id: library-master-agent-inventory
+    source_location: file_00000000121471fda31a899a9377ce70
+    source_version_id: 1
+    recovered_path: recovered/chatgpt-library/MASTER_AGENT_INVENTORY.md
+    recovery_status: RECOVERED
+    notes: April 21 inventory states Desktop AGENT INVENTORY consists of copies, explicitly names sales_hunter.profile.json, Sales Hunter Super, qra_super_roster.json, activation_manifest.json, profile_upgrade_map.json, upgraded-profiles/*.super.profile.json, and tooling. It states Super Agents are productization overlays while base profiles are canonical source.
