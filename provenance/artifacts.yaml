@@ -1,0 +1,21 @@
+artifact_schema:
+  required_fields:
+    - artifact_id
+    - name
+    - source_id
+    - source_location
+    - recovery_status
+  allowed_statuses:
+    - DISCOVERED
+    - RECOVERED
+    - PARSED
+    - DOCUMENTED_ONLY
+    - CONFIG_ONLY
+    - EXECUTABLE_CANDIDATE
+    - TEST_BACKED
+    - MACHINE_VERIFIED
+    - FIELD_VERIFIED
+    - BROKEN
+    - SUPERSEDED
+    - UNKNOWN
+artifacts: []
