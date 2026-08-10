@@ -35,6 +35,25 @@ sources:
     title: WAKE_AGENT_PATHS.md
     role: earlier April path/reference evidence for Desktop Houston, Agent Inventory, Houston A2A protocol, and Houston manifest
 
+  - source_id: drive-cursor-session-bootstrap
+    source_type: google_drive
+    location: 1AmcSqWEPaBLZQQrWd0um7uZSezola8gA
+    title: CURSOR_SESSION_BOOTSTRAP.txt
+    role: April evidence that Wake/agent-framework contained profiles, execution contract, and agent_builder.py commands list/render/export/list-tiers/render-tier
+
+  - source_id: drive-agent-backstories
+    source_type: google_drive
+    location: 1okfGIMUxQjDatoWmrFExWMZpo2huhHjo
+    title: agent_backstories.json.docx
+    role: persona overlay evidence for sales_hunter_super and founder_opportunity_radar; not execution code
+
+  - source_id: drive-evans-master-report-2026
+    source_type: google_drive
+    location: 13VJgRqZkq71V4YN74OUOuxB5GkPKBn6y
+    title: EVANS_MASTER_REPORT_2026.pdf
+    role: April system-lineage evidence identifying local agent-framework root, profile root, agent_builder.py path, and separation from wakecodex
+    handling: reference_only_due_to_broad_founder_private_content
+
   - source_id: lenovo-live
     source_type: lenovo
     location: justinlenovo
