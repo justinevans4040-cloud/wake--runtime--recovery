@@ -18,4 +18,87 @@ artifact_schema:
     - BROKEN
     - SUPERSEDED
     - UNKNOWN
-artifacts: []
+artifacts:
+  - artifact_id: gh-wakecodex-deploy-directives
+    name: deploy_directives.py
+    source_id: github-wakecodex
+    source_location: deploy_directives.py
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: 55b93e0a41bcf722bbe4b8d8c3b6c7d38f57377a
+    recovered_path: recovered/github/wakecodex/deploy_directives.py
+    recovery_status: CONFIG_ONLY
+    notes: Reads and rewrites pack manifest JSON fields, then prints deployment-success language; no agent/runtime invocation exists in this file.
+
+  - artifact_id: gh-wakecodex-wake-forge-doc
+    name: WAKE_FORGE.md
+    source_id: github-wakecodex
+    source_location: docs/WAKE_FORGE.md
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: 58a13feacf2002bc6fa172ed48d19ac8c94d5608
+    recovered_path: recovered/github/wakecodex/docs/WAKE_FORGE.md
+    recovery_status: DOCUMENTED_ONLY
+    notes: Defines Forge as authoring/validation and describes Runtime as scripts, queues, and future orchestration. Documents forge-init, forge-validate, and forge-list commands.
+
+  - artifact_id: gh-wakecodex-wake-operator-manifest
+    name: manifest.json
+    source_id: github-wakecodex
+    source_location: agent_packs/wake_operator_runtime/manifest.json
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: d60756566a782a66ac9a80cc94b9539322c01504
+    recovered_path: recovered/github/wakecodex/agent_packs/wake_operator_runtime/manifest.json
+    recovery_status: CONFIG_ONLY
+    notes: Declares REVIEW mode, founder approval, enabled tools, routing outputs, and A2A peers; manifest alone is not execution evidence.
+
+  - artifact_id: gh-wakecodex-lead-intake-manifest
+    name: manifest.json
+    source_id: github-wakecodex
+    source_location: agent_packs/lead_intake_followup_cluster/manifest.json
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: 8e6a4c758849e329f59a77ef01ccd1f4ac8f0eb4
+    recovered_path: recovered/github/wakecodex/agent_packs/lead_intake_followup_cluster/manifest.json
+    recovery_status: CONFIG_ONLY
+    notes: Sellable REVIEW-mode sales-ops cluster with six declared members and human approval requirement. Current objective/prime directive is the narrow five-poor-website outreach task.
+
+  - artifact_id: gh-wakecodex-marketing-manifest
+    name: manifest.json
+    source_id: github-wakecodex
+    source_location: agent_packs/marketing_cluster/manifest.json
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: a112b10586ce1b24a1560891f1c2dd422d4a57b4
+    recovered_path: recovered/github/wakecodex/agent_packs/marketing_cluster/manifest.json
+    recovery_status: CONFIG_ONLY
+    notes: Sellable REVIEW-mode marketing cluster with five declared members; status is inactive at the observed ref.
+
+  - artifact_id: gh-wakecodex-launcher-generator
+    name: generate_wired_launchers.py
+    source_id: github-wakecodex
+    source_location: scripts/antigravity/generate_wired_launchers.py
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    source_blob_sha: 68ad822609562a6c2f930c73721de07c2feb1006
+    recovered_path: recovered/github/wakecodex/scripts/antigravity/generate_wired_launchers.py
+    recovery_status: RECOVERED
+    notes: Generates Windows BAT launchers that invoke deploy_vanguard.py with --agent_id and --task. This is evidence of an intended Houston execution path, not proof that deploy_vanguard.py is present or runnable on the current machine.
+
+  - artifact_id: gh-wakecodex-main-cli
+    name: main.py
+    source_id: github-wakecodex
+    source_location: src/wake_automation/commands/main.py
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    recovery_status: DISCOVERED
+    notes: Inspected source shows Forge commands for init, validate, and list; full immutable copy still pending in this recovery batch.
+
+  - artifact_id: gh-wakecodex-agent-inventory
+    name: agent_inventory.md
+    source_id: github-wakecodex
+    source_location: docs/agent_inventory.md
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    recovery_status: DISCOVERED
+    notes: Inspected source explicitly lists Sales Hunter as pipeline/outreach and recommends Revenue stack including Sales Hunter, Lead Intake, Marketing, and Content Creator; full immutable copy pending.
+
+  - artifact_id: gh-wakecodex-roster-overview
+    name: agent_roster_overview.md
+    source_id: github-wakecodex
+    source_location: docs/antigravity/agent_roster_overview.md
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    recovery_status: DISCOVERED
+    notes: Inspected source describes WAKE Operator as CrewAI/SEP-1686/gear-shifting runtime and lists Vanguard/Commercial clusters plus Founder Opportunity Radar; full immutable copy pending.
