@@ -1,0 +1,97 @@
+customer_persona_loadouts.json
+{
+  "version": "1.0.0",
+  "loadouts": [
+    {
+      "persona_id": "solo_founder_operator",
+      "label": "Solo Founder Operator",
+      "recommended_agents": [
+        "exec_proxy_super",
+        "ops_commander_super",
+        "sales_hunter_super",
+        "founder_opportunity_radar"
+      ],
+      "recommended_modules": [
+        "guardrail_tier.max",
+        "tone_pack.executive",
+        "decision_style.high_agency",
+        "reporting_style.exec_brief",
+        "sales_pack.pipeline_accelerator",
+        "founder_pack.opportunity_radar"
+      ],
+      "primary_outcomes": [
+        "faster decisions",
+        "consistent pipeline motion",
+        "weekly scale bets"
+      ]
+    },
+    {
+      "persona_id": "startup_ops_team",
+      "label": "Startup Ops Team",
+      "recommended_agents": [
+        "loop_captain_super",
+        "ops_commander_super",
+        "qra_sentinel_super",
+        "qra_context_super"
+      ],
+      "recommended_modules": [
+        "guardrail_tier.max",
+        "tone_pack.executive",
+        "decision_style.high_agency",
+        "reporting_style.exec_brief",
+        "automation_pack.workflow_builder"
+      ],
+      "primary_outcomes": [
+        "less dropped work",
+        "higher throughput",
+        "fewer preventable incidents"
+      ]
+    },
+    {
+      "persona_id": "agency_service_owner",
+      "label": "Agency Service Owner",
+      "recommended_agents": [
+        "ops_commander_super",
+        "sales_hunter_super",
+        "loop_captain_super",
+        "founder_opportunity_radar"
+      ],
+      "recommended_modules": [
+        "guardrail_tier.balanced",
+        "tone_pack.human_trust",
+        "decision_style.high_agency",
+        "industry_pack.agency_services",
+        "sales_pack.pipeline_accelerator",
+        "automation_pack.workflow_builder"
+      ],
+      "primary_outcomes": [
+        "better client delivery rhythm",
+        "improved close rates",
+        "service productization opportunities"
+      ]
+    },
+    {
+      "persona_id": "regulated_enterprise_lead",
+      "label": "Regulated Enterprise Lead",
+      "recommended_agents": [
+        "qra_governance_super",
+        "qra_audit_super",
+        "qra_ethics_liaison_super",
+        "qra_sentinel_super",
+        "exec_proxy_super"
+      ],
+      "recommended_modules": [
+        "guardrail_tier.max",
+        "decision_style.conservative",
+        "reporting_style.evidence_packet",
+        "compliance_pack.regulated_mode",
+        "tone_pack.human_trust"
+      ],
+      "primary_outcomes": [
+        "audit-ready operations",
+        "controlled exceptions",
+        "stakeholder-safe communication"
+      ]
+    }
+  ]
+}
