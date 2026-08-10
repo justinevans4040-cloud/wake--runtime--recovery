@@ -5,6 +5,13 @@ sources:
     observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
     role: current WAKE Forge, dashboard, manifests, roster snapshots, CLI, and deployment-state evidence
 
+  - source_id: library-master-agent-inventory
+    source_type: chatgpt_library
+    location: file_00000000121471fda31a899a9377ce70
+    title: MASTER_AGENT_INVENTORY.md
+    version_id: 1
+    role: April 21 inventory proving the Desktop AGENT INVENTORY copy set, base Sales Hunter profile, Sales Hunter Super productization tier, drop-in super-profile overlays, scenario router, overlay map, and agent tooling
+
   - source_id: drive-master-agents-registry
     source_type: google_drive
     location: 1GLy-yOHtRGu50F-6-QKB3A69AQsvXKRM_lYbq1FjUi0
