@@ -72,9 +72,9 @@ The OneDrive `wakecodex` root is also included in later machine comparison becau
 
 Created:
 
-- `docs/recovery/agent-framework-lineage.md` — commit `5804ac7192585fe101301ee185207093066dc565`.
+- `docs/recovery/agent-framework-lineage.md` — initial commit `5804ac7192585fe101301ee185207093066dc565`.
 - Updated `docs/recovery/unresolved-items.md` to prevent any path from being selected by guess.
-- `docs/testing/lenovo-verification-runbook.md` — commit `c7364bb626cbea93dfd3b21eeb23806f6492a34e`; read-only six-root inventory/hashing plan for the Lenovo.
+- `docs/testing/lenovo-verification-runbook.md` — initial commit `c7364bb626cbea93dfd3b21eeb23806f6492a34e`; read-only six-root inventory/hashing plan for the Lenovo.
 
 ### Forge service evidence
 Recovered:
@@ -91,8 +91,24 @@ Created:
 - `docs/testing/verification-matrix.md` — explicit PASS/FAIL/BLOCKED/NOT TESTED execution-state matrix.
 - `docs/testing/field-test-plan.md` — first controlled dogfood test based on the pre-existing Forge Starter offer, Solo Founder Operator loadout, Sales Hunter 20-fit-lead/3-message/disqualification drill, and Work The Road metrics.
 
+### ChatGPT Library master inventory recovery
+Recovered:
+
+- `recovered/chatgpt-library/MASTER_AGENT_INVENTORY.md` — commit `d6f0f144dfaf0752a6064ddcee8431d0d491bf11`.
+
+This April 21 inventory materially strengthens the recovery case:
+
+- It says the Desktop `AGENT INVENTORY` consists of copies and that originals were not moved or modified.
+- It explicitly names `sales_hunter.profile.json` as the base Sales Hunter file.
+- It explicitly names `sales_hunter_super` in the productized Super tier.
+- It lists `qra_super_roster.json`, `activation_manifest.json`, `profile_upgrade_map.json`, and `upgraded-profiles/*.super.profile.json` as the supporting registry/router/overlay/drop-in profile assets.
+- It states that Super agents are the productization tier, base profiles are canonical source, and Super versions are non-destructive overlays.
+- It states all 49 listed agents/skills were copied into the tier folders.
+
+The lineage document was updated at commit `8aa4a554c400a5c3a73fd4f29080588b6fd638cc`. The Lenovo runbook was tightened at commit `f641db00d2b1de2645be977c132bce1a79ec3dfa` to search for the exact Super registry/router/overlay assets as well as the base Hunter.
+
 ### Current decision
-The smallest missing bridge remains **Sales Hunter / Sales Hunter Super -> verified existing Agent Framework or Houston invocation path**. Cloud evidence strongly indicates the original profile/runtime was local, so recovery must inspect the Lenovo before a new Hunter implementation is justified.
+The smallest missing bridge remains **Sales Hunter / Sales Hunter Super -> verified existing Agent Framework or Houston invocation path**. The evidence now strongly favors **recover/reconnect**, not rebuild: the Desktop master inventory explicitly records the base Hunter profile and drop-in Super overlay machinery as locally copied assets.
 
 ### Current boundary
 No runtime repair, rename, path move, outbound action, package install, or new Sales Hunter implementation has been performed. The first live campaign remains REVIEW/founder-approved.
