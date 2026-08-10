@@ -51,7 +51,48 @@ The document records the historical Houston root under `C:\Users\justi\WAKE_DOCS
 - `smoke_test.py` — path/import validation script.
 - `C:\Users\justi\Desktop\WAKE_Launchers\` — 14 BAT launchers.
 
-This conflicts with the current dashboard default Houston root `C:/Users/justi/Documents/WAKE_HQ/02_SYSTEMS/HOUSTON/Houston`; the discrepancy is recorded in `docs/recovery/unresolved-items.md` and remains blocked on direct Lenovo verification.
+### Sales doctrine / field-use recovery
+Recovered:
+
+- `recovered/google-drive/work-the-road-playbook.md` — Day 6 explicitly calls for a targeted campaign using Sales Hunter Super and tracking response quality / lead-stage velocity.
+- `recovered/google-drive/Copy of QRA_BARRACKS_UPGRADED.md.txt` — Sales Hunter role, prime directive, operating rules, handshake, original profile-root reference, and historical `agent_builder.py` deployment note.
+- `recovered/google-drive/agent_backstories.json.docx.txt` — `sales_hunter_super` identified as an execution-layer persona (`The Pathbreaker`, `precision_strike`). This source is persona-overlay documentation and is not valid runtime JSON as written.
+- `recovered/google-drive/offer_blueprints.md` — existing Forge Starter / Pro / Enterprise commercial architecture.
+- `recovered/google-drive/customer_persona_loadouts.json.docx.txt` — existing Solo Founder Operator loadout already specifies Sales Hunter Super, Founder Opportunity Radar, and the pipeline accelerator.
+
+### Runtime lineage expansion
+A broad `Houston` / `agent_builder` search established additional historical generations instead of one single path:
+
+1. `C:\Users\justi\Downloads\Wake\Wake\agent-framework\` — original profile framework / `tools\agent_builder.py` generation.
+2. `C:\Users\justi\Desktop\Houston\` — earlier Houston WLM team reference.
+3. `C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston\` — later Python roster / deploy_vanguard generation.
+4. `C:\Users\justi\Documents\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston` — current dashboard default Houston root.
+
+The OneDrive `wakecodex` root is also included in later machine comparison because historical documentation explicitly says it was separate from the local `agent-framework`.
+
+Created:
+
+- `docs/recovery/agent-framework-lineage.md` — commit `5804ac7192585fe101301ee185207093066dc565`.
+- Updated `docs/recovery/unresolved-items.md` to prevent any path from being selected by guess.
+- `docs/testing/lenovo-verification-runbook.md` — commit `c7364bb626cbea93dfd3b21eeb23806f6492a34e`; read-only six-root inventory/hashing plan for the Lenovo.
+
+### Forge service evidence
+Recovered:
+
+- `recovered/github/wakecodex/src/wake_automation/services/forge_service.py` — source SHA `a361d4121976577d7e54394f25213bd36596d571`.
+- `recovered/github/wakecodex/tests/test_forge_service.py` — source SHA `61eedeb24d203fb63dc9cbc3caf6332352880fd5`.
+
+These show/test Forge pack scaffolding, manifest validation, and pack listing. They do not test agent execution.
+
+### Sales execution baseline
+Created:
+
+- `docs/architecture/sales-chain.md` — evidence-backed chain from founder mission through WAKE Operator, Marketing, Sales Hunter, Lead Intake, Comms/QC, Metrics, and Founder Opportunity Radar.
+- `docs/testing/verification-matrix.md` — explicit PASS/FAIL/BLOCKED/NOT TESTED execution-state matrix.
+- `docs/testing/field-test-plan.md` — first controlled dogfood test based on the pre-existing Forge Starter offer, Solo Founder Operator loadout, Sales Hunter 20-fit-lead/3-message/disqualification drill, and Work The Road metrics.
+
+### Current decision
+The smallest missing bridge remains **Sales Hunter / Sales Hunter Super -> verified existing Agent Framework or Houston invocation path**. Cloud evidence strongly indicates the original profile/runtime was local, so recovery must inspect the Lenovo before a new Hunter implementation is justified.
 
 ### Current boundary
-No runtime repair, rename, path move, outbound action, or new Sales Hunter implementation has been performed. The recovery remains evidence-first.
+No runtime repair, rename, path move, outbound action, package install, or new Sales Hunter implementation has been performed. The first live campaign remains REVIEW/founder-approved.
