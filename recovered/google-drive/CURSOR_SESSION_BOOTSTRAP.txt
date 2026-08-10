@@ -1,0 +1,59 @@
+CURSOR / CODEX SESSION BOOTSTRAP (read when Justin returns cold)
+==================================================================
+
+How to use this
+---------------
+- Justin: optional — paste the block at the bottom of a new chat, or @-mention
+  this file: Wake/docs/CURSOR_SESSION_BOOTSTRAP.txt
+- Assistant: if the user seems mid-arc or says they were away, read this file first,
+  then continue. Refresh this file when major decisions or wiring change.
+
+What we're building (high level)
+--------------------------------
+- WAKE automation lives primarily under:
+    C:\Users\justi\Documents\WAKE_SYSTEM
+  (not only the Cursor workspace under Downloads\Wake.)
+- Val (Miss Val): private executive operator; proprietary core prompt at
+    Wake/docs/VAL_GODMODE_PROMPT.txt
+  Policy: Wake/docs/VAL_ACCESS_POLICY.txt
+  WAKE_SYSTEM config block `val` registers her; generator excludes her prompt from
+  public snippet ingestion; webhooks/Meta payloads do not embed her full brain.
+- Agent Forge framework:
+    Wake/agent-framework/
+  Profiles, EXECUTION_CONTRACT, agent_builder.py (list, render, export, list-tiers,
+  render-tier). QRA = six quick-reaction agents; tier manifest tiers/QRA_STACK.json
+- Operator chest (hot drops + optional webhook):
+    Wake/operator-chest/ + tools/operator-chest-watch.ps1
+- Forge Factor vault (QRA-exclusive tier positioning + phased crypto/UI roadmap):
+    Wake/docs/FORGE_FACTOR_VAULT_TIER.txt
+    Wake/forge-vault/ui/vault_chest_stub.html (UI stub)
+- Miss Val Dropbox (owner-only handoff folder on Desktop):
+    C:\Users\justi\Desktop\Miss_Vale_Dropbox
+  Session bundles land here as zips until server-side Val drop is live.
+
+Posting / infra gotchas (Justin cares)
+--------------------------------------
+- TikTok bridge via Make webhook can return HTTP 400 "Queue is full" — external
+  scenario backlog, not WAKE "dead."
+- Delivery guard (pause + purge siren + optional alarm webhook) lives in
+  WAKE_SYSTEM: delivery_guard.py, wired in post_engine.py + wake_service.py.
+- Doctor: py wake_doctor.py in WAKE_SYSTEM.
+
+Justin preferences (working style)
+----------------------------------
+- Wants execution: run commands, fix things on disk, don't only suggest.
+- Val / core agent IP: owner-only, not for distribution; other agents may follow
+  same architecture.
+- Galaxy/Android: Val on phone via pasted instructions; Samsung notes in
+  Wake/val-android/SAMSUNG_GALAXY_SETUP.txt
+
+PASTE BELOW — last session / next moves (Justin or assistant updates)
+---------------------------------------------------------------------
+Date: 2026-04-13
+Last thing we did: Bundled today’s Wake + WAKE_SYSTEM work into Desktop\Miss_Vale_Dropbox
+  (ForgeWake_SessionBundle_2026-04-13.zip). Bouncing — review zip + bootstrap next session.
+Blocked on: TikTok/Make queue capacity when posting; LinkedIn webhook was 410 when tested.
+Next 3 actions:
+  1. Clear or scale Make scenario queue for TikTok bridge; confirm webhook 200s.
+  2. Optional: set WAKE_OPERATOR_CHEST_WEBHOOK_URL for operator-chest + guard alerts.
+  3. Continue Forge vault Phase 2 (at-rest crypto) when ready; evolve vault_chest_stub UI.
