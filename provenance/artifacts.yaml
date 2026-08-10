@@ -102,3 +102,27 @@ artifacts:
     observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
     recovery_status: DISCOVERED
     notes: Inspected source describes WAKE Operator as CrewAI/SEP-1686/gear-shifting runtime and lists Vanguard/Commercial clusters plus Founder Opportunity Radar; full immutable copy pending.
+
+  - artifact_id: gh-wakecodex-roster-snapshot
+    name: vanguard_agent_roster.snapshot.json
+    source_id: github-wakecodex
+    source_location: docs/antigravity/vanguard_agent_roster.snapshot.json
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    recovery_status: DISCOVERED
+    notes: Inspected snapshot reports WAKE Operator as Houston-backed real-worker/deployable/active, while Sales Hunter, Sales Hunter Super, and Founder Opportunity Radar are inventory placeholders with deployable=false and active=false. Full immutable copy pending.
+
+  - artifact_id: gh-wakecodex-dashboard-server
+    name: server.mjs
+    source_id: github-wakecodex
+    source_location: apps/wake-dashboard/service/server.mjs
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    recovery_status: DISCOVERED
+    notes: Inspected source reads Houston JSON profiles and Forge pack manifests, classifies Houston/lease_registry as real workers and Forge/operator/workflow profiles as assisted, merges agent sources, and routes selected agent profiles through model chat. Full immutable copy pending.
+
+  - artifact_id: drive-python-learning-index-doc
+    name: .py we need to learn
+    source_id: drive-python-learning-index
+    source_location: 1urcSM5o6CeSuJ42VAjNye8e0ba3zBBLh4l6D1wG3zOY
+    recovered_path: recovered/google-drive/.py we need to learn.txt
+    recovery_status: RECOVERED
+    notes: Text export records historical Houston runtime paths for vanguard_agent_roster.py, deploy_vanguard.py, WAKE_OPERATOR/wake_operator_v2.py, smoke_test.py, and the WAKE_Launchers directory. It documents deploy_vanguard.py as the CLI orchestrator parsing --agent_id and --task and wake_operator_v2.py as the CrewAI/SEP-1686/gear-shifting base engine.
