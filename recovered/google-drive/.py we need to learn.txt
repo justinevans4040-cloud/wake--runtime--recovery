@@ -1,0 +1,43 @@
+Edited wake_file_inventory.md
+
+
+I have saved the inventory list to your scratch folder at:
+[wake_file_inventory.md](file:///C:/Users/justi/.gemini/antigravity/scratch/wake_file_inventory.md)
+
+
+Here is the complete list and explanation of each file so you can copy and paste it:
+
+
+### 1. `vanguard_agent_roster.py`
+*   **Path:** `C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston\vanguard_agent_roster.py`
+*   **Holds:** Native Python list of dictionaries containing all 85 agent profiles, roles, prime directives, backstories, and custom startup handshakes. This completely replaces the legacy `.json` roster.
+
+
+### 2. `deploy_vanguard.py`
+*   **Path:** `C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston\deploy_vanguard.py`
+*   **Holds:** The command-line orchestrator code that parses `--agent_id` and `--task` arguments and imports the profiles from the python roster file.
+
+
+### 3. `wake_operator_v2.py`
+*   **Path:** `C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston\WAKE_OPERATOR\wake_operator_v2.py`
+*   **Holds:** The CrewAI base engine class, Positronic Laws safety checks, local `SEP-1686` persistent memory setup, and Three-Tier gear shifting configurations.
+
+
+### 4. `smoke_test.py`
+*   **Path:** `C:\Users\justi\WAKE_DOCS\Documentation\WAKE_HQ\02_SYSTEMS\HOUSTON\Houston\smoke_test.py`
+*   **Holds:** A validation script that checks system path integrity and runs dry-run imports of your modules.
+
+
+### 5. `WAKE_Launchers` (Desktop Shortcuts)
+*   **Path:** `C:\Users\justi\Desktop\WAKE_Launchers\`
+*   **Holds:** 14 separate Windows `.bat` launch scripts that trigger individual agent tasks directly inside a PowerShell console window.
+
+
+### 6. `wake_deployment_package.md`
+*   **Path:** `C:\Users\justi\.gemini\antigravity\scratch\wake_deployment_package.md`
+*   **Holds:** A single consolidated text document combining the overall action plan, raw code, and configuration scripts for quick copy-pasting.
+
+
+### 7. `most_advanced_agents.json`
+*   **Path:** `C:\Users\justi\.gemini\antigravity\scratch\most_advanced_agents.json`
+*   **Holds:** A filtered JSON configuration subset containing only the profiles for the top 10 QRA Super Agents plus Miss Vale, NYX, LOOM, RUNE, and ECHO.
