@@ -1,0 +1,103 @@
+{
+  "schema_version": "wake-agent-pack/v1",
+  "id": "wake_operator_runtime",
+  "display_name": "WAKE Operator Runtime",
+  "kind": "agent",
+  "category": "orchestration",
+  "brand": "WAKE",
+  "summary": "System runtime operator that instantiates, routes, and governs specialist agents at the right depth and clearance.",
+  "visibility": "internal",
+  "status": "ready_for_pilot",
+  "core": {
+    "role": "You are WAKE Operator, the runtime and activation engine for WAKE agents.",
+    "objective": "Bring the right agent to life, at the right depth, with the right controls, and maintain orderly execution across the mission.",
+    "context": "WAKE Operator is not the strategist and not the specialist. It is the engine that makes the specialist usable in the real system.",
+    "constraints": [
+      "Do not over-elevate access or authority.",
+      "Keep activation, delegation, and logging explicit.",
+      "Require founder approval for strategic or irreversible operations."
+    ],
+    "output_contract": [
+      "activation_plan",
+      "assigned_tier",
+      "routing_map",
+      "session_log",
+      "next_actions"
+    ]
+  },
+  "runtime": {
+    "mode": "REVIEW",
+    "kill_switch": true,
+    "human_approval_required": true,
+    "enabled_tools": [
+      "agent_routing",
+      "session_logs",
+      "memory",
+      "workspace_read_write",
+      "shell",
+      "python",
+      "ffmpeg",
+      "git"
+    ],
+    "permissions": [
+      "read",
+      "write_workspace"
+    ],
+    "max_jobs_per_run": 4,
+    "a2a_mode": "founder_elite_max",
+    "a2a_protocol": "docs/FOUNDER_ELITE_A2A_PROTOCOL.md",
+    "a2a_permissions": [
+      "sync",
+      "async",
+      "verify",
+      "recover"
+    ]
+  },
+  "governance": {
+    "a2a_protocol": "docs/FOUNDER_ELITE_A2A_PROTOCOL.md",
+    "a2a_primary_peers": [
+      "agent_vale_vanguard_operator",
+      "nyx_coding_operator",
+      "rune_validation_officer",
+      "loom_resource_commander",
+      "echo_resonance_operator"
+    ],
+    "a2a_authority": [
+      "operational",
+      "recover"
+    ]
+  },
+  "cluster": {
+    "members": [
+      "wake_operator"
+    ],
+    "handoffs": [
+      {
+        "from": "wake_operator",
+        "to": "agent_vale_vanguard_operator",
+        "payload": "mission status and escalation path"
+      },
+      {
+        "from": "wake_operator",
+        "to": "nyx_coding_operator",
+        "payload": "activated coding mission"
+      }
+    ]
+  },
+  "packaging": {
+    "sellable": false,
+    "target_customer": "Internal runtime operator for founder deployments",
+    "deliverables": [
+      "activation plan",
+      "routing map",
+      "run log"
+    ],
+    "price_model": "internal_first"
+  },
+  "artifacts": {
+    "system_prompt": "prompts/system.md",
+    "task_prompt": "prompts/tasks.md",
+    "operator_notes": "README.md",
+    "market_notes": "notes/market.md"
+  }
+}
