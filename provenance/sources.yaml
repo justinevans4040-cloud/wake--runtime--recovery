@@ -1,0 +1,40 @@
+sources:
+  - source_id: github-wakecodex
+    source_type: github
+    location: justinevans4040-cloud/wakecodex
+    observed_ref: 97b107389fca1f0f9886aa66e76774c41d18991e
+    role: current WAKE Forge, dashboard, manifests, roster snapshots, CLI, and deployment-state evidence
+
+  - source_id: drive-master-agents-registry
+    source_type: google_drive
+    location: 1GLy-yOHtRGu50F-6-QKB3A69AQsvXKRM_lYbq1FjUi0
+    title: Master Agents Registry
+    role: canonical-looking agent/cluster inventory evidence including Sales Hunter
+
+  - source_id: drive-python-learning-index
+    source_type: google_drive
+    location: 1urcSM5o6CeSuJ42VAjNye8e0ba3zBBLh4l6D1wG3zOY
+    title: .py we need to learn
+    role: historical Houston runtime path and Python entry-point inventory
+
+  - source_id: drive-work-road-playbook
+    source_type: google_drive
+    location: 1wsv4KPeUBbnwEFpEQU6r7wd64JD2kz91
+    title: work-the-road-playbook.md
+    role: existing operating cadence and Sales Hunter field-use instructions
+
+  - source_id: drive-qra-barracks
+    source_type: google_drive
+    location: 1W_BnMhRPAEiLl9quF7-ojSSXVP9iP_CE6k8jVG0h8Ms
+    title: Copy of QRA_BARRACKS_UPGRADED.md
+    role: standalone operations and Sales Hunter doctrine evidence
+
+  - source_id: lenovo-live
+    source_type: lenovo
+    location: justinlenovo
+    role: later machine verification of Houston paths, launchers, dashboard roots, and runtime execution
+
+  - source_id: dell-live
+    source_type: dell
+    location: ichabodcrane
+    role: later server-side verification and runtime support checks
