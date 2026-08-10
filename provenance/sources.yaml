@@ -29,6 +29,12 @@ sources:
     title: Copy of QRA_BARRACKS_UPGRADED.md
     role: standalone operations and Sales Hunter doctrine evidence
 
+  - source_id: drive-wake-agent-paths
+    source_type: google_drive
+    location: 16OFOncwOz_ntVZx6R2ynP1zQH5AwywRA
+    title: WAKE_AGENT_PATHS.md
+    role: earlier April path/reference evidence for Desktop Houston, Agent Inventory, Houston A2A protocol, and Houston manifest
+
   - source_id: lenovo-live
     source_type: lenovo
     location: justinlenovo
