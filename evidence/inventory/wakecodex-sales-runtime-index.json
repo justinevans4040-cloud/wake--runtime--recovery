@@ -1,0 +1,194 @@
+{
+  "source": "justinevans4040-cloud/wakecodex@97b107389fca1f0f9886aa66e76774c41d18991e",
+  "status": "partial-evidence-capture",
+  "artifacts": [
+    {
+      "path": "deploy_directives.py",
+      "blob_sha": "55b93e0a41bcf722bbe4b8d8c3b6c7d38f57377a",
+      "classification": "CONFIG_ONLY",
+      "recovered": true
+    },
+    {
+      "path": "docs/WAKE_FORGE.md",
+      "blob_sha": "58a13feacf2002bc6fa172ed48d19ac8c94d5608",
+      "classification": "DOCUMENTED_ONLY",
+      "recovered": true
+    },
+    {
+      "path": "agent_packs/wake_operator_runtime/manifest.json",
+      "blob_sha": "d60756566a782a66ac9a80cc94b9539322c01504",
+      "classification": "CONFIG_ONLY",
+      "recovered": true
+    },
+    {
+      "path": "agent_packs/lead_intake_followup_cluster/manifest.json",
+      "blob_sha": "8e6a4c758849e329f59a77ef01ccd1f4ac8f0eb4",
+      "classification": "CONFIG_ONLY",
+      "recovered": true
+    },
+    {
+      "path": "agent_packs/marketing_cluster/manifest.json",
+      "blob_sha": "a112b10586ce1b24a1560891f1c2dd422d4a57b4",
+      "classification": "CONFIG_ONLY",
+      "recovered": true
+    },
+    {
+      "path": "scripts/antigravity/generate_wired_launchers.py",
+      "blob_sha": "68ad822609562a6c2f930c73721de07c2feb1006",
+      "classification": "LAUNCHER_GENERATOR",
+      "recovered": true
+    },
+    {
+      "path": "src/wake_automation/commands/main.py",
+      "classification": "INSPECTED_NOT_YET_RECOVERED",
+      "recovered": false
+    },
+    {
+      "path": "apps/wake-dashboard/service/server.mjs",
+      "classification": "INSPECTED_NOT_YET_RECOVERED",
+      "recovered": false
+    },
+    {
+      "path": "docs/antigravity/vanguard_agent_roster.snapshot.json",
+      "classification": "STATE_SNAPSHOT_INSPECTED_NOT_YET_RECOVERED",
+      "recovered": false
+    },
+    {
+      "path": "docs/agent_inventory.md",
+      "classification": "DOCUMENTATION_INSPECTED_NOT_YET_RECOVERED",
+      "recovered": false
+    },
+    {
+      "path": "docs/antigravity/agent_roster_overview.md",
+      "classification": "DOCUMENTATION_INSPECTED_NOT_YET_RECOVERED",
+      "recovered": false
+    }
+  ],
+  "agents": [
+    {
+      "id": "wake_operator",
+      "name": "WAKE Operator",
+      "snapshot_source": "houston",
+      "snapshot_worker_class": "real-worker",
+      "snapshot_deployable": true,
+      "snapshot_active": true,
+      "execution_claim": "Historical/current snapshot reports a Houston-backed real worker. Machine execution is not yet verified in this recovery repo."
+    },
+    {
+      "id": "sales_hunter",
+      "name": "Sales Hunter",
+      "documented_role": "Pipeline and outreach execution",
+      "snapshot_source": "inventory",
+      "snapshot_placeholder": true,
+      "snapshot_deployable": false,
+      "snapshot_active": false,
+      "execution_claim": "Definition exists; current dashboard snapshot does not expose it as a deployable worker."
+    },
+    {
+      "id": "sales_hunter_super",
+      "name": "Sales Hunter Super",
+      "documented_role": "Pipeline creation and high-value close motion",
+      "snapshot_source": "inventory",
+      "snapshot_placeholder": true,
+      "snapshot_deployable": false,
+      "snapshot_active": false,
+      "execution_claim": "Definition exists; current dashboard snapshot does not expose it as a deployable worker."
+    },
+    {
+      "id": "founder_opportunity_radar",
+      "name": "Founder Opportunity Radar",
+      "documented_role": "Continuous scaling opportunity detection for WAKE",
+      "snapshot_source": "inventory",
+      "snapshot_placeholder": true,
+      "snapshot_deployable": false,
+      "snapshot_active": false,
+      "execution_claim": "Definition exists; current dashboard snapshot does not expose it as a deployable worker."
+    }
+  ],
+  "packs": [
+    {
+      "id": "wake_operator_runtime",
+      "status": "ready_for_pilot",
+      "mode": "REVIEW",
+      "human_approval_required": true,
+      "classification": "CONFIG_ONLY"
+    },
+    {
+      "id": "lead_intake_followup_cluster",
+      "status": "active",
+      "mode": "REVIEW",
+      "human_approval_required": true,
+      "classification": "ASSISTED_WORKFLOW_CONFIGURATION"
+    },
+    {
+      "id": "marketing_cluster",
+      "status": "inactive",
+      "mode": "REVIEW",
+      "human_approval_required": true,
+      "classification": "ASSISTED_WORKFLOW_CONFIGURATION"
+    }
+  ],
+  "runtime_entry_points": [
+    {
+      "entry_point": "dashboard /api/chat -> runChat(..., agentProfile)",
+      "source": "apps/wake-dashboard/service/server.mjs",
+      "classification": "PROFILE_DRIVEN_LLM_CHAT",
+      "note": "The inspected dashboard builds agent doctrine/profile context and routes chat through the selected model provider. This is not by itself proof of independent multi-agent orchestration."
+    },
+    {
+      "entry_point": "generated BAT -> python deploy_vanguard.py --agent_id <id> --task <task>",
+      "source": "scripts/antigravity/generate_wired_launchers.py",
+      "classification": "HISTORICAL_HOUSTON_EXECUTION_PATH",
+      "note": "The launcher generator explicitly targets deploy_vanguard.py. Presence and runtime behavior of deploy_vanguard.py must be recovered/verified separately."
+    }
+  ],
+  "deployment_state_mutators": [
+    {
+      "path": "deploy_directives.py",
+      "classification": "CONFIG_ONLY",
+      "behavior": "Updates status, objective, and operational_layer.prime_directive in manifest JSON files and then prints a deployment-success message.",
+      "runtime_invocation_found": false
+    }
+  ],
+  "forge_cli": {
+    "source": "src/wake_automation/commands/main.py",
+    "documented_commands": [
+      "forge-init",
+      "forge-validate",
+      "forge-list"
+    ],
+    "general_agent_or_pack_run_command_found": false,
+    "classification": "AUTHOR_VALIDATE_LIST_NOT_GENERAL_EXECUTION"
+  },
+  "dashboard_worker_classification": {
+    "real_worker_sources": [
+      "lease_registry",
+      "houston"
+    ],
+    "assisted_conditions_include": [
+      "forge_pack source",
+      "developed cluster pack IDs",
+      "operator/workflow/assistant roles"
+    ],
+    "fallback": "placeholder"
+  },
+  "execution_evidence": [
+    {
+      "claim": "WAKE Operator is represented as Houston-backed real-worker/deployable/active in the captured roster snapshot.",
+      "evidence_type": "state_snapshot",
+      "machine_verified": false
+    },
+    {
+      "claim": "Current dashboard can load Houston JSON profiles and Forge pack manifests, merge them into a deployed-agent view, and use a selected profile in model chat.",
+      "evidence_type": "source_inspection",
+      "machine_verified": false
+    }
+  ],
+  "unresolved": [
+    "Recover immutable full copies of main.py, server.mjs, roster snapshot, agent inventory, roster overview, and test_forge_service.py.",
+    "Recover the actual Houston deploy_vanguard.py, vanguard_agent_roster.py, WAKE_OPERATOR/wake_operator_v2.py, and smoke_test.py from Drive/local sources.",
+    "Determine whether Sales Hunter or Sales Hunter Super has an executable Houston/native profile under another ID or historical path.",
+    "Verify the dashboard Houston root against the historical Houston root on the Lenovo.",
+    "Do not treat manifest active/ready status or deploy_directives.py success text as runtime proof."
+  ]
+}
