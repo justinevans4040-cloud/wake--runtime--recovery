@@ -1,0 +1,69 @@
+{
+  "upgrade_strategy": "non-destructive_overlay",
+  "note": "Apply these overlays to existing *.profile.json files to convert them into super-agent mode.",
+  "common_overrides": {
+    "guardrail_tier": "MAX",
+    "requires_risk_header_for_high_risk_actions": true,
+    "requires_rollback_path": true,
+    "requires_safe_alternative_when_blocking": true,
+    "requires_handoff_contract": true,
+    "founder_opportunity_mode": "ALWAYS_ON",
+    "founder_opportunity_fields": [
+      "revenue_acceleration",
+      "cost_reduction",
+      "automation_leverage",
+      "trust_or_brand_gain",
+      "scale_asset_candidate"
+    ]
+  },
+  "agent_specific_overrides": {
+    "ops_commander": {
+      "super_title": "Ops Commander Super",
+      "added_tools": [
+        "throughput_board",
+        "blocker_escalation_matrix",
+        "evidence_chain_tracker"
+      ]
+    },
+    "qra_emerge_context": {
+      "super_title": "QRA Context Super",
+      "added_tools": [
+        "context_trim_engine",
+        "forbidden_claims_guard",
+        "prompt_regression_tester"
+      ]
+    },
+    "qra_emerge_ethics_liaison": {
+      "super_title": "QRA Ethics Liaison Super",
+      "added_tools": [
+        "stakeholder_impact_map",
+        "harm_uncertainty_grid",
+        "trust_safe_talking_points"
+      ]
+    },
+    "cluster_pinch_exec_proxy": {
+      "super_title": "Executive Proxy Super",
+      "added_tools": [
+        "scope_lock_header",
+        "priority_stack_ranker",
+        "traceable_proxy_order_formatter"
+      ]
+    },
+    "qra_emerge_governance": {
+      "super_title": "QRA Governance Super",
+      "added_tools": [
+        "policy_exception_ledger",
+        "approval_gate_router",
+        "decision_log_generator"
+      ]
+    },
+    "qra_emerge_audit": {
+      "super_title": "QRA Audit Super",
+      "added_tools": [
+        "chain_of_custody_builder",
+        "artifact_evidence_packet",
+        "control_failure_mapper"
+      ]
+    }
+  }
+}
