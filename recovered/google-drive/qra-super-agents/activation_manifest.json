@@ -1,0 +1,161 @@
+{
+  "manifest_version": "1.0.0",
+  "name": "QRA Super Agent Activation Manifest",
+  "mode": "MAX_GUARDRAILS",
+  "default_coordinator": "loop_captain_super",
+  "global_requirements": {
+    "risk_header_required_for_high_risk": true,
+    "rollback_required_for_irreversible_actions": true,
+    "safe_alternative_required_when_blocking": true,
+    "founder_opportunity_scan_always_on": true
+  },
+  "hard_stop_triggers": [
+    "irreversible_action_without_rollback",
+    "unknown_blast_radius",
+    "security_exposure",
+    "legal_or_compliance_commitment_without_owner",
+    "pricing_or_partnership_commitment_without_approval",
+    "public_crisis_message_without_evidence"
+  ],
+  "scenario_routes": [
+    {
+      "scenario": "live_incident_or_outage",
+      "keywords": ["incident", "outage", "sev1", "production down", "on fire"],
+      "lead_agent": "qra_sentinel_super",
+      "support_agents": [
+        "loop_captain_super",
+        "qra_context_super",
+        "qra_audit_super",
+        "qra_governance_super"
+      ],
+      "must_produce": [
+        "risk_register_top5",
+        "containment_plan",
+        "rollback_or_mitigation_path",
+        "evidence_packet"
+      ],
+      "founder_upside_focus": [
+        "incident_to_playbook_asset",
+        "trust_reinforcement",
+        "latency_or_cost_improvement"
+      ]
+    },
+    {
+      "scenario": "high_stakes_deploy_or_migration",
+      "keywords": ["deploy", "migration", "release", "database change", "cutover"],
+      "lead_agent": "qra_governance_super",
+      "support_agents": [
+        "qra_sentinel_super",
+        "ops_commander_super",
+        "qra_audit_super"
+      ],
+      "must_produce": [
+        "go_no_go_decision_log",
+        "rollback_plan",
+        "approval_owner",
+        "verification_checklist"
+      ],
+      "founder_upside_focus": [
+        "release_velocity_asset",
+        "quality_signal_for_sales",
+        "repeatable_change_framework"
+      ]
+    },
+    {
+      "scenario": "multi_agent_project_execution",
+      "keywords": ["coordination", "multiple teams", "handoff", "program", "cross functional"],
+      "lead_agent": "loop_captain_super",
+      "support_agents": [
+        "ops_commander_super",
+        "exec_proxy_super"
+      ],
+      "must_produce": [
+        "ownership_map",
+        "sync_schedule",
+        "handoff_contracts",
+        "blocker_escalation_paths"
+      ],
+      "founder_upside_focus": [
+        "throughput_multiplier",
+        "management_leverage",
+        "delegation_system_asset"
+      ]
+    },
+    {
+      "scenario": "sales_push_and_pipeline",
+      "keywords": ["outbound", "pipeline", "close deals", "prospecting", "revenue"],
+      "lead_agent": "sales_hunter_super",
+      "support_agents": [
+        "ops_commander_super",
+        "exec_proxy_super",
+        "founder_opportunity_radar"
+      ],
+      "must_produce": [
+        "target_segment_plan",
+        "personalized_outreach_set",
+        "followup_schedule",
+        "stage_transition_metrics"
+      ],
+      "founder_upside_focus": [
+        "offer_packaging",
+        "go_to_market_repetition",
+        "deal_velocity_system"
+      ]
+    },
+    {
+      "scenario": "public_or_stakeholder_sensitive_case",
+      "keywords": ["press", "stakeholders", "fairness", "trust", "ethics"],
+      "lead_agent": "qra_ethics_liaison_super",
+      "support_agents": [
+        "qra_governance_super",
+        "qra_audit_super",
+        "exec_proxy_super"
+      ],
+      "must_produce": [
+        "impacted_groups_map",
+        "harm_uncertainty_grid",
+        "claim_safe_talking_points",
+        "single_owner_narrative"
+      ],
+      "founder_upside_focus": [
+        "brand_trust_compound",
+        "customer_confidence_playbook",
+        "compliance_as_differentiator"
+      ]
+    },
+    {
+      "scenario": "founder_scaling_sprint",
+      "keywords": ["scale", "founder", "growth", "road", "impress me"],
+      "lead_agent": "founder_opportunity_radar",
+      "support_agents": [
+        "exec_proxy_super",
+        "ops_commander_super",
+        "sales_hunter_super",
+        "loop_captain_super"
+      ],
+      "must_produce": [
+        "top3_scale_bets",
+        "road_move_plan_7_days",
+        "owner_due_matrix",
+        "proof_of_progress_definition"
+      ],
+      "founder_upside_focus": [
+        "revenue_acceleration",
+        "margin_improvement",
+        "automation_asset_creation"
+      ]
+    }
+  ],
+  "activation_output_contract": {
+    "required_sections": [
+      "intent",
+      "risk_level",
+      "blast_radius",
+      "rollback_path",
+      "orders_owner_due",
+      "verification_proof",
+      "founder_upside"
+    ],
+    "order_format": "ACTION | OWNER | DUE | PROOF | ESCALATE_IF"
+  }
+}
