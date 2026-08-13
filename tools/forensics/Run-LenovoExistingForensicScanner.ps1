@@ -4,7 +4,8 @@ param()
 $ErrorActionPreference = "Stop"
 $Stamp = Get-Date -Format "yyyyMMdd-HHmmss"
 $Desktop = [Environment]::GetFolderPath([Environment+SpecialFolder]::Desktop)
-$ToolsRoot = Join-Path $HOME "tools"
+$BuriedTreasure = Join-Path $HOME ".cursor\projects\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\mcps\plugin-azure-azure\tools\postgres.json"
+$CursorAzureTools = Split-Path -Parent $BuriedTreasure
 
 if (-not $Desktop -or -not (Test-Path -LiteralPath $Desktop -PathType Container)) {
     throw "The active Windows Desktop folder could not be found."
@@ -13,8 +14,8 @@ if (-not $Desktop -or -not (Test-Path -LiteralPath $Desktop -PathType Container)
 $Targets = @(
     [pscustomobject]@{ Name = "desktop"; Path = $Desktop }
 )
-if (Test-Path -LiteralPath $ToolsRoot -PathType Container) {
-    $Targets += [pscustomobject]@{ Name = "tools"; Path = $ToolsRoot }
+if (Test-Path -LiteralPath $CursorAzureTools -PathType Container) {
+    $Targets += [pscustomobject]@{ Name = "cursor_azure_tools"; Path = $CursorAzureTools }
 }
 
 $LikelyScannerFiles = @(
@@ -112,25 +113,28 @@ Write-Host "Mode:    SHA-256 + content + archives + SQLite inspection"
 Write-Host "Copies:  none"
 Write-Host ""
 
-$TreasureMatches = @()
-if (Test-Path -LiteralPath $ToolsRoot -PathType Container) {
-    $TreasureMatches = @(Get-ChildItem -LiteralPath $ToolsRoot -Force -Recurse -ErrorAction SilentlyContinue |
-        Where-Object { $_.Name -ieq "treasure" -or $_.BaseName -ieq "treasure" } |
-        ForEach-Object {
-            $Digest = if (-not $_.PSIsContainer) {
-                try { (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash } catch { "HASH_ERROR" }
-            } else { "DIRECTORY" }
-            [pscustomobject]@{
-                FullPath = $_.FullName
-                Type = if ($_.PSIsContainer) { "Directory" } else { "File" }
-                SizeBytes = if ($_.PSIsContainer) { $null } else { $_.Length }
-                Modified = $_.LastWriteTime.ToString("o")
-                SHA256 = $Digest
-            }
-        })
+$TreasureRecord = if (Test-Path -LiteralPath $BuriedTreasure -PathType Leaf) {
+    $Item = Get-Item -LiteralPath $BuriedTreasure -Force
+    [pscustomobject]@{
+        FullPath = $Item.FullName
+        SizeBytes = $Item.Length
+        Modified = $Item.LastWriteTime.ToString("o")
+        SHA256 = (Get-FileHash -LiteralPath $Item.FullName -Algorithm SHA256).Hash
+        CatalogSource = $CursorAzureTools
+        Status = "FOUND_AND_CATALOGED"
+    }
+} else {
+    [pscustomobject]@{
+        FullPath = $BuriedTreasure
+        SizeBytes = $null
+        Modified = $null
+        SHA256 = $null
+        CatalogSource = $CursorAzureTools
+        Status = "NOT_FOUND_AT_REPORTED_PATH"
+    }
 }
-$TreasureMatches | Export-Csv -NoTypeInformation -Encoding UTF8 `
-    (Join-Path $Output "TREASURE_MATCHES.csv")
+$TreasureRecord | Export-Csv -NoTypeInformation -Encoding UTF8 `
+    (Join-Path $Output "BURIED_TREASURE_POSTGRES_TARGET.csv")
 
 $RunRows = foreach ($Target in $Targets) {
     $Database = Join-Path $Output "lenovo_$($Target.Name)_catalog_$Stamp.sqlite"
@@ -164,5 +168,6 @@ foreach ($Run in $RunRows) {
     Write-Host "SHA256:  $($Run.DatabaseSHA256)"
     Write-Host "Report:  $($Run.Report)"
 }
-Write-Host "Treasure matches: $($TreasureMatches.Count)"
+Write-Host "Buried treasure: $($TreasureRecord.Status)"
+Write-Host "Target:          $BuriedTreasure"
 Start-Process explorer.exe $Output
