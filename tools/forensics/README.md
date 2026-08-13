@@ -1,8 +1,8 @@
-# Lenovo Desktop Forensic Catalog
+# Lenovo Justin Profile Exhaustive Forensic Catalog
 
 This package preserves the existing ForgeFront forensic scanner and provides a
-Windows PowerShell launcher for cataloging the Lenovo's active Desktop and the
-reported buried-treasure Azure MCP tool data under Cursor.
+Windows PowerShell launcher for exhaustively cataloging the exact Lenovo profile
+root `C:\Users\justi`.
 
 ## Canonical files
 
@@ -10,24 +10,28 @@ reported buried-treasure Azure MCP tool data under Cursor.
   full Python content-aware forensic scanner embedded inside it.
 - `Run-LenovoExistingForensicScanner.ps1`: Windows launcher that locates the
   recovered shell wrapper, extracts its embedded Python, and runs that scanner
-  against the active Windows Desktop and the exact Cursor Azure MCP `tools`
-  directory containing `postgres.json`.
+  against the entire `C:\Users\justi` tree, including hidden directories such
+  as `.cursor` and the Azure MCP `tools` directory containing `postgres.json`.
 - `data-locations-nas-2026-08-10.txt`: known Dell Vault, catalog, report, agent,
   media, import, and backup locations.
 
 ## Scan behavior
 
-- Computes SHA-256 for every accessible file on the active Desktop and in the
-  reported Cursor Azure MCP `tools` directory.
+- Recursively enumerates every file in `C:\Users\justi`.
+- Reads every byte of every file through SHA-256 and records it in
+  `EVERY_FILE_SHA256.csv`.
 - Reads file content rather than relying on filenames.
 - Inspects text, ZIP/Office archives, TAR archives, and SQLite schemas.
 - Records known ForgeFront, WAKE, agent, and engine content tags.
-- Writes a separate SQLite catalog, text report, and log for each source plus a
-  combined run receipt.
+- Runs the existing content-aware scanner against the same exact folder.
+- Verifies the SQLite row count equals the full-file manifest count.
+- Fails instead of claiming completion when any file is unreadable, any scanner
+  error occurs, any catalog hash is missing, or the counts differ.
 - Writes `BURIED_TREASURE_POSTGRES_TARGET.csv` with the exact path, size,
   modified time, SHA-256, and catalog status of the reported `postgres.json`.
-- Writes output under `%LOCALAPPDATA%\ForgeFront\LenovoCatalogs`, outside the
-  Desktop being scanned.
+- Writes output under
+  `C:\Users\Public\Documents\ForgeFront\LenovoCatalogs`, outside the profile
+  being scanned.
 - Does not copy payload files.
 - Does not move or rename original files.
 - Does not send scan output to the Dell or GitHub automatically.
@@ -41,7 +45,7 @@ PowerShell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\Run-LenovoE
 ```
 
 The launcher checks the known Downloads path first and searches Downloads,
-Documents, and the active Desktop for the recovered shell scanner when needed.
+Documents, and the Cursor data tree for the recovered shell scanner when needed.
 
 The reported buried-treasure target is:
 
