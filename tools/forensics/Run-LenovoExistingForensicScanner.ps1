@@ -11,6 +11,7 @@ if (-not (Test-Path -LiteralPath $Target -PathType Container)) {
 }
 
 $LikelyScannerFiles = @(
+    (Join-Path $PSScriptRoot "forgefront_dell_forensic_scan.sh"),
     (Join-Path $HOME "Downloads\forgefront_dell_forensic_scan.sh"),
     (Join-Path $HOME "Desktop\forgefront_dell_forensic_scan.sh"),
     "C:\Users\justi\Downloads\forgefront_dell_forensic_scan.sh"
