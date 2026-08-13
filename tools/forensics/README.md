@@ -2,7 +2,7 @@
 
 This package preserves the existing ForgeFront forensic scanner and provides a
 Windows PowerShell launcher for cataloging the Lenovo's active Desktop and the
-`tools` directory containing the reported `treasure` search result.
+reported buried-treasure Azure MCP tool data under Cursor.
 
 ## Canonical files
 
@@ -10,21 +10,22 @@ Windows PowerShell launcher for cataloging the Lenovo's active Desktop and the
   full Python content-aware forensic scanner embedded inside it.
 - `Run-LenovoExistingForensicScanner.ps1`: Windows launcher that locates the
   recovered shell wrapper, extracts its embedded Python, and runs that scanner
-  against the active Windows Desktop and `%USERPROFILE%\tools` folders.
+  against the active Windows Desktop and the exact Cursor Azure MCP `tools`
+  directory containing `postgres.json`.
 - `data-locations-nas-2026-08-10.txt`: known Dell Vault, catalog, report, agent,
   media, import, and backup locations.
 
 ## Scan behavior
 
-- Computes SHA-256 for every accessible file on the active Desktop and under
-  `%USERPROFILE%\tools`.
+- Computes SHA-256 for every accessible file on the active Desktop and in the
+  reported Cursor Azure MCP `tools` directory.
 - Reads file content rather than relying on filenames.
 - Inspects text, ZIP/Office archives, TAR archives, and SQLite schemas.
 - Records known ForgeFront, WAKE, agent, and engine content tags.
 - Writes a separate SQLite catalog, text report, and log for each source plus a
   combined run receipt.
-- Writes `TREASURE_MATCHES.csv` with the exact path, type, size, modified time,
-  and SHA-256 of every file or directory named `treasure` under `tools`.
+- Writes `BURIED_TREASURE_POSTGRES_TARGET.csv` with the exact path, size,
+  modified time, SHA-256, and catalog status of the reported `postgres.json`.
 - Writes output under `%LOCALAPPDATA%\ForgeFront\LenovoCatalogs`, outside the
   Desktop being scanned.
 - Does not copy payload files.
@@ -41,6 +42,10 @@ PowerShell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\Run-LenovoE
 
 The launcher checks the known Downloads path first and searches Downloads,
 Documents, and the active Desktop for the recovered shell scanner when needed.
+
+The reported buried-treasure target is:
+
+`C:\Users\justi\.cursor\projects\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\mcps\plugin-azure-azure\tools\postgres.json`
 
 ## Provenance
 
