@@ -1,0 +1,67 @@
+Main location on the **Dell**:
+
+```text
+/mnt/storage/forgefront-vault
+```
+
+What we’ve gathered so far is mainly here:
+
+```text
+/mnt/storage/forgefront-vault/08_IMPORTS/AI_SURFACES/
+```
+
+Your fully preserved and SHA256-verified **Antigravity** copy is here:
+
+```text
+/mnt/storage/forgefront-vault/08_IMPORTS/AI_SURFACES/ANTIGRAVITY/lenovo-20260807/antigravity
+```
+
+Its hash manifest is here:
+
+```text
+/mnt/storage/forgefront-vault/08_IMPORTS/AI_SURFACES/ANTIGRAVITY/lenovo-20260807/ANTIGRAVITY_SHA256_MANIFEST.tsv
+```
+
+Other major recovered data:
+
+```text
+/mnt/storage/forgefront-vault/12_BACKUPS/
+```
+
+Dell SSD preservation:
+
+```text
+/mnt/storage/forgefront-vault/12_BACKUPS/ichabodcrane-ssd-20260807-175748
+```
+
+Forensic database:
+
+```text
+/mnt/storage/forgefront-vault/10_DATABASE/dell_forensic_catalog_20260807.sqlite
+```
+
+Reports:
+
+```text
+/mnt/storage/forgefront-vault/11_REPORTS/
+```
+
+Agent recovery areas:
+
+```text
+/mnt/storage/forgefront-vault/03_AGENTS/
+```
+
+Media separated so far:
+
+```text
+/mnt/storage/forgefront-vault/06_MEDIA/
+```
+
+**Short version:** start here:
+
+```text
+/mnt/storage/forgefront-vault
+```
+
+That is the top of the whole operation.
