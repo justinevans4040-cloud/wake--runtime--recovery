@@ -58,3 +58,39 @@ Recovered shell scanner SHA-256:
 
 The scanner logic is preserved from the embedded Python in the recovered shell
 script. The Lenovo launcher changes the source and output locations only.
+
+## Three-slice IP search
+
+`Invoke-ForgeFrontThreeSliceSearch.ps1` waits for a catalog whose
+`VERIFICATION.txt` says `VERIFIED COMPLETE: True`, then divides every catalog
+row into three balanced, non-overlapping ranges and searches them in parallel.
+
+Priority order in `TOP_WINS_FASTAPI_SALES_AGENTS_PYTHON.csv`:
+
+1. FastAPI and API-backend evidence
+2. Sales, CRM, lead, outreach, revenue, proposal, booking, and payment evidence
+3. Agent and persona evidence
+4. Every userspace Python file
+
+The search uses paths and catalog metadata, then reopens every text/code source
+and stream-searches its full contents. Vendor caches remain in the complete
+inventory but are excluded from the top-wins list. It also compares Lenovo
+SHA-256 values over SSH with every compatible SQLite catalog in
+`/mnt/storage/forgefront-vault/10_DATABASE` and SHA-256 manifests below
+`/mnt/storage/forgefront-vault`. Only hashes and matching metadata cross SSH;
+payload files are never copied.
+
+Primary outputs:
+
+- `SLICE_1_SEARCH.csv`, `SLICE_2_SEARCH.csv`, `SLICE_3_SEARCH.csv`
+- `ALL_FILES_SEARCHED.csv`
+- `TOP_WINS_FASTAPI_SALES_AGENTS_PYTHON.csv`
+- `BURIED_IP_CANDIDATES.csv`
+- `PROJECT_CLUSTERS.csv`
+- `EXACT_DUPLICATE_FILES.csv`
+- `CONTENT_READ_ERRORS.csv`
+- `THREE_SLICE_SUMMARY.txt`
+
+The summary records exact slice counts, merged unique-row coverage, full-content
+read failures, bytes searched, Dell comparison status, and confirms that zero
+payload files were copied or moved.
