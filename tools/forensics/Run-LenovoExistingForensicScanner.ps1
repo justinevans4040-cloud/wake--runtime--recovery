@@ -4,9 +4,17 @@ param()
 $ErrorActionPreference = "Stop"
 $Stamp = Get-Date -Format "yyyyMMdd-HHmmss"
 $Desktop = [Environment]::GetFolderPath([Environment+SpecialFolder]::Desktop)
+$ToolsRoot = Join-Path $HOME "tools"
 
 if (-not $Desktop -or -not (Test-Path -LiteralPath $Desktop -PathType Container)) {
     throw "The active Windows Desktop folder could not be found."
+}
+
+$Targets = @(
+    [pscustomobject]@{ Name = "desktop"; Path = $Desktop }
+)
+if (Test-Path -LiteralPath $ToolsRoot -PathType Container) {
+    $Targets += [pscustomobject]@{ Name = "tools"; Path = $ToolsRoot }
 }
 
 $LikelyScannerFiles = @(
@@ -72,13 +80,10 @@ $OutputBase = if ($env:LOCALAPPDATA) {
 } else {
     Join-Path $env:TEMP "ForgeFront\LenovoCatalogs"
 }
-$Output = Join-Path $OutputBase "LENOVO_DESKTOP_$Stamp"
+$Output = Join-Path $OutputBase "LENOVO_CATALOG_$Stamp"
 New-Item -ItemType Directory -Force -Path $Output | Out-Null
 
 $PythonScanner = Join-Path $Output "lenovo_forensic_scanner_v1.py"
-$Database = Join-Path $Output "lenovo_desktop_catalog_$Stamp.sqlite"
-$Report = Join-Path $Output "lenovo_desktop_forensic_scan_$Stamp.txt"
-$Log = Join-Path $Output "lenovo_desktop_forensic_scan_$Stamp.log"
 
 $Lines[$PythonStart..$PythonEnd] |
     Set-Content -LiteralPath $PythonScanner -Encoding UTF8
@@ -98,36 +103,66 @@ if (-not $PythonCommand) {
     throw "Python 3 is required by the existing ForgeFront forensic scanner but was not found."
 }
 
-Write-Host "FORGEFRONT LENOVO DESKTOP FORENSIC SCAN"
-Write-Host "Source:  $Desktop"
+Write-Host "FORGEFRONT LENOVO FORENSIC SCAN"
+Write-Host "Sources:"
+foreach ($Target in $Targets) { Write-Host "  $($Target.Path)" }
 Write-Host "Scanner: $ShellScanner"
 Write-Host "Output:  $Output"
 Write-Host "Mode:    SHA-256 + content + archives + SQLite inspection"
 Write-Host "Copies:  none"
 Write-Host ""
 
-& $PythonCommand @PythonPrefix $PythonScanner $Desktop $Database $Report $Log
-if ($LASTEXITCODE -ne 0) {
-    throw "The forensic scanner stopped with exit code $LASTEXITCODE. Read $Log"
+$TreasureMatches = @()
+if (Test-Path -LiteralPath $ToolsRoot -PathType Container) {
+    $TreasureMatches = @(Get-ChildItem -LiteralPath $ToolsRoot -Force -Recurse -ErrorAction SilentlyContinue |
+        Where-Object { $_.Name -ieq "treasure" -or $_.BaseName -ieq "treasure" } |
+        ForEach-Object {
+            $Digest = if (-not $_.PSIsContainer) {
+                try { (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash } catch { "HASH_ERROR" }
+            } else { "DIRECTORY" }
+            [pscustomobject]@{
+                FullPath = $_.FullName
+                Type = if ($_.PSIsContainer) { "Directory" } else { "File" }
+                SizeBytes = if ($_.PSIsContainer) { $null } else { $_.Length }
+                Modified = $_.LastWriteTime.ToString("o")
+                SHA256 = $Digest
+            }
+        })
 }
+$TreasureMatches | Export-Csv -NoTypeInformation -Encoding UTF8 `
+    (Join-Path $Output "TREASURE_MATCHES.csv")
 
-$CatalogHash = (Get-FileHash -LiteralPath $Database -Algorithm SHA256).Hash
-@"
-machine,lenovo
-source,$Desktop
-scanner_source,$ShellScanner
-database,$Database
-database_sha256,$CatalogHash
-report,$Report
-log,$Log
-payload_files_copied,0
-original_files_moved,0
-"@ | Set-Content -LiteralPath (Join-Path $Output "LENOVO_SCAN_RECEIPT.csv") -Encoding UTF8
+$RunRows = foreach ($Target in $Targets) {
+    $Database = Join-Path $Output "lenovo_$($Target.Name)_catalog_$Stamp.sqlite"
+    $Report = Join-Path $Output "lenovo_$($Target.Name)_forensic_scan_$Stamp.txt"
+    $Log = Join-Path $Output "lenovo_$($Target.Name)_forensic_scan_$Stamp.log"
+
+    Write-Host "SCANNING: $($Target.Path)"
+    & $PythonCommand @PythonPrefix $PythonScanner $Target.Path $Database $Report $Log
+    if ($LASTEXITCODE -ne 0) {
+        throw "The forensic scanner stopped with exit code $LASTEXITCODE. Read $Log"
+    }
+
+    [pscustomobject]@{
+        Machine = "lenovo"
+        Source = $Target.Path
+        Database = $Database
+        DatabaseSHA256 = (Get-FileHash -LiteralPath $Database -Algorithm SHA256).Hash
+        Report = $Report
+        Log = $Log
+        PayloadFilesCopied = 0
+        OriginalFilesMoved = 0
+    }
+}
+$RunRows | Export-Csv -NoTypeInformation -Encoding UTF8 `
+    (Join-Path $Output "LENOVO_SCAN_RECEIPT.csv")
 
 Write-Host ""
 Write-Host "COMPLETE"
-Write-Host "Catalog SHA256: $CatalogHash"
-Write-Host "Database:       $Database"
-Write-Host "Report:         $Report"
+foreach ($Run in $RunRows) {
+    Write-Host "Catalog: $($Run.Database)"
+    Write-Host "SHA256:  $($Run.DatabaseSHA256)"
+    Write-Host "Report:  $($Run.Report)"
+}
+Write-Host "Treasure matches: $($TreasureMatches.Count)"
 Start-Process explorer.exe $Output
-Start-Process notepad.exe $Report
