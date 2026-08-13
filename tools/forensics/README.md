@@ -1,7 +1,8 @@
 # Lenovo Desktop Forensic Catalog
 
 This package preserves the existing ForgeFront forensic scanner and provides a
-Windows PowerShell launcher for cataloging the Lenovo's active Desktop.
+Windows PowerShell launcher for cataloging the Lenovo's active Desktop and the
+`tools` directory containing the reported `treasure` search result.
 
 ## Canonical files
 
@@ -9,17 +10,21 @@ Windows PowerShell launcher for cataloging the Lenovo's active Desktop.
   full Python content-aware forensic scanner embedded inside it.
 - `Run-LenovoExistingForensicScanner.ps1`: Windows launcher that locates the
   recovered shell wrapper, extracts its embedded Python, and runs that scanner
-  against the active Windows Desktop folder.
+  against the active Windows Desktop and `%USERPROFILE%\tools` folders.
 - `data-locations-nas-2026-08-10.txt`: known Dell Vault, catalog, report, agent,
   media, import, and backup locations.
 
 ## Scan behavior
 
-- Computes SHA-256 for every accessible file on the active Desktop.
+- Computes SHA-256 for every accessible file on the active Desktop and under
+  `%USERPROFILE%\tools`.
 - Reads file content rather than relying on filenames.
 - Inspects text, ZIP/Office archives, TAR archives, and SQLite schemas.
 - Records known ForgeFront, WAKE, agent, and engine content tags.
-- Writes one SQLite catalog plus a text report, log, and receipt.
+- Writes a separate SQLite catalog, text report, and log for each source plus a
+  combined run receipt.
+- Writes `TREASURE_MATCHES.csv` with the exact path, type, size, modified time,
+  and SHA-256 of every file or directory named `treasure` under `tools`.
 - Writes output under `%LOCALAPPDATA%\ForgeFront\LenovoCatalogs`, outside the
   Desktop being scanned.
 - Does not copy payload files.
