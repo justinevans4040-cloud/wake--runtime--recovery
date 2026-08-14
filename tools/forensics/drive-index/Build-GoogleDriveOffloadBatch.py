@@ -57,6 +57,13 @@ def family_remote_path(remote: str, family: str, relative_path: str) -> str:
     return f"{clean_remote}/{clean_family}/{relative_path}"
 
 
+def remote_parent_path(remote_path: str) -> str:
+    parent, sep, _name = remote_path.rpartition("/")
+    if not sep:
+        raise SystemExit(f"Remote path has no parent folder: {remote_path}")
+    return parent
+
+
 def ps_literal(value: object) -> str:
     return "'" + str(value).replace("'", "''") + "'"
 
@@ -86,6 +93,7 @@ def main() -> int:
             source_path = Path(row["source_path"])
             row["relative_path"] = relative_to_root(source_path, source_root)
             row["remote_path"] = family_remote_path(args.remote, row["family"], row["relative_path"])
+            row["remote_parent_path"] = remote_parent_path(row["remote_path"])
             selected.append(row)
             if args.limit and len(selected) >= args.limit:
                 break
@@ -99,7 +107,8 @@ def main() -> int:
     failure_csv = output / "upload-verify-errors.csv"
 
     fields = list(selected[0].keys()) if selected else [
-        "id", "family", "reason", "source_path", "relative_path", "sha256", "size_bytes"
+        "id", "family", "reason", "source_path", "relative_path",
+        "remote_path", "remote_parent_path", "sha256", "size_bytes"
     ]
     with selected_csv.open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -166,7 +175,12 @@ foreach ($Row in $Rows) {{
     continue
   }}
 
-  & rclone check $Source $Row.remote_path --one-way
+  if ([string]::IsNullOrWhiteSpace($Row.remote_parent_path)) {{
+    $Errors.Add([pscustomobject]@{{ id=$Row.id; source_path=$Source; remote_path=$Row.remote_path; error="Missing remote parent path" }})
+    continue
+  }}
+
+  & rclone check $Source $Row.remote_parent_path --one-way
   if ($LASTEXITCODE -ne 0) {{
     $Errors.Add([pscustomobject]@{{ id=$Row.id; source_path=$Source; remote_path=$Row.remote_path; error="rclone check failed with exit code $LASTEXITCODE" }})
     continue
