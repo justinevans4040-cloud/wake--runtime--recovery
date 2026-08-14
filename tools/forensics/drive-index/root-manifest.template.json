@@ -1,0 +1,18 @@
+{
+  "root_id": "DRIVE_D",
+  "source_root": "D:\\",
+  "catalog_path": "C:\\Users\\Public\\Documents\\ForgeFront\\DriveIndex\\ROOTS\\DRIVE_D\\drive_d_catalog.sqlite",
+  "scan_started": null,
+  "scan_completed": null,
+  "scanner_name": "WAKE root catalog scanner",
+  "scanner_version": "template-v1",
+  "scope": "single root only",
+  "file_count": null,
+  "fully_hashed_count": null,
+  "hash_failure_count": null,
+  "enumeration_error_count": null,
+  "payload_files_copied": 0,
+  "original_files_moved": 0,
+  "verification_status": "PENDING",
+  "notes": ""
+}
