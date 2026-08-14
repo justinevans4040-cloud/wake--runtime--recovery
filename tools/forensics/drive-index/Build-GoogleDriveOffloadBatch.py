@@ -57,6 +57,11 @@ DEFAULT_EXCLUDED_ROOTS = {
     ".ssh",
     ".templateengine",
     ".vscode",
+    "androidstudioprojects",
+    "antigravity.github.8.1.2026",
+    "source",
+    "repos",
+    "workspace",
 }
 
 
@@ -120,6 +125,12 @@ def main() -> int:
         default=sorted(DEFAULT_EXCLUDED_ROOTS),
         help="Top-level source-root folders to skip unless --include-hidden-roots is set.",
     )
+    parser.add_argument(
+        "--extra-exclude-roots",
+        nargs="*",
+        default=[],
+        help="Additional top-level source-root folders to skip.",
+    )
     args = parser.parse_args()
 
     plan = Path(args.plan)
@@ -129,6 +140,7 @@ def main() -> int:
 
     wanted = set(args.families)
     excluded_roots = {item.lower().strip("\\/") for item in args.exclude_roots}
+    excluded_roots.update(item.lower().strip("\\/") for item in args.extra_exclude_roots)
     selected = []
     skipped_missing = 0
     with plan.open("r", newline="", encoding="utf-8-sig") as f:
