@@ -8,7 +8,8 @@ Default behavior is plan-only:
   - does not scan drives
   - does not move or copy payload files
 
-Use --execute with --mode copy or --mode move only after reviewing the plan.
+This tool is intentionally plan-only. Offload/delete operations are handled by
+Build-GoogleDriveOffloadBatch.py after remote verification.
 """
 
 from __future__ import annotations
@@ -17,7 +18,6 @@ import argparse
 import csv
 import json
 import re
-import shutil
 import sqlite3
 from collections import Counter
 from pathlib import Path
@@ -202,8 +202,8 @@ def main() -> int:
     )
     parser.add_argument("--destination", required=True, help="Destination family-folder root.")
     parser.add_argument("--output", default="wake-family-move-plan", help="Manifest output folder.")
-    parser.add_argument("--execute", action="store_true", help="Actually copy/move files after writing plan.")
-    parser.add_argument("--mode", choices=("copy", "move"), default="copy", help="Execution mode. Default: copy.")
+    parser.add_argument("--execute", action="store_true", help="Disabled. Kept only to fail closed for old commands.")
+    parser.add_argument("--mode", choices=("copy", "move"), default="copy", help="Disabled. Kept only to fail closed for old commands.")
     parser.add_argument("--limit", type=int, default=0, help="Optional row limit for testing.")
     parser.add_argument(
         "--path-class",
@@ -211,6 +211,11 @@ def main() -> int:
         help="Optional catalog path_class filter, for example USERSPACE, VENDOR_CACHE, or GIT_METADATA.",
     )
     args = parser.parse_args()
+    if args.execute:
+        raise SystemExit(
+            "Local file operations are disabled in this planner. "
+            "Use Build-GoogleDriveOffloadBatch.py for verified Google Drive offload."
+        )
 
     catalog = Path(args.catalog) if args.catalog else find_latest_catalog(Path(args.catalog_base))
     destination_root = Path(args.destination)
@@ -245,7 +250,6 @@ def main() -> int:
     counts: Counter[str] = Counter()
     used_targets: set[str] = set()
     rows_written = 0
-    errors: list[dict[str, str]] = []
 
     with plan_path.open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
@@ -275,25 +279,6 @@ def main() -> int:
             counts[family] += 1
             rows_written += 1
 
-            if args.execute:
-                try:
-                    if not source_path.is_file():
-                        raise FileNotFoundError(str(source_path))
-                    destination_path.parent.mkdir(parents=True, exist_ok=True)
-                    if args.mode == "copy":
-                        shutil.copy2(source_path, destination_path)
-                    else:
-                        shutil.move(source_path, destination_path)
-                except Exception as exc:
-                    errors.append(
-                        {
-                            "id": str(row["id"]),
-                            "source_path": str(source_path),
-                            "destination_path": str(destination_path),
-                            "error": str(exc),
-                        }
-                    )
-
     con.close()
 
     summary = {
@@ -303,21 +288,15 @@ def main() -> int:
         "plan_path": str(plan_path),
         "rows_planned": rows_written,
         "path_class_filter": args.path_class or "ALL",
-        "executed": bool(args.execute),
-        "mode": args.mode if args.execute else "plan-only",
+        "executed": False,
+        "mode": "plan-only",
         "family_counts": dict(counts.most_common()),
-        "execution_error_count": len(errors),
+        "execution_error_count": 0,
     }
     summary_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
-    if errors:
-        with errors_path.open("w", newline="", encoding="utf-8-sig") as f:
-            writer = csv.DictWriter(f, fieldnames=["id", "source_path", "destination_path", "error"])
-            writer.writeheader()
-            writer.writerows(errors)
-
     print(json.dumps(summary, indent=2))
-    return 1 if errors and args.execute else 0
+    return 0
 
 
 if __name__ == "__main__":
