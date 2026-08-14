@@ -35,6 +35,30 @@ DEFAULT_FAMILIES = [
     "Spreadsheets",
 ]
 
+DEFAULT_EXCLUDED_ROOTS = {
+    "appdata",
+    ".android",
+    ".antigravity",
+    ".azure",
+    ".cache",
+    ".cargo",
+    ".conda",
+    ".config",
+    ".cursor",
+    ".docker",
+    ".dotnet",
+    ".git",
+    ".gradle",
+    ".ipython",
+    ".jupyter",
+    ".matplotlib",
+    ".nuget",
+    ".npm",
+    ".ssh",
+    ".templateengine",
+    ".vscode",
+}
+
 
 def relative_to_root(path: Path, root: Path) -> str:
     try:
@@ -57,6 +81,15 @@ def family_remote_path(remote: str, family: str, relative_path: str) -> str:
     return f"{clean_remote}/{clean_family}/{relative_path}"
 
 
+def relative_root(relative_path: str) -> str:
+    return relative_path.replace("\\", "/").split("/", 1)[0].lower()
+
+
+def excluded_by_default(relative_path: str, excluded_roots: set[str]) -> bool:
+    root = relative_root(relative_path)
+    return root in excluded_roots or root.startswith(".")
+
+
 def remote_parent_path(remote_path: str) -> str:
     parent, sep, _name = remote_path.rpartition("/")
     if not sep:
@@ -76,6 +109,17 @@ def main() -> int:
     parser.add_argument("--families", nargs="*", default=DEFAULT_FAMILIES)
     parser.add_argument("--limit", type=int, default=0, help="Optional row limit for first batch")
     parser.add_argument("--remote", default="gdrive:WAKE_OFFLOAD/JUSTI_PROFILE")
+    parser.add_argument(
+        "--include-hidden-roots",
+        action="store_true",
+        help="Include dot-prefixed or live app/config roots. Default excludes them for delete-safe offload batches.",
+    )
+    parser.add_argument(
+        "--exclude-roots",
+        nargs="*",
+        default=sorted(DEFAULT_EXCLUDED_ROOTS),
+        help="Top-level source-root folders to skip unless --include-hidden-roots is set.",
+    )
     args = parser.parse_args()
 
     plan = Path(args.plan)
@@ -84,6 +128,7 @@ def main() -> int:
     output.mkdir(parents=True, exist_ok=True)
 
     wanted = set(args.families)
+    excluded_roots = {item.lower().strip("\\/") for item in args.exclude_roots}
     selected = []
     with plan.open("r", newline="", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
@@ -92,6 +137,8 @@ def main() -> int:
                 continue
             source_path = Path(row["source_path"])
             row["relative_path"] = relative_to_root(source_path, source_root)
+            if not args.include_hidden_roots and excluded_by_default(row["relative_path"], excluded_roots):
+                continue
             row["remote_path"] = family_remote_path(args.remote, row["family"], row["relative_path"])
             row["remote_parent_path"] = remote_parent_path(row["remote_path"])
             selected.append(row)
