@@ -64,6 +64,20 @@ DEFAULT_EXCLUDED_ROOTS = {
     "workspace",
 }
 
+DEFAULT_EXCLUDED_EXTENSIONS = {
+    ".lnk",
+    ".url",
+}
+
+DEFAULT_PROTECTED_FILENAMES = {
+    "desktop.ini",
+    "ntuser.dat",
+    "ntuser.dat.log1",
+    "ntuser.dat.log2",
+    "ntuser.ini",
+    "thumbs.db",
+}
+
 
 def relative_to_root(path: Path, root: Path) -> str:
     try:
@@ -93,6 +107,13 @@ def relative_root(relative_path: str) -> str:
 def excluded_by_default(relative_path: str, excluded_roots: set[str]) -> bool:
     root = relative_root(relative_path)
     return root in excluded_roots or root.startswith(".")
+
+
+def protected_file(relative_path: str, excluded_extensions: set[str], protected_filenames: set[str]) -> bool:
+    path = Path(relative_path)
+    name = path.name.lower()
+    suffix = path.suffix.lower()
+    return name in protected_filenames or suffix in excluded_extensions
 
 
 def remote_parent_path(remote_path: str) -> str:
@@ -131,6 +152,18 @@ def main() -> int:
         default=[],
         help="Additional top-level source-root folders to skip.",
     )
+    parser.add_argument(
+        "--exclude-extensions",
+        nargs="*",
+        default=sorted(DEFAULT_EXCLUDED_EXTENSIONS),
+        help="File extensions to skip by default, for example .lnk.",
+    )
+    parser.add_argument(
+        "--protected-filenames",
+        nargs="*",
+        default=sorted(DEFAULT_PROTECTED_FILENAMES),
+        help="Exact filenames to never include in default delete-safe batches.",
+    )
     args = parser.parse_args()
 
     plan = Path(args.plan)
@@ -141,6 +174,8 @@ def main() -> int:
     wanted = set(args.families)
     excluded_roots = {item.lower().strip("\\/") for item in args.exclude_roots}
     excluded_roots.update(item.lower().strip("\\/") for item in args.extra_exclude_roots)
+    excluded_extensions = {item.lower() if item.startswith(".") else "." + item.lower() for item in args.exclude_extensions}
+    protected_filenames = {item.lower() for item in args.protected_filenames}
     selected = []
     skipped_missing = 0
     with plan.open("r", newline="", encoding="utf-8-sig") as f:
@@ -151,6 +186,8 @@ def main() -> int:
             source_path = Path(row["source_path"])
             row["relative_path"] = relative_to_root(source_path, source_root)
             if not args.include_hidden_roots and excluded_by_default(row["relative_path"], excluded_roots):
+                continue
+            if protected_file(row["relative_path"], excluded_extensions, protected_filenames):
                 continue
             if not source_path.is_file():
                 skipped_missing += 1
