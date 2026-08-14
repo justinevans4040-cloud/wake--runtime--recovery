@@ -130,6 +130,7 @@ def main() -> int:
     wanted = set(args.families)
     excluded_roots = {item.lower().strip("\\/") for item in args.exclude_roots}
     selected = []
+    skipped_missing = 0
     with plan.open("r", newline="", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
         for row in reader:
@@ -138,6 +139,9 @@ def main() -> int:
             source_path = Path(row["source_path"])
             row["relative_path"] = relative_to_root(source_path, source_root)
             if not args.include_hidden_roots and excluded_by_default(row["relative_path"], excluded_roots):
+                continue
+            if not source_path.is_file():
+                skipped_missing += 1
                 continue
             row["remote_path"] = family_remote_path(args.remote, row["family"], row["relative_path"])
             row["remote_parent_path"] = remote_parent_path(row["remote_path"])
@@ -394,6 +398,8 @@ Rows selected: `{len(selected)}`
 - `verified-offload.csv`: generated only by successful per-file verification.
 - `verified-offload-success.json`: required deletion gate.
 - `delete-after-verified.ps1`: guarded local delete script.
+
+Skipped missing local sources while building this batch: `{skipped_missing}`
 
 ## Required remote
 
