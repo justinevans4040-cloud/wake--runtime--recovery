@@ -141,6 +141,11 @@ def main() -> int:
         help="Include dot-prefixed or live app/config roots. Default excludes them for delete-safe offload batches.",
     )
     parser.add_argument(
+        "--include-protected-files",
+        action="store_true",
+        help="Include shortcuts and profile/control filenames. Use for full upload-all lanes.",
+    )
+    parser.add_argument(
         "--exclude-roots",
         nargs="*",
         default=sorted(DEFAULT_EXCLUDED_ROOTS),
@@ -187,7 +192,7 @@ def main() -> int:
             row["relative_path"] = relative_to_root(source_path, source_root)
             if not args.include_hidden_roots and excluded_by_default(row["relative_path"], excluded_roots):
                 continue
-            if protected_file(row["relative_path"], excluded_extensions, protected_filenames):
+            if not args.include_protected_files and protected_file(row["relative_path"], excluded_extensions, protected_filenames):
                 continue
             if not source_path.is_file():
                 skipped_missing += 1
