@@ -4,10 +4,30 @@ This package preserves the existing ForgeFront forensic scanner and provides a
 Windows PowerShell launcher for exhaustively cataloging the exact Lenovo profile
 root `C:\Users\justi`.
 
-## Canonical files
+## Canonical files (LOCKED 2026-08-19)
+
+**Repo path (source of truth):**
+
+```text
+wake--runtime--recovery/tools/forensics/
+```
+
+**Lenovo clone:**
+
+```text
+C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\
+```
+
+**Public mirror (always keep in sync with repo):**
+
+```text
+C:\Users\Public\Documents\ForgeFront\forensics\
+```
+
+**GitHub:** https://github.com/justinevans4040-cloud/wake--runtime--recovery — see root `README.md` START HERE.
 
 - `forgefront_dell_forensic_scan.sh`: recovered original shell wrapper with the
-  full Python content-aware forensic scanner embedded inside it.
+  full Python content-aware forensic scanner (`dell_forensic_scanner_v1.py`) embedded inside it.
 - `Run-LenovoExistingForensicScanner.ps1`: Windows launcher that locates the
   recovered shell wrapper, extracts its embedded Python, and runs that scanner
   against the entire `C:\Users\justi` tree, including hidden directories such
@@ -41,11 +61,12 @@ root `C:\Users\justi`.
 From Windows PowerShell:
 
 ```powershell
-PowerShell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\Run-LenovoExistingForensicScanner.ps1"
+PowerShell -ExecutionPolicy Bypass -File "C:\Users\Public\Documents\ForgeFront\forensics\Run-LenovoExistingForensicScanner.ps1"
 ```
 
-The launcher checks the known Downloads path first and searches Downloads,
-Documents, and the Cursor data tree for the recovered shell scanner when needed.
+Justin runs this. Agents do not auto-launch. Use a visible window if Justin orders a run.
+
+The launcher checks the repo folder, Public mirror, then Downloads/Documents/Cursor.
 
 The reported buried-treasure target is:
 

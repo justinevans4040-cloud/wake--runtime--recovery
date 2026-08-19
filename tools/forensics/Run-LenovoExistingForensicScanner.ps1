@@ -12,9 +12,10 @@ if (-not (Test-Path -LiteralPath $Target -PathType Container)) {
 
 $LikelyScannerFiles = @(
     (Join-Path $PSScriptRoot "forgefront_dell_forensic_scan.sh"),
+    "C:\Users\Public\Documents\ForgeFront\forensics\forgefront_dell_forensic_scan.sh",
+    (Join-Path $HOME "WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\forgefront_dell_forensic_scan.sh"),
     (Join-Path $HOME "Downloads\forgefront_dell_forensic_scan.sh"),
-    (Join-Path $HOME "Desktop\forgefront_dell_forensic_scan.sh"),
-    "C:\Users\justi\Downloads\forgefront_dell_forensic_scan.sh"
+    (Join-Path $HOME "Desktop\forgefront_dell_forensic_scan.sh")
 ) | Select-Object -Unique
 
 $ShellScanner = $LikelyScannerFiles |
@@ -47,7 +48,16 @@ if (-not $ShellScanner) {
 }
 
 if (-not $ShellScanner) {
-    throw "forgefront_dell_forensic_scan.sh was not found in Downloads, Documents, or the Cursor data tree."
+    throw @"
+forgefront_dell_forensic_scan.sh was not found.
+
+CANONICAL LOCATIONS (check in order):
+  1. Same folder as this script (repo): tools/forensics/
+  2. C:\Users\Public\Documents\ForgeFront\forensics\
+  3. wake--runtime--recovery clone under WORKSPACE
+
+GitHub: https://github.com/justinevans4040-cloud/wake--runtime--recovery
+"@
 }
 
 $Lines = @(Get-Content -LiteralPath $ShellScanner)
