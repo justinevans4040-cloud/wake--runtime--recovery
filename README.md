@@ -47,14 +47,18 @@ C:\Users\Public\Documents\ForgeFront\LenovoCatalogs\
 
 ### Run (Justin runs this — agents do NOT auto-launch)
 
-```powershell
-PowerShell -ExecutionPolicy Bypass -File "C:\Users\Public\Documents\ForgeFront\forensics\Run-LenovoExistingForensicScanner.ps1"
+**ONE SHOT — full catalog + index + wipe readiness:**
+
+```cmd
+C:\Users\Public\Documents\ForgeFront\forensics\RUN_ONCE_LENOVO_CATALOG_AND_INDEX.cmd
 ```
 
-Or from a repo clone:
+See `tools/forensics/RUN_ONCE_README.md` and `WIPE_LENOVO_AFTER_CATALOG.md`.
+
+Scanner only (Phase 1):
 
 ```powershell
-PowerShell -ExecutionPolicy Bypass -File ".\tools\forensics\Run-LenovoExistingForensicScanner.ps1"
+PowerShell -ExecutionPolicy Bypass -File "C:\Users\Public\Documents\ForgeFront\forensics\Run-LenovoExistingForensicScanner.ps1"
 ```
 
 ### Agent rules (HARD)
