@@ -1,0 +1,10 @@
+{
+  "allowed_origins": [
+    "chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg/",
+    "chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh/"
+  ],
+  "description": "ChatGPT browser native messaging host",
+  "name": "com.openai.codexextension",
+  "path": "C:\\Users\\justi\\.codex\\plugins\\cache\\openai-bundled\\chrome\\latest\\extension-host\\windows\\x64\\extension-host.exe",
+  "type": "stdio"
+}
