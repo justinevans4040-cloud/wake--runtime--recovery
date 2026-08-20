@@ -1,0 +1,66 @@
+.ide {
+  user-select: none;
+  box-sizing: content-box;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  max-height: 80vh;
+  word-break: break-all;
+  position: relative;
+}
+
+.ide .tree,
+.ide .tree-node,
+.ide .tree-node-group {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ide .tree-branch-wrapper,
+.ide .tree-node__leaf {
+  outline: none;
+  outline: none;
+}
+
+.ide .tree-node {
+  cursor: pointer;
+}
+
+.ide .checkbox-icon {
+  margin: 0 5px;
+  vertical-align: middle;
+}
+
+.ide .arrow {
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.ide .arrow--open {
+  transform: rotate(90deg);
+}
+
+.ide .tree-node__branch {
+  display: block;
+}
+
+.root-container {
+  overflow-y: hidden;
+  min-height: 93vh;
+  position: relative;
+  padding: 1rem;
+}
+
+.bottom-btn {
+  margin-top: 1rem;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  margin: 10px;
+  width: 95%;
+  border-radius: 5px;
+}
+
+.ide .tree {
+  margin-bottom: 50px !important;
+}

@@ -1,0 +1,33 @@
+.accordion {
+  /* background-color: ; */
+  /* color: #444; */
+  width: 100%;
+  border: none;
+  margin: .5rem 0;
+}
+
+.accordion-header {
+  background-color: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  border-radius: 5px;
+  padding: 1rem .7rem !important;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: .5rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.accordion-header:hover {
+  background-color: var(--vscode-button-hoverBackground);
+}
+
+.accordion-content {
+  overflow: hidden;
+  border: 1px solid var(--vscode-button-background);
+  border-radius: 5px;
+  /* background-color: var(--vscode-sideBar-background);
+  color: var(--vscode-sideBar-foreground); */
+}

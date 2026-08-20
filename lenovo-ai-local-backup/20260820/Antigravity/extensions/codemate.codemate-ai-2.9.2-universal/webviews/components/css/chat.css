@@ -1,0 +1,505 @@
+.codemate-message {
+  background-color: var(--vscode-sideBar-background);
+}
+
+.codemate-message-error {
+  display: none;
+}
+
+.chat-head {
+  background-color: var(--vscode-editor-background);
+  z-index: 999;
+  padding-top: 10px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-height: 100vh !important;
+  font-size: var(--vscode-font-size);
+  position: relative;
+}
+
+.chat-body {
+  overflow-y: auto;
+  flex-grow: 1;
+  position: relative;
+}
+
+.input-container {
+  background-color: var(--vscode-sideBar-background);
+}
+
+.initial-head {
+  color: var(--vscode-textLink-foreground);
+}
+
+.select-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.selectOption {
+  background-color: var(--vscode-sideBar-background);
+  font-family: var(--vscode-font-family);
+  font-size: var(--vscode-font-size);
+  color: var(--vscode-foreground);
+  padding: 5px;
+  margin: 5px;
+  border-radius: 5px;
+  width: 50%;
+}
+
+::selection {
+  background-color: var(--vscode-editor-selectionBackground);
+  color: var(--vscode-editor-selectionForeground);
+}
+
+.btn-icon {
+  color: var(--vscode-editor-foreground);
+}
+
+.commands-btn {
+  border-radius: 2px;
+}
+
+.commands-bg {
+  background-color: var(--vscode-sideBar-background);
+  color: var(--vscode-editor-selectionForeground);
+  font-family: var(--vscode-font-family);
+  font-size: var(--vscode-font-size);
+  z-index: 999;
+  position: absolute;
+  bottom: 100%;
+  border-radius: 5px;
+  box-shadow: 0 0 8px 2px var(--vscode-widget-shadow);
+  transform: translateY(calc(var(--spacing) - 5px));
+  padding: 0 0.5rem;
+  overflow-x: clip;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.commands {
+  margin: 0;
+  padding: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.commands:hover {
+  background-color: var(--vscode-button-background);
+  color: var(--vscode-editor-selectionForeground);
+}
+
+.commands-header {
+  font-size: var(--vscode-font-size);
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  opacity: 0.7;
+}
+
+.commands-desc {
+  font-size: var(--vscode-font-size);
+  opacity: 0.7;
+}
+
+.react-toggle {
+  touch-action: pan-x;
+
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.react-toggle-screenreader-only {
+  margin-right: 1.5rem;
+}
+
+.react-toggle-track {
+  width: 2rem;
+  height: 1rem;
+  padding: 0;
+  border-radius: 30px;
+  border: 1px solid var(--vscode-editor-foreground);
+  background-color: transparent;
+  -webkit-transition: all 0.2s ease;
+  -moz-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+  bottom: 0;
+  position: absolute;
+}
+
+.react-toggle:hover:not(.react-toggle--disabled) .react-toggle-track {
+  background-color: var(--vscode-button-hoverBackground);
+}
+
+.react-toggle--checked .react-toggle-track {
+  background-color: var(--vscode-button-background);
+}
+
+.react-toggle--checked:hover:not(.react-toggle--disabled) .react-toggle-track {
+  background-color: var(--vscode-button-hoverBackground);
+}
+
+.react-toggle-track-check {
+  position: absolute;
+  width: 14px;
+  height: 10px;
+  top: 0px;
+  bottom: 0px;
+  margin-top: auto;
+  margin-bottom: auto;
+  line-height: 0;
+  left: 8px;
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease;
+  -moz-transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease;
+}
+
+.react-toggle--checked .react-toggle-track-check {
+  opacity: 1;
+  -webkit-transition: opacity 0.25s ease;
+  -moz-transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease;
+}
+
+.react-toggle-track-x {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: 0px;
+  bottom: 0px;
+  margin-top: auto;
+  margin-bottom: auto;
+  line-height: 0;
+  right: 10px;
+  opacity: 1;
+  -webkit-transition: opacity 0.25s ease;
+  -moz-transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease;
+}
+
+.react-toggle--checked .react-toggle-track-x {
+  opacity: 0;
+}
+
+.react-toggle-thumb {
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1) 0ms;
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  width: 1rem;
+  height: 1rem;
+  /* border: 1px solid var(--vscode-dropdown-border); */
+  border-radius: 50%;
+  background-color: var(--vscode-editor-foreground);
+
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+
+  -webkit-transition: all 0.25s ease;
+  -moz-transition: all 0.25s ease;
+  transition: all 0.25s ease;
+}
+
+.react-toggle--checked .react-toggle-thumb {
+  left: 1rem;
+  border-color: var(--vscode-dropdown-border);
+}
+
+/* .react-toggle--focus .react-toggle-thumb {
+  -webkit-box-shadow: 0px 0px 3px 2px #0099E0;
+  -moz-box-shadow: 0px 0px 3px 2px #0099E0;
+  box-shadow: 0px 0px 2px 3px #0099E0;
+}
+
+.react-toggle:active:not(.react-toggle--disabled) .react-toggle-thumb {
+  -webkit-box-shadow: 0px 0px 5px 5px #0099E0;
+  -moz-box-shadow: 0px 0px 5px 5px #0099E0;
+  box-shadow: 0px 0px 5px 5px #0099E0; */
+/* } */
+
+.files-acc {
+  width: 100%;
+  border: none;
+  margin: 0.5rem 0;
+}
+
+.files-head {
+  background-color: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.files-head:hover {
+  background-color: var(--vscode-button-hoverBackground);
+}
+
+.files-body {
+  overflow: hidden;
+  background-color: var(--vscode-editor-background);
+  color: var(--vscode-editor-foreground);
+  padding: 0 0.5rem;
+  border: 2px solid var(--vscode-button-background);
+}
+
+.files-link {
+  color: var(--vscode-textLink-foreground);
+}
+
+.stop-btn {
+  box-shadow: 0 0 10px 5px var(--vscode-widget-shadow);
+}
+
+.ref-chip {
+  border: 2px solid var(--vscode-button-background);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  width: fit-content;
+  position: relative;
+}
+
+.ref-chip-file {
+  background-color: var(--vscode-button-secondaryBackground);
+  border: 2px solid var(--vscode-button-background);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  width: fit-content;
+  position: relative;
+}
+
+.chip-btn {
+  width: fit-content;
+  height: fit-content;
+  position: absolute;
+  top: -7px;
+  right: -8px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.codemate-chat-icon {
+  width: fit-content;
+  height: fit-content;
+  padding: 3px;
+  background-color: var(--vscode-editor-background);
+  border-radius: 5px;
+  color: var(--vscode-foreground);
+}
+
+.codemate-chat-icon:hover {
+  color: var(--vscode-button-foreground);
+  background-color: var(--vscode-button-hoverBackground);
+}
+
+.chat-code {
+  display: flex;
+  width: fit-content;
+  height: fit-content;
+  padding: 3px;
+  border-radius: 3px;
+  background-color: var(--vscode-editor-background);
+}
+
+.suggested-btn {
+  background-color: var(--vscode-actionBar-toggledBackground);
+  color: var(--vscode-editor-foreground);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  margin: 0 5px;
+  width: fit-content;
+  text-align: left;
+}
+
+.suggested-btn:hover {
+  background-color: var(--vscode-button-secondaryBackground);
+}
+
+.md-code code {
+  background-color: transparent;
+  padding: 4px;
+  border-radius: 5px;
+}
+
+.md-code-block code {
+  background-color: transparent;
+}
+
+.linenumber {
+  min-width: 0 !important;
+}
+
+.text-input {
+  border: none !important;
+  outline: none !important;
+}
+
+.thread-btn:hover {
+  background-color: var(--vscode-button-secondaryBackground) !important;
+}
+
+.tab-btn {
+  color: var(--vscode-foreground);
+  padding: 0.2rem 0.5rem;
+  width: 5rem;
+}
+
+.tab-btn:hover {
+  background-color: var(--vscode-button-background);
+}
+
+.blinking h2::after {
+  content: "";
+  width: 5px;
+  height: 20px;
+  background: var(--vscode-editor-foreground);
+  display: inline-block;
+  animation: cursor-blink 1.5s steps(2) infinite;
+}
+
+.spinner {
+  border: 3px solid var(--vscode-editor-foreground);
+  border-top: 3px solid var(--vscode-button-background);
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  animation: spin 2s linear infinite;
+}
+
+.blinking-cursor {
+  border: 2px solid var(--vscode-editor-foreground);
+  width: 6px;
+  background-color: var(--vscode-editor-foreground);
+  height: 1.2em;
+  animation: blink-animation 1s steps(2, start) infinite;
+}
+
+@keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+@-webkit-keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+@-webkit-keyframes cursor-blink {
+  0% {
+    opacity: 0;
+  }
+}
+
+@keyframes cursor-blink {
+  0% {
+    opacity: 0;
+  }
+}
+
+@-webkit-keyframes spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.dot-flashing {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: var(--vscode-editor-foreground);
+  color: var(--vscode-editor-foreground);
+  animation: dot-flashing 1s infinite linear alternate;
+  animation-delay: 0.5s;
+}
+.dot-flashing::before,
+.dot-flashing::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+}
+.dot-flashing::before {
+  left: -15px;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: var(--vscode-editor-foreground);
+  color: var(--vscode-editor-foreground);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 0s;
+}
+.dot-flashing::after {
+  left: 15px;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: var(--vscode-editor-foreground);
+  color: var(--vscode-editor-foreground);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 1s;
+}
+
+@keyframes dot-flashing {
+  0% {
+    background-color: var(--vscode-editor-foreground);
+  }
+  50%,
+  100% {
+    background-color: var(--vscode-editor-selectionBackground);
+  }
+}
+
+@-webkit-keyframes dot-flashing {
+  0% {
+    background-color: var(--vscode-editor-foreground);
+  }
+  50%,
+  100% {
+    background-color: var(--vscode-editor-selectionBackground);
+  }
+}
+
+.snippet {
+  position: relative;
+  padding: 5px 5% 15px 5%; 
+}
