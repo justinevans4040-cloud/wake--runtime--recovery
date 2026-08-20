@@ -1,0 +1,49 @@
+.spinner {
+  width: 30px;
+  height: 30px;
+  position: relative;
+  border: 2px solid var(--vscode-sideBar-background);
+  border-top: 2px solid var(--vscode-textLink-foreground);
+  border-radius: 100%;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 1s linear infinite;
+  margin-right: 5px;
+}
+
+@-webkit-keyframes spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.chat-code {
+  display: flex;
+  width: fit-content;
+  height: fit-content;
+  padding: 3px;
+  border-radius: 3px;
+  background-color: var(--vscode-editor-background);
+}
+
+.md-code code {
+  background-color: var(--vscode-sideBar-background);
+  padding: 4px;
+  border-radius: 5px;
+}
+
+.md-code-block code {
+  background-color: transparent;
+}
+

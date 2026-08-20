@@ -1,0 +1,489 @@
+{
+	"name": "CodeMate-AI",
+	"displayName": "CodeMate AI- Fix errors in seconds, Autocorrect code for Python, C++, C, Java, Javascript, Typescript, Ruby & more",
+	"description": "CodeMate is an AI programming assistant that helps you write better code. It helps you fix errors, debug code, optimize code, review code, and more. It works with Python, C++, C, Java, Javascript, Typescript, Ruby & all major languages. Try it out for free!.",
+	"version": "2.9.2",
+	"icon": "media/logo.png",
+	"homepage": "https://codemate.ai",
+	"publisher": "CodeMate",
+	"galleryBanner": {
+		"color": "#100f11",
+		"theme": "dark"
+	},
+	"badges": [
+		{
+			"url": "https://dcbadge.vercel.app/api/server/JfjcvJkZxb?style=social",
+			"description": "Join Community",
+			"href": "https://discord.com/invite/JfjcvJkZxb"
+		},
+		{
+			"url": "https://img.shields.io/twitter/follow/codemateai?style=social",
+			"description": "Follow CodeMate on Twitter",
+			"href": "https://twitter.com/codemateai"
+		},
+		{
+			"url": "https://img.shields.io/visual-studio-marketplace/r/AyushSinghal.Code-Mate?logo=visual-studio-code&style=social",
+			"description": "Rate us in VSCode Marketplace",
+			"href": "https://marketplace.visualstudio.com/items?itemName=AyushSinghal.Code-Mate"
+		},
+		{
+			"url": "https://img.shields.io/youtube/channel/views/UCrw0CEXixhbouv3GICHhV5w?style=social",
+			"description": "Subscribe CodeMate Youtube Channel",
+			"href": "https://www.youtube.com/@codemateai"
+		}
+	],
+	"keywords": [
+		"debugging",
+		"optimizing",
+		"conversion",
+		"line by line comments",
+		"docstring",
+		"code summary",
+		"code generation",
+		"ai-tools",
+		"javascript",
+		"python",
+		"typescript",
+		"codegpt",
+		"chatgpt",
+		"php",
+		"ruby",
+		"java",
+		"go",
+		"golang",
+		"bash",
+		"kotlin",
+		"html",
+		"css",
+		"ocaml",
+		"perl",
+		"rust",
+		"julia",
+		"lua",
+		"haskell",
+		"c",
+		"cpp",
+		"c++",
+		"csharp",
+		"c#",
+		"react",
+		"swift",
+		"objective-c",
+		"objectivec",
+		"ai",
+		"nodejs",
+		"node",
+		"node.js"
+	],
+	"repository": {
+		"url": "https://github.com/CodeMateAI/VSCode-extension.git"
+	},
+	"bugs": {
+		"url": "https://github.com/CodeMateAI/VSCode-extension/issues",
+		"email": "contact@codemate.ai"
+	},
+	"engines": {
+		"vscode": "^1.52.0"
+	},
+	"browser": "./dist/extension.js",
+	"categories": [
+		"Linters",
+		"Programming Languages",
+		"Debuggers",
+		"Extension Packs",
+		"Machine Learning"
+	],
+	"activationEvents": [
+		"onStartupFinished",
+		"onLanguage"
+	],
+	"main": "./dist/extension.js",
+	"contributes": {
+		"submenus": [
+			{
+				"label": "CodeMate",
+				"id": "codemate.submenu"
+			}
+		],
+		"menus": {
+			"editor/context": [
+				{
+					"submenu": "codemate.submenu",
+					"group": "0_codemate"
+				}
+			],
+			"codemate.submenu": [
+				{
+					"command": "codemate.debugCode",
+					"group": "2_codemate",
+					"when": "codemate.loaded"
+				},
+				{
+					"command": "codemate.review_code",
+					"group": "2_codemate",
+					"when": "codemate.loaded"
+				},
+				{
+					"command": "codemate.optimise_code",
+					"group": "2_codemate",
+					"when": "codemate.loaded"
+				},
+				{
+					"command": "codemate.open_chat",
+					"group": "1_codemate",
+					"when": "codemate.loaded"
+				}
+			],
+			"view/title": [
+				{
+					"command": "codemate.account",
+					"group": "navigation@1",
+					"when": "view == codemate-sidebar && codemate.activated"
+				},
+				{
+					"command": "codemate.settings.preInstruction",
+					"group": "navigation@2",
+					"when": "view == codemate-sidebar && codemate.activated"
+				},
+				{
+					"command": "codemate.logout",
+					"group": "navigation@3",
+					"when": "view == codemate-sidebar && codemate.activated"
+				}
+			],
+			"commandPalette": [
+				{
+					"command": "codemate.createNote",
+					"when": "false"
+				},
+				{
+					"command": "codemate.replyNote",
+					"when": "false"
+				},
+				{
+					"command": "codemate.deleteNote",
+					"when": "false"
+				},
+				{
+					"command": "codemate.deleteNoteComment",
+					"when": "false"
+				},
+				{
+					"command": "codemate.insertCode",
+					"when": "false"
+				},
+				{
+					"command": "codemate.dispose",
+					"when": "false"
+				}
+			],
+			"comments/commentThread/title": [
+				{
+					"command": "codemate.deleteNote",
+					"group": "inline@2",
+					"when": "commentController == codemate-inline && !commentThreadIsEmpty"
+				},
+				{
+					"command": "codemate.insertCode",
+					"group": "inline@3",
+					"when": "commentController == codemate-inline && !commentThreadIsEmpty && codemate.canInsertCode"
+				}
+			],
+			"comments/commentThread/context": [
+				{
+					"command": "codemate.createNote",
+					"group": "inline",
+					"when": "commentController == codemate-inline && commentThreadIsEmpty"
+				},
+				{
+					"command": "codemate.replyNote",
+					"group": "inline",
+					"when": "commentController == codemate-inline && !commentThreadIsEmpty"
+				}
+			],
+			"comments/comment/title": [
+				{
+					"command": "codemate.insertCode",
+					"group": "inline@1",
+					"when": "commentController == codemate-inline && !commentIsEmpty && codemate.canInsertCode"
+				}
+			]
+		},
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "codemate-sidebar-view",
+					"title": "CodeMate",
+					"icon": "media/logo.png"
+				}
+			]
+		},
+		"views": {
+			"codemate-sidebar-view": [
+				{
+					"type": "webview",
+					"id": "codemate-sidebar",
+					"name": "CodeMate",
+					"icon": "media/l.png",
+					"contextualTitle": "CodeMate"
+				}
+			]
+		},
+		"commands": [
+			{
+				"command": "codemate.debugCode",
+				"title": "Debug Code",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.review_code",
+				"title": "Review code",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.optimise_code",
+				"title": "Optimize Code",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.fix_error",
+				"title": "Fix Errors"
+			},
+			{
+				"command": "codemate.authenticate",
+				"title": "Authenticate"
+			},
+			{
+				"command": "codemate.open_chat",
+				"title": "Open Chat",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.clear_kb",
+				"title": "Clear Knowledge Base",
+				"icon": "$(trash)",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.add_kb",
+				"title": "Add to Knowledge Base",
+				"category": "CodeMate",
+				"icon": "$(database)"
+			},
+			{
+				"command": "codemate.settings.preInstruction",
+				"title": "Set Pre-Instruction",
+				"category": "CodeMate",
+				"icon": "$(gear)"
+			},
+			{
+				"command": "codemate.logout",
+				"title": "Logout",
+				"icon": "$(sign-out)",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.createNote",
+				"title": "Ask CodeMate",
+				"enablement": "!commentIsEmpty"
+			},
+			{
+				"command": "codemate.replyNote",
+				"title": "Ask another query",
+				"enablement": "!commentIsEmpty"
+			},
+			{
+				"command": "codemate.deleteNote",
+				"title": "Delete Thread",
+				"icon": "$(trash)"
+			},
+			{
+				"command": "codemate.deleteNoteComment",
+				"title": "Delete Comment",
+				"icon": "$(trash)"
+			},
+			{
+				"command": "codemate.insertCode",
+				"title": "Insert Code",
+				"icon": "$(insert)"
+			},
+			{
+				"command": "codemate.dispose",
+				"title": "Remove All Notes"
+			},
+			{
+				"command": "codemate.account",
+				"title": "Account",
+				"icon": "$(account)",
+				"category": "CodeMate"
+			},
+			{
+				"command": "codemate.test-case",
+				"title": "Generate Test Cases",
+				"category": "CodeMate",
+				"icon": "$(beaker)"
+			},
+			{
+				"command": "codemate.inline",
+				"title": "Inline Actions",
+				"category": "CodeMate",
+				"icon": "$(insert)"
+			}
+		],
+		"keybindings": [
+			{
+				"key": "alt+shift+c",
+				"command": "codemate.open_chat",
+				"mac": "option+shift+c",
+				"when": "codemate.activated"
+			},
+			{
+				"key": "alt+shift+d",
+				"command": "codemate.debugCode",
+				"mac": "option+shift+d",
+				"when": "codemate.activated"
+			},
+			{
+				"key": "alt+shift+r",
+				"command": "codemate.review_code",
+				"mac": "option+shift+r",
+				"when": "codemate.activated"
+			},
+			{
+				"key": "alt+shift+o",
+				"command": "codemate.optimise_code",
+				"mac": "option+shift+o",
+				"when": "codemate.activated"
+			}
+		],
+		"configuration": {
+			"type": "object",
+			"title": "CodeMate",
+			"properties": {
+				"codemate.preInstruction.chat": {
+					"order": 1,
+					"type": "string",
+					"markdownDescription": "An instruction to be included at the start of all messages or queries sent to CodeMate Chat. **Extension reload may be required.**",
+					"examples": [
+						"Answer all the queries in German."
+					]
+				},
+				"codemate.preInstruction.debug": {
+					"order": 2,
+					"type": "string",
+					"markdownDescription": "An instruction to be included at the start of the Debug feature to add extra and user definied metrics. **Extension reload may be required.**",
+					"examples": [
+						"Debug the code for type errors."
+					]
+				},
+				"codemate.preInstruction.optimise": {
+					"order": 3,
+					"type": "string",
+					"markdownDescription": "An instruction to be included at the start of the Optmise feature to add extra and user definied metrics. **Extension reload may be required.**",
+					"examples": [
+						"Optimize the code for running in a low memory environment."
+					]
+				},
+				"codemate.preInstruction.review": {
+					"order": 4,
+					"type": "string",
+					"markdownDescription": "An instruction to be included at the start of the Review feature to give feedback on user requested aspects. **Extension reload may be required.**",
+					"examples": [
+						"Review the code for security vulnerabilities."
+					]
+				},
+				"codemate.enableCodeLens": {
+					"type": "boolean",
+					"default": true,
+					"description": "Enable CodeLens for CodeMate"
+				}
+			}
+		}
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run package",
+		"compile": "concurrently \"rollup -c -w\" \"webpack\"",
+		"build": "rollup -c rollup.config.js",
+		"watch": "concurrently \"rollup -c -w\" \"webpack --watch --config webpack.config.js\"",
+		"package": "webpack --mode production --devtool hidden-source-map",
+		"compile-tests": "tsc -p . --outDir out",
+		"watch-tests": "tsc -p . -w --outDir out",
+		"pretest": "npm run compile-tests && npm run compile && npm run lint",
+		"lint": "eslint src --ext ts",
+		"test": "node ./out/test/runTest.js"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.21.8",
+		"@babel/plugin-proposal-class-properties": "^7.18.6",
+		"@babel/preset-env": "^7.21.5",
+		"@babel/preset-react": "^7.18.6",
+		"@rollup/plugin-commonjs": "^24.0.1",
+		"@rollup/plugin-node-resolve": "^15.0.1",
+		"@rollup/plugin-typescript": "^11.0.0",
+		"@types/glob": "^8.1.0",
+		"@types/html-to-text": "^9.0.4",
+		"@types/mixpanel-browser": "^2.38.1",
+		"@types/node": "16.x",
+		"@types/polka": "^0.5.4",
+		"@types/react": "^18.2.7",
+		"@types/react-dom": "^18.2.4",
+		"@types/react-syntax-highlighter": "^15.5.7",
+		"@types/vscode": "^1.52.0",
+		"@typescript-eslint/eslint-plugin": "^5.56.0",
+		"@typescript-eslint/parser": "^5.56.0",
+		"@vscode/test-electron": "^2.3.0",
+		"ajv": "^7.2.4",
+		"babel-loader": "^9.1.2",
+		"concurrently": "^8.0.1",
+		"css-loader": "^6.8.1",
+		"eslint": "^8.36.0",
+		"glob": "^8.1.0",
+		"mocha": "^10.2.0",
+		"rollup": "^2.3.4",
+		"rollup-plugin-svelte": "^6.0.0",
+		"rollup-plugin-terser": "^7.0.2",
+		"ts-loader": "^9.4.2",
+		"typescript": "^4.9.5",
+		"webpack": "^5.84.0",
+		"webpack-cli": "^5.1.1"
+	},
+	"dependencies": {
+		"@babel/runtime": "^7.23.7",
+		"@pinecone-database/pinecone": "^1.1.0",
+		"@types/axios": "^0.14.0",
+		"@vscode/codicons": "^0.0.33",
+		"axios": "^1.3.4",
+		"bufferutil": "^4.0.8",
+		"fetch": "^1.1.0",
+		"firebase": "^9.19.1",
+		"framer-motion": "^10.12.16",
+		"highlight.js": "^11.8.0",
+		"html-to-text": "^9.0.5",
+		"jsdom": "^24.0.0",
+		"langchain": "^0.1.23",
+		"memfs": "^4.6.0",
+		"mixpanel-browser": "^2.48.1",
+		"polka": "^0.5.2",
+		"postcss": "^8.4.24",
+		"postcss-preset-env": "^8.5.0",
+		"react": "^18.2.0",
+		"react-accessible-treeview": "^2.8.3",
+		"react-code-section-lib": "^0.1.2",
+		"react-dom": "^18.2.0",
+		"react-icons": "^4.8.0",
+		"react-markdown": "^8.0.7",
+		"react-syntax-highlighter": "^15.5.0",
+		"react-toggle": "^4.1.3",
+		"rehype-raw": "^7.0.0",
+		"remixicon": "^3.4.0",
+		"rollup-plugin-css-only": "^4.3.0",
+		"skott": "^0.31.4",
+		"utf-8-validate": "^6.0.3",
+		"web-tree-sitter": "^0.21.0"
+	},
+	"__metadata": {
+		"installedTimestamp": 1776424283939,
+		"targetPlatform": "universal",
+		"size": 12872094
+	}
+}
