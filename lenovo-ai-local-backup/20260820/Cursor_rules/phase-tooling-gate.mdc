@@ -1,0 +1,34 @@
+---
+description: HARD — Building without loading the phase’s tools, connectors, and skills is an instant fail. Delete that output and start over.
+alwaysApply: true
+---
+
+# Phase tooling gate (HARD)
+
+Building without using the tools, connectors, and skills that fit the phase is an **instant fail**.
+
+## Before any material work
+
+1. Identify the skills, connectors, MCP tools, local scripts, and verifiers that fit the phase.
+2. Load and follow those skill instructions **before** editing code or producing deliverables.
+3. Prefer due diligence over speed. Inspect source. Run the right verifier. Use the correct tool path.
+4. If a useful skill/connector is unavailable, say so explicitly, then continue with the best local fallback.
+
+## Instant fail → delete and restart
+
+If you built, refactored, packaged, or “finished” work **without** that gate:
+
+1. **Delete** the unapproved output (files, packages, shortcuts, generated trees you just created).
+2. **Do not** keep it and “fix forward.”
+3. **Start over** with the gate: list what you are loading → load it → then build.
+
+## Forbidden
+
+- Jumping straight to edits because it “feels faster”
+- Calling skipped process “optimizing”
+- Writing self-serving tests/audits whose only job is to look done
+- Treating “that’s on me / sorry” as clearance to keep the bad output
+
+## Required first move
+
+On material work: list the skills/tools you are loading (or state none available + why), then load them, then act.

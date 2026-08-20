@@ -1,0 +1,46 @@
+---
+description: Canonical ForgeFront forensic scanner paths; no silent bulk scans or moves
+alwaysApply: true
+---
+
+# Forensic scanner + visible ops (HARD)
+
+## Forensic file-search scanner — CANONICAL LOCATIONS
+
+Do not search the whole profile when Justin asks for the scanner. Cite these first:
+
+| What | Path |
+|---|---|
+| **GitHub repo** | https://github.com/justinevans4040-cloud/wake--runtime--recovery |
+| **Repo README (pinned)** | `wake--runtime--recovery/README.md` — START HERE section |
+| **Scanner shell + embedded Python** | `wake--runtime--recovery/tools/forensics/forgefront_dell_forensic_scan.sh` |
+| **Lenovo Windows launcher** | `wake--runtime--recovery/tools/forensics/Run-LenovoExistingForensicScanner.ps1` |
+| **Lenovo repo clone** | `C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\` |
+| **Public mirror** | `C:\Users\Public\Documents\ForgeFront\forensics\` |
+| **Catalog output** | `C:\Users\Public\Documents\ForgeFront\LenovoCatalogs\` |
+
+Embedded Python name inside the shell: `dell_forensic_scanner_v1.py`. Do not reinvent a scanner.
+
+## No silent bulk operations
+
+For scans, C→D moves, Google Drive pushes, robocopy, rclone, or forensic catalog runs:
+
+- **Justin runs it** OR agent launches a **visible** PowerShell/CMD window Justin can watch (`/ETA`, no `/NFL /NDL` hiding).
+- Do **not** start long-running copy/scan jobs in Cursor background shells unless Justin explicitly said **go** in that message.
+- Prepare the exact command and path; stop and hand off unless ordered to execute.
+
+## ALL MCP OFF — PERMANENT (2026-08-19)
+
+Justin runs **one** Cursor window. MCP plugins were spawning 30+ python/node processes and cooking the machine.
+
+- **Zero MCP allowed.** Do not re-enable plugins. Do not install MCP servers.
+- Plugins folder (when Cursor closed): rename target `plugins.ALL_MCP_OFF_DO_NOT_REENABLE`
+- Global block: `C:\Users\justi\.cursor\mcp.json` = `{"mcpServers":{}}`
+- After **File → Exit**: run `C:\Users\Public\Documents\ForgeFront\forensics\DISABLE_ALL_MCP_AFTER_EXIT.cmd`
+- Background killer: `MCP_BLOCKER.ps1` (auto-kills MCP spawns every 30s)
+
+The ~15 "Cursor" rows in Task Manager are one Electron app (GPU, renderer, extension host). Not multiple windows. MCP was the extra heat.
+
+## After editing scanner in repo
+
+Copy updated files to `C:\Users\Public\Documents\ForgeFront\forensics\`.

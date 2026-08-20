@@ -1,0 +1,40 @@
+---
+description: HARD — After every step self-check with evidence; end of every step ladder = hostile audit of everything done. No ready/done without it.
+alwaysApply: true
+---
+
+# Step-ladder hostile audit (HARD)
+
+At the end of every step ladder, hostile-audit everything you did. Period.
+
+If you have not done that, the work is incomplete. Justin may erase it and force a redo.
+
+## After each step
+
+- Falsifiable claim + fresh local evidence before continuing
+- Fix failures yourself — do not assign Justin verification chores
+- Human-facing items (Desktop shortcut, icon, open path) must be tested, not assumed
+
+## End of ladder
+
+Hostile audit all work in the ladder (claims, clicks, packages, clutter, naming honesty). Emit:
+
+```text
+HOSTILE AUDIT
+- Claim:
+- Evidence:
+- Failures found:
+- Fixes applied:
+- Residual risk:
+VERDICT: READY | NOT READY
+```
+
+No READY without evidence the deliverable Justin will actually touch works.
+
+## Never
+
+- Ready because build finished while shortcut/Desktop untested
+- “Hit F5” / user chores as verification
+- Silent Cursor dialogs
+- Post-build APPX re-zip
+- Desktop icon spam for one deliverable

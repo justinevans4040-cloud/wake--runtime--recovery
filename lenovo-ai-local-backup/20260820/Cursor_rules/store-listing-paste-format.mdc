@@ -1,0 +1,25 @@
+---
+description: HARD — Partner Center listing paste format. Features always one-per-block for individual copy. Never dump features in a single blob when Justin is filling Store listings.
+alwaysApply: true
+---
+
+# Store listing paste format (HARD)
+
+When Justin is in Partner Center / Store listings (any ForgeFront app):
+
+## Product features
+
+Always output **each feature in its own fenced block**, labeled Feature 1, Feature 2, … so he can copy one at a time.
+
+Never put all features in one code block unless he explicitly asks for a single blob.
+
+## Other listing fields
+
+Use separate labeled blocks for:
+- Description
+- Short description / What’s new
+- Each keyword only if he asks for keywords one-by-one; otherwise keywords may be one block
+
+## Default
+
+Assume he needs copy-paste-ready Partner Center fields. Lead with the field he is looking at when known from a screenshot.

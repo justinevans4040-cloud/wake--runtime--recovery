@@ -1,0 +1,47 @@
+---
+description: HARD — ForgeFront learning suite repo map. Do not invent per-app GitHub repos. Do not call unstarted apps missing. Do not claim ForgeBuilder is built.
+alwaysApply: true
+---
+
+# ForgeFront Academy (HARD)
+
+Justin should not have to re-steer this. If you drift, you failed.
+
+## Forever product name
+
+- Public name: **ForgeFront Academy** (short: **Academy**). Locked 2026-08-15. Forever.
+- Do **not** rebrand back to “Learning Suite,” “Learning Division,” or WAKE-leaning education names.
+- Site file may stay `learning-suite.html` for URL stability — visible chrome says **Academy**.
+- WAKE branding belongs on WAKE Engine Omega / product ops — not on Academy.
+
+## Quality bar (floor, not ceiling)
+
+- No thin explainer apps. No whack filler copy. Curriculum must be precise and accurate.
+- Serious graduates should be able to put Academy work on LinkedIn with a straight face.
+- Floor: after completing a subject track in earnest, a learner should be able to walk into a standard industry certification exam for that subject and pass.
+- Aim higher: product quality that could earn accreditation interest or acquisition interest.
+- Not in a rush. Quality and accuracy beat catalog speed. Empty shells are not “almost done.”
+
+## Repos that exist — leave them alone
+
+- **Python Pal** — own repo. Do not rewrite. Android wrapper only if he names it.
+- **Terminal Forge** — own repo. Do not rewrite. 2.0 is later greenfield, not an 18-track rewrite.
+- **SpeakEasy** — own product. Do not reuse its gold as TF/Academy brand.
+
+## Where Academy lives
+
+- **Home repo:** `forgefront-learning-platform-blueprint`
+- Subject apps (Data Analytics, SQL, Linux, Networking, AI/ML, the rest) do **not** get their own GitHub repos.
+- Generated apps go **in the blueprint repo** (ForgeBuilder stamps them). Never `gh repo create` a new subject app.
+
+## ForgeBuilder
+
+- Factory that will stamp subject apps. **Not built.** Started ≠ built. Do not say it is done.
+- Do not treat `examples/ai-ml` as a finished commercial product name.
+
+## Language
+
+- Unstarted ≠ missing. Python Pal is done. AI/ML is a factory example, not the whole Academy.
+- Company name exactly: **ForgeFront Systems**
+- First commercial template (spine): **Data Analytics**. Do not skip to a catalog of empty apps.
+- Company stack framing: Academy + WAKE Engine Omega (+ Aether Mesh) are foundation products — treat them as such.
