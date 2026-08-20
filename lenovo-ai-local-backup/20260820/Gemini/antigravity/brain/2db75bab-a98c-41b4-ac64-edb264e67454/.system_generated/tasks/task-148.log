@@ -1,0 +1,134 @@
+WAKE Engine deterministic background scheduler started.
+WAKE Command Console V6 -> http://127.0.0.1:8799/
+AGENT CHAT STATUS:
+{
+  "ok": true,
+  "live": true,
+  "url": "http://100.77.131.28:11434",
+  "models": [
+    "llama3.2:3b",
+    "llama3.1:8b"
+  ],
+  "model": "llama3.2:3b",
+  "bridge": "ollama",
+  "fallback": "Instant Local Draft"
+}
+
+Testing Agent Chat Stream from Ubuntu Dell Server:
+
+STREAM RESPONSE EVENTS:
+{"type":"meta","agentId":"strategist","agentLabel":"Strategist","ability":"console","mode":"auto","profile":"fast strategy","responseBudgetMs":15000,"providerLabel":"Instant Local Draft"}
+{"type":"draft","answer":"CAMPAIGN DIRECTION\nAudience: operators who need a clean source-to-output workflow\nPromise: Give me one sentence summarizing the core value of WAKE Engine.\nTension: Give me one sentence summarizing the core value of WAKE Engine\nAngle: Give me one sentence summarizing the core value of WAKE Engine.\nCTA: Follow the source, not the noise.\n\nHooks:\n1. Give me one sentence summarizing the core value of WAKE Engine.\n2. The turn: Give me one sentence summarizing the core value of WAKE Engine\n3. Core is not the topic. The proof is how it changes the next action.\n\nDraft source: Instant Local Draft.","provider":"local-deterministic","providerLabel":"Instant Local Draft","quality":{"sourceSupport":16,"clarity":100,"usefulness":71,"marketReady":false,"nextMovePresent":true}}
+{"type":"provider-status","llmLive":true,"model":"llama3.2:3b","providerLabel":"llama3.2:3b"}
+{"type":"upgrade-start","provider":"ollama","model":"llama3.2:3b","providerLabel":"llama3.2:3b"}
+{"type":"token","token":"The"}
+{"type":"token","token":" core"}
+{"type":"token","token":" value"}
+{"type":"token","token":" of"}
+{"type":"token","token":" W"}
+{"type":"token","token":"AKE"}
+{"type":"token","token":" Engine"}
+{"type":"token","token":" is"}
+{"type":"token","token":" that"}
+{"type":"token","token":" it"}
+{"type":"token","token":" provides"}
+{"type":"token","token":" a"}
+{"type":"token","token":" local"}
+{"type":"token","token":" search"}
+{"type":"token","token":" engine"}
+{"type":"token","token":" optimization"}
+{"type":"token","token":" ("}
+{"type":"token","token":"SEO"}
+{"type":"token","token":")"}
+{"type":"token","token":" solution"}
+{"type":"token","token":" for"}
+{"type":"token","token":" businesses"}
+{"type":"token","token":","}
+{"type":"token","token":" helping"}
+{"type":"token","token":" them"}
+{"type":"token","token":" increase"}
+{"type":"token","token":" their"}
+{"type":"token","token":" online"}
+{"type":"token","token":" visibility"}
+{"type":"token","token":" and"}
+{"type":"token","token":" drive"}
+{"type":"token","token":" more"}
+{"type":"token","token":" targeted"}
+{"type":"token","token":" traffic"}
+{"type":"token","token":" to"}
+{"type":"token","token":" their"}
+{"type":"token","token":" websites"}
+{"type":"token","token":".\n\n"}
+{"type":"token","token":"Core"}
+{"type":"token","token":" Value"}
+{"type":"token","token":" Angle"}
+{"type":"token","token":":\n"}
+{"type":"token","token":"Promise"}
+{"type":"token","token":":"}
+{"type":"token","token":" \""}
+{"type":"token","token":"Boost"}
+{"type":"token","token":" your"}
+{"type":"token","token":" website"}
+{"type":"token","token":"'s"}
+{"type":"token","token":" online"}
+{"type":"token","token":" presence"}
+{"type":"token","token":"\"\n"}
+{"type":"token","token":"Offer"}
+{"type":"token","token":":"}
+{"type":"token","token":" \""}
+{"type":"token","token":"Get"}
+{"type":"token","token":" discovered"}
+{"type":"token","token":" by"}
+{"type":"token","token":" our"}
+{"type":"token","token":" cutting"}
+{"type":"token","token":"-edge"}
+{"type":"token","token":" local"}
+{"type":"token","token":" SEO"}
+{"type":"token","token":" technology"}
+{"type":"token","token":"\"\n"}
+{"type":"token","token":"Risk"}
+{"type":"token","token":":"}
+{"type":"token","token":" \""}
+{"type":"token","token":"Miss"}
+{"type":"token","token":" out"}
+{"type":"token","token":" on"}
+{"type":"token","token":" potential"}
+{"type":"token","token":" customers"}
+{"type":"token","token":" searching"}
+{"type":"token","token":" for"}
+{"type":"token","token":" your"}
+{"type":"token","token":" business"}
+{"type":"token","token":" online"}
+{"type":"token","token":"\"\n"}
+{"type":"token","token":"Next"}
+{"type":"token","token":"-"}
+{"type":"token","token":"Action"}
+{"type":"token","token":":"}
+{"type":"token","token":" Schedule"}
+{"type":"token","token":" a"}
+{"type":"token","token":" consultation"}
+{"type":"token","token":" with"}
+{"type":"token","token":" me"}
+{"type":"token","token":","}
+{"type":"token","token":" Strateg"}
+{"type":"token","token":"ist"}
+{"type":"token","token":","}
+{"type":"token","token":" to"}
+{"type":"token","token":" discuss"}
+{"type":"token","token":" how"}
+{"type":"token","token":" W"}
+{"type":"token","token":"AKE"}
+{"type":"token","token":" Engine"}
+{"type":"token","token":" can"}
+{"type":"token","token":" help"}
+{"type":"token","token":" your"}
+{"type":"token","token":" business"}
+{"type":"token","token":" thrive"}
+{"type":"token","token":" in"}
+{"type":"token","token":" the"}
+{"type":"token","token":" local"}
+{"type":"token","token":" search"}
+{"type":"token","token":" landscape"}
+{"type":"token","token":"."}
+{"type":"final","chat":{"id":"chat-mst7u5ry-k6rpos","projectId":"wake-v6-main","agentId":"strategist","agentLabel":"Strategist","message":"Give me one sentence summarizing the core value of WAKE Engine.","answer":"The core value of WAKE Engine is that it provides a local search engine optimization (SEO) solution for businesses, helping them increase their online visibility and drive more targeted traffic to their websites.\n\nCore Value Angle:\nPromise: \"Boost your website's online presence\"\nOffer: \"Get discovered by our cutting-edge local SEO technology\"\nRisk: \"Miss out on potential customers searching for your business online\"\nNext-Action: Schedule a consultation with me, Strategist, to discuss how WAKE Engine can help your business thrive in the local search landscape.","provider":"ollama","providerLabel":"llama3.2:3b","model":"llama3.2:3b","llmLive":true,"ability":"console","mode":"auto","profile":"fast strategy","responseBudgetMs":15000,"quality":{"sourceSupport":16,"clarity":100,"usefulness":71,"marketReady":false,"nextMovePresent":true},"context":{"sources":[],"media":[]},"historyStatus":"saved","createdAt":"2026-08-14T17:23:19.102Z"}}
+

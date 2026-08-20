@@ -1,0 +1,6 @@
+2026/05/12-16:17:29.921 7854 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/05/12-16:17:29.923 7854 Recovering log #11
+2026/05/12-16:17:29.934 7854 Reusing old log C:\Users\justi\.gemini\antigravity-browser-profile\Default\Sync Data\LevelDB/000011.log 
+2026/05/12-18:10:58.931 15c4 Level-0 table #15: started
+2026/05/12-18:10:58.950 15c4 Level-0 table #15: 129279 bytes OK
+2026/05/12-18:10:58.970 15c4 Delete type=0 #11

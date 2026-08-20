@@ -1,0 +1,13 @@
+# Vanguard Fleet Task
+
+## Plan
+1. Confirm the page `file:///C:/Users/justi/.gemini/antigravity/scratch/vanguard-fleet/index.html` is correctly loaded.
+2. Capture a full-page screenshot of the page.
+3. Save the screenshot as an artifact.
+4. Return the absolute path of the screenshot.
+
+## Progress
+- [ ] Confirm page load
+- [ ] Capture full-page screenshot
+- [ ] Save screenshot
+- [ ] Return path

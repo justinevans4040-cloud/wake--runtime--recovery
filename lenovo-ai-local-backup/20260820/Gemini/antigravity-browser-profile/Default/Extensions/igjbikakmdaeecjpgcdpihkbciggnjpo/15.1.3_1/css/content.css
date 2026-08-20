@@ -1,0 +1,759 @@
+.pageFusionFloatingBoxOption{
+	position:relative!important;
+}
+.title_pagefusion{
+	display:none !important;
+	background: #000 !important;
+border-radius: 8px !important;
+color:#fff !important;
+text-transform : initial !important;
+border:none !important;
+line-height:20px !important;
+padding:5px 10px !important;
+box-shadow:0 4px 6px rgba(0, 0, 0, 0.2) !important;
+font-size:12px  !important ;
+font-weight:400  !important;
+font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Oxygen, "Open Sans", sans-serif;
+
+width:max-content!important;
+position:absolute!important;
+right:75px !important;
+top:15px !important;
+}
+
+.title_pagefusion_left{
+	display:none !important;
+	background: #000 !important;
+border-radius: 8px !important;
+color:#fff !important;
+text-transform : initial !important;
+border:none !important;
+line-height:20px !important;
+padding:5px 10px !important;
+box-shadow:0 4px 6px rgba(0, 0, 0, 0.2) !important;
+font-size:12px  !important ;
+font-weight:400  !important;
+width:max-content!important;
+position:absolute!important;
+left:75px !important;
+top:15px !important;
+}
+
+
+.pageFusionSelectonItem{
+position:relative!important;
+}
+
+.title_pagefusion_select{
+	display:none;
+	background: #324C57 !important;
+border-radius: 4px !important;
+color:#fff !important;
+text-transform : initial !important;
+border:none !important;
+line-height:20px !important;
+padding:5px 10px !important;
+box-shadow:none !important;
+font-size:12px  !important;
+width:max-content!important;
+position:absolute!important;
+right:-27px !important;
+top:-43px !important;
+}
+
+/* 
+.pageFusionSelectonItem:hover .title_pagefusion_select{
+	display:inline-block!important;
+}
+
+#pageFusionFloatingBoxCross:hover{
+	background:#FF8053!important;
+}
+
+#pageFusionFloatingBoxCross:hover .none{
+	display:none!important;
+}
+#pageFusionFloatingBoxCross:hover .white{
+	display:inline-block!important;
+}
+
+#pageFusionFloatingBoxAskAI:hover{
+	background : #F6B640!important;
+}
+#pageFusionFloatingBoxAskAI:hover .none{
+	display:none!important;
+}
+#pageFusionFloatingBoxAskAI:hover .white{
+	display:inline-block!important;
+}
+
+
+#pageFusionFloatingBoxShowSidepanel:hover .non_hover{
+	display:none!important;
+}
+
+#pageFusionFloatingBoxShowSidepanel:hover .on_hover{
+	display:inline-block!important;
+
+} */
+
+
+/* #pageFusionFloatingBoxQuickNote:hover{
+	background : #F6B640!important;
+
+} */
+
+
+/* 
+#pageFusionFloatingBoxSmartWebSelect:hover{
+	background : #F6B640!important;
+
+}
+
+#pageFusionFloatingBoxAddWebLink:hover{
+	background : #F6B640!important;
+
+}
+
+#pageFusionFloatingBoxPrompterScript:hover{
+	background : #F6B640!important;
+
+}
+#pageFusionFloatingBoxAddScreenshot:hover{
+	background : #F6B640!important;
+}
+
+#pageFusionFloatingBoxOneClickScreenshot:hover{
+	background : #F6B640!important;
+}
+
+
+
+#pageFusionFloatingBoxRecentScript:hover{
+background : #F6B640!important;
+}
+
+#pageFusionFloatingBoxRecentScript:hover #pageFusionRecentBox{
+	display:block!important;
+
+} */
+
+.pageFusionFloatingBoxOption:hover .title_pagefusion{
+	display:inline-block!important;
+
+}
+
+.pageFusionFloatingBoxOption:hover .title_pagefusion_left{
+	display:inline-block!important;
+
+}
+#pageFusionRecentBox:hover {
+    display: block !important;
+}
+
+
+.pageFusionRecentBoxItem:hover{
+	background : #324c58!important;
+}
+.pageFusionRecentBoxItem{
+    white-space: nowrap!important;
+    overflow: hidden!important;
+    text-overflow: ellipsis!important;
+}
+
+/*.pageFusionFloatingBoxOption:hover #pageFusionDisableBox {
+	display: block !important;
+}*/
+
+
+/* .etc-border {
+    border: 2px dashed #F6B640;
+    margin: 0;
+    padding: 0
+} */
+
+.etc-border1 {
+    border: 1.5px solid #F6B640; /* Solid line with color */
+	border-radius: 5px; 
+	background-color: rgba(41, 47, 51, 0.20); /* Transparent */
+	    margin: 0;
+    padding: 0
+}
+
+.etc-border {
+    border: 1.5px solid #F6B640; /* Solid line with your extension logo color */
+    border-radius: 5px; 
+    background-color: rgba(48, 68, 78, 0.20); /* A slightly lighter shade of your background color */
+    margin: 0;
+    padding: 0;
+}
+
+iframe :hover #transparentScriptCompact {
+	display:block;
+}
+
+
+/*#pagefusionDisableForThisSite:hover {
+	background: #F6B640 !important;
+	border: 1px #fff solid !important;
+	border-left: none !important;
+	border-right: none !important;
+}
+
+#pagefusionDisableGlobally:hover {
+	background: #F6B640 !important;
+	border: 1px #fff solid !important;
+	border-left: none !important;
+	border-right: none !important;
+}*/
+
+
+
+#pageFusionDisableBox {
+	display: none;
+	cursor: pointer;
+	z-index: 999999999;
+	max-width: 300px;
+	background: #23353D;
+	border: 1px #729FB4 solid;
+	color: #fff;
+	border-radius: 6px;
+	line-height: 25px;
+	position: fixed !important;
+	width: 300px !important;
+	height: 200px !important;
+	top: 50%;
+	left: 50%;
+	margin-top: -95px;
+	margin-left: -150px;
+}
+
+#pageFusionDisableBoxBackdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgb(0 0 0 / 20%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 999999999;
+	display:none;
+}
+
+#pageFusionRecentBox {
+	display: none;
+	cursor: pointer;
+	z-index: 999999999;
+	max-width: 300px;
+	background: transparent;
+	position:absolute !important;
+	color: #fff;
+	
+	line-height: 25px;
+	
+	width: 250px !important;
+	height: auto !important;
+
+
+	/* margin-left: -250px; */
+	overflow:hidden;
+	overflow-y:auto;
+	margin-top:-10px;
+}
+
+
+#pageFusionRecentBox::-webkit-scrollbar {
+    width: 3px;
+}
+
+#pageFusionRecentBox::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+#pageFusionRecentBox::-webkit-scrollbar-thumb {
+    background-color: #F6B640;
+    outline: 1px solid #F6B640;
+}
+
+.pageFusionRecentBoxItem:last-child{
+	border-bottom:none !important
+	
+}
+
+/* #floatingSettingsBtn-wrap{
+	padding-top: 12px;
+	display: none;
+}
+#floatingSettingsBtn:hover .title_pagefusion{
+	display:inline-block!important;
+	top: 12px !important;
+}
+#floatingSettingsBtn{
+	position: relative;
+	background: rgb(35, 53, 61);
+border-radius: 50%;
+padding: 18px 18px;
+}
+#floatingSettingsBtn img{
+	height: 20px;
+} */
+#settingsIframe{
+	position: fixed;
+	right: 0;
+	bottom: 50px;
+	z-index: 999999999999;
+	height: 450px;
+border: none;
+width: 350px;
+border-radius: 10px;
+}
+
+
+.notification_session {
+    position: fixed;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #000; /* Pitch dark */
+    color: #fff; /* White font */
+    padding: 10px 20px;
+    border-radius: 3px; /* Border radius 3px */
+    width: 350px; /* Width 350px */
+    font-size: 14px; /* Font size 14px */
+    text-align: center; /* Center-align text */
+    z-index: 11111111111;
+}
+
+
+.notification {
+    position: fixed;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #000; /* Pitch dark */
+    color: #fff; /* White font */
+    padding: 10px 20px;
+    border-radius: 3px; /* Border radius 3px */
+    width: 350px; /* Width 350px */
+    font-size: 14px; /* Font size 14px */
+    text-align: center; /* Center-align text */
+    z-index: 11111111111;
+}
+/* @keyframes smoothMovingShadow {
+    0% {
+        box-shadow: 0 0 15px rgba(246, 182, 64, 0.6);
+    }
+    25% {
+        box-shadow: 15px 15px 25px rgba(246, 182, 64, 0.6);
+    }
+    50% {
+        box-shadow: 0 30px 25px rgba(246, 182, 64, 0.6);
+    }
+    75% {
+        box-shadow: -15px 15px 25px rgba(246, 182, 64, 0.6);
+    }
+    100% {
+        box-shadow: 0 0 15px rgba(246, 182, 64, 0.6);
+    }
+} */
+
+/* @keyframes shadowPulse {
+    0% {
+        box-shadow: 0 0 20px rgba(246, 182, 64, 0.2);
+    }
+	30% {
+        box-shadow: 0 0 40px rgba(246, 182, 64, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 60px rgba(246, 182, 64, 0.6);
+    }
+	80% {
+        box-shadow: 0 0 40px rgba(246, 182, 64, 0.4);
+    }
+    100% {
+        box-shadow: 0 0 20px rgba(246, 182, 64, 0.2);
+    }
+} */
+
+
+/* .pageFusionPopoutContainer {
+    transition: opacity 0.3s ease, height 0.5s ease-in-out; 
+    overflow: hidden; 
+    height: 30vh; 
+    box-shadow: 0 0 20px rgba(246, 182, 64, 0.6);
+    opacity: 0;
+}
+
+.pageFusionPopoutContainer.expand {
+    height: 70vh; 
+} */
+
+
+/* .spinner {
+    border: 4px solid rgba(246, 182, 64, 0.6);
+    border-top: 4px solid #F6B640;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+} */
+/* .close-icon {
+
+    cursor: pointer;
+ 
+    border-radius: 50%;
+    padding: 2px;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.3);
+    transition: background 0.2s;
+}
+
+.close-icon:hover {
+    background: #ff4d4d;
+} */
+
+/* Modal container to center it */
+.modal-container_1 {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8) !important;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+/* Modal content box */
+.modal-content_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Modal text */
+.modal-text_1 {
+    font-size: 16px;
+    margin-right: 10px;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Oxygen, "Open Sans", sans-serif;
+
+}
+
+/* Close button style */
+.close-btn {
+    color: white;
+    background-color: red;
+    border: none;
+    padding: 8px 15px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Oxygen, "Open Sans", sans-serif;
+
+}
+
+.close-btn:hover {
+    background-color: darkred;
+}
+
+
+
+.dropdown-separator {
+    height: 1px;
+    background-color: #e0e0e0; /* Light gray that is visible on white */
+    width: 90%;
+    margin: 8px auto 6px auto;
+}
+
+.pageFusionFloatingBoxOption.fusionIcon {
+    /* background: #1a2c35; */
+    /* border-radius: 44px; */
+    /* width: 28px;
+    height: 28px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-bottom: 10px; */
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+    /* border: 1px #2e3e46 solid; */
+    transition: transform 0.15s ease-in-out;
+    
+  }
+
+  .pageFusionFloatingBoxOption.fusionIcon:hover {
+    transform: scale(1.15);
+  }
+
+  /* Top icons */
+
+
+/* Optional: reduce bottom margin for the last top icon only */
+.pageFusionFloatingBoxOption.fusionIcon:not(.sidepanel):last-child {
+    margin-bottom: 0;       /* removes extra space before separator */
+}
+
+/* Sidepanel container (below separator line) */
+/* Sidepanel container (below separator line) */
+
+  .pageFusionFloatingBoxOption.fusionIcon .title_pagefusion {
+    display: none; /* Optional: show on hover if needed */
+  }
+  
+  #pageFusionFloatingBox, 
+#pageFusionFloatingBox * {
+    box-sizing: border-box !important; /* force normal sizing inside your UI */
+}
+.pageFusionFloatingBoxOption.fusionIcon.sidepanel {
+    position: relative;
+}
+#main_sidebar_option_sec {
+    display: flex;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 2px !important;
+    width: 54px !important;
+    padding: 10px 0 !important;
+    background: #1D293D !important;
+    border-radius: 14px !important;
+    border: 1px solid #314158 !important;
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.4) !important;
+}
+
+.pageFusionFloatingBoxOption.fusionIcon img {
+    width: 44px !important;
+    height: 44px !important;
+    padding: 4px !important;
+    display: block;
+    margin: 0 !important;
+    transition: transform 0.2s ease;
+}
+
+
+#pf_drag_handle {
+    width: 60%;
+    height: 0px;
+    margin: 10px auto;
+    border-top: 1px solid #5c6f8f;
+    cursor: ns-resize;
+    position: relative;
+}
+
+#pf_drag_handle:hover {
+    border-color: #8aa4c2;
+}
+#pf_drag_handle::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    bottom: -12px;
+    left: 0;
+    right: 0;
+}
+
+.pageFusionFloatingBoxOption.fusionIcon.poweroff img {
+    width: 30px !important; 
+    height: 30px !important;
+    opacity: 0.5;
+    margin-bottom: 10px;    /* Space before tool icons start */
+    padding: 2px !important;
+}
+.pageFusionFloatingBoxOption.fusionIcon.poweroff:hover img {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px #ff4d4d);
+}
+
+.pageFusionFloatingBoxOption.fusionIcon.sidepanel img {
+    width: 42px !important;
+    height: 42px !important;
+    /* margin-top: 6px; */
+}
+
+#pageFusionDisableBox {
+	display: none;
+	cursor: pointer;
+	z-index: 999999999;
+	max-width: 300px;
+	background: #23353D;
+	border: 1px #729FB4 solid;
+	color: #fff;
+	border-radius: 6px;
+	line-height: 25px;
+	position: fixed !important;
+	width: 300px !important;
+	height: 200px !important;
+	top: 50%;
+	left: 50%;
+	margin-top: -95px;
+	margin-left: -150px;
+}
+
+#pageFusionDisableBoxBackdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgb(0 0 0 / 20%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 999999999;
+	display:none;
+}
+
+/* Add this (or equivalent) to your main CSS injection */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: flex-end; /* Align buttons to the right */
+}
+.cancel-btn, .confirm-btn, .close-btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    border: none;
+    transition: background 0.2s;
+}
+.cancel-btn {
+    background-color: #eee; /* Light gray */
+    color: #333;
+}
+.cancel-btn:hover {
+    background-color: #ddd;
+}
+.confirm-btn {
+    background-color: #f44336; /* Red for confirmation/destructive action */
+    color: white;
+}
+.confirm-btn:hover {
+    background-color: #d32f2f;
+}
+.close-btn {
+    background-color: #4CAF50; /* Green for acknowledgment */
+    color: white;
+}
+.close-btn:hover {
+    background-color: #388E3C;
+}
+
+#sideMenuDisabledToast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    max-width: 360px;
+    z-index: 999999;
+    pointer-events: auto;
+    font-family: sans-serif;
+}
+
+#sideMenuDisabledToast .toast-content {
+    background: rgba(30, 30, 30, 0.92);
+    backdrop-filter: blur(8px);
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+.toast-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.toast-text {
+    font-size: 13px;
+    line-height: 1.45;
+    opacity: 0.9;
+}
+
+.toast-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.toast-btn {
+    background: #4f46e5; /* ProNoto accent */
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 14px;
+    border: none;
+    cursor: pointer;
+}
+
+
+#sideMenuPowerOffConfirm {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    max-width: 360px;
+    z-index: 999999;
+    pointer-events: auto;
+    font-family: sans-serif;
+}
+
+#sideMenuPowerOffConfirm .toast-content {
+    background: rgba(30, 30, 30, 0.92);
+    backdrop-filter: blur(8px);
+    border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+#sideMenuPowerOffConfirm .toast-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+#sideMenuPowerOffConfirm .toast-text {
+    font-size: 13px;
+    line-height: 1.45;
+    opacity: 0.9;
+}
+
+#sideMenuPowerOffConfirm .toast-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+#sideMenuPowerOffConfirm .toast-btn {
+    background: #4f46e5;
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 14px;
+    border: none;
+    cursor: pointer;
+}
+
+#sideMenuPowerOffConfirm .toast-btn.ghost {
+    background: transparent;
+    color: #aaa;
+}
+
+#sideMenuPowerOffConfirm .toast-btn.danger {
+    background: #ef4444;
+}
+
+.pf-dragging {
+    cursor: ns-resize !important;
+    user-select: none;
+}

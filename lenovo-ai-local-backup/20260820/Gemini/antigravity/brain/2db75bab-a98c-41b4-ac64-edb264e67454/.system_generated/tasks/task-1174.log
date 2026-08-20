@@ -1,0 +1,52 @@
+
+> wake-engine@0.6.0 audit:routes
+> npm run build && node scripts/route-contract-audit.mjs && node scripts/route-ui-audit.mjs
+
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1591 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.48 kB │ gzip:  0.31 kB
+dist/assets/index-Du7fD27K.js  340.15 kB │ gzip: 96.94 kB
+✓ built in 1.86s
+Hostile route contract audit passed for 9 routes: console, agent, cluster, vault, library, instructions, automations, tasks, snapshot
+  OK route console -> Console
+  OK route agent -> Agents
+  OK route cluster -> Cluster
+  OK route vault -> Vault
+  OK route library -> Library
+  OK route instructions -> Instructions
+  OK route automations -> Automations
+  OK route tasks -> Monitor
+  OK route snapshot -> Audit
+  OK Instructions end-to-end implemented-capability and unsupported-capability contracts
+locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByLabel('Approval Mode', { exact: true })
+    - locator resolved to <select id="auto-mode" class="chat-input" aria-label="Approval Mode">…</select>
+  - attempting select option action
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+    - waiting 20ms
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+      - waiting 100ms
+    60 × waiting for element to be visible and enabled
+       - did not find some options
+     - retrying select option action
+       - waiting 500ms
+
+    at createAutomation (C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\scripts\route-ui-audit.mjs:128:59)
+    at async main (C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\scripts\route-ui-audit.mjs:308:5)

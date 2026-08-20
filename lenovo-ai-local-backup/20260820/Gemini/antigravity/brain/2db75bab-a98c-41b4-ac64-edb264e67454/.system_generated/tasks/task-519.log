@@ -1,0 +1,35 @@
+
+> wake-engine@0.6.0 audit:automation-api
+> npm run guard:local && node scripts/automation-api-audit.mjs
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+WAKE Engine deterministic background scheduler started.
+WAKE Command Console V6 -> http://127.0.0.1:9585/
+{
+  "status": "pass",
+  "checks": [
+    "instructions-runtime-guidance",
+    "instructions-unsupported-capability-refusal",
+    "instructions-word-boundary-regression",
+    "required-fields",
+    "cron-validation",
+    "timezone-validation",
+    "project-validation",
+    "cloud-path-rejection",
+    "public-automation-state-contract",
+    "create-persistence",
+    "create-history-receipt",
+    "update-persistence",
+    "update-history-receipt",
+    "typed-toggle-validation",
+    "toggle-history-receipt",
+    "run-queue-deduplication",
+    "not-found-delete",
+    "delete-persistence",
+    "delete-history-receipt"
+  ]
+}

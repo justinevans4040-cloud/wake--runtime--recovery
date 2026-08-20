@@ -1,0 +1,14 @@
+[0] (41,17)<a href='https://www.wakeforged.com'>wakeforged.com />
+[1] (114,17)<a href='https://www.respawnacademy.com'>respawnacademy.com />
+[2] (959,18)<a href='#raffle'>🎫 ACTIVE RAFFLE />
+VANGUARD
+[3] (456,91)<a href='#tiers'>Tiers />
+[4] (485,91)<a href='#marketplace'>Agents />
+[5] (531,91)<a href='#command'>Command Center />
+[6] (591,91)<a href='#quiz'>Selection Engine />
+REVENUE OS
+Founder-grade revenue infrastructure
+Stop Running It.
+Install the System.
+Your revenue depends on you being involved in everything. That doesn't scale. We remove you from the equation and install a predictable revenue engine.
+[7] (500,847)<a class='hero-cta' href='#quiz'>Find Your Tier → />

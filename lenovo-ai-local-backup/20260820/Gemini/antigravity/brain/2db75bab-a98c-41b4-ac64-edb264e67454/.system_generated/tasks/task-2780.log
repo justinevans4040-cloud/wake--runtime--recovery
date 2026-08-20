@@ -1,0 +1,45 @@
+
+> wake-engine@0.6.0 dev
+> npm run guard:local && concurrently "npm run dev:server" "npm run dev:client"
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[0] 
+[0] > wake-engine@0.6.0 dev:server
+[0] > npm run guard:local && node server/index.js
+[0] 
+[1] 
+[1] > wake-engine@0.6.0 dev:client
+[1] > npm run guard:local && vite --host 127.0.0.1 --port 5177
+[1] 
+[0] 
+[0] > wake-engine@0.6.0 guard:local
+[0] > node scripts/guard-local-workspace.mjs
+[0] 
+[1] 
+[1] > wake-engine@0.6.0 guard:local
+[1] > node scripts/guard-local-workspace.mjs
+[1] 
+[0] LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[1] LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[0] WAKE Engine deterministic background scheduler started.
+[0] Error: listen EADDRINUSE: address already in use 127.0.0.1:8786
+[0]     at Server.setupListenHandle [as _listen2] (node:net:1948:16)
+[0]     at listenInCluster (node:net:2005:12)
+[0]     at node:net:2214:7
+[0]     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[0]   code: 'EADDRINUSE',
+[0]   errno: -4091,
+[0]   syscall: 'listen',
+[0]   address: '127.0.0.1',
+[0]   port: 8786
+[0] }
+[0] npm run dev:server exited with code 1
+[1] Port 5177 is in use, trying another one...
+[1] 
+[1]   VITE v6.4.3  ready in 404 ms
+[1] 
+[1]   ➜  Local:   http://127.0.0.1:5178/

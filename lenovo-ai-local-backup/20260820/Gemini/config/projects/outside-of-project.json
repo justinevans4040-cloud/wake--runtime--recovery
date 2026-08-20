@@ -1,0 +1,21 @@
+{
+  "id": "outside-of-project",
+  "name": "Outside of Project",
+  "permissionGrants": {
+    "permissionGrants": {
+      "allow": [
+        "read_file(C:\\Users\\justi)",
+        "read_url(gsmarena.com)",
+        "read_url(phonearena.com)",
+        "read_url(samsung.com)",
+        "read_url(google.com)",
+        "command(git status)",
+        "write_file(D:\\WAKE_Agent_Transfer)",
+        "unsandboxed(netsh interface ip set address)",
+        "command(Invoke-Command)",
+        "unsandboxed(powershell)"
+      ]
+    }
+  },
+  "updatedAt": "2026-05-31T07:09:18.507625200Z"
+}

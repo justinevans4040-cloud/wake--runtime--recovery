@@ -1,0 +1,11 @@
+
+> wake-engine@0.6.0 start
+> npm run guard:local && node server/index.js
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+WAKE Engine deterministic background scheduler started.
+WAKE Command Console V6 -> http://127.0.0.1:8786/

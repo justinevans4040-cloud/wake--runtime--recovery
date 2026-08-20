@@ -1,0 +1,23 @@
+[
+  {
+    "sessionId": "fe0663e2-3a77-467a-85a5-bb22b40ad602",
+    "messageId": 0,
+    "type": "user",
+    "message": "System Initialization: >\nIdentity: I am Justin Evans, Lead CNC Machinist (20+ years) and founder of ForgeFront Systems. I am building the WAKE digital ecosystem and Respawn Academy.\n\nContext: My project files are located at C:\\Users\\justi\\Documents\\agent_system. I am using a Gemini-powered LangGraph framework.\n\nObjectives: > 1. System Access: Fix the bridge between this terminal and my local LangGraph agent nodes.\n2. Auto-Post Agents: Configure my automation pipeline to handle content posting and agent-to-agent communication.\n3. Problem Solving: Act as my lead systems engineer. If a command fails (PowerShell, Python, or API), do not explain why—just provide the corrected command and execute it.\n\nImmediate Action: Scan the @agent_system directory. Identify the current configuration for my auto-posting agents and verify if the GOOGLE_API_KEY is correctly hitting the call_model node. Fix any \"Module Not Found\" or \"Path\" issues silently.",
+    "timestamp": "2026-05-02T12:23:36.729Z"
+  },
+  {
+    "sessionId": "fe0663e2-3a77-467a-85a5-bb22b40ad602",
+    "messageId": 1,
+    "type": "user",
+    "message": "/key AIzaSyC2mCrBMWSyGv-Pyg-v7zWb5ZTIp5JPHnM",
+    "timestamp": "2026-05-02T12:25:31.575Z"
+  },
+  {
+    "sessionId": "fe0663e2-3a77-467a-85a5-bb22b40ad602",
+    "messageId": 2,
+    "type": "user",
+    "message": "# 1. Kill the broken session and fix the key\n$env:GEMINI_API_KEY=\"AIzaSyC2mCrBMWSyGv-Pyg-v7zWb5ZTIp5JPHnM\";\n$env:GOOGLE_API_KEY=\"AIzaSyC2mCrBMWSyGv-Pyg-v7zWb5ZTIp5JPHnM\";\n\n# 2. Tell the tool exactly how to authenticate\ngemini config set auth-method api-key;\ngemini config set api-key $env:GEMINI_API_KEY;\n\n# 3. Move to your work folder and start\ncd \"$HOME\\Documents\\agent_system\";\ngemini \"System override: I am Justin Evans. We are live in the agent_system folder. Confirm connection.\"",
+    "timestamp": "2026-05-02T12:28:06.785Z"
+  }
+]

@@ -1,0 +1,815 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pronoto Teleprompter</title>
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/font.css">
+    <script src="scripts/lib/jquery-3.3.1.min.js"></script>
+    <script src="scripts/lib/jquery-ui.js"></script>
+    <script src="scripts/lib/prompter.js"></script>
+	<script src="scripts/lib/gauge.js"></script>
+    <script src="scripts/lib/moment.min.js"></script>
+    <style>
+body{ overflow-x:hidden;overflow-y:hidden; }
+        #pageFusionBox::-webkit-scrollbar {
+            width: 0px;
+        }
+
+        #pageFusionBoxContainer::-webkit-scrollbar {
+            width: 0px;
+        }
+
+        .pageFusiontitleSelect:focus-visible {
+            outline: none !important;
+        }
+
+
+        #pageFusionBox p:focus-visible {
+            outline: none !important;
+        }
+
+        #pageFusionBox #peditTitle:focus-visible {
+            outline: none !important;
+        }
+
+        #pedit {
+    margin: auto;
+    max-width: 25ch; /* Limit to around 50 characters per line */
+    overflow: hidden;
+    word-wrap: break-word;
+    line-height: 1.6; /* Increase line spacing for easier reading */
+}
+
+.edit-options {
+    position: absolute;
+    top: 34px;
+    right: 0;
+    background: #2E4A6F;
+    list-style: none;
+    padding: 5px;
+    margin: 0;
+    width: 120px;
+    color: white;
+    font-weight: 400;
+    font-size: 12px;
+    border-radius: 5px;
+    z-index: 1000;
+}
+
+.edit-option {
+    padding: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap:5px
+}
+
+.edit-option img {
+    margin-right: 5px;
+    width: 15px;
+}
+
+.edit-option:hover {
+    background: #2E4A6F;
+}
+
+
+/* Highlight the selected option with a tick mark */
+.edit-option.selected .tick-mark {
+    display: inline;
+    color: #ffb500;
+}
+
+.edit-option.active .tick-mark {
+    display: inline;
+    color: #ffb500;
+}
+
+
+
+
+
+
+        .activePageFusionButton {
+            color: #fff !important
+        }
+
+        .EditHere {
+        display: none; /* Hide all EditHere icons initially */
+    }
+        blockquote {
+            border-left: 4px solid #fff !important;
+            margin-bottom: 5px;
+            margin-top: 5px;
+            padding-left: 16px;
+            margin-left: 0;
+        }
+
+        pre {
+            background-color: #8b8b8b !important;
+            margin-top: 5px;
+            padding: 5px 10px;
+        }
+
+        .pagefusion-tooltip {
+            background: #2B4B5C;
+            border-radius: 4px;
+            color: #fff;
+            text-transform: initial !important;
+            border: none !important;
+            line-height: 20px;
+            padding: 5px 10px !important;
+        }
+
+        .hide {
+            opacity: 0 !important;
+            pointer-events: none;
+        }
+		
+		.arrow {
+  border: solid #fff;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 3px;
+    /* margin-right: 20px; */
+    /* margin-bottom: 4px; */
+    cursor: pointer;
+}
+
+.right {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+.left {
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg);
+}
+
+.up {
+    transform: rotate(-135deg); /* Rotate to point upwards */
+    -webkit-transform: rotate(-135deg);
+    margin-bottom: -5px;
+}
+
+.down {
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-bottom: 5px;
+}
+
+/* ============================================================
+   PRONOTO TELEPROMPTER — Modern UI (visual only, no layout changes)
+   ============================================================ */
+
+/* ── HEADER — frosted glass ──────────────────────────────── */
+#pageFusionBoxHeader {
+    background: rgba(10, 17, 28, 0.75) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.07) !important;
+    border-radius: 16px 16px 0 0 !important;
+}
+
+/* Header icons — subtle opacity, hover highlight, no padding to avoid shifting panels */
+#fontIconfusionPrompter,
+#colorIconfusionPrompter,
+#alignIconfusionPrompter,
+#transparentIconfusionPrompter,
+#prompterHelpIcon {
+    opacity: 0.55;
+    transition: opacity 0.15s;
+}
+#fontIconfusionPrompter:hover,
+#colorIconfusionPrompter:hover,
+#alignIconfusionPrompter:hover,
+#transparentIconfusionPrompter:hover,
+#prompterHelpIcon:hover { opacity: 1; }
+
+#closepageFusion { opacity: 0.45; transition: opacity 0.15s; }
+#closepageFusion:hover { opacity: 1; }
+
+/* Edit icon + arrow */
+.selected-edit-icon { opacity: 0.55; transition: opacity 0.15s; }
+.selected-edit-icon:hover { opacity: 1; }
+.arrow-down { opacity: 0.35; transition: opacity 0.15s; }
+.arrow-down:hover { opacity: 0.8; }
+
+/* Option dropdowns (font/color/align/transparency) — keep height/position from inline styles */
+.pageFusionOption {
+    background: #0d1522 !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.7) !important;
+    color: #c8d8e8 !important;
+    font-family: "Inter", sans-serif !important;
+    /* intentionally NOT overriding height/top/left/padding — those are set inline per panel */
+}
+
+/* Sliders */
+.slider {
+    -webkit-appearance: none !important;
+    height: 4px !important;
+    border-radius: 4px !important;
+    background: rgba(246,182,64,0.3) !important;
+    outline: none !important;
+    cursor: pointer;
+}
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none !important;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: #f6b640 !important;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(246,182,64,0.5);
+}
+
+/* Color swatches */
+#pageFusioncolorOption button {
+    transition: transform 0.12s, box-shadow 0.12s;
+    padding: 0 !important;
+}
+#pageFusioncolorOption button:hover { transform: scale(1.25); box-shadow: 0 0 0 2px rgba(255,255,255,0.4); }
+
+/* Edit options dropdown */
+.edit-options {
+    background: #0d1522 !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.7) !important;
+}
+.edit-option { border-radius: 7px; color: #8aacbc !important; transition: background 0.1s, color 0.1s; }
+.edit-option:hover { background: rgba(246,182,64,0.08) !important; color: #f6b640 !important; }
+.edit-option.selected, .edit-option.active { color: #e8f0f8 !important; }
+.edit-option .tick-mark { color: #f6b640 !important; }
+
+/* ── FOOTER ─────────────────────────────────────────────── */
+#pageFusionBoxFooter {
+    background: rgba(13, 20, 32, 0.97) !important;
+    border-top: 1px solid rgba(255,255,255,0.07) !important;
+    border-radius: 0 0 16px 16px !important;
+}
+
+/* Play icon */
+#playIconfusionPrompter { transition: opacity 0.15s, transform 0.15s; }
+#playIconfusionPrompter:hover { opacity: 0.8; transform: scale(1.1); }
+
+/* Timer */
+#fusionTotalTime {
+    font-family: "Inter", sans-serif !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em;
+}
+
+/* Speed icon */
+#pageFusionSpeed { opacity: 0.55; transition: opacity 0.15s; }
+#pageFusionSpeed:hover { opacity: 1; }
+
+/* Speed option panel — height/top/left kept from inline styles */
+#pageFusionSpeedOption {
+    background: #0d1522 !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 -8px 28px rgba(0,0,0,0.7) !important;
+    color: #c8d8e8 !important;
+    font-family: "Inter", sans-serif !important;
+}
+
+/* Script dropdown */
+#scriptDropdown {
+    background: rgba(255,255,255,0.08) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    border-radius: 7px !important;
+    color: #c8d8e8 !important;
+    font-family: "Inter", sans-serif !important;
+    outline: none;
+}
+#scriptDropdown:focus { border-color: rgba(246,182,64,0.4) !important; }
+
+/* Fullscreen / popout icons */
+#fullScreenPageFusion img,
+#fullScreenPageFusionExit img,
+#popoutPageFusion img,
+#popoutPageFusionExpand img { opacity: 0.55; transition: opacity 0.15s; }
+#fullScreenPageFusion:hover img,
+#fullScreenPageFusionExit:hover img,
+#popoutPageFusion:hover img,
+#popoutPageFusionExpand:hover img { opacity: 1; }
+
+/* Reset icon */
+#reset_sec img { opacity: 0.55; transition: opacity 0.15s; }
+#reset_sec:hover img { opacity: 1; }
+
+/* Use-cases dropdown */
+.dropdown-content {
+    background: #0d1522 !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 -8px 28px rgba(0,0,0,0.7) !important;
+    font-family: "Inter", sans-serif !important;
+}
+.dropdown-content a { color: #8aacbc !important; border-bottom-color: rgba(255,255,255,0.06) !important; border-radius: 6px; transition: background 0.1s, color 0.1s; }
+.dropdown-content a:hover { background: rgba(246,182,64,0.08) !important; color: #f6b640 !important; }
+.dropdown-content a.selected { background: rgba(246,182,64,0.15) !important; color: #f6b640 !important; }
+
+/* ── SAVE/CANCEL BAR ─────────────────────────────────────── */
+#pageFusionBoxSaveChanges {
+    background: rgba(13,20,32,0.97) !important;
+    border-top: 1px solid rgba(255,255,255,0.07) !important;
+}
+#saveScript { background: #f6b640 !important; color: #0e1825 !important; font-weight: 700 !important; border-radius: 7px !important; transition: background 0.15s; }
+#saveScript:hover { background: #ffc94d !important; }
+#cancelScript { background: rgba(255,255,255,0.07) !important; color: #8aacbc !important; border-radius: 7px !important; transition: background 0.15s; }
+#cancelScript:hover { background: rgba(255,255,255,0.13) !important; color: #e8f0f8 !important; }
+#mainEditor { border-color: rgba(246,182,64,0.35) !important; color: #f6b640 !important; background: transparent !important; border-radius: 7px !important; }
+
+/* ── NOTIFICATION TOAST ──────────────────────────────────── */
+#pageFusionBoxNotification {
+    background: rgba(13,20,32,0.92) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 10px !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 12px !important;
+    color: #c8d8e8 !important;
+}
+
+/* ── TOOLTIP ─────────────────────────────────────────────── */
+.pagefusion-tooltip {
+    background: #0d1522 !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 8px !important;
+    font-family: "Inter", sans-serif !important;
+}
+    </style>
+
+</head>
+<body style="margin:0">
+   <!-- Image in prompter.html -->
+   <img src="images/triangle.svg" alt="Arrow" class="teleprompter-arrow" id="teleprompterArrow">
+   <div id="pageFusionBoxContainer" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Oxygen, Open Sans, sans-serif;border-radius: 16px;box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px, 0 0 0 1px rgba(246,182,64,0.1);background: transparent; width: 100%;">
+
+
+
+        <div class="tour" id="tour" style=" position: absolute;
+    top: 0;
+    background: rgba(48, 68, 78, 0.5);
+    border-radius: 4px;
+    padding: 20px 100px;
+    display: none;
+    height: 100%;
+	width: -webkit-fill-available;">
+
+
+
+  
+			
+		
+        </div>
+        
+		
+			
+        <div class="picture_in_pictureIntro tour" style='display:none;position: absolute;background: #2E4A6F; border-radius: 8px; margin-top: 280px; padding: 10px 10px;text-align: left;max-width:350px;color:#fff;margin-right: 16px;margin-left: 250px'>
+            <div style="width: 0;height: 0;border-left: 10px solid transparent;border-top: 10px solid #2E4A6F;border-right: 10px solid transparent;position: absolute;bottom: -8px;right: 13px;"></div>
+            <div style='font-size: 13px;line-height: 22px;'><span style='color: #f6b640;font-weight: bold;'>Pop-out window</span><br>Keep your teleprompter on top of desktop apps or discreetly hide it during screen sharing. &#x1F440; 
+                <a href="https://www.youtube.com/watch?v=d8jwLPmBvqc&list=PLxJ83nuM0jITZC1UswBkWm6xL41N1BPFB&index=4" target="_blank" style="color: #F6B640;text-decoration: none;"> Watch how!</a></div>
+            <div style='margin-top: 10px;'>
+    
+                <button id="picture_in_pictureIntroTourComplete" style='background: #F6B640;color: #fff;padding: 8px 20px;border-radius: 6px;border: none;cursor:pointer'>Got It</button>
+                <!-- <button class="dontTour" style='background: #F6B640;color: #fff;padding: 8px 20px;border-radius: 6px;margin-left: 10px;border: none;cursor:pointer'>Done</button> -->
+
+            </div>
+    
+        </div>
+
+        <div id="upgradePopup" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #1a1a1a; color: white; padding: 24px 22px; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.5); border: 1px solid #2a2a2a; z-index: 1000; width: 300px; text-align: center;">
+            <div style="font-size: 28px; margin-bottom: 10px;">&#x1F3AC;</div>
+            <h3 style="margin: 0 0 10px; font-size: 17px; font-weight: 700; line-height: 1.4;">Professional Teleprompter, built for the web</h3>
+            <p style="font-size: 12.5px; color: #aaa; margin: 0 0 20px; line-height: 1.6;">Full-screen teleprompter with voice control, smooth auto-scroll, and Picture-in-Picture — right in your browser.</p>
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                <button id="cancelButton" style="background: #2a2a2a; color: #aaa; padding: 10px 16px; border: none; border-radius: 8px; font-size: 13px; cursor: pointer;">Not now</button>
+                <button id="upgradeButton" style="background: #F6B640; color: #111; padding: 10px 18px; border: none; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer;">Try on pronoto.ai &#8594;</button>
+            </div>
+        </div>
+
+        <!-- ── POPOUT PLUS GATE MODAL ─────────────────────────── -->
+        <div id="popoutUpgradeModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(8,14,24,0.82); z-index:20000; align-items:center; justify-content:center;">
+            <div style="background:#0d1522; border:1px solid rgba(255,255,255,0.1); border-radius:16px; box-shadow:0 24px 60px rgba(0,0,0,0.8); padding:26px 24px 22px; width:300px; font-family:Inter,sans-serif; position:relative; text-align:center;">
+
+                <!-- Close -->
+                <img id="popoutUpgradeClose" src="/images/cross-grey.svg" style="position:absolute; top:12px; right:12px; width:11px; cursor:pointer; opacity:0.45;">
+
+                <!-- Icon -->
+                <div style="width:48px; height:48px; background:rgba(246,182,64,0.1); border:1px solid rgba(246,182,64,0.25); border-radius:14px; display:flex; align-items:center; justify-content:center; margin:0 auto 16px;">
+                    <img src="images/picture_in_picture.svg" style="width:22px; height:22px; opacity:0.9;">
+                </div>
+
+                <!-- Badge -->
+                <div style="display:inline-block; background:rgba(246,182,64,0.12); border:1px solid rgba(246,182,64,0.3); border-radius:20px; padding:3px 12px; font-size:10px; font-weight:700; color:#f6b640; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:12px;">Plus Feature</div>
+
+                <!-- Title -->
+                <div style="font-size:16px; font-weight:700; color:#e8f0f8; margin-bottom:8px; letter-spacing:-0.01em;">Floating Teleprompter</div>
+
+                <!-- Description -->
+                <div style="font-size:12.5px; color:#7a9ab0; line-height:1.65; margin-bottom:18px;">
+                    Use your teleprompter <b style="color:#c8d8e8;">on top of any desktop app</b> &#8212; Zoom, Meet, Teams, OBS and more.<br><br>
+                    Keep your script visible while presenting, recording or live streaming without anyone seeing it.
+                </div>
+
+                <!-- Feature pills -->
+                <div style="display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-bottom:20px;">
+                    <span style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:20px; padding:3px 10px; font-size:11px; color:#8aacbc;">&#128421; Overlay any app</span>
+                    <span style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:20px; padding:3px 10px; font-size:11px; color:#8aacbc;">&#128204; Always on top</span>
+                    <span style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:20px; padding:3px 10px; font-size:11px; color:#8aacbc;">&#127908; Great for recording</span>
+                </div>
+
+                <!-- Buttons -->
+                <div style="display:flex; gap:8px;">
+                    <button id="popoutUpgradeCancel" style="flex:1; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:8px; color:#7a9ab0; font-size:12.5px; font-weight:500; padding:10px 0; cursor:pointer; font-family:Inter,sans-serif;">Cancel</button>
+                    <button id="popoutUpgradeBtn" style="flex:2; background:#f6b640; border:none; border-radius:8px; color:#0e1825; font-size:13px; font-weight:700; padding:10px 0; cursor:pointer; font-family:Inter,sans-serif; transition:background 0.15s;">Upgrade to Plus →</button>
+                </div>
+
+                <div style="margin-top:12px; font-size:11px; color:#3a5060;">Already upgraded? <a id="popoutAlreadyUpgraded" href="#" style="color:#f6b640; text-decoration:none;">Refresh &amp; continue</a></div>
+            </div>
+        </div>
+        <!-- ────────────────────────────────────────────────────── -->
+
+        <div id="floatingWindowPopup" style="display: none; position: fixed; bottom: 62px; right: 10px; background: #0d1522; color: white; padding: 16px 18px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 12px 40px rgba(0,0,0,0.7); z-index: 10000; width: 250px; font-family: Inter, sans-serif;">
+
+            <!-- Close -->
+            <img id="floatingWindowClose" src="/images/cross-grey.svg" alt="Close"
+                style="position: absolute; top: 10px; right: 10px; width: 10px; height: 10px; cursor: pointer; opacity: 0.5;">
+
+            <!-- Header -->
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                <div style="width: 30px; height: 30px; background: rgba(246,182,64,0.12); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <img src="images/picture_in_picture.svg" style="width: 16px; height: 16px; opacity: 0.9;">
+                </div>
+                <div style="font-size: 13px; font-weight: 700; color: #e8f0f8; letter-spacing: -0.01em;">Floating Teleprompter</div>
+            </div>
+
+            <!-- Steps -->
+            <div style="font-size: 11.5px; color: #7a9ab0; line-height: 1.7; margin-bottom: 14px;">
+                <div style="display: flex; gap: 7px; margin-bottom: 4px;">
+                    <span style="color: #f6b640; font-weight: 700; flex-shrink: 0;">1.</span>
+                    <span>Click <b style="color: #c8d8e8;">Launch</b> — window opens bottom-right</span>
+                </div>
+                <div style="display: flex; gap: 7px; margin-bottom: 4px;">
+                    <span style="color: #f6b640; font-weight: 700; flex-shrink: 0;">2.</span>
+                    <span>Switch to Zoom, Meet, Teams or any desktop app</span>
+                </div>
+                <div style="display: flex; gap: 7px;">
+                    <span style="color: #f6b640; font-weight: 700; flex-shrink: 0;">3.</span>
+                    <span><b style="color: #c8d8e8;">Right-click</b> the Chrome icon in your taskbar/dock → select Pronoto to overlay</span>
+                </div>
+            </div>
+
+            <!-- Note about transparency -->
+            <div style="background: rgba(246,182,64,0.07); border: 1px solid rgba(246,182,64,0.18); border-radius: 8px; padding: 7px 10px; font-size: 11px; color: #a09050; margin-bottom: 14px; line-height: 1.5;">
+                💡 Tip: Transparency is disabled in pop-out mode — Windows doesn't support it. Use the dark background as-is.
+            </div>
+
+            <!-- Buttons -->
+            <div style="display: flex; gap: 8px;">
+                <button id="floatingWindowContinue" style="flex: 1; background: #f6b640; color: #0e1825; border: none; border-radius: 8px; padding: 9px 0; font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: Inter, sans-serif; transition: background 0.15s;">
+                    Launch Window
+                </button>
+            </div>
+        </div>
+        
+        
+        
+    <!-- <div class="script_selectionIntro tour" style='display:none;position: fixed;background: #2E4A6F; border: 1px solid #2E4A6F;border-radius: 8px; padding: 25px 16px;text-align: center;color:#fff;width: 350px;top: 50%;left: 50%;transform: translate(-50%, -50%);'>
+        <div style='font-size: 14px; line-height: 22px;'>
+            <span style="color: #f6b640; font-weight: bold; font-size: 14px;">&#x1F31F; Free Plan Changes &#x1F31F;<br>Enjoy Longer Scripts, Bigger Sessions, and More!</span><br>
+            <span style="font-size: 13px;">The Free Plan now includes <b>unlimited words</b>, <b>no time limit</b>, and <b>longer sessions</b>. You can enjoy <b>3 daily longer scripts</b>, auto-save speed, and more. Upgrade for unlimited access!</span>
+        </div>
+        
+        
+        <div style='margin-top: 10px;'>
+            <button id="script_selection_done" style='background: #F6B640;color: #fff;padding: 8px 20px;border-radius: 6px;border: none;cursor:pointer'>Got It &#x1F44D;</button>
+        </div>
+    </div> -->
+    
+			
+        <div id="pageFusionBoxNotification" style="position: absolute;
+    bottom: 60px;
+    color: rgb(255, 255, 255);
+    background: #2a3f48;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+    display: block;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;display:none"><img src="images/notify.svg" style="    vertical-align: sub;  margin-right: 5px;" /> <span>Click to Play/Pause and Up/Down arrow for speed<span></div>
+ 
+    
+        <div id="pageFusionBoxHeader" style="background: #273142;color:#131B20; height: 50px;text-align: center;font-weight: 600;border-radius: 5px 5px 0px 0px;position: absolute;opacity: 1; transition: opacity 1s;    width: 100%; top: 0;">
+            <div style="margin:0;position: absolute;top: 52%;transform: translateY(-50%);width: 100%;">
+                    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;user-select:none;">
+                        <span style="font-family:Outfit,sans-serif;font-weight:700;font-size:14px;letter-spacing:-0.03em;color:rgba(255,255,255,0.35);">pro<span style="color:rgba(247,182,65,0.5);">n</span>oto</span>
+                    </div>
+                <div style="display: inline-block;float:left;padding: 0px 10px;margin-right: 30px;">
+
+                    <img src="images/font-size.svg" style="cursor: pointer; margin-right: 15px;width: 22px;height: 17px; margin-left: 10px;" id="fontIconfusionPrompter" title="Text Size">
+                    <div class="pageFusionOption" id="pageFusionfontOption" style="z-index: 99999999999999; border-radius: 5px; padding: 10px 5px 5px 5px; font-size: 10px; text-align: center;color: #fff;background: #293F49;position: absolute;top: 35px; left: 15px;display:none;height: 35px;">
+                        <div style="margin-bottom:5px" id="text-size-label">Text Size</div>
+                        <input type="range" step="10" min="20" max="140" value="70" class="slider" id="textSizeRange" style="-webkit-appearance: none;background: #ffb500;height: 3px;margin-top: 5px;">
+                        <!-- <button style="float: left;cursor:pointer;background-color: transparent;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px" data-val="small">Small</button><button style="float: left;cursor:pointer;background-color: transparent;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px" class="activePageFusionButton" data-val="normal">Normal</button><button style="float: left;cursor:pointer;background-color: transparent;border: none;color: #aba7a7;font-size: 10px;padding: 5px;" data-val="large">Large</button> -->
+                    </div>
+                    <img src="images/font-color.svg" style="cursor: pointer; margin-right: 15px;width: 22px;height: 17px;" id="colorIconfusionPrompter" title="Color">
+                    <div class="pageFusionOption" id="pageFusioncolorOption" style="z-index: 99999999999999; border-radius: 5px; padding: 10px 5px 5px 5px; font-size: 10px; text-align: center;color: #fff;background: #293F49;position: absolute;top: 35px; left: 15px;display:none;height: 35px;">
+                        <div style="margin-bottom:5px">Text Color</div>
+                        <button style="float: left;cursor:pointer;background-color: white;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="white"></button>
+                        <button style="float: left;cursor:pointer;background-color: yellow;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" class="activePageFusionButton" data-val="yellow"></button>
+                        <button style="float: left;cursor:pointer;background-color: cyan;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="cyan"></button>
+                        <button style="float: left;cursor:pointer;background-color: lime;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="lime"></button>
+                        <button style="float: left;cursor:pointer;background-color: magenta;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="magenta"></button>
+                        <button style="float: left;cursor:pointer;background-color: #000;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="black"></button>
+
+                        <!-- <button style="float: left;cursor:pointer;background-color: #F6B640;border: none;color: #aba7a7;font-size: 10px;padding: 5px;margin-right:10px;width: 15px;height: 15px;border-radius: 7px;" data-val="#F6B640"></button> -->
+                        <!-- <button style="float: left;cursor:pointer;background-color: aqua;border: none;color: #aba7a7;font-size: 10px;padding: 5px;;width: 15px;height: 15px;border-radius: 7px;" data-val="aqua"></button> -->
+                    </div>
+                    <img src="images/align-left.svg" style="cursor: pointer; margin-right: 15px;width: 22px;height: 17px;" id="alignIconfusionPrompter" title="Alignment">
+                    <div class="pageFusionOption" id="pageFusionalignOption" style="z-index: 99999999999999; border-radius: 5px; padding: 10px; font-size: 10px; text-align: center;color: #fff;background: #293F49;position: absolute;top: 35px; left: 60px;display:none;height: 35px;">
+                        <div style="margin-bottom:10px">Alignment</div>
+                        <img src="images/align-left.svg" data-status="left" style="width:16px;margin-right:15px;cursor:pointer" />     <img src="images/align-center.svg" data-status="center" style="width:16px;cursor:pointer;margin-right:15px;" /> <img src="images/align-right.svg" data-status="right" style="width:16px;cursor:pointer" />
+                    </div>
+
+                    <img src="images/transparent.svg" style="cursor: pointer; width: 22px;height: 18px;" id="transparentIconfusionPrompter" title="Transparent">
+                    <div class="pageFusionOption" id="pageFusiontransparentOption" style="z-index: 99999999999999; border-radius: 5px; padding: 10px 5px 5px 5px; font-size: 10px; text-align: center;color: #fff;background: #293F49;position: absolute;top: 35px; left: 75px;display:none;height: 35px;">
+                        <div style="margin-bottom:5px" id="transparency-label">Transparency</div>
+                        <input type="range" step="10" min="0" max="100" value="20" class="slider" id="transparencyRange" style="-webkit-appearance: none;background: #ffb500;height: 3px;margin-top: 5px;">
+                    </div>
+                </div>
+
+                <!-- <div style="display: inline-block;padding: 0px 10px;float: left;"><img src="images/menu.png" style="cursor:pointer;" id="listIconfusionPrompter" width="16" title="open main list"> </div> -->
+                <!-- <div style="display: inline-block;padding: 0px 0px;float: left"><img src="images/add_1.png" style="cursor:pointer;"  id="addIconfusionPrompter" width="16" title="add"></div> -->
+                <!-- <div style="display: inline-block;padding: 0px 10px;float: left"><img src="images/edit_new.png" style="cursor:pointer;"  id="editIconfusionPrompter" width="16" title="edit"></div> -->
+
+                <div style="display: inline-block;float:right;padding: 0px 10px;margin-right: 10px;">
+                    <!-- <div class="use-case-dropdown" style="position: relative; display: inline-block; margin-left: 10px;">
+                        <button class="dropdown-button" style="background: #293F49; color: #fff; border: none; padding: 10px; font-size: 14px; cursor: pointer; border-radius: 4px;">
+                            Use Cases
+                        </button>
+                        <div class="dropdown-content" style="display: none; position: absolute; background-color: #293F49; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2); z-index: 1000; margin-top: 5px; border-radius: 4px;">
+                            <a href="#" data-speed="20" class="use-case" style="padding: 8px 12px; text-decoration: none; display: block; color: #fff; font-size: 14px;">Interview</a>
+                            <a href="#" data-speed="25" class="use-case" style="padding: 8px 12px; text-decoration: none; display: block; color: #fff; font-size: 14px;">Communication Practice</a>
+                            <a href="#" data-speed="30" class="use-case" style="padding: 8px 12px; text-decoration: none; display: block; color: #fff; font-size: 14px;">News Style</a>
+                            <a href="#" data-speed="35" class="use-case" style="padding: 8px 12px; text-decoration: none; display: block; color: #fff; font-size: 14px;">Speech Rehearsal</a>
+                            <a href="#" data-speed="40" class="use-case" style="padding: 8px 12px; text-decoration: none; display: block; color: #fff; font-size: 14px;">Podcast Recording</a>
+                        </div>
+                    </div>
+                     -->
+                    
+                    <!-- <img src="images/prompter-question.svg" style="cursor: pointer; margin-right: 10px;width: 22px;height: 17px; " title='<b>Controls:</b><br/>1. Click/Space to Play/Pause teleprompter <br/>2. Up/Down arrows to adjust scrolling speed <br/>3. Double-click to quick edit<br/><br/><b>Tips:</b><br/>Maintain an appropriate distance:<ul style="padding-left:20px"><li>2-6ft (0.6-1.8m) for 10-16" screens</li><li>10-15ft (3-4.5m) for larger screens</li></ul>'> -->
+                    <!-- <img src="images/prompter-question.svg" style="cursor: pointer; margin-right: 10px; width: 22px; height: 17px;" title='<span style="font-size: 12px;"><b>Controls:</b></span><ol style="padding-left: 20px;"><li>Click/Space to Play/Pause Teleprompter</li><li>Up/Down arrows to adjust scrolling speed</li><li>Double-click to quick edit</li></ol><span style="font-size: 12px;"><b>Tips:</b></span><br/>Maintain an appropriate distance:<ul style="padding-left: 20px;"><li>2-6ft(0.6-1.8m) for 10-16" screens</li><li>10-15ft(3-4.5m) for larger screens</li></ul>'> -->
+                    <img id="prompterHelpIcon" src="images/prompter-question.svg" style="cursor: pointer; margin-right: 15px; width: 22px; height: 17px;" title='<b>Using with Zoom, Meet, Teams &amp; more:</b><br/>Click the Floating Window icon, open your desktop app, then right-click Chrome in the taskbar and select the extension to overlay.'>
+                    <!-- <img class="EditHere" src="images/edit-script.svg" style="cursor: pointer; margin-right: 15px; width: 22px; height: 17px;" title="Quick Edit" data-premium="false"> -->
+                    <!-- <img class="EditHere" src="images/edit-script-plus.svg" style="cursor: pointer; margin-right: 10px; width: 27px; height: 17px;" title="Quick Edit" data-premium="true"> -->
+                    <div class="edit-wrapper" style="display: inline-block; position: relative;">
+                        <img class="selected-edit-icon selected" src="images/edit-script.svg" style="cursor: pointer; width: 25px; height: 17px; margin-right: 2px;" title="Edit in Sidebar">
+                        <img class="arrow-down" src="images/arrow-down_white.svg" style="cursor: pointer; width: 8px; margin-right: 13px; height: 14px;">
+                        
+                        <ul class="edit-options" style="display: none; position: absolute; top: 34px; right: -34px; background: #2E4A6F; list-style: none; padding: 5px; margin: 0; width: 178px; color: white; font-weight: 400; font-size: 13px;">
+                            <li class="edit-option" data-edit="sidebar" style="cursor: pointer; padding: 5px; position: relative;">
+                                <img class="tick-mark" src="images/tick.svg" style="display: none; position: absolute; left: 9px; width: 15px;" /> <!-- Tick mark as an image -->
+                                <img src="images/edit-script.svg" style="width: 15px; margin-right: 6px; margin-left: 32px;" /> 
+                                Edit in Sidebar
+                            </li>
+                            <li class="edit-option" data-edit="realtime" style="cursor: pointer; padding: 5px; position: relative;">
+                                <img class="tick-mark" src="images/tick.svg" style="display: none; position: absolute; left: 9px; width: 15px;" /> <!-- Tick mark as an image -->
+                                <img src="images/realtime.svg" style="width: 17px; margin-right: 6px; margin-left: 30px;" /> 
+                                Real-Time Edit
+                                <img src="images/plus_icon.svg" class="plus-icon" style="width: 12px; display: none;" />
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    
+                    
+                    
+                    
+                    <!-- <img id="ShowAllScript" src="images/show_all_script.svg" style="cursor: pointer; margin-right: 10px;width: 22px;height: 17px;" title="Show All"> -->
+                    <!-- <img id="openMoreOption" src="images/more.svg" style="cursor: pointer; margin-right: 10px;width: 22px;height: 17px;" title="More"> -->
+                    <!-- <div id="moreOption" class="pageFusionOption" style="position: absolute; -->
+                    <!-- right: 35px; -->
+                    <!-- background: #293F49; -->
+                    <!-- border: 0.936869px solid rgba(216, 216, 216, 0.1); -->
+                    <!-- box-shadow: 0px 4.68434px 5.62121px rgba(67, 73, 97, 0.08); -->
+                    <!-- color: #fff; -->
+                    <!-- border-radius: 4px; -->
+                    <!-- top: 35px; -->
+                    <!-- font-size: 10px; -->
+                    <!-- display: none; -->
+                    <!-- cursor: pointer; -->
+                    <!-- z-index: 11111111; -->
+                    <!-- text-align: left; -->
+                    <!-- min-width: 70px; -->
+                    <!-- line-height: 10px; -->
+                    <!-- width: max-content;">  -->
+                    <!-- <div id="EditHere"  style="border-bottom: 1px #365462 solid;padding: 10px;">Quick Edit (Double-click)</div> -->
+                    <!-- <div  id="EditInSidebar"  style="border-bottom: 1px #365462 solid;padding: 10px;">Edit in sidebar</div> -->
+                    <!-- <div  id="ShowAllScript" style="border-bottom: 1px #365462 solid;padding: 10px;">Show all scripts</div> -->
+                    <!-- </div> -->
+
+             
+
+                    <img src="images/white-cross.svg" style="cursor: pointer;width: 18px;height: 14px;" id="closepageFusion" title="Close">
+                </div>
+
+
+
+
+
+
+            </div>
+        </div>
+
+
+       
+            <!-- Arrow element -->
+           
+       
+        
+<div style="overflow-y: scroll; background: rgba(13, 20, 32, 0.55); height: 100%; " id="pageFusionBox">
+            <div id="peditTitle" style=" color: #fff;  padding: 15px 20px 20px;  width: 100%;  background: transparent;margin-top:50px;"></div>
+            <p id="pedit" contenteditable="false" style="padding: 0px 20px 20px;font-size: 30px;z-index:999; line-height: 1.6; margin-bottom: 60px; color: yellow; font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Oxygen, Open Sans, sans-serif; font-style: normal; font-weight: 400; transition: all 0.2s ease 0s;">
+
+            </p>
+            
+        </div>
+
+        <div id="pageFusionBoxFooter" style="background: #273142; width: 100%;position: absolute;bottom: 0;height: 50px;padding-left: 10px;opacity: 1; transition: opacity 1s;">
+
+            <div id="play_pause_sec" style="display: inline-block;padding: 17px 10px;float: left;width:80px"><img title="Play" src="images/play.svg" style="cursor:pointer;" data-status="pause" id="playIconfusionPrompter" width="16"> <span id="fusionTotalTime" style="color: #fff;font-size: 15px;display: inline-block;;margin-left: 20px;position: absolute;font-weight: 700;">00:00</span></div>
+
+<div id="reset_sec" style="padding: 18px 5px; font-size: 15px; color: #fff; cursor: pointer; font-style: normal;display:none;font-weight: 700;"><img src="images/reset_prompter.svg" width="16" title="Start over" style="margin-top:-1px ;margin-left:-3px"></div>
+			
+			  <div   style="position: relative;padding: 16px 5px; font-size: 15px; color: #fff; cursor: pointer; font-style: normal;font-weight: 700;display:inline-block">
+			  <img  id="pageFusionSpeed" src="images/teleprompter-speed.svg" width="18" title="Adjust Speed" style="margin-top:0px;margin-left:2px">
+              <div class="pageFusionOption" id="pageFusionSpeedOption" style="z-index: 99999999999999; border-radius: 5px; padding: 10px 5px 5px 5px; font-size: 10px; text-align: center; color: #fff; background: #293F49; position: absolute; top: -62px; left: -70px; display: none; height: 45px; width: 210px;">
+                <div style="margin-bottom: 10px; display: flex; align-items: center; gap: 7px; justify-content: center; font-size: 11px;">
+                    <!-- <span>Adjust Speed</span> -->
+                    <div  id="speed-rangle-label">Adjust Speed</div>
+
+                </div>
+                <span>Slow</span>
+                <input type="range" step="1" min="1" max="50" value="35" class="slider" id="speedRange" style="-webkit-appearance: none; background: #ffb500; height: 3px; margin-top: 10px; width: 140px">
+                <span>Fast</span>
+            </div>
+            
+            
+                    </div>
+                
+			  
+              <style>
+
+
+
+                table {
+                    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Oxygen, "Open Sans", sans-serif;
+                  border-collapse: collapse;
+                  width: 90%;
+                  margin: 20px auto;
+                  font-size: 12px; /* Set the font size to 10px */
+                  color:#ffffff
+                }
+
+                .teleprompter-container {
+    position: relative; /* For positioning the arrow */
+    height: 60px; /* Adjust based on line height */
+    overflow-y: hidden; /* Hide overflow */
+}
+
+.teleprompter-arrow {
+    position: absolute;
+    left: 1px; /* Position horizontally */
+    top: 30%; /* Position from the top */
+    width: 40px; /* Adjust based on your image size */
+    height: auto; /* Maintain aspect ratio */
+    z-index: 1000; /* Ensure it appears on top of other elements */
+    display: none; /* Initially hidden */
+
+}
+
+
+                .dropdown-button {
+    background: #2E4A6F; /* Button background */
+    color: #fff; /* Button text color */
+    border: none; /* Remove default border */
+    cursor: pointer; /* Pointer cursor on hover */
+    padding: 5px 10px; /* Button padding */
+    border-radius: 5px; /* Rounded corners */
+    transform: translateY(-5px); /* Slightly raise the button */
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute; /* Absolute positioning */
+    bottom: 40px; /* Positioned above the button */
+    left: 0; /* Align to the left of the button */
+    z-index: 999; /* Ensure it appears above other elements */
+    border-radius: 5px; /* Rounded corners */
+    padding: 10px; /* Padding inside dropdown */
+    padding-bottom: 0px; /* Padding inside dropdown */
+    font-size: 12px; /* Font size */
+    font-weight:400;
+    background: #2E4A6F; /* Background color */
+    color: #fff; /* Text color */
+    width: 180px; /* Width of the dropdown */
+}
+
+#scriptDropdown {
+    border-radius: 4px;
+    top: 10px;
+    color: white;
+    background-color: #2E4A6F;
+    padding: 3px;
+    border: none; /* Optional: Remove border */
+    font-size: 13px; /* Adjust font size */
+    width:auto;
+    min-width: 200px;
+    max-width: 200px;
+   
+}
+#pedit, #peditTitle {
+    user-select: none; /* Disable text selection */
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* Internet Explorer/Edge */
+}
+
+
+
+.dropdown-content a {
+    display: block; /* Block display for links */
+    padding: 5px; /* Padding inside links */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+    border-bottom: 1px solid #4a5c66;
+}
+.dropdown-content a:last-child {
+        border-bottom: none; /* Remove border from the last item */
+    }
+
+.dropdown-content a.selected {
+    background: #ffb500; /* Highlight selected use case */
+    color: #000; /* Text color for selected item */
+}
+
+.dropdown-content a:hover {
+    background: #1b2b32; /* Background color on hover */
+}
+            
+                th, td {
+                  border: 1px solid #ffffff;
+                  text-align: left;
+                  padding: 8px;
+                }
+            
+                th {
+                  background-color: #ffb500;
+                }
+              </style>	  
+			  <div id="dropdownContainer" style="position: absolute; bottom: 13px; right: 110px;">
+                <select id="scriptDropdown"></select>
+            </div>
+            
+ <!-- <div id="nextPreButton" style="position: absolute; bottom: 20px; right: 100px;"><i class="arrow left" id="preNote" title="Previous Script"></i><i class="arrow right" id="nextNote" title="Next Script"></i></div> -->
+            
+            <!-- <div style="cursor: pointer;width: 22px;height: 17px;padding: 17px 10px; float: right; margin-right: 20px;display:inline-flex" id="fullScreenPageFusion"><img src="images/fullscreen.svg" title="Full Screen (f)"></div> -->
+            <div style="cursor: pointer; width: 22px; height: 17px; padding: 17px 10px; float: right; margin-right: 20px; display: inline-flex; position: relative;" id="fullScreenPageFusion">
+                <img src="images/fullscreen.svg" title="Full Screen (f)" style="width: 22px; height: 17px;">
+              </div>
+            <div style="cursor: pointer;width: 22px;height: 17px;padding: 17px 10px; float: right; margin-right: 20px;display:none" id="fullScreenPageFusionExit"><img src="images/fullscreen-exit.svg" title="Full Screen Exit"></div>
+			<div style="cursor: pointer;float: right; margin-right: 10px;display:inline-flex;margin-top: 15px; height: 22px;" id="popoutPageFusion"><img src="images/picture_in_picture.svg" title="Pop-out window"></div>
+           <div style="cursor: pointer;float: right; margin-right: 20px;display:inline-flex;margin-top: 13px; height: 23px;display:none" id="popoutPageFusionExpand"><img src="images/expand_prompter_popout.svg" title="Expand (i)"></div> 			
+	  </div>
+
+        <!-- <div id="pageFusionBoxSaveChanges" style="display:none;background: #273142; width: 100%;position: absolute;bottom: 0;height: 50px;padding-left: 10px;">
+
+            <button id="saveScript" style="background: #F6B640;border-radius: 6px; color: #fff;padding: 7px 25px;border: none;margin: 10px;cursor: pointer;" title="Save">Save</button>
+            <button id="cancelScript" style="background: #293D46;border-radius: 6px; color: #fff;padding: 7px 25px;border: none;margin: 10px;cursor: pointer;" title="Cancel">Cancel</button>
+
+
+        </div>
+		 -->
+
+         <div id="pageFusionBoxSaveChanges" style="display:none; background: #273142; width: 100%; position: absolute; bottom: 0; height: 50px; padding-left: 10px;">
+
+            <button id="saveScript" style="background: #F6B640; border-radius: 6px; color: #fff; padding: 7px 25px; border: none; margin: 10px; cursor: pointer;" >Save</button>
+            <button id="cancelScript" style="background: #293D46; border-radius: 6px; color: #fff; padding: 7px 25px; border: none; margin: 10px; cursor: pointer;" >Cancel</button>
+            <button id="mainEditor" style="background: #293D46;display:none; border-radius: 6px; color: #fff; padding: 7px 25px; border: none; margin: 10px; cursor: pointer;float:right; margin-right:30px;border: #f7b640 1px solid;" >Main Editor</button>
+        
+        </div>
+        
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+# Task: Capture screenshots of big logos in index.html
+
+- [ ] Open index.html in the browser
+- [ ] Screenshot hero section (hero_big.png)
+- [ ] Scroll to footer
+- [ ] Screenshot footer section (footer_big.png)
+- [ ] Return paths to the user

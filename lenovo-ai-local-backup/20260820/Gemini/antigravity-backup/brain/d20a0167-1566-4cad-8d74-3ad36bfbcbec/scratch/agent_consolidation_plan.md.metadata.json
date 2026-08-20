@@ -1,0 +1,6 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary":  "Agent consolidation execution plan showing: 10 canonical agent files to keep, 5 old pre-super duplicate profile JSONs to permanently delete, 6 reference/txt/doc files to move to a new WAKE_REFERENCE_DOCS folder, and a quarantine zone for new incoming agent data (path pending user approval). No changes made yet — awaiting GO.",
+  "updatedAt":  "2026-04-26T07:17:21.142576800Z",
+  "requestFeedback":  true
+}

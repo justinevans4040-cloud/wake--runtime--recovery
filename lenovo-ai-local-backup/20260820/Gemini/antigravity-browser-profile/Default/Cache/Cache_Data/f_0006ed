@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Marketplace — Vanguard Fleet</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#050810;--surface:#0a0f1e;--border:#1a2340;--accent:#00d4ff;--accent2:#7c3aed;--gold:#f59e0b;--text:#e2e8f0;--muted:#64748b;--green:#22c55e}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh;overflow-x:hidden}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35}
+*:not(canvas){position:relative;z-index:1}
+
+/* SYSTEM BAR */
+.system-bar{display:flex;justify-content:space-between;align-items:center;padding:0.8rem 2.5rem;background:#02040a;border-bottom:1px solid rgba(0,212,255,0.1);font-size:0.85rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;z-index:101;position:relative}
+.system-bar a{color:var(--muted);text-decoration:none;transition:color 0.2s, text-shadow 0.2s;margin-right:2.5rem;display:inline-flex;align-items:center;gap:0.4rem}
+.system-bar a:hover{color:var(--accent);text-shadow:0 0 8px rgba(0,212,255,0.4)}
+.system-bar .right a{margin-right:0;margin-left:2rem;color:#000;background:var(--gold);padding:0.5rem 1.5rem;border-radius:4px;font-size:1.1rem;font-weight:900;letter-spacing:0.1em;box-shadow:0 0 15px rgba(245,158,11,0.3);transition:all 0.2s}
+.system-bar .right a:hover{background:#fcd34d;box-shadow:0 0 25px rgba(245,158,11,0.6);transform:scale(1.05);color:#000;text-shadow:none}
+
+nav{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 2.5rem;border-bottom:1px solid var(--border);backdrop-filter:blur(12px);background:rgba(5,8,16,.88);sticky;top:0;position:sticky;z-index:99}
+.logo{font-size:1.4rem;font-weight:900;letter-spacing:.15em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:flex;align-items:center;gap:1rem}
+.logo img{height:64px;border-radius:8px;filter:drop-shadow(0 0 15px rgba(0,212,255,.4))}
+.nav-links{display:flex;gap:2rem;list-style:none;position:absolute;left:50%;transform:translateX(-50%)}
+.nav-links a{color:var(--muted);font-size:.82rem;text-decoration:none;letter-spacing:.05em;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.nav-badge{font-size:.65rem;padding:.3rem .75rem;border:1px solid var(--accent);border-radius:20px;color:var(--accent);letter-spacing:.1em}
+.back-btn{font-size:.8rem;color:var(--muted);text-decoration:none;border:1px solid var(--border);padding:.35rem .9rem;border-radius:6px;transition:color .2s,border-color .2s}
+.back-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+.hero{text-align:center;padding:5rem 2rem 3rem}
+.hero::before{content:'';position:fixed;top:-300px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(0,212,255,.06) 0%,transparent 65%);pointer-events:none;z-index:0}
+.eyebrow{font-size:.72rem;letter-spacing:.25em;color:var(--accent);text-transform:uppercase;margin-bottom:1.2rem}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:900;line-height:1.08;background:linear-gradient(135deg,#fff 45%,var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+.hero p{color:var(--muted);max-width:520px;margin:0 auto 2.5rem;line-height:1.7;font-size:1rem}
+
+.filters{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.filter-btn{font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.5rem 1.2rem;border-radius:20px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:rgba(0,212,255,.1);border-color:rgba(0,212,255,.4);color:var(--accent)}
+.filter-btn.elite-filter.active{background:rgba(124,58,237,.12);border-color:rgba(124,58,237,.4);color:#a78bfa}
+.filter-btn.all-filter.active{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);color:#fff}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.3rem;max-width:1200px;margin:0 auto;padding:0 2rem 5rem}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem;cursor:pointer;transition:border-color .25s,transform .3s,box-shadow .3s;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% -20%,rgba(0,212,255,.08),transparent 65%);opacity:0;transition:opacity .3s}
+.card:hover{border-color:var(--accent);transform:translateY(-5px);box-shadow:0 12px 50px rgba(0,212,255,.1)}
+.card:hover::after{opacity:1}
+.card.elite::after{background:radial-gradient(circle at 50% -20%,rgba(124,58,237,.12),transparent 65%)}
+.card.elite:hover{border-color:#a78bfa;box-shadow:0 12px 50px rgba(124,58,237,.12)}
+.card.hidden{display:none}
+
+.status-dot{position:absolute;top:1.3rem;right:1.3rem;display:flex;align-items:center;gap:.35rem;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;animation:pulse 2.5s infinite}
+.dot.green{background:var(--green);box-shadow:0 0 0 0 rgba(34,197,94,.4)}
+.dot.purple{background:#a78bfa;box-shadow:0 0 0 0 rgba(167,139,250,.4)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 currentColor}50%{box-shadow:0 0 0 5px transparent}}
+.status-label.fleet-lbl{color:var(--green)}
+.status-label.elite-lbl{color:#a78bfa}
+
+.agent-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1.3rem;flex-shrink:0}
+.icon-fleet{background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.18)}
+.icon-elite{background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.22)}
+
+.agent-tier{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;margin-bottom:.3rem}
+.agent-tier.fleet-tier{color:var(--accent)}
+.agent-tier.elite-tier{color:#a78bfa}
+.agent-name{font-size:1.1rem;font-weight:800;margin-bottom:.7rem}
+.agent-desc{font-size:.85rem;color:var(--muted);line-height:1.65;flex:1}
+
+.card-footer{margin-top:1.5rem;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:1rem}
+.card-tag{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .7rem;border-radius:20px}
+.tag-fleet{background:rgba(0,212,255,.08);color:var(--accent);border:1px solid rgba(0,212,255,.15)}
+.tag-elite{background:rgba(124,58,237,.08);color:#a78bfa;border:1px solid rgba(124,58,237,.15)}
+.card-arrow{font-size:.9rem;color:var(--muted);transition:color .2s,transform .2s}
+.card:hover .card-arrow{color:var(--accent);transform:translateX(3px)}
+.card.elite:hover .card-arrow{color:#a78bfa}
+
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:200;display:none;align-items:center;justify-content:center;padding:1.5rem;backdrop-filter:blur(6px)}
+.modal-bg.open{display:flex}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:20px;max-width:580px;width:100%;padding:2.5rem;position:relative;animation:popIn .3s ease}
+@keyframes popIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.modal-close{position:absolute;top:1.2rem;right:1.4rem;background:none;border:none;color:var(--muted);font-size:1.4rem;cursor:pointer;line-height:1;transition:color .2s}
+.modal-close:hover{color:#fff}
+.modal-eyebrow{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.4rem}
+.modal-eyebrow.fleet{color:var(--accent)}
+.modal-eyebrow.elite{color:#a78bfa}
+.modal-title{font-size:1.6rem;font-weight:800;margin-bottom:.4rem}
+.modal-role{font-size:.8rem;color:var(--muted);margin-bottom:1.5rem}
+.modal-section{margin-bottom:1.2rem}
+.modal-section h4{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+.modal-section.elite-section h4{color:#a78bfa}
+.modal-list{list-style:none}
+.modal-list li{font-size:.9rem;color:var(--text);padding:.4rem 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.6rem}
+.modal-list li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.modal-section.elite-section .modal-list li::before{background:#a78bfa}
+.modal-cta{display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.modal-btn{padding:.8rem 1.6rem;border-radius:8px;font-weight:700;font-size:.9rem;cursor:pointer;border:none;text-decoration:none;display:inline-block;transition:opacity .2s,transform .2s}
+.modal-btn:hover{opacity:.85;transform:translateY(-2px)}
+.modal-btn.primary{background:linear-gradient(135deg,var(--accent),#0080ff);color:#000}
+.modal-btn.elite-primary{background:linear-gradient(135deg,var(--accent2),#9333ea);color:#fff}
+.modal-btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+
+@media(max-width:600px){
+  nav{padding:1rem 1.2rem}
+  .nav-links{display:none}
+  .grid{padding:0 1.2rem 4rem;grid-template-columns:1fr}
+  .hero{padding:3.5rem 1.2rem 2rem}
+  .modal{padding:1.8rem 1.4rem}
+}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div class="system-bar">
+  <div class="left">
+    <a href="https://www.wakeforged.com" target="_blank">wakeforged.com</a>
+    <a href="https://www.respawnacademy.com" target="_blank">respawnacademy.com</a>
+  </div>
+  <div class="right">
+    <a href="#raffle">🎫 ACTIVE RAFFLE</a>
+  </div>
+</div>
+
+<nav>
+  <div class="logo">
+    <img src="file:///C:/Users/justi/OneDrive/Desktop/assets/009_002_ForgeFront_Systems_animated_logo_9667C18F2B_9667C18F2B.png" alt="ForgeFront">
+    VANGUARD
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Overview</a></li>
+    <li><a href="marketplace.html" class="active">Agents</a></li>
+    <li><a href="index.html#command">Command Center</a></li>
+    <li><a href="index.html#quiz">Selection Engine</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="index.html" class="back-btn">← Back to Overview</a>
+    <span class="nav-badge">AGENT MARKETPLACE</span>
+  </div>
+</nav>
+
+<div class="hero">
+  <img src="file:///C:/Users/justi/OneDrive/Desktop/WAKE%20Docs/WAKE%20Visuals/WAKE_VISUALS_FINAL_CURATED/logo/logo_006_wake_visual__logo_006_chatgpt_image_apr_12_2026_06_23_0.png" style="height:140px;margin-bottom:2rem;border-radius:12px;filter:drop-shadow(0 0 30px rgba(0,212,255,0.4));animation:pulse 4s infinite">
+  <div class="eyebrow">Vanguard Fleet · Founder Elite</div>
+  <h1>Meet Your Fleet</h1>
+  <p>10 purpose-built agents. Two deployment tiers. One goal — remove you from the equation and replace you with infrastructure.</p>
+</div>
+
+<div class="filters">
+  <button class="filter-btn all-filter active" onclick="filter('all',this)">All Agents</button>
+  <button class="filter-btn" onclick="filter('fleet',this)">Vanguard Fleet</button>
+  <button class="filter-btn elite-filter" onclick="filter('elite',this)">Founder Elite</button>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<div class="modal-bg" id="modal-bg" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-eyebrow" id="m-eyebrow"></div>
+    <div class="modal-title" id="m-title"></div>
+    <div class="modal-role" id="m-role"></div>
+    <div class="modal-section" id="m-cap-section">
+      <h4>Capabilities</h4>
+      <ul class="modal-list" id="m-caps"></ul>
+    </div>
+    <div class="modal-section" id="m-out-section">
+      <h4>Output</h4>
+      <ul class="modal-list" id="m-outputs"></ul>
+    </div>
+    <div class="modal-cta" id="m-cta"></div>
+  </div>
+</div>
+
+<script>
+// PARTICLE CANVAS
+(()=>{
+  const c=document.getElementById('c'),ctx=c.getContext('2d');
+  let W,H,P=[];
+  const resize=()=>{W=c.width=innerWidth;H=c.height=innerHeight};
+  resize();addEventListener('resize',resize);
+  for(let i=0;i<250;i++)P.push({
+    x:Math.random()*W,
+    y:Math.random()*H,
+    vx:(Math.random()-.5)*.5,
+    vy:(Math.random()*-1.2)-.2,
+    r:Math.random()*2+.5,
+    c:Math.random()>.25?'rgba(0,212,255,':'rgba(245,158,11,'
+  });
+  const draw=()=>{
+    ctx.clearRect(0,0,W,H);
+    P.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0){p.y=H;p.x=Math.random()*W;}
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=p.c+(Math.random()*.4+.3)+')';
+      ctx.shadowBlur=p.r*4;ctx.shadowColor=p.c+'0.8)';
+      ctx.fill();
+    });
+    ctx.shadowBlur=0;
+    P.forEach((a,i)=>{
+      if(i%2!==0)return;
+      P.slice(i+1).forEach((b,j)=>{
+        if(j%2!==0)return;
+        const d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<110){
+          ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+          ctx.strokeStyle=`rgba(0,212,255,${.1*(1-d/110)})`;
+          ctx.stroke();
+        }
+      })
+    });
+    requestAnimationFrame(draw);
+  };
+  draw();
+})();
+
+const AGENTS = [
+  {id:'closer',tier:'fleet',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg>',name:'Sales Closer Clone',role:'Lead Conversion Engine',
+   desc:'Mirrors your best closer\'s script. Books calls, handles objections, and pushes qualified leads to a signed contract — 24/7, without you.',
+   tag:'CLOSES AUTOMATICALLY',
+   caps:['Script replication from your top performer','Real-time objection handling','Automated proposal delivery','Follow-up sequencing until close'],
+   outputs:['Signed contracts','CRM updates','Close rate reports','Revenue attribution logs']},
+  {id:'outreach',tier:'fleet',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>',name:'Cold Outreach Automator',role:'Multi-Channel Lead Generator',
+   desc:'Runs coordinated outreach across IG DMs, Email, and SMS. Sequences, warms, and re-engages leads on autopilot.',
+   tag:'IG + EMAIL + SMS',
+   caps:['Personalized DM sequences','A/B tested subject lines','SMS re-engagement flows','Platform-specific tone matching'],
+   outputs:['Daily outreach reports','Response rate analytics','Warm lead handoff to qualifier','Sequence performance data']},
+  {id:'qualifier',tier:'fleet',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>',name:'Inbound Lead Qualifier',role:'Pipeline Filter',
+   desc:'Scores inbound leads by fit, intent, and revenue stage. Only qualified prospects reach your calendar.',
+   tag:'FILTERS + SCHEDULES',
+   caps:['Multi-signal fit scoring','Intent detection from form + behavior','Automated calendar booking','Rejection nurture sequences'],
+   outputs:['Qualified lead roster','Booked calendar slots','Disqualified lead reports','Pipeline health scores']},
+  {id:'qa',tier:'fleet',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',name:'Fulfillment QA Auditor',role:'Delivery Quality Monitor',
+   desc:'Monitors delivery quality across all active accounts. Flags SLA breaches and bottlenecks before clients notice.',
+   tag:'QUALITY ASSURANCE',
+   caps:['SLA monitoring per client','Bottleneck detection in delivery pipelines','Quality score benchmarking','Automatic escalation triggers'],
+   outputs:['Daily QA reports','SLA breach alerts','Delivery health dashboards','Escalation logs']},
+  {id:'sentinel',tier:'fleet',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',name:'Retention Sentinel',role:'Churn Prevention Engine',
+   desc:'Tracks client engagement signals in real time. Triggers proactive retention sequences before a client even thinks about leaving.',
+   tag:'PREVENTS CHURN',
+   caps:['Engagement drop detection','NPS signal monitoring','Automated win-back sequences','Executive alert triggers'],
+   outputs:['Churn risk scores','Retention sequence logs','Client health reports','Intervention records']},
+  {id:'vale',tier:'elite',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',name:'Miss Vale',role:'Executive Strategist · Enterprise Variant',
+   desc:'The command brain of the Founder Elite stack. Routes decisions, synthesizes org-wide data, and issues directives to all sub-agents.',
+   tag:'EXECUTIVE STRATEGIST',
+   caps:['Cross-agent decision routing','Strategic brief generation','Org-wide data synthesis','Founder-aligned directive issuance'],
+   outputs:['Daily strategic briefs','Agent directive logs','Org performance summaries','Decision audit trail']},
+  {id:'nyx',tier:'elite',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',name:'NYX Ultra',role:'Predictive Data Intelligence',
+   desc:'Processes operational telemetry and market signals to surface pattern breaks and risk windows before they\'re visible to humans.',
+   tag:'PREDICTIVE INTEL',
+   caps:['Telemetry analysis across all ops streams','Market signal ingestion','Anomaly detection and pattern recognition','Predictive risk modeling'],
+   outputs:['Risk window alerts','Opportunity signals','Pattern break reports','Forecast dashboards']},
+  {id:'compliance',tier:'elite',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>',name:'Compliance Sentinel',role:'Policy & Regulatory Enforcer',
+   desc:'Monitors all operational outputs against compliance rules. Flags deviations before they become incidents.',
+   tag:'POLICY ENFORCEMENT',
+   caps:['Policy rule engine','Real-time output monitoring','Regulatory change tracking','Incident pre-emption protocols'],
+   outputs:['Compliance deviation alerts','Policy audit logs','Regulatory change briefs','Incident prevention records']},
+  {id:'research',tier:'elite',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>',name:'Research Deep-Dive Agent',role:'Market Intelligence Engine',
+   desc:'Synthesizes competitor moves, industry reports, and emerging signals into executive-ready briefs on demand.',
+   tag:'MARKET INTELLIGENCE',
+   caps:['Competitor monitoring and analysis','Industry report synthesis','Signal aggregation from multiple sources','Executive brief generation'],
+   outputs:['Weekly intelligence briefs','Competitor move alerts','Market opportunity reports','Source-cited research docs']},
+  {id:'ops',tier:'elite',icon:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',name:'Ops Optimization Engine',role:'Bottleneck Detection System',
+   desc:'Benchmarks process efficiency across all operational streams. Surfaces drag and recommends systematic fixes — automatically.',
+   tag:'BOTTLENECK DETECTION',
+   caps:['Process benchmarking','Cross-department drag detection','Fix recommendation engine','Efficiency trend tracking'],
+   outputs:['Bottleneck reports','Optimization recommendations','Efficiency KPI dashboards','Fix implementation logs']}
+];
+
+function buildGrid(filterTier='all'){
+  const g=document.getElementById('grid');
+  g.innerHTML='';
+  AGENTS.forEach(a=>{
+    if(filterTier!=='all'&&a.tier!==filterTier)return;
+    const isElite=a.tier==='elite';
+    const el=document.createElement('div');
+    el.className=`card${isElite?' elite':''}`;
+    el.innerHTML=`
+      <div class="status-dot">
+        <div class="dot ${isElite?'purple':'green'}"></div>
+        <span class="status-label ${isElite?'elite-lbl':'fleet-lbl'}">${isElite?'ENTERPRISE':'LIVE'}</span>
+      </div>
+      <div class="agent-icon ${isElite?'icon-elite':'icon-fleet'}">${a.icon}</div>
+      <div class="agent-tier ${isElite?'elite-tier':'fleet-tier'}">${isElite?'Founder Elite':'Vanguard Fleet'}</div>
+      <div class="agent-name">${a.name}</div>
+      <div class="agent-desc">${a.desc}</div>
+      <div class="card-footer">
+        <span class="card-tag ${isElite?'tag-elite':'tag-fleet'}">${a.tag}</span>
+        <span class="card-arrow">→</span>
+      </div>`;
+    el.onclick=()=>openModal(a);
+    g.appendChild(el);
+  });
+}
+
+function filter(tier,btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  buildGrid(tier);
+}
+
+function openModal(a){
+  const isElite=a.tier==='elite';
+  document.getElementById('m-eyebrow').className=`modal-eyebrow ${isElite?'elite':'fleet'}`;
+  document.getElementById('m-eyebrow').textContent=isElite?'Founder Elite — Enterprise':'Vanguard Fleet — Deployed';
+  document.getElementById('m-title').textContent=a.name;
+  document.getElementById('m-role').textContent=a.role;
+  const caps=document.getElementById('m-caps');
+  caps.innerHTML=a.caps.map(c=>`<li>${c}</li>`).join('');
+  const outs=document.getElementById('m-outputs');
+  outs.innerHTML=a.outputs.map(o=>`<li>${o}</li>`).join('');
+  if(isElite){
+    document.getElementById('m-cap-section').className='modal-section elite-section';
+    document.getElementById('m-out-section').className='modal-section elite-section';
+  } else {
+    document.getElementById('m-cap-section').className='modal-section';
+    document.getElementById('m-out-section').className='modal-section';
+  }
+  document.getElementById('m-cta').innerHTML=`
+    <a href="index.html#deploy" class="modal-btn ${isElite?'elite-primary':'primary'}">Deploy This Agent →</a>
+    <a href="index.html#quiz" class="modal-btn ghost">Run Selection Engine</a>`;
+  document.getElementById('modal-bg').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeModal(e){
+  if(e&&e.target!==document.getElementById('modal-bg')&&e.type!=='click')return;
+  if(e&&e.currentTarget===document.getElementById('modal-bg')&&e.target!==e.currentTarget)return;
+  document.getElementById('modal-bg').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.getElementById('modal-bg').addEventListener('click',function(e){
+  if(e.target===this)closeModal();
+});
+
+buildGrid();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+diff --git a/forgefront-systems/index.html b/forgefront-systems/index.html
+index 9d720ee..b28c64e 100644
+--- a/forgefront-systems/index.html
++++ b/forgefront-systems/index.html
+@@ -400,7 +400,7 @@ footer .logo{font-size:.9rem;margin-bottom:.5rem}
+ 
+ <nav>
+   <div class="nav-system-link left">
+-    <a href="https://wakeforged.com" target="_blank">wakeforged.com</a>
++    <a href="https://justinevans4040-cloud.github.io/wakecodex/" target="_blank">wakeforged.com</a>
+     <span style="margin:0 0.8rem;opacity:0.3">|</span>
+     <a href="https://www.respawnacademy.com" target="_blank">respawnacademy.com</a>
+   </div>
+@@ -416,7 +416,7 @@ footer .logo{font-size:.9rem;margin-bottom:.5rem}
+     <li><a href="#quiz">Selection Engine</a></li>
+   </ul>
+   <div style="display:flex;gap:1.5rem;align-items:center;">
+-    <a href="../raffle/" class="nav-raffle-btn">WAKEFORGED LEGACY SITE</a>
++    <a href="https://justinevans4040-cloud.github.io/wakecodex/" class="nav-raffle-btn">WAKEFORGED LEGACY SITE</a>
+     <a href="#deploy" class="nav-cta-btn">VANGUARD FLEET</a>
+   </div>
+ </nav>

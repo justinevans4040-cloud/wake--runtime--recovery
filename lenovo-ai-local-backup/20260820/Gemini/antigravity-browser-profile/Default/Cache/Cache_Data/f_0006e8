@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanguard Fleet — Operational Stabilization System</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#030612;--surface:#080d21;--border:#161c33;
+--accent:#00d4ff;--accent2:#7c3aed;--gold:#f59e0b;
+--text:#e2e8f0;--muted:#64748b;
+}
+body{
+  background: radial-gradient(circle at 50% 0%, #080d21 0%, #030612 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:1.4rem 2.5rem 0.8rem;border-bottom:1px solid var(--border);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100;background:rgba(5,8,16,0.85);min-height:70px}
+.nav-system-link{position:absolute;top:0.4rem;font-size:0.55rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-weight:700;opacity:0.6}
+.nav-system-link.left{left:2.5rem}
+.nav-system-link.right{right:2.5rem}
+.nav-system-link a{color:inherit;text-decoration:none;transition:color 0.2s}
+.nav-system-link a:hover{color:var(--accent)}
+.logo{font-size:1.1rem;font-weight:900;letter-spacing:0.2em;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{color:var(--muted);font-size:.75rem;text-decoration:none;letter-spacing:.05em;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-badge{font-size:.7rem;padding:.3rem .8rem;border:1px solid var(--accent);border-radius:20px;color:var(--accent);letter-spacing:.1em}
+#particles-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.4}
+nav, .top-banner, header, section, footer { position: relative; z-index: 1; }
+
+/* AGENT MARKETPLACE */
+.marketplace-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;margin-top:2rem}
+.agent-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.8rem;cursor:pointer;transition:border-color .25s,transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.agent-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(0,212,255,.07),transparent 70%);opacity:0;transition:opacity .3s}
+.agent-card::after{content:'CLICK FOR DETAILS';position:absolute;bottom:1.2rem;right:1.2rem;font-size:0.6rem;letter-spacing:0.15em;font-weight:800;color:var(--accent);opacity:0;transition:opacity 0.3s, transform 0.3s;transform:translateY(10px);text-transform:uppercase;}
+.agent-card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 8px 40px rgba(0,212,255,.1)}
+.agent-card:hover::before{opacity:1}
+.agent-card:hover::after{opacity:1;transform:translateY(0);}
+.agent-card.elite-card::before{background:radial-gradient(circle at 50% 0%,rgba(124,58,237,.1),transparent 70%)}
+.agent-card.elite-card::after{color:#a78bfa;}
+.agent-card.elite-card:hover{border-color:var(--accent2);box-shadow:0 8px 40px rgba(124,58,237,.12)}
+.agent-icon{width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1.2rem;background-image:url('file:///C:/Users/justi/.gemini/antigravity/brain/b397b2cf-867f-49b3-8652-76a49c9d6ee7/media__1778523448280.jpg');background-size:300% 300%;background-blend-mode:screen}
+.agent-icon.fleet-icon{background-color:rgba(0,212,255,.1);border:1px solid rgba(0,212,255,.2)}
+.agent-icon.elite-icon{background-color:rgba(124,58,237,.15);border:1px solid rgba(124,58,237,.25)}
+.icon-1{background-position:0% 0%}
+.icon-2{background-position:50% 0%}
+.icon-3{background-position:100% 0%}
+.icon-4{background-position:0% 50%}
+.icon-5{background-position:50% 50%}
+.icon-6{background-position:100% 50%}
+.icon-7{background-position:0% 100%}
+.icon-8{background-position:50% 100%}
+.icon-9{background-position:100% 100%}
+.agent-name{font-size:1rem;font-weight:700;margin-bottom:.3rem}
+.agent-role{font-size:.75rem;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.8rem}
+.agent-card.elite-card .agent-role{color:#a78bfa}
+.agent-desc{font-size:.85rem;color:var(--muted);line-height:1.6}
+.agent-tag{display:inline-block;font-size:.65rem;padding:.2rem .6rem;border-radius:20px;margin-top:.9rem;font-weight:600}
+.agent-tag.fleet-tag{background:rgba(0,212,255,.08);color:var(--accent);border:1px solid rgba(0,212,255,.15)}
+.agent-tag.elite-tag{background:rgba(124,58,237,.1);color:#a78bfa;border:1px solid rgba(124,58,237,.2)}
+.agent-status{position:absolute;top:1.2rem;right:1.2rem;display:flex;align-items:center;gap:.4rem;font-size:.65rem;color:#22c55e}
+.agent-status::before{content:'';width:6px;height:6px;border-radius:50%;background:#22c55e;animation:pulse-green 2s infinite}
+@keyframes pulse-green{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.4)}50%{box-shadow:0 0 0 4px rgba(34,197,94,0)}}
+
+/* COMMAND CENTER */
+.cmd-panel{background:var(--surface);border:1px solid var(--border);border-radius:20px;overflow:hidden;max-width:900px;margin:2rem auto 0}
+.cmd-header{padding:1.2rem 2rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:1rem;background:rgba(0,0,0,.3)}
+.cmd-dots{display:flex;gap:.5rem}
+.cmd-dot{width:12px;height:12px;border-radius:50%}
+.cmd-dot.red{background:#ef4444}
+.cmd-dot.yellow{background:#f59e0b}
+.cmd-dot.green{background:#22c55e}
+.cmd-title{font-size:.8rem;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;flex:1;text-align:center}
+.cmd-body{padding:2rem}
+.cmd-tabs { display: flex; background: rgba(0, 0, 0, 0.4); border-bottom: 1px solid var(--border); padding: 0 1.5rem; }
+.cmd-tab { padding: 1.2rem 1.5rem; font-size: 0.75rem; color: var(--muted); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.2s; position: relative; }
+.cmd-tab:hover { color: #fff; background: rgba(0,212,255,0.05); }
+.cmd-tab.active { color: var(--accent); border-bottom-color: var(--accent); background: rgba(0,212,255,0.08); }
+.cmd-tab-content { display: none; }
+.cmd-tab-content.active { display: block; animation: logAppear 0.4s ease forwards; }
+.cmd-overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media(max-width: 800px) { .cmd-overview-grid { grid-template-columns: 1fr; } }
+.cmd-agent-list { display: flex; flex-direction: column; gap: 1rem; }
+.cmd-agent-row { background: rgba(0,0,0,0.3); border: 1px solid var(--border); border-radius: 8px; padding: 1.2rem 1.5rem; display: flex; align-items: center; justify-content: space-between; transition: transform 0.2s, border-color 0.2s; }
+.cmd-agent-row:hover { transform: translateX(5px); border-color: var(--accent); }
+.cmd-agent-info { display: flex; flex-direction: column; gap: 0.4rem; }
+.cmd-agent-name { font-weight: 800; color: #fff; font-size: 1rem; }
+.cmd-agent-task { font-size: 0.85rem; color: var(--muted); }
+.cmd-agent-status-badge { font-size: 0.7rem; padding: 0.3rem 0.8rem; border-radius: 20px; background: rgba(34,197,94,0.1); color: #22c55e; border: 1px solid rgba(34,197,94,0.2); display: flex; align-items: center; gap: 0.5rem; font-weight: 700; letter-spacing: 0.1em; }
+.cmd-agent-status-badge.active-threat { color: #f59e0b; background: rgba(245,158,11,0.1); border-color: rgba(245,158,11,0.2); }
+.cmd-agent-status-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #22c55e; animation: pulse-green 2s infinite; }
+.cmd-agent-status-badge.active-threat::before { background: #f59e0b; animation: pulse-yellow 2s infinite; }
+@keyframes pulse-yellow { 0%,100% { box-shadow: 0 0 0 0 rgba(245,158,11,0.4); } 50% { box-shadow: 0 0 0 4px rgba(245,158,11,0); } }
+.cmd-network { height: 350px; background: rgba(0,0,0,0.4); border-radius: 10px; border: 1px solid rgba(0,212,255,0.1); position: relative; overflow: hidden; }
+.network-pulse { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100px; height: 100px; border-radius: 50%; border: 2px solid var(--accent2); animation: radar-pulse 3s infinite; opacity: 0; }
+@keyframes radar-pulse { 0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0.8; } 100% { transform: translate(-50%, -50%) scale(3); opacity: 0; } }
+.cmd-log{background:rgba(0,0,0,.4);border-radius:10px;padding:1.2rem;font-family:'Courier New',monospace;font-size:.8rem;color:#4ade80;line-height:1.8;border:1px solid rgba(34,197,94,.1)}
+.cmd-log .log-line{opacity:0;animation:logAppear .3s forwards}
+.cmd-log .log-line:nth-child(1){animation-delay:.2s}
+.cmd-log .log-line:nth-child(2){animation-delay:.6s}
+.cmd-log .log-line:nth-child(3){animation-delay:1.0s}
+.cmd-log .log-line:nth-child(4){animation-delay:1.4s}
+.cmd-log .log-line:nth-child(5){animation-delay:1.8s}
+.cmd-log .log-line:nth-child(6){animation-delay:2.2s}
+.cmd-log .log-line:nth-child(7){animation-delay:2.6s}
+.cmd-log .log-line:nth-child(8){animation-delay:3.0s}
+@keyframes logAppear{to{opacity:1}}
+.cmd-muted{color:var(--muted)}
+.cmd-accent{color:var(--accent)}
+.cmd-gold{color:var(--gold)}
+.cmd-metrics-panel{display:flex;flex-direction:column;gap:1rem}
+.cmd-metric-row{background:rgba(0,0,0,.3);border:1px solid var(--border);border-radius:10px;padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center}
+.cmd-metric-row .label{font-size:.8rem;color:var(--muted)}
+.cmd-metric-row .value{font-size:1.1rem;font-weight:700;color:var(--accent)}
+.cmd-metric-row .bar-wrap{height:4px;background:var(--border);border-radius:2px;margin-top:.4rem;width:100%}
+.cmd-metric-row .bar-fill{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));animation:growBar 1.5s ease forwards;width:0}
+@keyframes growBar{to{width:var(--w)}}
+
+/* UPGRADE PATH */
+.upgrade-path{display:flex;flex-direction:column;gap:0;max-width:700px;margin:2rem auto 0}
+.upgrade-step{display:flex;gap:1.5rem;align-items:flex-start;padding:1.5rem 0;position:relative}
+.upgrade-step:not(:last-child)::after{content:'';position:absolute;left:19px;top:56px;width:2px;height:calc(100% - 24px);background:linear-gradient(to bottom,var(--accent),var(--accent2))}
+.step-num{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.9rem;flex-shrink:0;border:2px solid var(--accent);color:var(--accent);background:rgba(0,212,255,.08);box-shadow:0 0 20px rgba(0,212,255,0.5);text-shadow:0 0 10px rgba(0,212,255,0.8)}
+.upgrade-step.elite-step .step-num{border-color:#a78bfa;color:#a78bfa;background:rgba(124,58,237,.1);box-shadow:0 0 20px rgba(124,58,237,0.5);text-shadow:0 0 10px rgba(124,58,237,0.8)}
+.upgrade-step.sovereign-step .step-num{border-color:var(--gold);color:var(--gold);background:rgba(245,158,11,.08);box-shadow:0 0 20px rgba(245,158,11,0.5);text-shadow:0 0 10px rgba(245,158,11,0.8)}
+.step-content h4{font-size:1rem;font-weight:700;margin-bottom:.3rem}
+.step-content p{font-size:.85rem;color:var(--muted);line-height:1.6}
+.step-pill{display:inline-block;font-size:.65rem;padding:.2rem .7rem;border-radius:20px;margin-top:.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.pill-fleet{background:rgba(0,212,255,.1);color:var(--accent);border:1px solid rgba(0,212,255,.2);box-shadow:0 0 12px rgba(0,212,255,0.4);text-shadow:0 0 8px rgba(0,212,255,0.6)}
+.pill-elite{background:rgba(124,58,237,.1);color:#a78bfa;border:1px solid rgba(124,58,237,.2);box-shadow:0 0 12px rgba(124,58,237,0.4);text-shadow:0 0 8px rgba(124,58,237,0.6)}
+.pill-sovereign{background:rgba(245,158,11,.1);color:var(--gold);border:1px solid rgba(245,158,11,.2);box-shadow:0 0 12px rgba(245,158,11,0.4);text-shadow:0 0 8px rgba(245,158,11,0.6)}
+
+/* TOP BANNER */
+.top-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem 2rem 3rem;
+  position: relative;
+  z-index: 10;
+  background: radial-gradient(ellipse at top, rgba(0,212,255,0.08) 0%, transparent 70%);
+  animation: bannerFadeIn 2s ease-out;
+}
+@keyframes bannerFadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+
+/* HERO */
+.hero{text-align:center;padding:5rem 2rem 6rem;position:relative;overflow:hidden;z-index:10}
+.hero::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(124,58,237,.06) 0%,transparent 70%);pointer-events:none;z-index:-1}
+.eyebrow{font-size:.8rem;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin-bottom:1.5rem;font-weight:700}
+.hero h1{font-size:clamp(3rem,8vw,5.5rem);font-weight:900;line-height:1.05;margin-bottom:1.5rem;background:linear-gradient(135deg,#ffffff 30%,var(--accent) 90%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-0.02em}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:650px;margin:0 auto 2.5rem;line-height:1.8}
+.hero-cta{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:700;font-size:1.1rem;padding:1.2rem 3rem;border-radius:8px;border:none;cursor:pointer;text-decoration:none;transition:opacity .2s,transform .2s,box-shadow .2s;box-shadow:0 10px 30px rgba(124,58,237,0.3)}
+.hero-cta:hover{opacity:1;transform:translateY(-3px);box-shadow:0 15px 40px rgba(124,58,237,0.5)}
+
+/* SECTION */
+section{padding:4rem 2rem;max-width:1200px;margin:0 auto;position:relative}
+#marketplace::before {
+  content: ''; position: absolute; inset: 0;
+  background-image: 
+    linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none; z-index: -1;
+  mask-image: radial-gradient(circle at center, black, transparent 80%);
+}
+.section-label{font-size:.72rem;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:.8rem}
+h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;margin-bottom:1rem;line-height:1.15}
+.sub{color:var(--muted);max-width:560px;line-height:1.7;margin-bottom:3rem}
+
+/* TIERS */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem;margin-top:2rem}
+.tier{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2.5rem;position:relative;transition:border-color .3s,transform .3s}
+.tier:hover{border-color:var(--accent);transform:translateY(-4px)}
+.tier.elite{border-color:rgba(124,58,237,.4);background:linear-gradient(145deg,var(--surface),rgba(124,58,237,.05))}
+.tier.elite:hover{border-color:var(--accent2)}
+.tier-badge{display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:.35rem .9rem;border-radius:20px;margin-bottom:1.5rem}
+.tier-badge.fleet{background:rgba(0,212,255,.1);color:var(--accent);border:1px solid rgba(0,212,255,.25)}
+.tier-badge.elite{background:rgba(124,58,237,.15);color:#a78bfa;border:1px solid rgba(124,58,237,.3)}
+.tier h3{font-size:1.6rem;font-weight:800;margin-bottom:.4rem}
+.tier .tagline{color:var(--muted);font-size:.9rem;margin-bottom:1.8rem;line-height:1.5}
+.tier-systems{list-style:none;margin-bottom:2rem}
+.tier-systems li{padding:.55rem 0;border-bottom:1px solid var(--border);font-size:.9rem;color:var(--text);display:flex;align-items:center;gap:.6rem}
+.tier-systems li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.tier.elite .tier-systems li::before{background:#a78bfa}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:2rem}
+.metric{background:rgba(0,0,0,.3);border-radius:8px;padding:1rem;text-align:center}
+.metric .val{font-size:1.3rem;font-weight:800;color:var(--accent)}
+.tier.elite .metric .val{color:#a78bfa}
+.metric .lbl{font-size:.72rem;color:var(--muted);margin-top:.2rem}
+.tier-price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:.4rem}
+.tier-price .amount{font-size:1.7rem;font-weight:900;color:#fff;text-shadow:0 0 20px rgba(0,212,255,0.9)}
+.tier.elite .tier-price .amount{text-shadow:0 0 20px rgba(124,58,237,0.9)}
+.tier-price .period{font-size:.85rem;color:var(--muted)}
+.tier-deploy{font-size:.8rem;color:var(--muted);margin-bottom:1.5rem}
+.tier-btn{width:100%;padding:.9rem;border-radius:8px;font-weight:700;font-size:.95rem;cursor:pointer;border:none;transition:opacity .2s,transform .2s}
+.tier-btn:hover{opacity:.85;transform:translateY(-2px)}
+.tier-btn.fleet{background:linear-gradient(135deg,var(--accent),#0080ff);color:#000}
+.tier-btn.elite{background:linear-gradient(135deg,var(--accent2),#9333ea);color:#fff}
+
+/* QUIZ */
+.quiz-wrap{background:linear-gradient(145deg,rgba(8,13,33,0.95),rgba(3,6,18,0.95));border:1px solid rgba(0,212,255,0.2);border-radius:24px;padding:3.5rem;max-width:750px;margin:0 auto;box-shadow:0 0 50px rgba(0,212,255,0.05), inset 0 0 20px rgba(0,212,255,0.05);position:relative;overflow:hidden;}
+.quiz-wrap::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
+.quiz-step{display:none}
+.quiz-step.active{display:block;animation:fadeUp 0.4s ease}
+.quiz-q{font-size:1.6rem;font-weight:800;margin-bottom:.5rem;color:#fff;}
+.quiz-sub{color:var(--accent);font-size:.95rem;margin-bottom:2rem;letter-spacing:0.05em;}
+.quiz-options{display:grid;gap:1rem}
+.quiz-option{background:rgba(0,0,0,0.5);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.6rem;cursor:pointer;font-size:1.05rem;font-weight:600;text-align:left;color:var(--text);transition:all 0.2s cubic-bezier(0.4,0,0.2,1);position:relative;display:flex;align-items:center;gap:1rem;}
+.quiz-option::before{content:'→';color:var(--muted);font-weight:900;font-size:1.2rem;transition:all 0.2s;}
+.quiz-option:hover{border-color:var(--accent);background:rgba(0,212,255,0.08);transform:translateX(5px);box-shadow:0 10px 20px rgba(0,212,255,0.1);}
+.quiz-option:hover::before{color:var(--accent);transform:translateX(4px);}
+.quiz-option.selected{border-color:var(--accent);background:rgba(0,212,255,0.15);color:#fff;box-shadow:0 0 30px rgba(0,212,255,0.2);}
+.quiz-option.selected::before{color:#fff;transform:translateX(6px);}
+.quiz-progress{display:flex;gap:.6rem;margin-bottom:2.5rem}
+.quiz-dot{height:4px;flex:1;border-radius:2px;background:rgba(255,255,255,0.1);transition:background .3s, box-shadow .3s}
+.quiz-dot.done{background:var(--accent);box-shadow:0 0 10px var(--accent);}
+
+/* PITCH */
+.pitch-wrap{display:none;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:3rem;max-width:700px;margin:2rem auto 0;text-align:left;animation:fadeUp .5s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.pitch-tier-badge{display:inline-block;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;padding:.4rem 1rem;border-radius:20px;margin-bottom:1.5rem}
+.pitch-body{font-size:1.05rem;line-height:1.9;color:var(--text);white-space:pre-wrap}
+.pitch-body strong{color:var(--accent)}
+.pitch-cta{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}
+.pitch-cta-btn{padding:.9rem 2rem;border-radius:8px;font-weight:700;font-size:.95rem;cursor:pointer;border:none;text-decoration:none;display:inline-block;transition:opacity .2s,transform .2s}
+.pitch-cta-btn:hover{opacity:.85;transform:translateY(-2px)}
+.pitch-cta-btn.primary{background:linear-gradient(135deg,var(--accent),#0080ff);color:#000}
+.pitch-cta-btn.secondary{background:transparent;border:1px solid var(--border);color:var(--text)}
+#retake{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.85rem;margin-top:1.2rem;text-decoration:underline}
+#retake:hover{color:var(--text)}
+
+/* STATS */
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem;margin-top:3rem}
+.stat{text-align:center;padding:2rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.stat .num{font-size:2.5rem;font-weight:900;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stat .desc{font-size:.85rem;color:var(--muted);margin-top:.4rem}
+
+/* INTAKE */
+.intake{background:linear-gradient(135deg,rgba(0,212,255,.06),rgba(124,58,237,.06));border:1px solid rgba(0,212,255,.15);border-radius:20px;padding:3rem;text-align:center;max-width:700px;margin:0 auto}
+.intake h2{margin-bottom:.8rem}
+.intake p{color:var(--muted);margin-bottom:2rem;line-height:1.7}
+.intake-form{display:flex;flex-direction:column;gap:1rem;text-align:left}
+.intake-form input,.intake-form select{background:rgba(0,0,0,.4);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:.9rem 1.2rem;font-size:.95rem;font-family:inherit;outline:none;transition:border-color .2s}
+.intake-form input:focus,.intake-form select:focus{border-color:var(--accent)}
+.intake-form select option{background:var(--bg)}
+.deploy-btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:8px;padding:1.1rem;font-size:1rem;font-weight:700;cursor:pointer;transition:opacity .2s,transform .2s;margin-top:.5rem}
+.deploy-btn:hover{opacity:.85;transform:translateY(-2px)}
+.success-msg{display:none;padding:1.5rem;background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.2);border-radius:10px;color:var(--accent);font-weight:600;text-align:center;margin-top:1rem}
+
+/* BUTTON POLISH & HAPTIC */
+button, .hero-cta, .system-bar .right a, .tier-btn, .pitch-cta-btn, .deploy-btn {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.12) !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  will-change: transform, box-shadow;
+}
+button:hover, .hero-cta:hover, .system-bar .right a:hover, .tier-btn:hover, .pitch-cta-btn:hover, .deploy-btn:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.4) !important;
+  transform: translateY(-3px) !important;
+}
+button:active, .hero-cta:active, .system-bar .right a:active, .tier-btn:active, .pitch-cta-btn:active, .deploy-btn:active {
+  transform: scale(0.95) translateY(0) !important;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2) !important;
+}
+
+.nav-cta-btn {
+  background: var(--gold); color: #000; padding: 0.5rem 1.2rem; border-radius: 4px;
+  font-size: 0.8rem; font-weight: 900; letter-spacing: 0.1em; text-decoration: none;
+  box-shadow: 0 0 15px rgba(245,158,11,0.3); transition: all 0.2s;
+}
+.nav-cta-btn:hover { background: #fcd34d; box-shadow: 0 0 25px rgba(245,158,11,0.6); transform: scale(1.05); }
+
+.nav-raffle-btn {
+  background: rgba(0,212,255,0.15);
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 0.7rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 900;
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-shadow: 0 0 15px rgba(0,212,255,1);
+  box-shadow: 0 0 40px 10px rgba(0,212,255,0.35), inset 0 0 20px rgba(0,212,255,0.2);
+  animation: pulse 2s infinite;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+.nav-raffle-btn:hover {
+  box-shadow: 0 0 50px 15px rgba(0,212,255,0.5), inset 0 0 30px rgba(0,212,255,0.4);
+  transform: translateY(-2px);
+}
+
+/* AGENT MODAL */
+.agent-modal-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8); backdrop-filter: blur(8px);
+  z-index: 1000; display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s;
+}
+.agent-modal-overlay.open { opacity: 1; pointer-events: auto; }
+.agent-modal {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; width: 90%; max-width: 600px; max-height: 90vh; overflow-y: auto;
+  padding: 2.5rem; position: relative;
+  transform: scale(0.95) translateY(20px); transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+.agent-modal-overlay.open .agent-modal { transform: scale(1) translateY(0); }
+.modal-close {
+  position: absolute; top: 1.5rem; right: 1.5rem;
+  background: transparent !important; border: none !important; color: var(--muted);
+  font-size: 2rem; cursor: pointer; box-shadow: none !important; line-height: 1; padding: 0.5rem;
+}
+.modal-close:hover { color: #fff; transform: scale(1.1) !important; box-shadow: none !important; }
+.modal-icon { width: 56px; height: 56px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 1.8rem; }
+.modal-title { font-size: 1.8rem; font-weight: 800; margin-bottom: 0.2rem; }
+.modal-role { font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 1.2rem; color: var(--accent); font-weight: 700; }
+.modal-desc { color: var(--text); line-height: 1.7; margin-bottom: 1.5rem; font-size: 1rem; }
+.modal-extra {
+  background: rgba(0,0,0,0.4); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem;
+}
+.modal-extra h4 { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
+.modal-extra ul { list-style: none; }
+.modal-extra li { margin-bottom: 0.6rem; font-size: 0.9rem; color: #cbd5e1; display: flex; align-items: flex-start; gap: 0.6rem; line-height: 1.5; }
+.modal-extra li::before { content: '→'; color: var(--accent); font-weight: bold; }
+.agent-card { cursor: pointer; }
+.deploy-loading {
+  display: none; position: fixed; inset: 0; background: rgba(3,6,18,0.95);
+  z-index: 2000; align-items: center; justify-content: center; flex-direction: column;
+  font-family: 'Courier New', monospace; color: var(--accent);
+}
+.deploy-loading.active { display: flex; }
+.loading-bar { width: 300px; height: 2px; background: var(--border); margin-top: 1rem; position: relative; overflow: hidden; }
+.loading-fill { position: absolute; height: 100%; background: var(--accent); width: 0; transition: width 0.5s; }
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;color:var(--muted);font-size:.8rem;margin-top:4rem}
+footer .logo{font-size:.9rem;margin-bottom:.5rem}
+
+@media(max-width:600px){
+  nav{padding:1rem 1.2rem}
+  .hero{padding:4rem 1.2rem 3rem}
+  section{padding:3rem 1.2rem}
+  .quiz-wrap,.pitch-wrap,.intake{padding:2rem 1.2rem}
+  .metrics{grid-template-columns:1fr 1fr}
+}
+/* FORGEFRONT GHOST BRANDING */
+.ghost-watermark {
+  position: absolute;
+  background-image: url('file:///C:/Users/justi/OneDrive/Desktop/DESKTOP_STASH_20260509/009_002_ForgeFront_Systems_animated_logo_9667C18F2B_9667C18F2B.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.008;
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+.ghost-1 { top: 2%; left: -10vw; width: 60vw; height: 60vh; }
+.ghost-2 { top: 15%; right: -15vw; width: 80vw; height: 80vh; }
+.ghost-3 { top: 30%; left: -5vw; width: 70vw; height: 70vh; }
+.ghost-4 { top: 45%; right: -10vw; width: 65vw; height: 65vh; }
+.ghost-5 { top: 60%; left: -15vw; width: 75vw; height: 75vh; }
+.ghost-6 { top: 75%; right: -5vw; width: 85vw; height: 85vh; }
+.ghost-7 { top: 90%; left: -10vw; width: 60vw; height: 60vh; }
+.viewport-vignette {
+  position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+  pointer-events: none; z-index: 999;
+  background: radial-gradient(circle at center, transparent 30%, rgba(3,6,18,0.7) 100%);
+}
+</style>
+</head>
+<body>
+<div class="viewport-vignette"></div>
+<div class="ghost-watermark ghost-1" id="ghost-1"></div>
+<div class="ghost-watermark ghost-2" id="ghost-2"></div>
+<div class="ghost-watermark ghost-3" id="ghost-3"></div>
+<div class="ghost-watermark ghost-4" id="ghost-4"></div>
+<div class="ghost-watermark ghost-5" id="ghost-5"></div>
+<div class="ghost-watermark ghost-6" id="ghost-6"></div>
+<div class="ghost-watermark ghost-7" id="ghost-7"></div>
+<canvas id="particles-canvas"></canvas>
+
+<div class="deploy-loading" id="deploy-loading">
+  <div id="loading-status">INITIALIZING COMMAND...</div>
+  <div class="loading-bar"><div class="loading-fill" id="loading-fill"></div></div>
+</div>
+<div class="top-banner">
+  <img src="file:///C:/Users/justi/OneDrive/Desktop/DESKTOP_STASH_20260509/009_002_ForgeFront_Systems_animated_logo_9667C18F2B_9667C18F2B.png" style="display:block;width:100%;max-width:1200px;height:auto;border-radius:12px;filter:drop-shadow(0 0 60px rgba(0,212,255,0.25));animation:pulse 6s infinite">
+</div>
+
+<nav>
+  <div class="nav-system-link left">
+    <a href="https://wakeforged.com" target="_blank">wakeforged.com</a>
+    <span style="margin:0 0.8rem;opacity:0.3">|</span>
+    <a href="https://www.respawnacademy.com" target="_blank">respawnacademy.com</a>
+  </div>
+  <div class="nav-system-link right">
+    SYSTEM STATUS: OPTIMAL
+  </div>
+  <div class="logo">FORGEFRONT SYSTEMS</div>
+  <ul class="nav-links">
+    <li><a href="#tiers">Tiers</a></li>
+    <li><a href="#marketplace">Agents</a></li>
+    <li><a href="#command">Command Center</a></li>
+    <li><a href="#quiz">Selection Engine</a></li>
+  </ul>
+  <div style="display:flex;gap:1.5rem;align-items:center;">
+    <a href="#raffle" class="nav-raffle-btn">🎫 Enter Raffle</a>
+    <a href="#deploy" class="nav-cta-btn">VANGUARD FLEET</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="eyebrow">FORGEFRONT SYSTEMS // Founder-grade operational infrastructure</div>
+  <h1>Stop Running It.<br>Install the System.</h1>
+  <p>Your growth depends on you being involved in everything. That doesn't scale. We remove you from the equation and install a predictable scale engine.</p>
+  <a href="#quiz" class="hero-cta">Find Your Tier →</a>
+</div>
+
+<!-- STATS -->
+<section>
+  <div class="stats-row">
+    <div class="stat"><div class="num">+150%</div><div class="desc">Lead flow in 30 days</div></div>
+    <div class="stat"><div class="num">+35%</div><div class="desc">Close rate increase</div></div>
+    <div class="stat"><div class="num">-40%</div><div class="desc">Founder workload</div></div>
+    <div class="stat"><div class="num">3–7</div><div class="desc">Days to deployment</div></div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section id="tiers">
+  <div class="section-label">Deployment Tiers</div>
+  <h2>Two Systems.<br>One Outcome.</h2>
+  <p class="sub">Select the infrastructure layer that matches your current scale stage and operational needs.</p>
+  <div class="tiers">
+
+    <div class="tier">
+      <span class="tier-badge fleet">Vanguard Fleet</span>
+      <h3>Operational Stabilization</h3>
+      <p class="tagline">For agency owners stuck between $10k–$50k/month who can't scale cleanly.</p>
+      <ul class="tier-systems">
+        <li>Sales Closer Clone</li>
+        <li>Cold Outreach Automator (IG + Email + SMS)</li>
+        <li>Inbound Lead Qualifier</li>
+        <li>Fulfillment QA Auditor</li>
+        <li>Retention Sentinel</li>
+      </ul>
+      <div class="metrics">
+        <div class="metric"><div class="val">+150%</div><div class="lbl">Lead Flow</div></div>
+        <div class="metric"><div class="val">+35%</div><div class="lbl">Close Rate</div></div>
+        <div class="metric"><div class="val">-40%</div><div class="lbl">Workload</div></div>
+      </div>
+      <div class="tier-price"><span class="amount">$15,000</span><span class="period">setup</span></div>
+      <div class="tier-deploy">+ $3k–$8k/month retainer · 3–7 day deployment</div>
+      <button class="tier-btn fleet" onclick="scrollToIntake('Vanguard Fleet')">Deploy Vanguard Fleet →</button>
+    </div>
+
+    <div class="tier elite">
+      <span class="tier-badge elite">Founder Elite</span>
+      <h3>Enterprise Command Layer</h3>
+      <p class="tagline">For executives deploying internal AI systems that replace fragmented decision-making.</p>
+      <ul class="tier-systems">
+        <li>Executive Strategist (Miss Vale — Enterprise)</li>
+        <li>NYX Ultra (predictive data intelligence)</li>
+        <li>Compliance Sentinel</li>
+        <li>Research Deep-Dive Agent</li>
+        <li>Ops Optimization Engine</li>
+      </ul>
+      <div class="metrics">
+        <div class="metric"><div class="val">+40%</div><div class="lbl">Decision Speed</div></div>
+        <div class="metric"><div class="val">+25%</div><div class="lbl">Ops Efficiency</div></div>
+        <div class="metric"><div class="val">-60%</div><div class="lbl">Compliance Risk</div></div>
+      </div>
+      <div class="tier-price"><span class="amount">$75k–$250k</span></div>
+      <div class="tier-deploy">Private VPC or on-prem · 14–30 day deployment</div>
+      <button class="tier-btn elite" onclick="scrollToIntake('Founder Elite')">Deploy Founder Elite →</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- SELECTION ENGINE / QUIZ -->
+<section id="quiz">
+  <div class="section-label">Selection Engine</div>
+  <h2>Find Your Tier</h2>
+  <p class="sub">Answer 4 questions. Get your auto-assigned system and a direct pitch.</p>
+
+  <div class="quiz-wrap">
+    <div class="quiz-progress">
+      <div class="quiz-dot done" id="dot-0"></div>
+      <div class="quiz-dot" id="dot-1"></div>
+      <div class="quiz-dot" id="dot-2"></div>
+    </div>
+
+    <div class="quiz-step active" id="step-0">
+      <div class="quiz-q">Current monthly volume?</div>
+      <div class="quiz-sub">Be honest — this determines your deployment tier.</div>
+      <div class="quiz-options">
+        <button class="quiz-option" onclick="selectOption(0,'<10k')">Under $10k</button>
+        <button class="quiz-option" onclick="selectOption(0,'10k-50k')">$10k – $50k</button>
+        <button class="quiz-option" onclick="selectOption(0,'50k-250k')">$50k – $250k</button>
+        <button class="quiz-option" onclick="selectOption(0,'250k+')">$250k+</button>
+      </div>
+    </div>
+
+    <div class="quiz-step" id="step-1">
+      <div class="quiz-q">Biggest bottleneck right now?</div>
+      <div class="quiz-sub">Where does growth get stuck?</div>
+      <div class="quiz-options">
+        <button class="quiz-option" onclick="selectOption(1,'Leads')">Not enough leads</button>
+        <button class="quiz-option" onclick="selectOption(1,'Closing')">Can't close consistently</button>
+        <button class="quiz-option" onclick="selectOption(1,'Fulfillment')">Fulfillment chaos</button>
+        <button class="quiz-option" onclick="selectOption(1,'Operations')">Operational drag</button>
+        <button class="quiz-option" onclick="selectOption(1,'Decision speed')">Slow decisions / executive control</button>
+      </div>
+    </div>
+
+    <div class="quiz-step" id="step-2">
+      <div class="quiz-q">Primary goal?</div>
+      <div class="quiz-sub">What does success look like in 90 days?</div>
+      <div class="quiz-options">
+        <button class="quiz-option" onclick="selectOption(2,'More clients')">More clients in pipeline</button>
+        <button class="quiz-option" onclick="selectOption(2,'Better systems')">Systematized ops</button>
+        <button class="quiz-option" onclick="selectOption(2,'Scale operations')">Scale without me</button>
+        <button class="quiz-option" onclick="selectOption(2,'Executive control')">Full executive visibility</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTO PITCH OUTPUT -->
+  <div class="pitch-wrap" id="pitch-output">
+    <span class="pitch-tier-badge" id="pitch-badge"></span>
+    <div class="pitch-body" id="pitch-body"></div>
+    <div class="pitch-cta">
+      <button class="pitch-cta-btn primary" onclick="scrollToIntake(window._assignedTier)">Deploy Now →</button>
+      <button class="pitch-cta-btn secondary" onclick="scrollToIntake(window._assignedTier)">Schedule Strategy Call</button>
+    </div>
+    <br>
+    <button id="retake" onclick="retakeQuiz()">← Retake quiz</button>
+  </div>
+</section>
+
+<!-- AGENT MARKETPLACE -->
+<section id="marketplace" style="max-width:1200px;margin:0 auto;padding:4rem 2rem">
+  <div class="section-label">Agent Marketplace</div>
+  <h2>Meet Your Fleet</h2>
+  <p class="sub">Every agent is purpose-built. Deployed as a system, not a tool.</p>
+  <div class="marketplace-grid">
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 100</div>
+      <div class="agent-icon elite-icon icon-1"></div>
+      <div class="agent-name">Miss Vale</div>
+      <div class="agent-role">Founder Operator</div>
+      <div class="agent-desc">The absolute core of the WAKE operational system. Directly connected via Positronic A2A protocols.</div>
+      <span class="agent-tag elite-tag">EXECUTIVE CORE</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-2"></div>
+      <div class="agent-name">NYX</div>
+      <div class="agent-role">Apex Coder</div>
+      <div class="agent-desc">Apex Coder and WAKE Language Model Architect. Controls infrastructure code and backend scaling.</div>
+      <span class="agent-tag elite-tag">INFRASTRUCTURE</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-3"></div>
+      <div class="agent-name">WAKE Operator</div>
+      <div class="agent-role">Universal Agent Base</div>
+      <div class="agent-desc">Initializes, configures, and runs any WAKE agent via CrewAI with SEP-1686 memory architecture.</div>
+      <span class="agent-tag elite-tag">SYSTEM ORCHESTRATOR</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-4"></div>
+      <div class="agent-name">RUNE</div>
+      <div class="agent-role">Code Validator</div>
+      <div class="agent-desc">Security commit gatekeeper and Aether language evolution guardian. Defends against bad merges.</div>
+      <span class="agent-tag elite-tag">SECURITY & VALIDATION</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-5"></div>
+      <div class="agent-name">LOOM</div>
+      <div class="agent-role">Resource Allocator</div>
+      <div class="agent-desc">Hardware resource allocator and process thread manager for the WAKE WLM infrastructure.</div>
+      <span class="agent-tag elite-tag">COMPUTE MANAGER</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-6"></div>
+      <div class="agent-name">ECHO</div>
+      <div class="agent-role">Resonance Agent</div>
+      <div class="agent-desc">Cross-platform brand alignment and signal monitoring. Engages directly with public sentiment.</div>
+      <span class="agent-tag elite-tag">SIGNAL MONITORING</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 95</div>
+      <div class="agent-icon elite-icon icon-7"></div>
+      <div class="agent-name">The Viral Brothers</div>
+      <div class="agent-role">Script Writer & Video Editor</div>
+      <div class="agent-desc">Multiple personalities focused solely on automating and scaling social media presence. Trend addicts.</div>
+      <span class="agent-tag elite-tag">CONTENT CREATION</span>
+    </div>
+
+    <div class="agent-card elite-card">
+      <div class="agent-status">RANK 100</div>
+      <div class="agent-icon elite-icon icon-8"></div>
+      <div class="agent-name">Sovereign AI Core</div>
+      <div class="agent-role">Full Org Automation</div>
+      <div class="agent-desc">Full Pozitronic Scaffold. The ultimate automation architecture that governs the entire organization.</div>
+      <span class="agent-tag elite-tag">AUTOMATION CORE</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- AGENT RAFFLE -->
+<section id="raffle" style="max-width:1200px;margin:0 auto;padding:6rem 2rem;position:relative;z-index:10;background:radial-gradient(ellipse at center, rgba(0,212,255,0.08) 0%, transparent 60%);">
+  <div class="section-label" style="text-shadow:0 0 10px rgba(0,212,255,0.5)">Fleet Expansion</div>
+  <h2 style="text-shadow:0 0 20px rgba(255,255,255,0.1)">Agent Raffle</h2>
+  <p class="sub" style="max-width:700px;">Secure advanced fleet infrastructure for the cost of a coffee. <strong>Each tier guarantees a winning ticket.</strong> Step up your ticket tier to increase your chance of a top-tier Agent drop.</p>
+  
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:3rem;">
+    <!-- $1 Ticket -->
+    <div style="background:rgba(0,0,0,.3);border:1px solid var(--border);border-radius:12px;padding:2rem;text-align:center;position:relative;overflow:hidden;transition:transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.borderColor='var(--accent)'" onmouseout="this.style.transform='none';this.style.borderColor='var(--border)'">
+      <div style="font-size:3.5rem;font-weight:900;color:var(--text);margin-bottom:0.5rem;">$1</div>
+      <div style="font-size:1rem;color:var(--accent);font-weight:700;margin-bottom:1rem;letter-spacing:0.1em;text-transform:uppercase;">Standard Entry</div>
+      <p style="color:var(--muted);font-size:0.95rem;margin-bottom:2.5rem;line-height:1.6;">Access to the base operating layer. <br><span style="color:var(--text);font-weight:600;">1 Winning Ticket guaranteed.</span></p>
+      <button class="hero-cta" style="width:100%;justify-content:center;font-size:0.95rem;padding:1rem;">Acquire Ticket</button>
+    </div>
+
+    <!-- $2 Ticket -->
+    <div style="background:rgba(124,58,237,.05);border:1px solid rgba(124,58,237,.3);border-radius:12px;padding:2rem;text-align:center;position:relative;overflow:hidden;transition:transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 10px 30px rgba(124,58,237,0.2)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'">
+      <div style="position:absolute;top:1rem;right:1rem;background:rgba(124,58,237,.2);color:#a78bfa;font-size:0.6rem;padding:0.3rem 0.7rem;border-radius:20px;font-weight:700;letter-spacing:0.1em;">ELEVATED CHANCE</div>
+      <div style="font-size:3.5rem;font-weight:900;color:var(--text);margin-bottom:0.5rem;">$2</div>
+      <div style="font-size:1rem;color:#a78bfa;font-weight:700;margin-bottom:1rem;letter-spacing:0.1em;text-transform:uppercase;">Advanced Entry</div>
+      <p style="color:var(--muted);font-size:0.95rem;margin-bottom:2.5rem;line-height:1.6;">Enhanced probability. Unlocks infrastructure agents. <br><span style="color:var(--text);font-weight:600;">1 Winning Ticket guaranteed.</span></p>
+      <button class="hero-cta" style="width:100%;justify-content:center;font-size:0.95rem;padding:1rem;background:linear-gradient(135deg,#7c3aed,#5b21b6);">Acquire Ticket</button>
+    </div>
+
+    <!-- $3 Ticket -->
+    <div style="background:rgba(0,212,255,.05);border:1px solid rgba(0,212,255,.4);border-radius:12px;padding:2rem;text-align:center;position:relative;overflow:hidden;box-shadow:0 0 50px rgba(0,212,255,.15);animation:pulse 6s infinite;transition:transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 15px 60px rgba(0,212,255,0.3)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 0 50px rgba(0,212,255,.15)'">
+      <div style="position:absolute;top:1rem;right:1rem;background:rgba(0,212,255,.2);color:var(--accent);font-size:0.6rem;padding:0.3rem 0.7rem;border-radius:20px;font-weight:700;letter-spacing:0.1em;box-shadow:0 0 10px rgba(0,212,255,0.5)">MAXIMUM YIELD</div>
+      <div style="font-size:3.5rem;font-weight:900;color:var(--text);margin-bottom:0.5rem;text-shadow:0 0 30px rgba(0,212,255,0.5);">$3</div>
+      <div style="font-size:1rem;color:var(--accent);font-weight:700;margin-bottom:1rem;letter-spacing:0.1em;text-transform:uppercase;">Founder Entry</div>
+      <p style="color:var(--muted);font-size:0.95rem;margin-bottom:2.5rem;line-height:1.6;">Highest probability of a <strong>Top-Tier Agent Drop</strong>. <br><span style="color:var(--text);font-weight:600;">1 Winning Ticket guaranteed.</span></p>
+      <button class="hero-cta" style="width:100%;justify-content:center;font-size:0.95rem;padding:1rem;background:linear-gradient(135deg,var(--accent),#0284c7);box-shadow:0 10px 20px rgba(0,212,255,0.2);">Acquire Ticket</button>
+    </div>
+  </div>
+</section>
+
+<!-- WAKE COMMAND CENTER -->
+<section id="command" style="max-width:1200px;margin:0 auto;padding:4rem 2rem">
+  <div class="section-label">WAKE Command Center</div>
+  <h2>Live System View</h2>
+  <p class="sub">This is what the infrastructure looks like when it's running. Real agents. Real output. Real scale.</p>
+  <div class="cmd-panel">
+    <div class="cmd-header">
+      <div class="cmd-dots"><div class="cmd-dot red"></div><div class="cmd-dot yellow"></div><div class="cmd-dot green"></div></div>
+      <div class="cmd-title">WAKE_OPERATOR — Fleet Status Console</div>
+    </div>
+    <div class="cmd-tabs">
+      <div class="cmd-tab active" onclick="switchCmdTab('overview', event)">Overview</div>
+      <div class="cmd-tab" onclick="switchCmdTab('agents', event)">Active Nodes</div>
+      <div class="cmd-tab" onclick="switchCmdTab('network', event)">Network Telemetry</div>
+    </div>
+    <div class="cmd-body">
+      <div id="tab-overview" class="cmd-tab-content active cmd-overview-grid">
+        <div class="cmd-log">
+          <div class="log-line"><span class="cmd-muted">[00:01]</span> <span class="cmd-accent">WAKE_SYSTEM</span> — Initializing fleet...</div>
+          <div class="log-line"><span class="cmd-muted">[00:03]</span> Outreach Automator — <span class="cmd-gold">87 DMs sent</span> overnight</div>
+          <div class="log-line"><span class="cmd-muted">[00:05]</span> Lead Qualifier — <span class="cmd-accent">12 leads filtered</span>, 4 scheduled</div>
+          <div class="log-line"><span class="cmd-muted">[00:08]</span> Closer Clone — <span class="cmd-gold">2 closes completed</span> $9,800 secured</div>
+          <div class="log-line"><span class="cmd-muted">[00:11]</span> Fulfillment QA — all accounts <span style="color:#22c55e">GREEN</span></div>
+          <div class="log-line"><span class="cmd-muted">[00:14]</span> Retention Sentinel — <span class="cmd-accent">1 risk flag</span> → sequence triggered</div>
+          <div class="log-line"><span class="cmd-muted">[00:17]</span> Miss Vale — <span class="cmd-gold">strategic brief ready</span> for review</div>
+          <div class="log-line"><span class="cmd-muted">[00:19]</span> <span style="color:#22c55e">✓ All systems nominal. Founder offline.</span></div>
+        </div>
+        <div class="cmd-metrics-panel">
+          <div class="cmd-metric-row">
+            <div style="width:100%">
+              <div class="label">Pipeline Fill Rate</div>
+              <div class="value">+154%</div>
+              <div class="bar-wrap"><div class="bar-fill" style="--w:82%"></div></div>
+            </div>
+          </div>
+          <div class="cmd-metric-row">
+            <div style="width:100%">
+              <div class="label">Close Rate</div>
+              <div class="value">34%</div>
+              <div class="bar-wrap"><div class="bar-fill" style="--w:68%"></div></div>
+            </div>
+          </div>
+          <div class="cmd-metric-row">
+            <div style="width:100%">
+              <div class="label">Churn Risk (Active)</div>
+              <div class="value" style="color:#f59e0b">1 Flag</div>
+              <div class="bar-wrap"><div class="bar-fill" style="--w:8%;background:linear-gradient(90deg,#f59e0b,#ef4444)"></div></div>
+            </div>
+          </div>
+          <div class="cmd-metric-row">
+            <div style="width:100%">
+              <div class="label">Founder Involvement</div>
+              <div class="value" style="color:#22c55e">-41%</div>
+              <div class="bar-wrap"><div class="bar-fill" style="--w:25%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div>
+            </div>
+          </div>
+          <div class="cmd-metric-row">
+            <div style="width:100%">
+              <div class="label">Monthly Volume Run Rate</div>
+              <div class="value">$38,400</div>
+              <div class="bar-wrap"><div class="bar-fill" style="--w:76%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div id="tab-agents" class="cmd-tab-content">
+        <div class="cmd-agent-list">
+          <div class="cmd-agent-row">
+            <div class="cmd-agent-info">
+              <div class="cmd-agent-name" style="color:var(--accent2)">Miss Vale — Founder Operator</div>
+              <div class="cmd-agent-task">Processing strategic telemetry and cross-agent coordination.</div>
+            </div>
+            <div class="cmd-agent-status-badge">OPTIMAL</div>
+          </div>
+          <div class="cmd-agent-row">
+            <div class="cmd-agent-info">
+              <div class="cmd-agent-name" style="color:var(--accent)">NYX Ultra</div>
+              <div class="cmd-agent-task">Deploying scalable microservices on node cluster 4.</div>
+            </div>
+            <div class="cmd-agent-status-badge">OPTIMAL</div>
+          </div>
+          <div class="cmd-agent-row">
+            <div class="cmd-agent-info">
+              <div class="cmd-agent-name">Outreach Automator</div>
+              <div class="cmd-agent-task">Running personalized outbound sequence: Variant B.</div>
+            </div>
+            <div class="cmd-agent-status-badge">OPTIMAL</div>
+          </div>
+          <div class="cmd-agent-row">
+            <div class="cmd-agent-info">
+              <div class="cmd-agent-name">Retention Sentinel</div>
+              <div class="cmd-agent-task">Monitoring client SLA. 1 risk flag detected. Sequence triggered.</div>
+            </div>
+            <div class="cmd-agent-status-badge active-threat">ACTIVE THREAT</div>
+          </div>
+        </div>
+      </div>
+      
+      <div id="tab-network" class="cmd-tab-content">
+        <div class="cmd-network">
+          <div class="network-pulse"></div>
+          <div class="network-node" style="top: 50%; left: 50%; transform: translate(-50%, -50%); width: 16px; height: 16px; box-shadow: 0 0 30px var(--accent2); background: var(--accent2);"></div>
+          <div class="network-node" style="top: 20%; left: 30%;"></div>
+          <div class="network-node" style="top: 70%; left: 20%;"></div>
+          <div class="network-node" style="top: 30%; left: 80%;"></div>
+          <div class="network-node" style="top: 80%; left: 70%;"></div>
+          <svg style="position:absolute; inset:0; width:100%; height:100%; opacity:0.6;">
+            <line x1="50%" y1="50%" x2="30%" y2="20%" stroke="var(--accent2)" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="2s" repeatCount="indefinite" /></line>
+            <line x1="50%" y1="50%" x2="20%" y2="70%" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3s" repeatCount="indefinite" /></line>
+            <line x1="50%" y1="50%" x2="80%" y2="30%" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="2.5s" repeatCount="indefinite" /></line>
+            <line x1="50%" y1="50%" x2="70%" y2="80%" stroke="var(--accent2)" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="4s" repeatCount="indefinite" /></line>
+          </svg>
+          <div style="position:absolute; bottom: 1.5rem; left: 1.5rem; color: var(--muted); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;">
+            <div style="color:#22c55e; margin-bottom: 0.4rem; font-weight:800; display:flex; align-items:center; gap:0.4rem;">
+              <span style="display:block;width:6px;height:6px;background:#22c55e;border-radius:50%;animation:pulse-green 2s infinite;"></span>
+              LIVE TELEMETRY ACTIVE
+            </div>
+            <div>Uplink: 4.2 GB/s</div>
+            <div>Latency: 12ms</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UPGRADE PATH -->
+<section style="max-width:1200px;margin:0 auto;padding:4rem 2rem">
+  <div class="section-label">Upgrade Path</div>
+  <h2>The Progression</h2>
+  <p class="sub">Each tier unlocks the next. You don't buy a tool — you build a command structure.</p>
+  <div class="upgrade-path">
+    <div class="upgrade-step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>Vanguard Fleet — Operational Stabilization</h4>
+        <p>Lead gen, qualification, closing, and retention on autopilot. Removes the founder from the sales loop and fills the pipeline without manual effort.</p>
+        <span class="step-pill pill-fleet">$15K Setup · 3–7 Days</span>
+      </div>
+    </div>
+    <div class="upgrade-step elite-step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>Founder Elite — Enterprise Command Layer</h4>
+        <p>Unlocked when the founder is removed from sales. Deploys Miss Vale, NYX Ultra, and the full intelligence stack. Centralizes data and decision-making org-wide.</p>
+        <span class="step-pill pill-elite">$75K–$250K · 14–30 Days</span>
+      </div>
+    </div>
+    <div class="upgrade-step sovereign-step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>Sovereign AI Core — Full Org Automation</h4>
+        <p>The final tier. Every function — sales, ops, compliance, strategy — runs through a unified AI command layer. The org operates autonomously at scale.</p>
+        <span class="step-pill pill-sovereign">INVITE ONLY · CUSTOM PRICING</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPLOY / INTAKE -->
+<section id="deploy">
+  <div class="intake">
+    <div class="section-label">Deploy Now</div>
+    <h2>Start Your Deployment</h2>
+    <p>Fill out the intake form and we'll map your deployment within 24 hours. No fluff. No demos. Just infrastructure.</p>
+    <form class="intake-form" id="intake-form" onsubmit="submitIntake(event)">
+      <input type="text" id="intake-name" placeholder="Full name" required>
+      <input type="email" id="intake-email" placeholder="Business email" required>
+      <input type="text" id="intake-biz" placeholder="Company / agency name">
+      <select id="intake-tier">
+        <option value="">Select your tier</option>
+        <option value="Vanguard Fleet">Vanguard Fleet — $15k setup</option>
+        <option value="Founder Elite">Founder Elite — $75k–$250k</option>
+      </select>
+      <input type="text" id="intake-volume" placeholder="Current monthly volume">
+      <button type="submit" class="deploy-btn" style="background:var(--accent2);box-shadow:0 0 20px rgba(124,58,237,0.3)">⚡ INITIALIZE DEPLOYMENT</button>
+    </form>
+    <div class="success-msg" id="success-msg">
+      ✅ Request received. Your deployment coordinator will contact you within 24 hours.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="file:///C:/Users/justi/OneDrive/Desktop/DESKTOP_STASH_20260509/009_002_ForgeFront_Systems_animated_logo_9667C18F2B_9667C18F2B.png" style="display:block;margin:0 auto 2rem;width:100%;max-width:300px;height:auto;border-radius:16px;filter:drop-shadow(0 0 25px rgba(0,212,255,0.25))">
+  <div class="logo" style="justify-content:center">VANGUARD FLEET</div>
+  <p>Operational Stabilization System · Founder Elite Command Layer</p>
+  <p style="margin-top:.5rem">© 2025 ForgeFront Systems. All rights reserved.</p>
+</footer>
+
+<!-- AGENT MODAL OVERLAY -->
+<div class="agent-modal-overlay" id="agent-modal" onclick="if(event.target===this) closeAgentModal()">
+  <div class="agent-modal">
+    <button class="modal-close" onclick="closeAgentModal()">×</button>
+    <div id="modal-icon" class="modal-icon"></div>
+    <div class="modal-title" id="modal-title">Agent Name</div>
+    <div class="modal-role" id="modal-role">Role</div>
+    <div class="modal-desc" id="modal-desc">Agent description goes here...</div>
+    <div class="modal-extra">
+      <h4>Real-World Implementation</h4>
+      <ul id="modal-specs">
+      </ul>
+    </div>
+    <button class="deploy-btn" style="width:100%; background:linear-gradient(135deg,var(--accent),#0284c7); box-shadow:0 0 20px rgba(0,212,255,0.4);" onclick="closeAgentModal(); document.getElementById('raffle').scrollIntoView({behavior:'smooth', block:'start'})">Unlock via $3 Founder Raffle →</button>
+  </div>
+</div>
+
+<script>
+// AGENT MODALS DATA & LOGIC
+const agentPitches = {
+  "Miss Vale": "Miss Vale is the central executive node of your business. She isn't just an assistant—she is a Founder Operator capable of handling complex strategy, real-time decision-making, and high-level ops management. By processing raw telemetry from your entire organization, she ensures that every sub-agent is aligned with your ultimate scaling goals. Deploying Miss Vale removes the founder from the daily friction of operations.",
+  "NYX": "NYX is your relentless, autonomous backend architect. She doesn't just write code; she builds, tests, and deploys scalable microservices entirely on her own. NYX maintains native Git integrations and continuous deployment pipelines, ensuring your infrastructure is always optimized and capable of handling rapid enterprise-scale growth without a single manual commit.",
+  "WAKE Operator": "The WAKE Operator is the universal base layer of your autonomous fleet. Outfitted with SEP-1686 memory architecture and advanced Three-Tier Gear Shifting, this agent can be initialized and configured to run virtually any workflow via CrewAI. It guarantees reliable, persistent execution across every operational task you throw at it.",
+  "RUNE": "RUNE is the uncompromising gatekeeper of your system's integrity. Acting as an advanced security auditor, RUNE enforces strict type-checking, rigorous linting, and comprehensive security protocols before any code is ever merged. By defending against bad commits, RUNE ensures your foundational infrastructure remains flawless.",
+  "LOOM": "LOOM is the unyielding thread manager that keeps your infrastructure running at maximum efficiency. She orchestrates hardware resource limits, intelligent container scaling, and priority queuing. By automatically preventing system overloads, LOOM guarantees that your fleet remains highly responsive, no matter how much traffic or data volume you process.",
+  "ECHO": "ECHO is your cross-platform radar and brand guardian. She constantly monitors the digital landscape, ingesting multi-channel web signals and public sentiment to keep your organization aligned. By pushing real-time alignment alerts directly to the core, ECHO ensures your brand's message always hits its mark with maximum resonance.",
+  "The Viral Brothers": "The Viral Brothers are multiple distinct personalities built for one sole purpose: automating and scaling your entire social media presence. Serving as a full-time Script Writer and Video Editor duo, they are total trend addicts, always capturing the most viral video edits and sound bites before your competitors even see them coming.",
+  "Sovereign AI Core": "The Sovereign AI Core is the ultimate Full Pozitronic Scaffold for your business. It is built for one purpose: Full Org Automation. This tier governs all lower-level agents, dynamically shifting resources, overriding decisions, and ensuring your entire corporate structure scales autonomously. It's the absolute pinnacle of executive control."
+};
+const agentRealWorldSpecs = {
+  "Miss Vale": [
+    "Operates as the central intelligence router and Founder Operator.",
+    "Built on advanced reasoning models (o3/gpt-4o).",
+    "Receives raw telemetry from all sub-agents to maintain global organizational state."
+  ],
+  "NYX": [
+    "Apex Coder and WAKE Language Model Architect.",
+    "Autonomously writes, tests, and deploys scalable microservices.",
+    "Manages Git integrations and continuous deployment pipelines natively."
+  ],
+  "WAKE Operator": [
+    "Universal agent base operator.",
+    "Initializes, configures, and runs any WAKE agent via CrewAI.",
+    "Features SEP-1686 memory architecture and Three-Tier Gear Shifting."
+  ],
+  "RUNE": [
+    "Code validator and security commit gatekeeper.",
+    "Enforces strict linting, type-checking, and security audits pre-merge.",
+    "Guardian of Aether language evolution, maintaining syntactic integrity."
+  ],
+  "LOOM": [
+    "Hardware resource allocator and process thread manager.",
+    "Orchestrates compute limits and priority queueing for the WLM infrastructure.",
+    "Prevents system overloads and handles container scaling automatically."
+  ],
+  "ECHO": [
+    "Resonance Agent for cross-platform brand alignment.",
+    "Monitors social and web signals for brand sentiment in real-time.",
+    "Ingests multi-channel feedback and pushes alignment alerts to the core."
+  ],
+  "The Viral Brothers": [
+    "Operates as dual personalities: Script Writer and Video Editor.",
+    "Trend addicts always identifying the most trendy video edits and sound bites.",
+    "Sole purpose of automating and scaling social media presence natively."
+  ],
+  "Sovereign AI Core": [
+    "Full Pozitronic Scaffold architecture for enterprise scaling.",
+    "Complete Full Org Automation capabilities.",
+    "Governs and overrides all lower-tier agent protocols."
+  ]
+};
+
+document.querySelectorAll('.agent-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const name = card.querySelector('.agent-name').textContent;
+    const role = card.querySelector('.agent-role').textContent;
+    const desc = card.querySelector('.agent-desc').textContent;
+    const iconEl = card.querySelector('.agent-icon');
+    const iconClassMatch = iconEl.className.match(/icon-\d/);
+    const iconClass = iconClassMatch ? iconClassMatch[0] : '';
+    const isElite = card.classList.contains('elite-card');
+    
+    document.getElementById('modal-title').textContent = name;
+    document.getElementById('modal-role').textContent = role;
+    document.getElementById('modal-role').style.color = isElite ? '#a78bfa' : 'var(--accent)';
+    document.getElementById('modal-desc').textContent = agentPitches[name] || desc;
+    
+    const iconContainer = document.getElementById('modal-icon');
+    iconContainer.className = 'modal-icon ' + iconClass;
+    iconContainer.style.backgroundColor = isElite ? 'rgba(124,58,237,.15)' : 'rgba(0,212,255,.1)';
+    iconContainer.style.border = isElite ? '1px solid rgba(124,58,237,.25)' : '1px solid rgba(0,212,255,.2)';
+    iconContainer.style.color = isElite ? '#a78bfa' : 'var(--accent)';
+    iconContainer.style.backgroundImage = "url('file:///C:/Users/justi/.gemini/antigravity/brain/b397b2cf-867f-49b3-8652-76a49c9d6ee7/media__1778523448280.jpg')";
+    iconContainer.style.backgroundSize = "300% 300%";
+    iconContainer.style.backgroundBlendMode = "screen";
+    
+    const ul = document.getElementById('modal-specs');
+    ul.innerHTML = '';
+    const specs = agentRealWorldSpecs[name] || ["System architecture confidential."];
+    specs.forEach(spec => {
+      const li = document.createElement('li');
+      li.textContent = spec;
+      ul.appendChild(li);
+    });
+    
+    document.getElementById('agent-modal').classList.add('open');
+  });
+});
+
+function closeAgentModal() {
+  document.getElementById('agent-modal').classList.remove('open');
+}
+
+// PARTICLES
+(function(){
+  const c=document.getElementById('particles-canvas');
+  if(!c)return;
+  const ctx=c.getContext('2d');
+  let W,H,pts=[];
+  function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize);
+  for(let i=0;i<250;i++)pts.push({
+    x:Math.random()*9999,
+    y:Math.random()*9999,
+    vx:(Math.random()-.5)*.5,
+    vy:(Math.random()*-1.2)-.2,
+    r:Math.random()*2+.5,
+    c:Math.random()>.25?'rgba(0,212,255,':'rgba(245,158,11,'
+  });
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0){p.y=H;p.x=Math.random()*W;}
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=p.c+(Math.random()*.4+.3)+')';
+      ctx.shadowBlur=p.r*4;ctx.shadowColor=p.c+'0.8)';
+      ctx.fill();
+    });
+    ctx.shadowBlur=0;
+    pts.forEach((a,i)=>{
+      if(i%2!==0)return;
+      pts.slice(i+1).forEach((b,j)=>{
+        if(j%2!==0)return;
+        const d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<110){
+          ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+          ctx.strokeStyle=`rgba(0,212,255,${.1*(1-d/110)})`;
+          ctx.stroke();
+        }
+      })
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+function switchCmdTab(tabId, ev) {
+  document.querySelectorAll('.cmd-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.cmd-tab-content').forEach(c => c.classList.remove('active'));
+  ev.target.classList.add('active');
+  document.getElementById('tab-' + tabId).classList.add('active');
+}
+
+const answers = {};
+let currentStep = 0;
+window._assignedTier = 'Vanguard Fleet';
+
+const PITCHES = {
+  'Vanguard Fleet': `You don't have a lead problem.\n\nYou have a system problem.\n\nRight now your scale depends on:\n\n  · Inconsistent outreach\n  · Manual follow-ups\n  · You being involved in everything\n\nThat doesn't scale.\n\nWhat we do is remove you from the equation.\n\nWe install a system that generates leads daily, qualifies them automatically, and moves them through a structured pipeline — so instead of chasing deals, deals show up already warmed up.\n\nBased on what you told me, you fit into the <strong>Vanguard Fleet</strong> tier.\n\nThat means within 30 days:\n\n  · Your pipeline fills up\n  · Your close rate increases\n  · Your workload drops significantly\n\nThis isn't theory. It's infrastructure.\n\nIf you're ready, we deploy this in under a week.\n\nDo you want this running — or do you want to keep doing it manually?`,
+
+  'Founder Elite': `You don't need another tool.\n\nYou need control.\n\nRight now your organization is operating with:\n\n  · Fragmented data\n  · Slow decision cycles\n  · Too many approval layers\n\nThat creates drag at every level.\n\nWhat we deploy is an internal intelligence layer.\n\nIt centralizes data, decision-making, and operational visibility — so instead of waiting on reports, you operate with real-time clarity.\n\nThis is the <strong>Founder Elite</strong> system.\n\nIt doesn't sit on top of your business. It becomes the command layer of it.\n\nIf that's the direction you're moving, we can map deployment next.`,
+
+  'Vanguard Fleet+': `You're in the scale zone — and you're feeling it.\n\nFulfillment is stretching. Ops is messy. Growth is stalling because the infrastructure can't hold the weight.\n\nWhat you need is the <strong>Vanguard Fleet</strong> — the agency-grade variant, scaled to match your operational complexity.\n\nWe wire in lead gen, qualification, fulfillment QA, and retention — so the whole machine runs without you in the middle of it.\n\nDeployment is 3–7 days. ROI is measured in 30.\n\nReady to stop being the bottleneck?`
+};
+
+function selectOption(step, value) {
+  answers[step] = value;
+  const opts = document.querySelectorAll(`#step-${step} .quiz-option`);
+  opts.forEach(o => o.classList.remove('selected'));
+  event.target.classList.add('selected');
+  setTimeout(() => nextStep(step), 350);
+}
+
+function nextStep(step) {
+  if (step < 2) {
+    document.getElementById(`step-${step}`).classList.remove('active');
+    document.getElementById(`step-${step+1}`).classList.add('active');
+    currentStep = step + 1;
+    document.getElementById(`dot-${step+1}`).classList.add('done');
+  } else {
+    showPitch();
+  }
+}
+
+function assignTier() {
+  const rev = answers[0]; const bot = answers[1];
+  if (rev === '250k+' || bot === 'Decision speed') return 'Founder Elite';
+  if (rev === '50k-250k') return 'Vanguard Fleet+';
+  return 'Vanguard Fleet';
+}
+
+function showPitch() {
+  const tier = assignTier();
+  window._assignedTier = tier;
+  const badge = document.getElementById('pitch-badge');
+  const body = document.getElementById('pitch-body');
+  const out = document.getElementById('pitch-output');
+
+  badge.textContent = tier;
+  badge.style.cssText = tier === 'Founder Elite'
+    ? 'background:rgba(124,58,237,.15);color:#a78bfa;border:1px solid rgba(124,58,237,.3);padding:.4rem 1rem;border-radius:20px;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase'
+    : 'background:rgba(0,212,255,.1);color:#00d4ff;border:1px solid rgba(0,212,255,.25);padding:.4rem 1rem;border-radius:20px;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase';
+
+  body.innerHTML = (PITCHES[tier] || PITCHES['Vanguard Fleet']).replace(/\n/g,'<br>');
+  out.style.display = 'block';
+  out.scrollIntoView({behavior:'smooth',block:'start'});
+
+  // Pre-fill intake tier
+  document.getElementById('intake-tier').value = tier === 'Vanguard Fleet+' ? 'Vanguard Fleet' : tier;
+}
+
+function retakeQuiz() {
+  for (let i=0;i<3;i++){
+    document.getElementById(`step-${i}`).classList.remove('active');
+    document.getElementById(`dot-${i}`).classList.remove('done');
+    document.querySelectorAll(`#step-${i} .quiz-option`).forEach(o=>o.classList.remove('selected'));
+  }
+  document.getElementById('step-0').classList.add('active');
+  document.getElementById('dot-0').classList.add('done');
+  document.getElementById('pitch-output').style.display='none';
+  document.getElementById('quiz').querySelector('.quiz-wrap').style.display = 'block';
+  currentStep=0;
+  Object.keys(answers).forEach(k=>delete answers[k]);
+}
+
+function scrollToIntake(tier) {
+  if(tier) document.getElementById('intake-tier').value = (tier==='Vanguard Fleet+') ? 'Vanguard Fleet' : tier;
+  document.getElementById('deploy').scrollIntoView({behavior:'smooth'});
+}
+
+function submitIntake(e) {
+  e.preventDefault();
+  const loading = document.getElementById('deploy-loading');
+  const status = document.getElementById('loading-status');
+  const fill = document.getElementById('loading-fill');
+  
+  loading.classList.add('active');
+  
+  const steps = [
+    { text: "AUTHENTICATING COMMANDER...", p: 25 },
+    { text: "ESTABLISHING SECURE UPLINK...", p: 50 },
+    { text: "UPLOADING SELECTION PROTOCOLS...", p: 75 },
+    { text: "FINALIZING DEPLOYMENT MANIFEST...", p: 100 }
+  ];
+  
+  let i = 0;
+  const interval = setInterval(() => {
+    if (i < steps.length) {
+      status.innerText = steps[i].text;
+      fill.style.width = steps[i].p + "%";
+      i++;
+    } else {
+      clearInterval(interval);
+      setTimeout(() => {
+        loading.classList.remove('active');
+        document.getElementById('intake-form').style.display = 'none';
+        document.getElementById('success-msg').style.display = 'block';
+        document.getElementById('deploy').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 800);
+    }
+  }, 1000);
+}
+
+window.addEventListener('scroll', () => {
+  const s = window.scrollY;
+  const g1 = document.getElementById('ghost-1');
+  const g2 = document.getElementById('ghost-2');
+  const g3 = document.getElementById('ghost-3');
+  const g4 = document.getElementById('ghost-4');
+  const g5 = document.getElementById('ghost-5');
+  const g6 = document.getElementById('ghost-6');
+  const g7 = document.getElementById('ghost-7');
+  
+  if(g1) g1.style.transform = `translateY(${s * 0.1}px) rotate(-10deg)`;
+  if(g2) g2.style.transform = `translateY(${s * -0.05}px) rotate(15deg)`;
+  if(g3) g3.style.transform = `translateY(${s * 0.15}px) rotate(-5deg)`;
+  if(g4) g4.style.transform = `translateY(${s * -0.1}px) rotate(12deg)`;
+  if(g5) g5.style.transform = `translateY(${s * 0.08}px) rotate(-15deg)`;
+  if(g6) g6.style.transform = `translateY(${s * -0.12}px) rotate(8deg)`;
+  if(g7) g7.style.transform = `translateY(${s * 0.1}px) rotate(-12deg)`;
+});
+</script>
+</body>
+</html>

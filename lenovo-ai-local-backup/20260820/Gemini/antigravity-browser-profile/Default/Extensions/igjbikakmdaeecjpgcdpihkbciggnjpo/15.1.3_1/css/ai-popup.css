@@ -1,0 +1,160 @@
+body {
+    background: #25364A;
+    overflow: hidden;
+    margin: 0;
+  }
+  
+  .container-wrapper {
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    box-sizing: border-box;
+  }
+  
+  .child-container {
+    flex: 1;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .hidden {
+    display: none !important;
+  }
+  
+  .notification {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 3px;
+    width: 250px;
+    font-size: 14px;
+    z-index: 9999;
+    text-align: center;
+    line-height: 18px;
+  }
+  
+  .info-container {
+    position: absolute;
+    width: 100%;
+    padding: 0 14px;
+    bottom: 10px;
+    left: 0;
+    box-sizing: border-box;
+  }
+  
+  .info-note {
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #293f49;
+    text-align: center;
+  }
+  
+  .info-link,
+  .info-link-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .info-link {
+    padding-top: 10px;
+  }
+  
+  .info-link img {
+    margin-left: 5px;
+  }
+  
+  /* Options layout */
+  
+  .options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 5px 0;
+  }
+  
+  .option-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+  
+
+.option-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+  .option-item select {
+    margin-top: 4px;
+    width: calc(100% - 12px);
+    margin-left: 10px;
+    border-radius: 4px;
+    padding: 4px;
+    font-size: 12.5px;
+    background: #ffffff10;
+    color: white;
+  }
+  
+  .icon-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: white;
+  }
+  
+  .option-icon {
+    width: 16px;
+    height: 16px;
+    filter: brightness(0) invert(1);
+    flex-shrink: 0;
+    display: inline-block;
+  }
+
+
+  .option-icon_title {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+  }
+  
+  .option-desc {
+    font-size: 12px;
+    color: #94a3b8;
+    padding-left: 24px;
+  }
+  
+  .divider {
+    border: none;
+    height: 1px;
+    background-color: #324c58;
+    margin: 4px 0;
+    width: 100%;
+  }
+  
+  #ai-title {
+    color: orange;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 10px; /* Same horizontal padding as .option-item */
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0; /* Removes any unwanted spacing */
+    box-sizing: border-box;
+}

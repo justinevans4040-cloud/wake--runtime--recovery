@@ -1,0 +1,12 @@
+{
+  ok: true,
+  code: '// WAKE Autonomous Engineer — Offline Scaffold\n' +
+    '// Task: Write a TypeScript function to calculate Fibonacci sequence memoized.\n' +
+    '\n' +
+    'export function executeTask() {\n' +
+    '  console.log("Connect to ichabodcrane Ollama for live generation.");\n' +
+    '}\n',
+  model: 'qwen2.5-coder:7b',
+  provider: 'local-deterministic',
+  runtimeHost: 'ichabodcrane (Tailscale)'
+}

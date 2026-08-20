@@ -1,0 +1,78 @@
+
+> wake-engine@0.6.0 audit:ui
+> npm run audit:routes && npm run audit:automation-api && node scripts/ui-button-audit.mjs
+
+
+> wake-engine@0.6.0 audit:routes
+> npm run build && node scripts/route-contract-audit.mjs && node scripts/route-ui-audit.mjs
+
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1591 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.48 kB │ gzip:  0.31 kB
+dist/assets/index-B1WFCGAO.js  292.39 kB │ gzip: 85.76 kB
+✓ built in 1.80s
+Hostile route contract audit passed for 9 routes: console, agent, cluster, vault, library, instructions, automations, tasks, snapshot
+  OK route console -> Console
+  OK route agent -> Agents
+  OK route cluster -> Cluster
+  OK route vault -> Vault
+  OK route library -> Library
+  OK route instructions -> Instructions
+  OK route automations -> Automations
+  OK route tasks -> Monitor
+  OK route snapshot -> Audit
+  OK Instructions end-to-end implemented-capability and unsupported-capability contracts
+  OK Automations end-to-end CRUD, persistence, scheduler, review, export, failure, history, and delete contracts
+Route UI audit passed for all 9 configured routes with hostile Instructions/Automations behavior coverage.
+
+> wake-engine@0.6.0 audit:automation-api
+> npm run guard:local && node scripts/automation-api-audit.mjs
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+WAKE Engine deterministic background scheduler started.
+WAKE Command Console V6 -> http://127.0.0.1:9556/
+{
+  "status": "pass",
+  "checks": [
+    "instructions-runtime-guidance",
+    "instructions-unsupported-capability-refusal",
+    "instructions-word-boundary-regression",
+    "required-fields",
+    "cron-validation",
+    "timezone-validation",
+    "project-validation",
+    "cloud-path-rejection",
+    "public-automation-state-contract",
+    "create-persistence",
+    "create-history-receipt",
+    "update-persistence",
+    "update-history-receipt",
+    "typed-toggle-validation",
+    "toggle-history-receipt",
+    "run-queue-deduplication",
+    "not-found-delete",
+    "delete-persistence",
+    "delete-history-receipt"
+  ]
+}
+
+UI AUDIT FAILED: locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('.operator-field input').first()
+

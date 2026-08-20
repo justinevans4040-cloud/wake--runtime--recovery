@@ -1,0 +1,15 @@
+|
+o  Scaffolding project in C:\Users\justi\.gemini\antigravity-ide\scratch\cellular-sales-modern...
+|
+—  Done. Now run:
+
+  npm install
+  npm run dev
+
+
+added 15 packages, and audited 16 packages in 5s
+
+8 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities

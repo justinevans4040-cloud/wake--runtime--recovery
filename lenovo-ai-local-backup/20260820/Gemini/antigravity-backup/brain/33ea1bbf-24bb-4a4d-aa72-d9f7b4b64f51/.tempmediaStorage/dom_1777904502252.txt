@@ -1,0 +1,94 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+[0] (416,54)<a href='index.html'>Overview />
+[1] (450,54)<a class='active' href='marketplace.html'>Agents />
+[2] (495,54)<a href='index.html#command'>Command Center />
+[3] (553,54)<a href='index.html#quiz'>Selection Engine />
+[4] (886,52)<a class='back-btn' href='index.html'>← Back to Overview />
+AGENT MARKETPLACE
+All Agents
+Vanguard Fleet
+Founder Elite
+[5] (349,343)<div  />
+	[6] (405,193)<div  />
+		[7] (399,193)<div  />
+		[8] (407,193)<span >LIVE />
+	[9] (300,224)<div  />
+	[10] (349,279)<div >Vanguard Fleet />
+	[11] (349,302)<div >Sales Closer Clone />
+	[12] (349,372)<div >Mirrors your best closer's script. Books calls, handles objections, and pushes qualified leads to a signed contract — 24/7, without you. />
+	[13] (349,466)<div  />
+		[14] (325,475)<span >CLOSES AUTOMATICALLY />
+		[15] (405,475)<span >→ />
+[16] (500,343)<div  />
+	[17] (555,193)<div  />
+		[18] (549,193)<div  />
+		[19] (558,193)<span >LIVE />
+	[20] (451,224)<div  />
+	[21] (500,279)<div >Vanguard Fleet />
+	[22] (500,302)<div >Cold Outreach Automator />
+	[23] (500,372)<div >Runs coordinated outreach across IG DMs, Email, and SMS. Sequences, warms, and re-engages leads on autopilot. />
+	[24] (500,466)<div  />
+		[25] (466,475)<span >IG + EMAIL + SMS />
+		[26] (556,475)<span >→ />
+[27] (651,343)<div  />
+	[28] (706,193)<div  />
+		[29] (700,193)<div  />
+		[30] (708,193)<span >LIVE />
+	[31] (602,224)<div  />
+	[32] (651,279)<div >Vanguard Fleet />
+	[33] (651,302)<div >Inbound Lead Qualifier />
+	[34] (651,372)<div >Scores inbound leads by fit, intent, and revenue stage. Only qualified prospects reach your calendar. />
+	[35] (651,466)<div  />
+		[36] (622,475)<span >FILTERS + SCHEDULES />
+		[37] (706,475)<span >→ />
+[38] (349,710)<div  />
+	[39] (405,573)<div  />
+		[40] (399,573)<div  />
+		[41] (407,573)<span >LIVE />
+	[42] (300,604)<div  />
+	[43] (349,658)<div >Vanguard Fleet />
+	[44] (349,681)<div >Fulfillment QA Auditor />
+	[45] (349,739)<div >Monitors delivery quality across all active accounts. Flags SLA breaches and bottlenecks before clients notice. />
+	[46] (349,821)<div  />
+		[47] (320,830)<span >QUALITY ASSURANCE />
+		[48] (405,830)<span >→ />
+[49] (500,710)<div  />
+	[50] (555,573)<div  />
+		[51] (549,573)<div  />
+		[52] (558,573)<span >LIVE />
+	[53] (451,604)<div  />
+	[54] (500,658)<div >Vanguard Fleet />
+	[55] (500,681)<div >Retention Sentinel />
+	[56] (500,739)<div >Tracks client engagement signals in real time. Triggers proactive retention sequences before a client even thinks about leaving. />
+	[57] (500,821)<div  />
+		[58] (467,830)<span >PREVENTS CHURN />
+		[59] (556,830)<span >→ />
+[60] (651,710)<div  />
+	[61] (697,573)<div  />
+		[62] (683,573)<div  />
+		[63] (700,573)<span >ENTERPRISE />
+	[64] (602,604)<div  />
+	[65] (651,658)<div >Founder Elite />
+	[66] (651,681)<div >Miss Vale />
+	[67] (651,739)<div >The command brain of the Founder Elite stack. Routes decisions, synthesizes org-wide data, and issues directives to all sub-agents. />
+	[68] (651,821)<div  />
+		[69] (625,830)<span >EXECUTIVE STRATEGIST />
+		[70] (706,830)<span >→ />
+[71] (396,928)<div  />
+	[72] (382,928)<div  />
+	[73] (399,928)<span >ENTERPRISE />
+[74] (300,959)<div  />
+[75] (547,928)<div  />
+	[76] (532,928)<div  />
+	[77] (549,928)<span >ENTERPRISE />
+[78] (451,959)<div  />
+[79] (697,928)<div  />
+	[80] (683,928)<div  />
+	[81] (700,928)<span >ENTERPRISE />
+[82] (602,959)<div  />
+
+</current_dom>

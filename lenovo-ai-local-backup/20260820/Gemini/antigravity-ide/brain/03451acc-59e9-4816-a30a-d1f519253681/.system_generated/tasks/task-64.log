@@ -1,0 +1,41 @@
+
+> cellular-sales-modern@0.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  VITE v8.2.1  ready in 689 ms
+
+  ➜  Local:   http://localhost:5175/
+  ➜  Network: use --host to expose
+5:13:07 AM [vite] .env changed, restarting server...
+5:13:07 AM [vite] server restarted.
+5:20:35 AM [vite] (client) page reload index.html
+5:28:15 AM [vite] (client) page reload index.html
+5:28:27 AM [vite] (client) page reload index.html
+5:39:44 AM [vite] (client) [Unhandled error] ReferenceError: can't access lexical declaration 'updatePlanUI' before initialization
+ > src/main.js:27:3
+    25 |    }
+    26 |    
+    27 |    updatePlanUI();
+       |     ^
+    28 |  });
+    29 |  
+ > subscribe src/js/state.js:21:13
+ > src/main.js:17:7
+
+5:39:44 AM [vite] (client) [Unhandled error] ReferenceError: can't access lexical declaration 'updatePlanUI' before initialization
+ > src/main.js:27:3
+    25 |    }
+    26 |    
+    27 |    updatePlanUI();
+       |     ^
+    28 |  });
+    29 |  
+ > subscribe src/js/state.js:21:13
+ > src/main.js:17:7
+
+5:58:16 AM [vite] (client) hmr update /src/css/index.css?direct
+5:58:16 AM [vite] (client) page reload index.html
+5:58:37 AM [vite] (client) page reload src/main.js

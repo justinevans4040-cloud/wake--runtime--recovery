@@ -1,0 +1,33 @@
+
+> wake-engine@0.6.0 dev
+> npm run guard:local && concurrently "npm run dev:server" "npm run dev:client"
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[0] 
+[0] > wake-engine@0.6.0 dev:server
+[0] > npm run guard:local && node server/index.js
+[0] 
+[1] 
+[1] > wake-engine@0.6.0 dev:client
+[1] > npm run guard:local && vite --host 127.0.0.1 --port 5177
+[1] 
+[0] 
+[0] > wake-engine@0.6.0 guard:local
+[0] > node scripts/guard-local-workspace.mjs
+[0] 
+[1] 
+[1] > wake-engine@0.6.0 guard:local
+[1] > node scripts/guard-local-workspace.mjs
+[1] 
+[0] LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[1] LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+[0] WAKE Engine deterministic background scheduler started.
+[0] WAKE Command Console V6 -> http://127.0.0.1:8786/
+[1] 
+[1]   VITE v6.4.3  ready in 440 ms
+[1] 
+[1]   ➜  Local:   http://127.0.0.1:5177/

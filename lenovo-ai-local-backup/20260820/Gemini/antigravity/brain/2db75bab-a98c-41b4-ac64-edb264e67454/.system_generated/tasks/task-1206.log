@@ -1,0 +1,34 @@
+
+> wake-engine@0.6.0 audit:routes
+> npm run build && node scripts/route-contract-audit.mjs && node scripts/route-ui-audit.mjs
+
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1591 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.48 kB │ gzip:  0.31 kB
+dist/assets/index-CDX8UoMg.js  339.49 kB │ gzip: 96.83 kB
+✓ built in 1.73s
+Hostile route contract audit passed for 9 routes: console, agent, cluster, vault, library, instructions, automations, tasks, snapshot
+  OK route console -> Console
+  OK route agent -> Agents
+  OK route cluster -> Cluster
+  OK route vault -> Vault
+  OK route library -> Library
+  OK route instructions -> Instructions
+  OK route automations -> Automations
+  OK route tasks -> Monitor
+  OK route snapshot -> Audit
+  OK Instructions end-to-end implemented-capability and unsupported-capability contracts
+  OK Automations end-to-end CRUD, persistence, scheduler, review, export, failure, history, and delete contracts
+Route UI audit passed for all 9 configured routes with hostile Instructions/Automations behavior coverage.

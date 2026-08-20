@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/ai-popup.css">
+    <script src="./scripts/lib/jquery-3.3.1.min.js"></script>
+    <script src="./scripts/lib/jquery.autogrow-textarea.js"></script>
+    <script src="./scripts/lib/ai_popup.js"></script>
+    <script src="./scripts/lib/moment.min.js"></script>
+
+    <title>Ai Popup</title>
+</head>
+
+<body>
+    <div class="container-wrapper">
+        <img src="images/left-arrow.svg" id="ai-back-icon" class="hidden" />
+        <img src="images/ai-cross-icon.svg" id="ai-cross-icon" class="hidden"/>
+       
+        <div class="child-container">
+            
+        
+            <!-- <h2><b>Ask AI </b><small>BETA</small></h2> -->
+            <!-- <h2><b style="font-size: 20px;">Notes AI</b></h2> -->
+         
+
+            <div class="ai-container" style="display: flex; align-items: center; justify-content: space-between;">
+                <h2 id="ai-title">
+                  <img src="/images/AI commands.svg" alt="AI Commands Icon" class="option-icon_title" />
+                  AI Tools
+                </h2>
+                <div class="credits-info" id="credit-info" style="display: none; align-items: center; font-size: 12px; color: #fff; cursor: default; margin: 8px; position: relative;">
+                    <span id="credits-text" style="background: rgba(255, 255, 255, 0.1); padding: 3px 9px; border-radius: 11px; font-weight: 400;">
+                      Credits(0/10)
+                    </span>
+                  </div>
+                  
+              </div>
+              
+              <script>
+                const infoIcon = document.querySelector('.credits-info .info-icon');
+                const tooltip = document.querySelector('.credits-info .tooltip');
+              
+                infoIcon.addEventListener('mouseenter', () => {
+                  tooltip.style.visibility = 'visible';
+                  tooltip.style.opacity = '1';
+                });
+                infoIcon.addEventListener('mouseleave', () => {
+                  tooltip.style.visibility = 'hidden';
+                  tooltip.style.opacity = '0';
+                });
+              </script>
+              
+            <hr class="divider">
+
+     
+            <div class="ai-container hidden">
+                <div class="input-container">
+                    <div class="textarea-wrapper hidden">
+                        <img src="images/ai-icon_1.svg" id="ai-input-icon" />
+                        <textarea name="input-textarea" id="input-textarea" rows="1" placeholder=""></textarea>
+                        <img src="images/ai-send-icon.svg" id="ai-send-icon" />
+                    </div>
+                </div>
+        
+                <div class="options-container">
+
+                    <div class="option-item script-btn hidden" data-title="Generate teleprompter script">
+                        <span class="icon-label">
+                          <img src="/images/speech.svg" alt="Teleprompter Icon" class="option-icon" />
+                          Polish with AI
+                        </span>
+                        <div class="option-desc">Text to Teleprompter Script in 1 click</div>
+                    </div>
+                    
+                      <div class="option-item timing-script-btn hidden" data-title="Add pauses to the script">
+                        <span class="icon-label">
+                          <img src="/images/pause_marker.svg" alt="Pause Marker Icon" class="option-icon" />
+                          Add Pause Markers
+                        </span>
+                        <div class="option-desc">Insert natural breaks for timing</div>
+                      </div>
+                    
+                      <div class="option-item simplify-btn" data-title="Simplify for Speaking">
+                        <span class="icon-label">
+                          <img src="/images/simplify_teleprompter.svg" alt="Rewrite Icon" class="option-icon" />
+                          Simplify for Speaking
+                        </span>
+                        <div class="option-desc">Sounds natural and easy to say</div>
+                      </div>
+                      
+
+
+
+
+                      <div class="option-item cue-btn hidden" data-title="Add emotion and gesture cues">
+                        <span class="icon-label">
+                          <img src="/images/emphasis.svg" alt="Emphasis Icon" class="option-icon" />
+                          Add Emphasis Cues
+                        </span>
+                        <div class="option-desc">Make script more expressive</div>
+                      </div>
+
+                  <div class="option-item expand-btn" data-title="Expand the selected note">
+                        <span class="icon-label">
+                          <img src="/images/expand_ai.svg" alt="Rewrite Icon" class="option-icon" />
+                          Polish with AI
+                        </span>
+                        <div class="option-desc">Messy → Polished notes in 1 click</div>
+                      </div>
+                  
+                    <div class="option-item summarize-btn" data-title="Summarize note content">
+                      <span class="icon-label">
+                        <img src="/images/summary_ai.svg" alt="Summarize Icon" class="option-icon" />
+                        Summarize
+                      </span>
+                      <div class="option-desc">Condense content into key ideas</div>
+                    </div>
+                  
+                    <div class="option-item rewrite-btn" data-title="Rewrite for simplicity">
+                      <span class="icon-label">
+                        <img src="/images/teleprompter_smart.svg" alt="Rewrite Icon" class="option-icon" />
+                        Improve Writing
+                      </span>
+                      <div class="option-desc">Refine for clarity and impact</div>
+                    </div>
+                  
+                    <div class="option-item action-btn" data-title="Extract actionable tasks">
+                        <span class="icon-label">
+                          <img src="/images/extract_key.svg" alt="Rewrite Icon" class="option-icon" />
+                          Action Items
+                        </span>
+                        <div class="option-desc">Extract actionable tasks</div>
+                      </div>
+                  
+                  
+                    <div class="option-item takeaways-btn" data-title="Write bullet points highlights">
+                      <span class="icon-label">
+                        <img src="/images/keypoints_ai.svg" alt="Extract Key Points Icon" class="option-icon" />
+                        Extract Key Points
+                      </span>
+                      <div class="option-desc">Highlight main takeaways</div>
+                    </div>
+
+                    
+                  
+                    
+
+                    <hr class="divider" />
+                  
+                    <div class="option-item auto-format-btn" data-title="Generate meeting notes">
+                        <span class="icon-label">
+                          <img src="/images/meeting_ai.svg" alt="Smart Format Icon" class="option-icon" />
+                          Generate Meeting Notes
+                        </span>
+                        <div class="option-desc">Structure into formal meeting notes</div>
+                      </div>
+
+              
+                  
+                  
+                    <div class="option-item grammar-btn" data-title="Fix spelling, grammar, and phrasing">
+                      <span class="icon-label">
+                        <img src="/images/fix_grammar.svg" alt="Fix Grammar Icon" class="option-icon" />
+                        Fix Grammar
+                      </span>
+                      <div class="option-desc">Correct spelling and structure</div>
+                    </div>
+                  
+                 
+                  
+                  
+                  <div class="option-item generate-opn" data-title="Generate Opening">
+                    <span class="icon-label">
+                      <img src="/images/open_ai.svg" alt="Emphasis Icon" class="option-icon" />
+                      Generate Opening
+                    </span>
+                    <div class="option-desc">Create engaging introduction</div>
+                  </div>
+
+                  <div class="option-item generate-close" data-title="Generate Closing">
+                    <span class="icon-label">
+                      <img src="/images/closing_ai.svg" alt="Emphasis Icon" class="option-icon" />
+                      Generate Closing
+                    </span>
+                    <div class="option-desc">Create strong conclusion</div>
+                  </div>
+
+                  <div class="option-item break-section" data-title="Break into Segments">
+                    <span class="icon-label">
+                      <img src="/images/segment_ai.svg" alt="Emphasis Icon" class="option-icon" />
+                      Break into Segments
+                    </span>
+                    <div class="option-desc">Create logical sections</div>
+                  </div>
+
+                </div>
+                  
+                <div class="response-container hidden" style="margin-top: 25px;">
+                    <div name="response" id="response-textarea" class="response-textarea">
+                        Generating response...
+                    </div>
+
+                    <!-- <textarea name="response" id="response-textarea" rows="8" placeholder="Generating response."></textarea> -->
+
+                    
+                    <!-- <div name="response" id="response-textarea" rows="8" placeholder="Generating response."></div> -->
+                    
+                    <div class="res-btn">
+                        <button disabled class="copy-btn_orig">Copy</button>
+                        <button disabled class="copy-btn">Replace</button>
+                        <button disabled class="copy-btn1 hidden">Replace</button>
+                        <button disabled class="add-to-note-btn">Add to Note</button>
+                        <button disabled class="add-to-script-btn hidden">Add to Prompter</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-container">
+                <div class="info-note hidden">Experience the power of AI to create automated notes, teleprompter scripts, summarize, and ask anything in real time. Uses web browser session.</div>
+
+                <!-- <div class="info-link-wrapper">
+                    <div class="info-link">About ProNoto AI <img src="images/ai-info-icon.svg" id="ai-info-icon" /> </div>
+                </div> -->
+            </div>
+        </div>
+        <!-- <div class="footer" id="footer-container" style="display:hidden">
+            <h4 id="credit-info">Credits used (0/3)</h4>               
+            <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" />
+            <span class="tooltip">The credits offer initial free access to AI feature. Upgrade to Plus for unlimited credits</span>
+        </div>
+         -->
+
+    </div>
+
+</body>
+
+
+</html>

@@ -1,0 +1,3120 @@
+body{
+	
+	overflow: hidden;
+	margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+#loadingOverlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #132127; /* dark */
+    z-index: 9999999;
+  }
+  
+
+.container-wrapper{
+	padding: 14px;
+	height: 100vh;
+	padding-top: 15px;
+	/* display: flex; */
+	/* flex-direction: column;
+	justify-content: center;
+	align-items: center; */
+	color: white;
+	position: relative;
+	box-sizing: border-box;
+    
+}
+
+.hidden-button {
+    display: none !important;
+}
+
+.disabled-btn {
+    opacity: 0.5;
+    
+    cursor: pointer;
+    /* display: none !important; */
+}
+
+
+
+.activity_notification1{
+	position: absolute;
+    bottom: 95px;
+    background: #23353D;
+    border-radius: 6px;
+    width: 80%;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    text-align: center;
+	display:none;
+	z-index:99999999999999999999999;
+    border: 1px #f6b640 solid;
+    /* border-radius: 2px; */
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+}
+
+.child-container{
+	width: 100%;
+	height:100%
+}
+
+.popup_backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(22, 30, 48, 0.6);
+    backdrop-filter: blur(5px); /* Add blur effect */
+    -webkit-backdrop-filter: blur(5px); /* For Safari */
+    display: none;
+    height: 100%;
+    width: 100%;
+    z-index:1001;
+
+}
+
+.plus_feature_popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #0f1c2a;
+    width: 290px;
+    padding: 18px 18px 20px;
+    color: #fff;
+    box-shadow: 0 16px 48px rgba(0,0,0,0.55);
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #1e3048;
+    font-weight: 500;
+    font-size: 16px;
+    display: none;
+    line-height: 1.5;
+    z-index: 1001;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.plus_feature_popup_title {
+    font-size: 17px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.3px;
+    margin-bottom: 8px;
+}
+
+.plus_feature_popup_desc {
+    font-size: 12.5px;
+    color: #8badc8;
+    line-height: 1.7;
+    margin-bottom: 6px;
+}
+
+#CancelBtn, #UpgradeBtn {
+    flex: 1;
+    border-radius: 10px;
+    padding: 10px 0;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    border: none;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    transition: opacity 0.15s;
+}
+
+#CancelBtn {
+    background: #1a2e42;
+    color: #7a90a8;
+    border: 1px solid #243550;
+}
+
+#CancelBtn:hover { opacity: 0.8; }
+
+#UpgradeBtn {
+    background: #F6B640;
+    color: #111;
+    font-weight: 800;
+}
+
+#UpgradeBtn:hover { opacity: 0.9; }
+
+.plus_feature_popup_1 {
+    position: fixed;
+    top: 45%;
+    transform: translateY(-50%);
+    background: #1d283d;
+    width: 320px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    padding: 20px 20px;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    z-index: 1001;
+        border: 1px solid #324158;
+  }
+  
+  .plus_feature_popup_title_1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-align: left;
+    color: #F6B640;
+  }
+  
+  .plus_feature_popup_desc_1.styled-desc {
+    text-align: left;
+    padding-left: 4px;
+  }
+  
+  .mindchat-examples {
+    margin: 8px 0;
+    padding-left: 18px;
+    list-style-type: disc;
+    color: #ddd;
+    line-height:1.8;
+  }
+  
+  .mindchat-popup-buttons {
+    margin-top: 20px;
+    text-align: right;
+  }
+
+   .ai-notes-popup-buttons {
+    margin-top: 20px;
+    text-align: right;
+  }
+  
+  #mindChatCancelBtn,
+  #mindChatUpgradeBtn,#mindChatTryNowBtn {
+    background: #3B5764;
+    border-radius: 6px;
+    padding: 8px 20px;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-left: 8px;
+  }
+  
+  #mindChatUpgradeBtn.highlighted-upgrade-btn {
+    background: #F6B640;
+    color: #000;
+    font-weight: bold;
+  }
+  
+  #mindChatTryNowBtn {
+    background: #F6B640;
+    color: #000;
+    font-weight: bold;
+  }
+  
+#aiNotesCancelBtn,
+#aiNotesUpgradeBtn,
+#aiNotesTryNowBtn {
+    background: #3B5764;
+    border-radius: 6px;
+    padding: 8px 20px;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+/* Highlighted Upgrade Button */
+#aiNotesUpgradeBtn.highlighted-upgrade-btn {
+    background: #F6B640;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Try Now Button */
+#aiNotesTryNowBtn {
+    background: #F6B640;
+    color: #000;
+    font-weight: bold;
+}
+
+#ai-cross-icon {
+  height: 24px;
+  width: 24px;
+  cursor: pointer;
+  display: none; /* controlled by JS */
+}
+
+
+#popout-icon {
+    height: 17px;
+    width: 17px;
+    cursor: pointer;
+    display: none;
+    margin-top: 2px;
+}
+
+#maximize-icon {
+    height: 16px;
+    width: 16px;
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+.ai-container, .login-container, .info-container{
+	margin: auto;
+	height:100%
+}
+
+.cross-icon {
+    height: 27px;
+    width: 27px;
+    cursor: pointer;
+    margin-left: 8px;
+    margin-right: 5px;
+    vertical-align: middle;
+    float: right;
+    margin-bottom:18px;
+  }
+  
+  .cross-icon_quick {
+    height: 27px;
+    width: 27px;
+    cursor: pointer;
+    margin-left: 8px;
+    margin-right: 5px;
+    vertical-align: middle;
+    float: right;
+    margin-bottom:18px;
+  }
+  
+
+.login-container{
+	padding-top: 40px;
+}
+
+.login-subcontainer{
+	text-align: center;
+	background-color: #293f49;
+	padding: 25px;
+	font-size: 14px;
+	border-radius: 5px;
+	line-height:21px;
+}
+
+a{
+	color: #f6b63f;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.login-container .already-logged-in{
+	margin-top: 20px;
+	border-top: 1px solid #4f758650;
+	padding-top: 20px;
+	margin-bottom: 10px;
+}
+
+
+
+.login-container button{
+	border: none;
+	border-radius: 5px;
+	padding: 10px;
+	width: 200px;
+	background-color: #4f7586;
+	cursor: pointer;
+	color: white;
+}
+.login-container button:hover {
+    background-color: #445c6c; /* Darker color on hover */
+}
+
+h2{
+	margin-top: 0;
+	text-align: center;
+	font-weight: normal;
+}
+
+
+.smart-web-select-container {
+    position: fixed;
+    bottom: 30px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    z-index: 999;
+       left: 50%; /* Position the left edge at the center of the page */
+    transform: translateX(-50%); /* Shift the element back by half its width to center it */
+}
+.left-buttons, .right-buttons {
+    display: flex;
+    align-items: center;  /* vertical center */
+    gap: 15px;             /* space between buttons */
+}
+
+.smart-web-select-container .icon {
+    margin-right: 13px;
+    vertical-align: bottom;
+}
+
+#reset-container1 {
+    margin-left: auto; /* Push the reset container to the right */
+    margin-bottom: 8px;
+}
+
+#reset-container1 .icon {
+    height: var(--icon-height, 24px); /* Set a specific height for the last icon */
+}
+
+
+#reset-container2 {
+    margin-left: auto; /* Push the reset container to the right */
+    margin-bottom: 8px;
+}
+
+#reset-container2 .icon {
+    height: var(--icon-height, 24px); /* Set a specific height for the last icon */
+}
+
+.auto-save-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    background: #f5eeff;;
+    cursor: pointer;
+}
+
+.auto-save-toggle:hover {
+    background: #ede8ff;
+}
+
+.toggle-label {
+    font-size: 13px;
+    color: #5a3ee6;
+    font-weight: 500;
+}
+
+/* Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 42px;
+    height: 22px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #cfc8ff;
+    transition: .25s;
+    border-radius: 999px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    transition: .25s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #6b4eff !important; /* purple ON */
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+}
+
+
+/* ── Input container: positioning only, no visual styling ── */
+.input-container {
+    position: absolute;
+    bottom: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95%;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+#ai-send-icon.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.w-8 {
+    width: 2rem;
+  }
+  
+  .h-8 {
+    height: 2rem;
+  }
+  
+.icon-circle {
+    background: linear-gradient(135deg, #f6b640, #ff5a36, #ff4f81);
+    padding: 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+#ai-buddy-image {
+    width: 45px;
+    height: 45px;
+    display: block;
+    object-fit: contain;
+       align-items: center;
+    justify-content: center;
+}
+
+#ai-buddy-container {
+    display: flex;
+    align-items: center;   /* vertical center */
+    gap: 6px;              /* spacing between icon + text */
+}
+
+/* Hide initially if needed */
+#ai-buddy-container.hidden {
+    display: none;
+}
+
+#ai-buddy-text {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+
+
+/* ── The visual pill ── */
+.textarea-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    background: #19273A;
+    border: 1px solid #2a3a52;
+    border-radius: 12px;
+    box-sizing: border-box;
+    width: 100%;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.textarea-wrapper:focus-within {
+    border-color: #F6B640;
+    box-shadow: 0 0 0 2px rgba(246,182,64,0.12);
+}
+
+/* ── Plus icon ── */
+#ai-input-icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    opacity: 0.55;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+#ai-input-icon:hover { opacity: 0.9; }
+
+/* ── Textarea ── */
+#input-textarea {
+    flex: 1;
+    min-width: 0;
+    height: 20px;
+    min-height: 20px;
+    max-height: 120px;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    overflow-y: hidden;
+    color: #dce4ee;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: inherit;
+}
+#input-textarea::placeholder { color: #506070; }
+#input-textarea::-webkit-scrollbar { display: none; }
+#input-textarea { scrollbar-width: none; }
+
+/* ── Send button ── */
+#ai-send-icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    padding: 6px;
+    background: #f6b640;
+    border-radius: 8px;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.15s;
+}
+#ai-send-icon.disabled { opacity: 0.35; pointer-events: none; }
+#ai-send-icon:hover:not(.disabled) { background: #e0a030; }
+
+/* ── Stop button ── */
+#ai-stop-icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    padding: 5px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: none;
+}
+
+.input-container textarea::placeholder, .options-container .button-placeholder, #response-textarea::placeholder {
+    color: #6b7a8d;
+}
+
+/* Hide scrollbar track on the textarea while keeping it scrollable */
+#input-textarea::-webkit-scrollbar { width: 0; background: transparent; }
+#input-textarea { scrollbar-width: none; }
+
+/* .options-container{
+	margin: auto;
+    display: block;
+    border-radius: 6px;
+    background-color: #2B4049;
+    padding: 15px;
+} */
+
+.options-container {
+    position: fixed;
+    top: 40%; /* vertically center */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-height: 70vh;            /* Set max height */
+    overflow-y: auto;             /* Show scrollbar when needed */
+    overflow-x: hidden;           /* Prevent horizontal scroll */
+    background: #162032;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    border: 1px solid #3a4559;
+    padding: 20px;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-family: Arial, sans-serif;
+  
+    /* Optional scrollbar styling */
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #f6b640 transparent; /* thumb color only */
+
+  }
+  
+  .options-container::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .options-container::-webkit-scrollbar-track {
+    background: transparent; /* ✅ No visible track */
+
+  }
+  
+  .options-container::-webkit-scrollbar-thumb {
+    background-color: #f6b640;
+    border-radius: 4px;
+    border: none; /* No extra border */
+  }
+  
+.option-desc
+{
+	font-size: 10px;
+	margin-bottom: 0;
+}
+.options-container button {
+    background-color: #25364A;
+    border: 1px solid #3A4558;
+    padding: 10px;
+    HEIGHT:50PX;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    width: 48%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    margin-left: 4px;
+    font-size: 12px;
+    transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.popup-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(22, 30, 48, 0.6);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    z-index: 9999;
+  }
+
+  
+.options-container button:hover {
+    /* border-color: #F6B640; 
+    color: #ffffff; 
+    box-shadow: 0 2px 6px rgba(246, 182, 64, 0.5);  */
+
+    color: #ffffff; /* Optional: set text color to ensure readability */
+    background-color: #2E4A6F;
+    transform: scale(1.02);
+box-shadow: 0 4px 12px rgba(79, 117, 134, 0.4);
+}
+
+.response-textarea {
+    position: relative;
+    font-size: 16px;
+    font-family: "Helvetica Neue", Arial, sans-serif;}
+
+.blinking-cursor {
+    display: inline-block;
+    width: 9px; /* Adjust the width for thickness */
+    height: 1em; /* Adjust the height to match the text */
+    background-color: white; /* Cursor color */
+    animation: blink 0.4s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+
+
+.translate-btn{
+	position: relative;
+}
+
+#translate-select {
+    position: absolute;
+    right: 13px;
+    top: 15px;
+    border-radius: 4px;
+    width: 70px; /* Allows the element to expand based on content */
+    box-sizing: border-box; /* Ensures padding and border are included in the width */
+}
+
+#response-textarea {
+    width: 100%;
+    padding: 0;
+    background-color: #293f49;
+    border: 1px solid #324c58;
+    border-radius: 5px;
+    color: white;
+    resize: none;
+    cursor: auto;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.response-textarea {
+    box-sizing: border-box;
+    padding: 15px; /* Increased padding for better spacing */
+    border-radius: 5px 16px 16px 16px; /* Slightly larger radius for a softer look */
+    line-height: 1.7em; /* Increased line height for better readability */
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Oxygen, Open Sans, sans-serif;
+    font-size: 16px; /* Larger font size for easier reading */
+    white-space: normal;
+    background: #242f45; /* Your existing background color */
+    color: #e6e6e6; /* Light gray text for better contrast */
+    float: left;
+    margin-bottom: 20px;
+    max-width: 85%; /* Retained max-width */
+    min-width: 300px; /* Added min-width to avoid cramped text */
+    border: 1px solid #2a3a54; 
+    margin: 3px 0;
+}
+
+.response-textarea-sec{
+display: flow-root;
+margin-top:12px;
+margin-right:8px;
+}
+
+.response-textarea-my-query{
+	float:right;
+	 background: #d4a853;
+    /* border: 1px #4F7586 solid; */
+    text-align: right;
+	margin-right: 10px;
+		max-width:75%;
+        line-height: 1.6em; /* Increased line height for better readability */
+
+        font-size: 14px; /* Larger font size for easier reading */
+        color: #10192b; /* Light gray text for better contrast */
+        padding: 10px; /* Increased padding for better spacing */
+        border-radius: 16px 16px 5px 16px;
+
+
+
+}
+
+.response-textarea-btns{
+	text-align:right;
+	    margin-top: 10px;
+}
+
+.response-textarea-my-avatar img{
+	width:32px;
+	margin-top: 5px;
+}
+
+.response-textarea-avatar img{
+	width:55px;
+        margin-left: -10px;
+}
+
+.response-textarea-btns img{
+	margin-left: 16px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.response-container{
+	height: calc(100% - 130px);
+    overflow-y: scroll;
+    overflow-x: hidden;
+	    
+		   
+}
+
+#response-textarea:focus-visible{
+	outline: none;
+	caret-color: white;
+}
+
+.hidden{
+	display: none;
+}
+.invisible{
+	visibility: hidden;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+    box-shadow: none;
+}
+
+::-webkit-scrollbar{
+	width: 4px;
+	background-color: transparent;
+}
+
+
+::-webkit-scrollbar-thumb{
+    background-color: #F6B640; /* Soft light gray with transparency */
+    border-radius: 5px; /* Rounded edges for a smoother look */
+    outline: none;
+}
+
+
+
+#input-textarea::-webkit-scrollbar {
+    width: 2px; /* Set scrollbar width for WebKit browsers */
+}
+
+
+#input-textarea ::-webkit-scrollbar-thumb{
+    background-color: #F6B640; /* Soft light gray with transparency */
+    border-radius: 2px; /* Rounded edges for a smoother look */
+    outline: none;
+}
+
+.res-btn button{
+	width: 50%;
+	padding: 10px;
+	border: none;
+	border-radius: 5px;
+	color: white;
+	cursor: pointer;
+}
+
+.res-btn{
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	margin-top: 5px;
+}
+
+
+  
+.response-container button:disabled{
+	background-color: #a5acaf;
+	cursor: not-allowed;
+}
+
+.info-container{
+	position: absolute;
+	width: 100%;
+    padding: 0 14px;
+	bottom: 10px;
+    left: 0;
+    box-sizing: border-box;	
+}
+.response-textarea-avatar{
+	float: left;
+    /* margin-right: 10px; */
+}
+
+.response-textarea-my-avatar{
+	float: right;
+   
+}
+
+/* focus ring handled by .textarea-wrapper:focus-within */
+
+.info-note{
+	border-radius: 5px;
+	padding: 10px;
+	box-sizing: border-box;
+	background-color: #293f49;
+	text-align: center;
+}
+
+.info-link{
+	padding-top: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.info-link img{
+	margin-left: 5px;
+}
+
+.info-link-wrapper{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+}
+
+/* .login-to-chatgpt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+} */
+
+.logo-container {
+    margin-bottom: 20px;
+}
+
+.logo-container img {
+    max-width: 50px;
+    max-height: 50px;
+    filter: brightness(0) invert(1); /* Make the image white */
+}
+
+/* Add any additional styling as desired */
+
+
+
+
+.login-button {
+    background-color: #F6B640;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+	width:200px;
+}
+
+.login-button:hover {
+    background-color: #E5A338; /* Darken on hover */
+}
+
+.larger-text {
+    font-size: 16px;
+	font-weight: bold;
+}
+
+.smaller-text {
+    font-size: 12px;
+}
+
+.info-link img#ai-info-icon {
+    width: 15px;
+    height: 15px;
+}
+
+.arrow {
+  border: solid #fff8f8;
+    border-width: 0 3px 3px 0;
+    display: inline-block;
+    padding: 3px;
+    float: right;
+    margin-top: 5px
+}
+
+.right {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+.left {
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg);
+}
+
+.up {
+  transform: rotate(-135deg);
+  -webkit-transform: rotate(-135deg);
+}
+
+.down {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+
+.pagefusion-tooltip{
+background: #2B4B5C !important;
+border-radius: 4px !important;
+color:#fff !important;
+text-transform : initial !important;
+border:none !important;
+line-height:20px !important;
+padding:5px 10px !important;
+box-shadow:0 4px 6px rgba(0, 0, 0, 0.2) !important;
+font-size:12px  !important;
+width:fit-content!important;
+z-index:9999999999999 !important;
+}
+
+
+/* #related_prompts{
+    margin-top: -5px;
+font-size: 12px;
+margin-bottom: 5px;
+margin-left: 5px;
+cursor: pointer;
+padding-top: 10px;
+padding-bottom: 10px;
+} */
+
+.disabled-btn {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+
+#quick_prompts{
+    font-size: 14px;
+    font-weight:400;
+    /* margin-bottom: 5px; */
+    margin-left: 5px;
+    cursor: pointer;
+    /* padding-top: 10px; */
+    /* padding-bottom: 10px; */
+}
+
+
+
+#smart-web-select{
+	float:left;
+    display: flex;
+    align-items: center;
+
+}
+
+#smart-web-select:hover, #select-note-icon:hover, #file-upload-icon:hover{
+    color: #F6B640;
+
+}
+#smart-web-select1{
+	float:left;
+}
+/* 
+#reset-container{
+	float: right;
+    margin-right: 6px;
+    height: 15px;
+    cursor: pointer;
+}
+#reset-container1{
+	float: right;
+    margin-right: 6px;
+    height: 15px;
+    cursor: pointer;
+} */
+.hidden-content {
+    display: none;
+}
+
+#command-icon{
+	position: absolute;
+    right: 55px;
+    /* top: 18px; */
+    fill: white;
+    cursor: pointer;
+    transition: transform 0.3s ease; 
+}
+#command-icon:hover {
+    transform: scale(1.20);
+  }
+
+
+
+#commandOptionList {
+    position: absolute;
+    right: 23px;
+    bottom: 140px;
+    background: #1d373f;
+    border: 1px solid #44606c;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    width: 250px;
+    z-index: 9999;
+    display: none;
+    text-align: left;
+    padding: 8px 0;
+}
+
+.command-icon {
+    width: 16px;
+    height: 16px;
+    opacity: 0.9;
+}
+
+.commandOptionHeading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #9fc7dd;
+    padding: 6px 16px;
+    margin-bottom: 4px;
+}
+
+.commandOptionItem {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 20px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.commandOptionItem i {
+    width: 16px;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.commandOptionItem:hover {
+    background-color: #355361;
+}
+
+/* #commandOptionList .commandOptionItem{
+	     border-bottom: 1px #729FB4 solid; 
+    padding: 10px;
+} */
+/* 
+#commandOptionList .commandOptionItem:last-child{
+	     border-bottom: none 
+}
+
+.commandOptionItem:hover {
+    background-color: #F6B640;
+    color: white;
+} */
+/* 
+.popup_backdrop { 
+position: absolute;
+top: 0;
+background: rgba(22, 30, 48, 0.6);
+border-radius: 4px;
+padding: 20px;
+display: none;
+height: 100%;
+width: -webkit-fill-available;
+} */
+
+.file_select_popup {
+    position: absolute;
+    top: 20%;
+    background: #25364A;
+    width: 340px;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    color: #fff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
+  
+    border: 1px #3b5663 solid;
+    font-weight: 500;
+    font-size: 16px;
+    
+}
+
+#file_select_btn {
+    background: #F6B640;
+    border-radius: 6px;
+    padding: 8px 30px;
+    color: #080808;
+    border: none;
+    /* font-family: 'Roboto'; */
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* #file-upload-icon{
+	float:left
+} */
+
+.response-textarea-content .related-question{
+	cursor:pointer;
+	color:#F6B640;
+	margin-top: 5px;
+}
+
+.response-textarea-content .top-question{
+	cursor:pointer;
+	color:#F6B640;
+	margin-top: 5px;
+}
+
+
+.mention-menu {
+    position: absolute;
+    top: 30%;
+	/* margin-top: 20%; */
+    transform: translateY(-30%);
+    background: #25364A;
+    width: 75%;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 21px;
+    padding-bottom: 10px;
+    color: #fff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    border: 1px #3b5663 solid;
+    /* font-weight: 700; */
+    font-size: 13px;
+    max-height: 60vh;
+    overflow-y: hidden;
+}
+
+.mention-menu .mention-menu-item{
+	 border-bottom: 1px #445258 solid; 
+    padding: 10px;
+}
+.mention-menu .mention-menu-item .note-date{
+	text-align: right;
+    cursor: pointer;
+    display: inline-block;
+    float: right;
+    position: relative;
+	color: #BDBDBD;
+    font-size:  11px;
+}
+.mention-menu .mention-menu-item .note-title{
+color: #fff;
+    display: inline-block;
+    border: none;
+    width: calc(100% - 55px);
+    cursor: pointer;
+
+    font-size: 14px;
+    line-height: 19px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-bottom:2px;
+}
+
+
+.mention-menu .mention-menu-item .note-desc{
+
+    border: none;
+    width: 100%;
+    
+    cursor: pointer;
+    resize: none;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    white-space: normal;
+
+    font-style: normal;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 16px;
+    text-align: justify;
+ 
+    color: #BDBDBD;
+}
+
+.mention-menu .mention-menu-item:last-child{
+	     border-bottom: none 
+}
+
+.mention-menu-item:hover {
+    background-color: #324c58;
+
+}
+
+.mention-title{
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 13px;
+    margin-top: -12px;
+    font-size:16px;
+}
+
+/* #select-note-icon{
+	float:left
+} */
+
+
+#file-upload-icon, #select-note-icon {
+    display: flex;
+    align-items: center;
+    float: left;
+  
+}
+
+
+.mention-items-sec{
+	max-height: 500px;
+    overflow-y: auto;
+}
+
+#searchClose {
+    position: absolute;
+    right: 20px;
+    top: 61px;
+    cursor: pointer;
+    display: none;
+}
+	
+	#search_note {
+ 
+  height: 30px;
+    background: #25364A;
+    color: #AFAFAF;
+    border: 1px #4F7586 solid;
+    border-radius: 6px;
+    width: 87%;
+    padding-left: 17px;
+    padding-right: 10px;
+    margin-bottom: 8px;
+    margin-top:2px;
+    margin-left:7px;
+}
+
+
+
+#newfeature1 {
+    display: none; /* Initially hide the dot */
+    width: 24px;
+}
+#newfeature2 {
+    display: none; /* Initially hide the dot */
+    width: 24px;
+}
+
+/* Styles for the toggle container */
+.toggle-container {
+    position: absolute;
+    bottom: 43px; /* Adjust the distance from the bottom */
+    left: 3%; /* Adjust the distance from the right */
+    display: flex;
+    align-items: center;
+    z-index: 1000; /* Ensure it's above other content */
+}
+
+/* Styles for the toggle switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 24px; /* Adjust width */
+    height: 15px; /* Adjust height */
+    margin-right: 5px; /* Adjust margin as needed */
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+
+.mode-button-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: fixed;
+    bottom: 34px;
+    /* left: 50%; */
+    /* transform: translateX(-50%); */
+    /* background-color: rgba(0, 0, 0, 0.6); */
+    padding: 10px 0px;
+    border-radius: 12px;
+    z-index: 999;
+}
+
+
+  .mode-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 6px; /* space between text and icon */
+    padding: 6px 16px;
+    font-size: 13px;
+    border: 1px solid #4F7586;
+    background-color: transparent;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .mode-button img {
+    width: 16px;
+    height: 16px;
+    /* position: absolute; */
+    bottom: 42px; /* distance from bottom of button */
+    left: 10px;   /* optional, adjust horizontal position */
+}
+  
+  
+  .mode-button:hover {
+   
+
+
+      background: #008055; 
+    
+    /* Slightly increase the border prominence if desired */
+    border-color: #006644 !important; 
+  }
+  
+.mode-button:not(.green-gradient-mode).selected {
+    
+
+        background-color: #009966;
+    border: 1px solid #4CAF50 !important;
+    color: #fff !important;
+}
+  
+  .mode-button-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  
+  
+  
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 15px; /* Adjust border-radius */
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 10px; /* Adjust height */
+    width: 10px; /* Adjust width */
+    left: 3px; /* Adjust position */
+    bottom: 2.5px; /* Adjust position */
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #F6B640;
+}
+
+input:checked + .slider:before {
+    transform: translateX(7px); /* Adjust translation */
+}
+
+.slider.round {
+    border-radius: 15px; /* Adjust border-radius */
+}
+
+.toggle-label {
+    color: #000; /* White color */
+    font-size: 11px; /* Adjust font size */
+}
+#reset-container1 {
+    display: flex;
+    align-items: center;
+    gap: 7px; /* Space between the buttons */
+}
+
+#reset-container2 {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Space between the buttons */
+}
+
+#daily-credits-button {
+    border: 1px solid #6e4234;
+    background-color: #312c37;
+    border-radius: 10px;
+    color: #fa7315;
+    font-size: 0.75rem;
+    height: 31px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#daily-credits-button img {
+    width: 13px;
+    height: 13px;
+}
+#daily-credits-count {
+    font-size: 12px;
+}
+
+
+
+.info-icon[title]::after {
+    content: attr(title); /* Show title text on hover */
+    position: absolute;
+    top: calc(100% + 5px); /* Position below button */
+    left: 0;
+    width: max-content; /* Adjust width as needed */
+    background-color: #fff; /* Background color */
+    color: #333; /* Text color */
+    font-size: 10px; /* Font size */
+    padding: 5px; /* Padding */
+    border: 1px solid #ccc; /* Border */
+    border-radius: 4px; /* Border radius */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Box shadow */
+    opacity: 0; /* Initially hidden */
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1; /* Ensure above other content */
+}
+
+.info-icon:hover::after {
+    opacity: 1; /* Show info text on hover */
+}
+
+
+
+
+/* #new-chat-button {
+    height: 30px;
+    margin-right: 8px;
+    margin-bottom: 3px;
+    border-radius: 10px;
+    border: 1px solid #4F7586;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 0 10px;
+    font-size: 13px;
+    font-weight: medium;
+    color: white;
+} */
+
+#new-chat-button:hover {
+    border-color: #F6B640;
+    background-color: #F6B640;
+    color:white;
+    font-size: 13px;
+    font-weight: medium;
+}
+
+.related-prompts-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Distribute space between the elements */
+    margin-top: -5px;
+    margin-bottom: 0px;
+    margin-left: 5px;
+    padding-top: 5px;
+    padding-bottom: 0px;
+}
+
+.quick-prompts-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Distribute space between the elements */
+    margin-top: -5px;
+    margin-bottom: 0px;
+    margin-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+#related_prompts {
+    font-size: 14px;
+    font-weight:400;
+    cursor: pointer;
+}
+
+
+
+.info-icon {
+    width: 12px;
+    height: 12px;
+    margin-bottom: -2px;
+    margin-left: 0px;
+}
+
+.buttons-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.web-view-icon-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 9px 5px 5px;
+    background: rgba(246, 182, 64, 0.08);
+    border: 1px solid rgba(246, 182, 64, 0.25);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.18s, border-color 0.18s, box-shadow 0.18s;
+    margin-bottom: 0px;
+    margin-top: -4px;
+}
+.web-view-icon-container:hover {
+    background: rgba(246, 182, 64, 0.18);
+    border-color: rgba(246, 182, 64, 0.6);
+    box-shadow: 0 0 8px rgba(246, 182, 64, 0.2);
+}
+
+.icon-circle {
+    background: linear-gradient(135deg, #f6b640, #ff5a36);
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.web-view-icon {
+    width: 14px;
+    height: 14px;
+    display: block;
+}
+
+.web-view-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #c8a84b;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+}
+
+
+/* CSS for the notification box */
+#webViewNotification {
+    position: fixed;
+    background: #2B4B5C;
+    border-radius: 8px;
+    padding: 10px 20px;
+    color: #fff;
+    line-height: 20px;
+    font-size: 13px;
+    display: none; /* Hidden by default */
+    z-index: 9999; /* Ensure it is on top of other content */
+    width: auto;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: absolute; /* Allow precise positioning */
+}
+
+/* Styling for <pre> to display a black background */
+pre {
+    background-color: #2e2e2e; /* Dark background color */
+    color: #f8f8f2; /* Light text color for contrast */
+    padding: 10px; /* Add some padding */
+    border-radius: 5px; /* Rounded corners */
+    overflow-x: auto; /* Enable horizontal scrolling for long lines */
+    font-family: 'Courier New', Courier, monospace; /* Monospaced font */
+    font-size: 14px; /* Adjust font size */
+    white-space: pre-wrap; /* Preserve whitespace and allow wrapping */
+}
+
+/* Styling for <code> inside <pre> */
+pre code {
+    background: none; /* Ensure <code> doesn't override <pre> styles */
+    color: inherit; /* Inherit color from <pre> */
+}
+
+/* Styling for inline <code> */
+code {
+    background-color: #f4f4f4; /* Light gray background for inline code */
+    color: #333; /* Darker text color */
+    padding: 2px 4px; /* Add padding for inline code */
+    border-radius: 3px; /* Rounded corners */
+    font-family: 'Courier New', Courier, monospace; /* Monospaced font */
+    font-size: 14px; /* Adjust font size */
+}
+
+
+#webViewNotification::before {
+    content: '';
+    position: absolute;
+    bottom: 100%; /* Position the arrow above the notification */
+    right: 7px;
+    transform: translateX(-50%);
+    border-width: 10px;
+    border-style: solid;
+    border-color: transparent transparent #324C57 transparent;
+}
+
+#webViewNotificationClose {
+    background: #F6B640;
+    border-radius: 6px;
+    color: #fff;
+    border: none;
+    padding: 7px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.plus-icon {
+    width: 12px; /* Adjust size as needed */
+    height: 12px; /* Adjust size as needed */
+    position: absolute;
+    right: 55px; /* Adjust the distance from the right edge of the button */
+    top: 50%; 
+    transform: translateY(-50%); /* Vertically center the icon */
+}
+
+.mode-button .plus-icon_1,
+.mode-button .plus-icon_ai-notes {
+    position: absolute;
+    top: -2px;   /* adjust as needed */
+    right: -3px; /* adjust as needed */
+    width: 13px;
+    height: 13px;
+    pointer-events: none;
+    display: none;
+}
+
+
+.askai-mode-btn .plus-icon_1 {
+    position: absolute;
+    top: -2px;   /* adjust as needed */
+    right: -5px; /* adjust as needed */
+    width: 13px;
+    height: 13px;
+    pointer-events: none;
+    display: none;
+}
+
+
+  
+#commandOptionList_1 {
+    position: absolute;
+    background: #25364A;
+    border: 1px solid #729FB4;
+    box-shadow: 0px 4px 6px rgba(67, 73, 97, 0.08);
+    color: #fff;
+    border-radius: 4px;
+    font-size: 12px;
+    display: none;
+    cursor: pointer;
+    z-index: 11111111;
+    text-align: left;
+    min-width: 70px;
+    width: max-content;
+    padding: 5px 0;
+    top: auto;
+    bottom: 100%;
+    margin-bottom: 4px;
+}
+
+.dropdown-option {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+
+/* .dropdown-option:hover {
+    background-color: #3a515e;
+} */
+
+.option-icon {
+    width: 14px; /* Adjust as needed */
+    height: 18px; /* Adjust as needed */
+    margin-right: 11px; /* Space between icon and text */
+}
+
+
+.response-textarea h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+/* Remove margin-top for the first h2 */
+.response-textarea h3:first-of-type {
+    margin-top: 2px;
+}
+
+.response-textarea p {
+    margin-top: 0;
+    margin-bottom: 10px;
+    white-space: normal;
+}
+
+.response-textarea ul {
+    margin: 10px 0 10px 20px;
+    padding: 0;
+}
+
+.response-textarea ul li {
+    margin-bottom: 5px;
+}
+
+.response-container {
+    scroll-behavior: smooth;
+}
+
+/* Style for the page title container */
+.page-title-container {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border: 1px solid #4f7586;
+    border-radius: 8px;
+    background: rgba(22, 30, 48, 0.8); /* Slightly darker */
+    color: #fff; /* White text for contrast */
+    font-weight: 600;
+    font-size: 14px;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+
+/* Style for the page icon */
+.page-icon {
+    width: 17px;
+    height: 17px;
+    margin-right: 8px;
+}
+
+.page-title-text {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.ai-label {
+    font-size: 12px;
+    font-weight: normal;
+    opacity: 0.8;
+    margin-right: 8px;
+}
+.hidden {
+    display: none;
+}
+
+.noto-ai-top-section {
+    display: flex
+;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 7px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+.noto-ai-header {
+    text-align: left;
+    margin: 0; /* reset negative margin */
+    flex: 1;
+}
+.noto-divider {
+    height: 1px;
+    background-color: #2a3a54; /* light grey */
+    width: 100%;
+}
+
+  
+  .ai-logo-animated {
+    width: 40px;
+    height: 40px;
+    animation: gentle-pulse 2s ease-in-out;
+    margin: 0 auto 12px;
+    display: block;
+  }
+  
+  .noto-ai-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+  
+  .highlight-noto {
+    color: #f6b640;
+  }
+  
+  .noto-ai-description {
+    font-size: 14px;
+    color: #8b99ad;
+    max-width: 320px;
+    line-height: 1.4;
+  }
+
+  .noto-ai-description strong {
+    font-weight: 600;
+  }
+
+  .ai-icon-wrapper {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px; /* spacing between icons */
+    z-index: 9999; /* optional, to ensure it's on top */
+  }
+  
+  @keyframes gentle-pulse {
+    0% { 
+      transform: scale(0.95);
+      opacity: 0.8;
+    }
+    50% { 
+      transform: scale(1.05);
+      opacity: 1;
+    }
+    100% { 
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .plus_feature_popup > div > button {
+    background-color: transparent;
+    border: 1px solid #4F7586;
+    color: white;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-size: 14px;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .plus_feature_popup > div > button:hover {
+    background-color: #F6B640;
+    color: #1a2b36;
+    border-color: #F6B640;
+  }
+
+  .tooltip-wrapper {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .info-icon {
+    width: 16px;
+    cursor: pointer;
+  }
+  
+  .custom-tooltip {
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2B4B5C;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    width: 260px;
+    font-size: 14px;
+    line-height: 1.4;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  .custom-tooltip strong {
+    font-weight:500;
+
+  }
+  
+  .tooltip-wrapper:hover .custom-tooltip {
+    display: block;
+  }
+  
+  .custom-tooltip hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 8px 0;
+  }
+  
+  .custom-tooltip .powered {
+    font-size: 12px;
+    color: gray;
+  }
+  
+  .custom-tooltip ul {
+    list-style-type: disc;
+    padding-left: 16px;
+    margin: 0;
+  }
+  
+  .custom-tooltip .powered {
+    font-size: 11px;
+    color: #aaa;
+  }
+  
+
+
+  .prompt-container-wrapper {
+    position: relative;                 /* Stay in flow under .noto-divider */
+    display: flex;
+    flex-wrap: wrap;                   /* Wrap items if needed */
+    gap: 14px;
+    margin: 30px auto 0 auto;
+    justify-content: space-between;
+  
+    width: 95%;
+    max-width: 900px;
+  
+    max-height: calc(100vh - 200px);   /* Responsive height */
+    overflow: hidden;                  /* Hide both vertical and horizontal scrollbars */
+  }
+  
+.prompt-container-wrapper > * {
+    transition: transform 0.2s ease;
+  }
+  
+  /* .prompt-container-wrapper > *:hover {
+    transform: scale(1.05);
+  } */
+  
+.prompt-box {
+    flex: 1;
+    background-color: #232f45;
+    border-radius: 8px;
+    padding: 16px 14px;
+    color: white;
+}
+
+.prompt-title {
+    font-size: 14px;
+    font-weight: 400;
+    color: #f0f2f5;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.prompt-item {
+    font-size: 14px;
+    color: #8b99ad;
+    PADDING:12px;
+    padding-bottom:4px;
+    padding-left: 0px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.prompt-item:hover {
+    color: #fff; /* optional hover highlight */
+    /* background-color: #323D50; */
+}
+
+.prompt-icon-box {
+    background-color: transparent;
+    padding: 5px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.more-hint {
+    font-size: 12px;
+    color: #d3d3d3;
+    margin-top: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+    padding: 4px 0px; /* optional base padding */
+    border-radius: 6px; /* optional rounded corners */
+    color: #f6b640;
+        text-decoration: none;
+
+}
+
+.more-hint:hover {
+
+        text-decoration: underline;
+
+}
+
+
+
+.prompt-icon {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .noto-keyboard-hint {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    width: 300px;
+    transform: translateX(-50%);
+    display: none;
+;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #6b7280;
+    z-index: 999;
+ 
+}
+  
+  
+  .hint-icon {
+    width: 16px;
+    height: 16px;
+  }
+  
+  #updateTooltip {
+    pointer-events: none;
+  }
+  
+  .ai-section {
+  position: relative;
+}
+
+
+
+.ai-action-bubbles {
+    position: absolute;
+    top: 50%;                      /* center vertically */
+    left: 50%;                     /* center horizontally */
+    transform: translate(-50%, -55%); /* adjust slightly upward */
+
+    width: 88%;
+    padding: 10px 25px;
+    z-index: 10;
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bubble-button {
+    flex: 1;                    /* 👈 EACH BUTTON TAKES EQUAL WIDTH */
+    background: #19273A;
+    color: #f0f2f5;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 11px;
+    border-radius: 10px;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+        line-height: 21px;
+}
+
+
+.bubble-button.color1 { background: #312c37;border:1px solid #f9731620}
+.bubble-button.color2 { background: #2b2d4c;border:1px solid  #c27aff20}
+.bubble-button.color3 { background: #1f304c;border:1px solid #51a2ff20 }
+.bubble-button.color4 { background: #322b3d;border:1px solid #ff646720 }
+
+
+
+body.maximized-mode .bubble-button {
+    padding: 20px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.bubble-button:hover {
+  background: #1E4050;
+  transform: scale(1.05);
+}
+
+.bubble-button .emoji {
+  margin-right: 4px;
+}
+
+.bubble-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+
+/* 1. Styles for the Menu Container (Replaces inline styles on #settingOptionList) */
+
+.menu-title {
+    /* Padding matches menu items but distinguishes it */
+    padding: 8px 12px 6px 12px; 
+    font-size: 11px; /* Smaller font for a title/label feel */
+    font-weight: 500;
+    color: #A0B0C0; /* Lighter/muted color for the label */
+    border-bottom: 1px solid rgba(216, 216, 216, 0.1); /* Subtle separator line */
+    margin-bottom: 4px; /* Space between title and first item */
+    text-transform: uppercase; /* Makes it look more like a category label */
+    letter-spacing: 0.5px;
+    cursor: default; /* Ensure it doesn't look clickable */
+}
+
+
+/* 1. Menu Container Styles (#ai-options-menu) */
+#ai-options-menu {
+    /* Positioning relative to the icon wrapper */
+    position: absolute;
+    right: 90px; /* Adjusted right position */
+    top: 34px;  /* Adjusted top position */
+    z-index: 99999999; /* High Z-index */
+    display: none; /* Hidden by default */
+
+    /* Appearance and Sizing */
+    width: 150px; /* Fixed width */
+    background: #19273A;
+    color: #F0F8FF;
+    border-radius: 4px;
+    font-size: 13px;
+    border: 0.936869px solid rgba(216, 216, 216, 0.1);
+    box-sizing: border-box; 
+    
+    /* FIX for vertical stacking: Use flexbox and column direction */
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. Individual Menu Item Styles (.ai-menu-item) */
+.ai-menu-item {
+    /* Ensures clickability and proper width */
+    width: 100%; 
+    box-sizing: border-box; 
+    padding: 8px 12px;
+    white-space: nowrap;
+    cursor: pointer;
+    background: #19273A;
+    transition: background-color 0.1s ease;
+
+    /* Aligning icon, text, and status (checkmark) */
+    display: flex; 
+    align-items: center;
+    justify-content: space-between; /* Space out icon/label and status */
+}
+
+/* 3. Icon Alignment (.menu-icon-wrapper and .menu-view-icon) */
+.menu-icon-wrapper {
+    margin-right: 8px; /* Space between icon and text */
+    /* Ensure icon and label stay together */
+    display: inline-flex; 
+    align-items: center;
+}
+
+.menu-view-icon {
+    height: 14px; 
+    width: 14px;
+    opacity: 0.8;
+}
+
+/* 4. Selected State (.is-selected) */
+.ai-menu-item.is-selected {
+    /* Highlight the selected option */
+    background-color: #3C4757; 
+    color: #F6B640; /* Orange/Gold color for selected text */
+    font-weight: bold;
+}
+
+/* 5. Status Indicator (Checkmark) */
+.ai-menu-item.is-selected .menu-status::after {
+    content: '✓'; /* Checkmark symbol */
+    color: #F6B640;
+    margin-left: 10px; /* Space from the menu label */
+}
+
+/* 6. Hover State */
+.ai-menu-item:hover {
+    background-color: #3C4757; 
+}
+
+/* Optional: Ensure the label doesn't push the icon too far if it's too long */
+.ai-menu-item .menu-label {
+    margin-right: auto; /* Allows status to align to the right */
+}
+/* Existing CSS for the mode button group (no change needed here) */
+#note-mode-selector {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    /* bottom: 44px; */
+    bottom:155px;
+    left: 0%;
+    z-index: 1000;
+}
+
+#askai-mode-selector {
+    display: flex;
+    gap: 10px;
+    /* position: absolute; */
+    /* bottom: 44px; */
+   
+    left: 3%;
+    z-index: 1000;
+}
+
+/* Existing CSS for the unselected button (no change needed here) */
+.note-mode-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+    border: 1px solid #4F7586;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.50);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Existing CSS for hover (no change needed here) */
+.note-mode-btn:hover {
+    background-color: #2E4A6F;
+    border:1px solid #4CAF50
+}
+
+/* 🌟 UPDATED: CSS for the SELECTED (Active) Button (Green Background) 🌟 */
+.note-mode-btn.active-mode {
+    background-color: #4CAF50; /* Distinct Green Background */
+    border-color: #4CAF50;      /* Green Border */
+    color: #ffffff;             /* White Text */
+}
+
+/* Existing CSS for image (no change needed here) */
+.note-mode-btn img {
+    width: 16px;
+    height: 16px;
+    /* margin-right: 5px; */
+    /* filter: invert(1);  */
+}
+
+
+.askai-mode-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 11px;
+    font-size: 13px;
+    border: 1px solid #293a54;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.50);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+/* Existing CSS for hover (no change needed here) */
+.askai-mode-btn:hover {
+    background-color: #2E4A6F;
+    /* border:1px solid #4CAF50 */
+}
+
+/* 🌟 UPDATED: CSS for the SELECTED (Active) Button (Green Background) 🌟 */
+.askai-mode-btn.active-mode {
+background-color: #4f402c;
+    border:1px solid #845b15;
+    color:#ffba00;
+}
+
+/* Existing CSS for image (no change needed here) */
+.askai-mode-btn img {
+    width: 16px;
+    height: 16px;
+    /* margin-right: 5px; */
+    /* filter: invert(1);  */
+}
+
+
+
+/* Button Base Styles */
+#btn-quick-notes {
+    display: flex;
+    align-items: center;       /* centers flex items vertically */
+    gap: 8px;
+    padding: 9px 20px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #4F46E5 0%, #6366F1 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1;            /* ensures text baseline is consistent */
+    cursor: pointer;
+    transition: all 0.3s ease;
+        /* margin-bottom: 2px; */
+}
+
+#btn-quick-notes img.quick-notes-icon {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    margin-top: -2px;  /* nudge icon down/up to align with text */
+}
+
+
+#btn-quick-notes .plus-icon_ai-notes {
+    width: 16px;
+    height: 16px;
+}
+
+#btn-quick-notes .plus-icon_ai-notes {
+    margin-left: auto;
+    display: none; /* optional, show when needed */
+}
+
+/* Hover Effect */
+#btn-quick-notes:hover {
+    background: linear-gradient(90deg, #5B54F0 0%, #7478FF 100%);
+
+    transform: translateY(-2px);
+}
+
+
+#btn-memory-chat {
+    display: flex;
+    align-items: center;       /* centers flex items vertically */
+    gap: 8px;
+    padding: 8px 20px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #EC5FA6 0%, #9B7AF8 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1;            /* ensures text baseline is consistent */
+    cursor: pointer;
+    transition: all 0.3s ease;
+        margin-bottom: 2px;
+}
+
+#btn-memory-chat img.mind-chat-icon {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    margin-top: -2px;  /* nudge icon down/up to align with text */
+}
+
+
+#btn-memory-chat .plus-icon_ai-notes {
+    width: 16px;
+    height: 16px;
+}
+
+#btn-memory-chat .plus-icon_ai-notes {
+    margin-left: auto;
+    display: none; /* optional, show when needed */
+}
+
+/* Hover Effect */
+#btn-memory-chat:hover {
+    background: linear-gradient(90deg, #F070B2 0%, #A98BFA 100%);
+  
+    transform: translateY(-2px);
+}
+
+
+
+
+.ai-notes-editor-intro {
+    padding: 10px 15px; /* Padding for the entire intro box */
+    color: #f0f0f0;
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: #25364A; /* Match your app background */
+    border-radius: 8px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.ai-notes-editor-intro b {
+    font-size: 10px;;
+    display: block; /* Ensures title is on its own line */
+    margin-bottom: 5px;
+        font-weight: 400;
+}
+
+.ai-notes-editor-intro p {
+    margin: 5px 0 15px 0; /* Space below the main description */
+    opacity: 0.8;
+}
+
+
+.example-btn {
+    background-color: #19273b; /* Darker background for the button look */
+    color: #f0f0f0;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.2s;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Optional: adds ... if text is too long */
+    white-space: nowrap;
+}
+
+.example-btn:hover {
+    background-color: #2E4A6F;
+}
+
+.example-btn-web {
+    background-color: #19273b; /* Darker background for the button look */
+    color: #f0f0f0;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Optional: adds ... if text is too long */
+    white-space: nowrap;
+}
+
+.example-btn-web:hover {
+    background-color: #2E4A6F;
+}
+
+
+.example-btn-mind {
+    background-color: #19273b; /* Darker background for the button look */
+    color: #f0f0f0;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.2s;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Optional: adds ... if text is too long */
+    white-space: nowrap;
+}
+
+.example-btn-mind:hover {
+    background-color: #2E4A6F;
+}
+
+.example-btn-web {
+    background-color: #19273b; /* Darker background for the button look */
+    color: #f0f0f0;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Optional: adds ... if text is too long */
+    white-space: nowrap;
+}
+
+.example-btn-web:hover {
+    background-color: #2E4A6F;
+}
+
+.tip-container {
+    font-size: 0.9em;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+.ai-notes-editor-title {
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.ai-title-icon {
+    width: 18px;
+  
+    height: 18px;
+}
+
+#new-chat-button {
+    background: transparent;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#new-chat-button img {
+    display: block;
+}
+
+/* Optional: hover effect */
+#new-chat-button:hover {
+    opacity: 0.8;
+}
+
+.ai-action-bubbles .bubble-title {
+    width: 100%;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #6b7c8f; /* subtle grey like in the screenshot */
+    padding-left: 5px;
+    text-transform: uppercase;
+}
+
+.credits-upgrade-badge {
+    display: inline-flex;
+    align-items: center;       /* centers icon/text inside badge */
+    gap: 4px;
+    /* padding: 2px 6px; */
+    border-radius: 12px;
+    background: #333a43;
+    /* border: 1px solid rgba(254, 154, 0, 0.3); */
+    color: #FFC107;
+    font-size: 11px;
+    font-weight: 500;
+    vertical-align: middle;   /* aligns badge with title text */
+    cursor: pointer;
+        margin-left: 10px;
+}
+.title-with-badge {
+    display: inline-flex;      /* inline but flex */
+    align-items: center;       /* vertically centers everything */
+    gap: 6px;
+}
+
+
+.upgrade-link {
+    background: #FFC107;
+    color: #000;
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.upgrade-link:hover {
+    opacity: 0.85;
+}
+
+
+#askai-mode-selector {
+    /* Adjust this value (e.g., 20px) to your desired gap */
+    margin-right: 10px; 
+}
+.ai-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #2e4a6f;
+    color: #cad5e2;
+
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.ai-back-btn img {
+    width: 14px;
+    height: 14px;
+    opacity: 0.9;
+}
+
+.ai-back-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* Backdrop */
+.intro-popup-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(22, 30, 48, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Popup container — only size same as image, no extra white background */
+.intro-popup_shown {
+    /* position: relative; */
+    display: inline-block; /* size same as content (image) */
+  
+    position: fixed;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+/* Popup image */
+.intro-popup_shown img {
+    display: block;
+    max-width: 90vw; /* responsive */
+    height: auto;
+}
+
+/* Try Now button on top of image at bottom */
+.intro-popup_shown .btn-try-now {
+    position: absolute;
+    bottom: 30px; /* 10px from bottom of image */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #007bff; /* blue */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+    z-index: 10; /* above image */
+    width: 84%;
+}
+
+.intro-popup_shown .btn-try-now:hover {
+    background-color: #0056b3;
+}
+
+/* --- OVERALL INTRO SECTION --- */
+/* Ensure the container doesn't force centering if it had it before */
+.ai-notes-editor-intro {
+    /* Set alignment to left or default */
+    text-align: left; 
+    margin-bottom: 5px;
+    /* Other properties as needed */
+}
+
+/* --- Hiding the original wrapper if it's no longer needed --- */
+/* The original .ai-notes-editor-title is no longer used for structure, but is kept 
+   in case it was targeted by other CSS. If you're not using it, you can delete it. 
+   If you must keep it, you'll need to update the HTML structure above to include it.
+   For this solution, I used a new class: .ai-header-content */
+
+/* --- ICON & TEXT ALIGNMENT (The main layout change) --- */
+.ai-header-content {
+    display: flex; /* Enables side-by-side layout */
+    align-items: center; /* Vertically centers the icon with the title/description block */
+    gap: 20px; /* Space between the icon and the text block */
+    /* margin-bottom:10px; */
+
+}
+
+/* --- BIGGER ICON STYLING (Targeting your original class) --- */
+.ai-title-icon {
+    width: 64px !important; /* Overriding the inline style (40px) if necessary */
+    height: 64px !important;
+    flex-shrink: 0; /* Ensures the icon doesn't shrink when space is tight */
+}
+
+/* --- TITLE AND DESCRIPTION GROUP --- */
+.ai-title-group {
+    /* Container for the title and description */
+}
+
+/* --- BIG TITLE FONT STYLING (New Class for Big Title) --- */
+.ai-main-title {
+    /* Using H1 for semantic meaning and larger size */
+    font-size: 24px; /* Large, prominent title */
+    font-weight: bold;
+    margin: 0 0 2px 0; /* Remove default margins, add slight space below title */
+    color: #f0f0f0; 
+}
+
+/* --- DESCRIPTION STYLING (Targeting the original p tag) --- */
+/* This style applies to the <p> tag that contains the description */
+.ai-notes-editor-intro p {
+    font-size: 1.1em; /* Slightly larger description text */
+    color: #bbb;
+    margin: 0;
+}
+
+/* --- EXAMPLE SECTION STYLING --- */
+.try-examples-section {
+    font-size: 0.9em;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.example-btn {
+    /* Style for the click area/text */
+    display: block;
+    margin-top: 5px;
+    color: #cad5e2;
+    cursor: pointer;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.example-btn-mind {
+    /* Style for the click area/text */
+    display: block;
+    margin-top: 5px;
+    color: #cad5e2;
+    cursor: pointer;
+    
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+#ai-note-back-btn, #btn-quick-notes, #new-chat-button {
+    display: flex;
+    align-items: center;
+    gap: 6px; /* space between icon and text */
+    /* padding: 8px 12px; */
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Optional: fix icon size */
+.askai-mode-btn img,
+#ai-note-back-btn img,
+#btn-quick-notes img,
+#new-chat-button img {
+    width: 19px;
+    height: 19px;
+}
+
+.demo-link-container {
+    text-align: right; /* Aligns content to the right */
+    margin-top: 10px;  /* optional spacing below logo */
+}
+
+.mode-button .label {
+    display: none;
+}
+
+/* ===== Bottom icon bar alignment ===== */
+.smart-web-select-container {
+    width: 95%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+}
+
+/* Icon bar: add a tiny bit of horizontal padding matching the input's inner gutter */
+.smart-web-select-container {
+    padding: 0 2px;
+}
+
+/* Left / right groups: vertically centred, consistent gap */
+.left-buttons,
+.right-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* All bottom-bar buttons uniform height so they sit on the same baseline */
+.askai-mode-btn,
+#ai-note-back-btn,
+#btn-memory-chat,
+#btn-quick-notes,
+#new-chat-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    padding: 0 8px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    gap: 5px;
+    color: #9aa5b4;
+    font-size: 12px;
+    transition: background 0.15s;
+}
+
+.askai-mode-btn:hover,
+#btn-memory-chat:hover,
+#btn-quick-notes:hover,
+#new-chat-button:hover {
+    background: rgba(255,255,255,0.07);
+    color: #F6B640;
+}
+
+/* Uniform icon size across all bottom-bar buttons */
+.askai-mode-btn img,
+#ai-note-back-btn img,
+#btn-memory-chat img,
+#btn-quick-notes img,
+#new-chat-button img {
+    width: 18px;
+    height: 18px;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* ===== Noto AI Tab – Web Prompts Grid (v13 redesign) ===== */
+
+/* Updated header: "Noto AI" bolder */
+.noto-ai-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+}
+.noto-ai-description .description-line {
+    font-size: 12px !important;
+    color: #9aa5b4 !important;
+    margin-top: 2px !important;
+}
+
+/* Web prompts section wrapper */
+#noto-web-prompts-section {
+    padding: 4px 0 8px 0;
+}
+
+/* Section label row */
+.noto-section-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #9aa5b4;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    padding: 0 2px;
+}
+.noto-section-icon {
+    width: 14px;
+    height: 14px;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+
+/* 2×3 action card grid */
+.noto-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin-bottom: 8px;
+}
+
+/* Individual action card */
+.noto-action-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 6px;
+    background: #1e2736;
+    border: 1px solid #2a3547;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    text-align: center;
+    min-height: 64px;
+}
+.noto-action-card:hover {
+    background: #263044;
+    border-color: #F6B640;
+    transform: translateY(-1px);
+}
+.noto-action-card:active {
+    transform: translateY(0);
+}
+.noto-action-icon {
+    width: 20px;
+    height: 20px;
+    opacity: 0.85;
+}
+.noto-action-card span {
+    font-size: 11px;
+    font-weight: 500;
+    color: #c8d3e0;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* More prompts simple list */
+.noto-more-prompt-list {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.noto-more-prompt-item {
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 13px;
+    color: #b0bec8;
+    cursor: pointer;
+    transition: background 0.12s, color 0.12s;
+}
+.noto-more-prompt-item:hover {
+    background: #1e2736;
+    color: #F6B640;
+}
+
+/* "More prompts" toggle button */
+.noto-more-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    background: transparent;
+    border: 1px solid #2a3547;
+    border-radius: 8px;
+    color: #9aa5b4;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    margin-top: 2px;
+}
+.noto-more-toggle:hover {
+    background: #1e2736;
+    color: #F6B640;
+    border-color: #F6B640;
+}
+.noto-toggle-chevron {
+    margin-left: auto;
+    font-size: 10px;
+    transition: transform 0.2s;
+}
+.noto-more-toggle.open .noto-toggle-chevron {
+    transform: rotate(180deg);
+}
+
+/* ===== Floating chatbot quick-action chips ===== */
+.floating-chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 2px 4px 2px;
+}
+.floating-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    background: #1a2840;
+    border: 1px solid #2a3a54;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #9fb3c8;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+    user-select: none;
+}
+.floating-chip:hover {
+    background: #1e3050;
+    border-color: #F6B640;
+    color: #F6B640;
+}
+.floating-chip:active {
+    transform: scale(0.97);
+}
+
+/* input box rules consolidated above — no overrides needed here */
+

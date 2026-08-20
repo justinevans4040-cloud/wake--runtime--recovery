@@ -1,0 +1,15 @@
+{
+  "id": "0b683e6e-e075-4550-bae8-f50a4c742e4d",
+  "name": "wakecodex 7",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///c%3A/Users/justi/.gemini/antigravity/scratch",
+          "defaultBranch": "master"
+        }
+      }
+    ]
+  },
+  "updatedAt": "2026-04-22T02:15:10.507053600Z"
+}

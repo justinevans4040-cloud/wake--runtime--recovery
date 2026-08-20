@@ -1,0 +1,73 @@
+VANGUARD
+[0] (403,74)<a href='index.html'>Overview />
+[1] (448,74)<a class='active' href='marketplace.html'>Agents />
+[2] (508,74)<a href='index.html#command'>Command Center />
+[3] (585,74)<a href='index.html#quiz'>Selection Engine />
+[4] (850,72)<a class='back-btn' href='index.html'>← Back to Overview />
+AGENT MARKETPLACE
+All Agents
+Vanguard Fleet
+Founder Elite
+[5] (300,342)<div  />
+	LIVE
+	[6] (235,180)<div  />
+	[7] (300,254)<div >Vanguard Fleet />
+	[8] (300,285)<div >Sales Closer Clone />
+	[9] (300,383)<div >Mirrors your best closer's script. Books calls, handles objections, and pushes qualified leads to a signed contract — 24/7, without you. />
+	[10] (300,510)<div  />
+		[11] (267,522)<span >CLOSES AUTOMATICALLY />
+		[12] (374,522)<span >→ />
+[13] (500,342)<div  />
+	LIVE
+	[14] (435,180)<div  />
+	[15] (500,254)<div >Vanguard Fleet />
+	[16] (500,285)<div >Cold Outreach Automator />
+	[17] (500,383)<div >Runs coordinated outreach across IG DMs, Email, and SMS. Sequences, warms, and re-engages leads on autopilot. />
+	[18] (500,510)<div  />
+		[19] (455,522)<span >IG + EMAIL + SMS />
+		[20] (574,522)<span >→ />
+[21] (700,342)<div  />
+	LIVE
+	[22] (635,180)<div  />
+	[23] (700,254)<div >Vanguard Fleet />
+	[24] (700,285)<div >Inbound Lead Qualifier />
+	[25] (700,383)<div >Scores inbound leads by fit, intent, and revenue stage. Only qualified prospects reach your calendar. />
+	[26] (700,510)<div  />
+		[27] (662,522)<span >FILTERS + SCHEDULES />
+		[28] (774,522)<span >→ />
+[29] (300,843)<div  />
+	[30] (374,656)<div  />
+		[31] (366,656)<div  />
+		[32] (377,656)<span >LIVE />
+	[33] (235,698)<div  />
+	[34] (300,772)<div >Vanguard Fleet />
+	[35] (300,803)<div >Fulfillment QA Auditor />
+	[36] (300,884)<div >Monitors delivery quality across all active accounts. Flags SLA breaches and bottlenecks before clients notice. />
+	[37] (300,996)<div >QUALITY ASSURANCE
+→ />
+		QUALITY ASSURANCE
+		→
+[38] (500,836)<div >Tracks client engagement signals in real time. Triggers proactive retention sequences before a client even thinks about leaving. />
+	[39] (574,648)<div  />
+		[40] (566,648)<div  />
+		[41] (577,648)<span >LIVE />
+	[42] (435,691)<div  />
+	[43] (500,765)<div >Vanguard Fleet />
+	[44] (500,796)<div >Retention Sentinel />
+	Tracks client engagement signals in real time. Triggers proactive retention sequences before a client even thinks about leaving.
+	[45] (500,988)<div >PREVENTS CHURN
+→ />
+		PREVENTS CHURN
+		→
+[46] (700,843)<div  />
+	[47] (763,656)<div  />
+		[48] (743,656)<div  />
+		[49] (766,656)<span >ENTERPRISE />
+	[50] (635,698)<div  />
+	[51] (700,772)<div >Founder Elite />
+	[52] (700,803)<div >Miss Vale />
+	[53] (700,884)<div >The command brain of the Founder Elite stack. Routes decisions, synthesizes org-wide data, and issues directives to all sub-agents. />
+	[54] (700,996)<div >EXECUTIVE STRATEGIST
+→ />
+		EXECUTIVE STRATEGIST
+		→

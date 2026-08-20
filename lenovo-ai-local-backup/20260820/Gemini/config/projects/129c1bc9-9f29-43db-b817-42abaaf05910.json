@@ -1,0 +1,21 @@
+{
+  "id": "129c1bc9-9f29-43db-b817-42abaaf05910",
+  "name": "friendly-kepler",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///C:/Users/justi/Documents/antigravity/friendly-kepler",
+          "defaultBranch": "master"
+        }
+      }
+    ]
+  },
+  "settings": {
+    "fileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
+    "internetPolicy": "AGENT_SETTING_POLICY_ASK",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_OFF",
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_ALWAYS"
+  },
+  "updatedAt": "2026-07-31T05:18:03.263768100Z"
+}

@@ -1,0 +1,48 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+REVENUE OS
++150%
+Lead flow in 30 days
++35%
+Close rate increase
+-40%
+Founder workload
+3–7
+Days to deployment
+Deployment Tiers
+Two Systems.
+One Outcome.
+Select the infrastructure layer that matches your current revenue stage and operational needs.
+Vanguard Fleet
+Revenue Stabilization
+For agency owners stuck between $10k–$50k/month who can't scale cleanly.
+Sales Closer Clone
+Cold Outreach Automator (IG + Email + SMS)
+Inbound Lead Qualifier
+Fulfillment QA Auditor
+Retention Sentinel
++150%
+Lead Flow
++35%
+Close Rate
+-40%
+Workload
+Founder Elite
+Enterprise Command Layer
+For executives deploying internal AI systems that replace fragmented decision-making.
+Executive Strategist (Miss Vale — Enterprise)
+NYX Ultra (predictive data intelligence)
+Compliance Sentinel
+Research Deep-Dive Agent
+Ops Optimization Engine
++40%
+Decision Speed
++25%
+Ops Efficiency
+-60%
+Compliance Risk
+
+</current_dom>

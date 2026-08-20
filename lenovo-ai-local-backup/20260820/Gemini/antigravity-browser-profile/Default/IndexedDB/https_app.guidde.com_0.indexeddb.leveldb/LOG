@@ -1,0 +1,17 @@
+2026/05/04-05:16:43.860 5c74 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_app.guidde.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/04-05:16:43.861 5c74 Recovering log #4
+2026/05/04-05:16:43.861 5c74 Reusing old log C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_app.guidde.com_0.indexeddb.leveldb/000004.log 
+2026/05/04-05:16:44.125 6470 Level-0 table #8: started
+2026/05/04-05:16:44.131 6470 Level-0 table #8: 25173 bytes OK
+2026/05/04-05:16:44.136 6470 Delete type=0 #4
+2026/05/04-05:16:44.136 4284 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/04-05:18:04.303 6470 Level-0 table #10: started
+2026/05/04-05:18:04.310 6470 Level-0 table #10: 4125 bytes OK
+2026/05/04-05:18:04.314 6470 Delete type=0 #7
+2026/05/04-05:18:04.315 5c74 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 273 : 1
+2026/05/04-05:18:04.315 5c74 Compacting 1@0 + 1@1 files
+2026/05/04-05:18:04.318 5c74 Generated table #11@0: 93 keys, 4512 bytes
+2026/05/04-05:18:04.319 5c74 Compacted 1@0 + 1@1 files => 4512 bytes
+2026/05/04-05:18:04.322 5c74 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/04-05:18:04.322 5c74 Delete type=2 #10
+2026/05/04-05:18:04.323 5c74 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 273 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

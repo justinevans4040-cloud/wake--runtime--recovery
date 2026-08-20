@@ -1,0 +1,83 @@
+..................EEE
+======================================================================
+ERROR: test_empty_search (test_vector_store.TestVectorStore.test_empty_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\justi\Documents\antigravity\excited-carson\tests\test_vector_store.py", line 14, in tearDown
+    self.store.close()
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'HybridSearchStore' object has no attribute 'close'
+
+======================================================================
+ERROR: test_indexing_and_search (test_vector_store.TestVectorStore.test_indexing_and_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\justi\Documents\antigravity\excited-carson\tests\test_vector_store.py", line 21, in test_indexing_and_search
+    self.store.add_document("doc1.py", "def cyan_frequency(): return 'Electrifying code execution'", {"type": "python"})
+  File "C:\Users\justi\Documents\antigravity\excited-carson\the_britt\vector_store.py", line 103, in add_document
+    conn.execute(
+sqlite3.ProgrammingError: Error binding parameter 2: type 'dict' is not supported
+
+======================================================================
+ERROR: test_indexing_and_search (test_vector_store.TestVectorStore.test_indexing_and_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\justi\Documents\antigravity\excited-carson\tests\test_vector_store.py", line 14, in tearDown
+    self.store.close()
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'HybridSearchStore' object has no attribute 'close'
+
+----------------------------------------------------------------------
+Ran 20 tests in 13.445s
+
+FAILED (errors=3)
+Traceback (most recent call last):
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\justi\\AppData\\Local\\Temp\\tmpmnwm6v_c\\test_vector.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\weakref.py", line 666, in _exitfunc
+    f()
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 939, in _cleanup
+    cls._rmtree(name, ignore_errors=ignore_errors)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\justi\\AppData\\Local\\Temp\\tmpmnwm6v_c\\test_vector.db'
+Traceback (most recent call last):
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\justi\\AppData\\Local\\Temp\\tmp8lyceeog\\test_vector.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\weakref.py", line 666, in _exitfunc
+    f()
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 939, in _cleanup
+    cls._rmtree(name, ignore_errors=ignore_errors)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\justi\\AppData\\Local\\Temp\\tmp8lyceeog\\test_vector.db'

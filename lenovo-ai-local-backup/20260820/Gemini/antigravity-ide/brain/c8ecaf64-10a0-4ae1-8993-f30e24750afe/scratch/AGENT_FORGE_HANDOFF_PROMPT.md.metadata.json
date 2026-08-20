@@ -1,0 +1,5 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_TASK",
+  "summary":  "Detailed handoff prompt for Cursor or Codex to complete the Agent Forge CSS visual overhaul. Includes exact file paths, color tokens, CSS code samples for background system, HUD corner bracket cards, nav tabs, buttons, form inputs, hero copy replacements, emoji cleanup table, and strict constraints on what not to touch.",
+  "updatedAt":  "2026-04-22T16:34:51.200415200Z"
+}

@@ -1,0 +1,18 @@
+2026/05/12-16:17:29.981 7024 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/12-16:17:29.999 7024 Recovering log #14
+2026/05/12-16:17:30.004 7024 Reusing old log C:\Users\justi\.gemini\antigravity-browser-profile\Default\Local Storage\leveldb/000014.log 
+2026/05/12-17:23:06.424 32ac Level-0 table #18: started
+2026/05/12-17:23:06.431 32ac Level-0 table #18: 19923 bytes OK
+2026/05/12-17:23:06.436 32ac Delete type=0 #14
+2026/05/12-17:23:06.438 32ac Compacting 4@0 + 1@1 files
+2026/05/12-17:23:06.445 32ac Generated table #19@0: 314 keys, 45234 bytes
+2026/05/12-17:23:06.445 32ac Compacted 4@0 + 1@1 files => 45234 bytes
+2026/05/12-17:23:06.449 32ac compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/12-17:23:06.450 32ac Delete type=2 #8
+2026/05/12-17:23:06.450 32ac Delete type=2 #10
+2026/05/12-17:23:06.450 32ac Delete type=2 #13
+2026/05/12-17:23:06.451 32ac Delete type=2 #15
+2026/05/12-17:23:06.451 32ac Delete type=2 #18
+2026/05/12-22:33:06.424 32ac Level-0 table #21: started
+2026/05/12-22:33:06.433 32ac Level-0 table #21: 10283 bytes OK
+2026/05/12-22:33:06.437 32ac Delete type=0 #17

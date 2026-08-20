@@ -1,0 +1,18 @@
+{
+  "id": "510131ae-f57a-425d-95da-158e24b96917",
+  "name": "wakecodex 2",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///c%3A/Users/justi/OneDrive/Documents/wakecodex"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "permissionGrants": {}
+  },
+  "settings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO"
+  },
+  "updatedAt": "2026-07-31T05:19:38.537405300Z"
+}

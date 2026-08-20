@@ -1,0 +1,34 @@
+
+LineNumber Line
+---------- ----
+       227 function chatProviderLabel(chat, llmStatus) {
+       228   if (!chat) return llmStatus?.live ? llmStatus.model || "Ollama" : "Instant Local Draft";
+       229   if (chat.providerLabel) return chat.providerLabel;
+       230   if (chat.provider === "ollama") return chat.model || llmStatus?.model || "Ollama";
+       231   if (chat.provider === "streaming") return "Connecting";
+       232   if (chat.provider === "error") return "Error";
+       404       ["LLM", llmStatus?.live ? llmStatus.model || "live" : "local fallback"],
+       405       ["Chats", `${state.recentGenerations.filter((item) => item.kind === "agent-chat").length} saved`]
+      1010       <span>{platform?.imageStatus === "provider-required" ? "Image engine connection required" : "Image ge…
+      1183           <Pill tone={output.provider === "ollama" ? "live" : "partial"}>{output.provider}</Pill>
+      1580   const latestProvider = chatProviderLabel(latestChat, llmStatus);
+      1581   const latestTone = latestChat?.provider === "ollama" ? "live" : latestChat?.provider === "error" ? "parti…
+      1583     <Panel className={`agent-chat-panel ${isAgentPage ? "" : "compact-chat"}`}>
+      1587         right={<Pill tone={llmStatus?.live ? "live" : "partial"}>{llmStatus?.live ? llmStatus.model || "Oll…
+      1614       <div className="agent-chat-grid">
+      1626             data-provider={latestChat?.provider || "none"}
+      1627             data-provider-label={latestChat ? latestProvider : chatBusy ? "connecting" : "waiting"}
+      1633                 {latestChat ? latestProvider : chatBusy ? "connecting" : "waiting"}
+      1640                 {chatBusy && <div className="chat-upgrade-status"><span className="status-dot" />{latestCha…
+      1679                   <Pill tone={item.provider === "ollama" ? "live" : "partial"}>{chatProviderLabel(item, llm…
+      2384     api("/agent-chat/status").then(setLlmStatus).catch(() => setLlmStatus({ live: false }));
+      2712       setNotice(data.imageGeneration?.configured ? "Original image generation enabled." : "Image provider s…
+      3019         provider: "streaming",
+      3020         providerLabel: "Instant Local Draft",
+      3029       let modelAnswer = "";
+      3030       await apiStream("/agent-chat/stream", {
+      3044             providerLabel: event.providerLabel || "Instant Local Draft"
+      3052             provider: event.provider,
+      3053             providerLabel: event.providerLabel || "Instant Local Draft",
+      3058         if (event.type === "provider-status") {
+

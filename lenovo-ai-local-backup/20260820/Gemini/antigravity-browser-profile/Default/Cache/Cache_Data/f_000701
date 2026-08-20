@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Agent Forge // Forgefront Systems</title>
+<meta name="theme-color" content="#000308"/>
+<meta name="description" content="ForgeFront Systems Agent Forge: build, configure, test, save, and install WAKE-ready agent prompts."/>
+<link rel="manifest" href="./manifest.webmanifest"/>
+<link rel="icon" href="./icon-192.png" type="image/png"/>
+<link rel="apple-touch-icon" href="./apple-touch-icon.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#000308;--panel:rgba(6,10,20,0.94);--panel2:rgba(3,6,14,0.97);
+  --line:rgba(59,167,255,0.12);--line2:rgba(59,167,255,0.24);--text:#F2F7FF;--muted:#6B8EAE;
+  --blue:#3BA7FF;--blue-soft:rgba(59,167,255,0.1);
+  --ember:#FF6A1A;--ember-soft:rgba(255,106,26,0.1);
+  --green:#2DD4A8;--green-soft:rgba(45,212,168,0.1);
+  --purple:#9B7BFF;--purple-soft:rgba(155,123,255,0.1);
+  --yellow:#FFB020;--red:#FF4D5A;
+  --gold:#FF6A1A;--gold-soft:rgba(255,106,26,0.1);
+  --shadow:0 20px 60px rgba(0,0,0,0.7);
+  --radius:16px;--radius-sm:10px;
+  --mono:'JetBrains Mono','Consolas',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{color:var(--text);font-family:'Inter',system-ui,sans-serif;background:#000308;min-height:100vh;position:relative;overflow-x:hidden}
+.forge-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.forge-bg-spin{position:absolute;inset:-60%;width:220%;height:220%;background:conic-gradient(from 0deg at 28% 38%,#000308 0deg,#020A18 55deg,#030D22 120deg,#000B1A 185deg,#000308 240deg,#010A1A 305deg,#000308 360deg);animation:fgSpin 50s linear infinite}
+.forge-bg-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(59,167,255,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(59,167,255,0.05) 1px,transparent 1px);background-size:60px 60px}
+.forge-bg-ember{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,26,0.07) 0%,transparent 65%);top:-200px;left:-200px;animation:fgPulse1 10s ease-in-out infinite}
+.forge-bg-electric{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(59,167,255,0.06) 0%,transparent 65%);bottom:-100px;right:-100px;animation:fgPulse2 14s ease-in-out infinite}
+@keyframes fgSpin{to{transform:rotate(360deg)}}
+@keyframes fgPulse1{0%,100%{opacity:.5;transform:scale(1)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes fgPulse2{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.9;transform:scale(1.25)}}
+.wrap{position:relative;z-index:1}
+.wrap{width:min(1380px,calc(100% - 28px));margin:0 auto;padding:24px 0 80px;position:relative;z-index:1}
+
+/* TOPBAR */
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;padding:12px 18px;background:rgba(3,6,16,0.92);border:1px solid rgba(255,106,26,0.2);border-radius:999px;box-shadow:0 0 40px rgba(255,106,26,0.08),var(--shadow);backdrop-filter:blur(24px);position:relative}
+.topbar-left{display:flex;align-items:center;gap:14px;min-width:0}
+.sigil{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,106,26,0.2),rgba(255,106,26,0.06));border:1px solid rgba(255,106,26,0.35);color:var(--ember);font-weight:900;letter-spacing:.06em;font-size:12px;font-family:var(--mono)}
+.eyebrow{font-size:9px;text-transform:uppercase;letter-spacing:.22em;color:var(--ember);margin-bottom:4px;font-family:var(--mono)}
+.title{font-size:clamp(15px,2vw,22px);font-weight:900;letter-spacing:.05em;line-height:1;font-family:var(--mono)}
+.subtitle{margin:5px 0 0;color:var(--muted);font-size:11px;font-family:var(--mono);letter-spacing:.06em}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.btn{border:1px solid var(--line2);background:rgba(6,12,24,0.9);color:var(--text);padding:8px 14px;border-radius:999px;cursor:pointer;font-size:11px;font-weight:800;transition:all .18s;white-space:nowrap;letter-spacing:.08em;font-family:'Inter',sans-serif;position:relative;overflow:hidden}
+.btn::before{content:"";position:absolute;inset:-2px;opacity:0;transition:opacity .22s;pointer-events:none;background:radial-gradient(circle at 30% 30%, rgba(59,167,255,0.18), transparent 60%)}
+.btn:hover{transform:translateY(-1px);border-color:rgba(59,167,255,0.55);box-shadow:0 0 0 1px rgba(59,167,255,0.20),0 10px 26px rgba(0,0,0,0.55),0 0 28px rgba(59,167,255,0.18)}
+.btn:hover::before{opacity:1}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(59,167,255,0.35),0 0 0 6px rgba(0,0,0,0.55)}
+.btn.primary{background:rgba(59,167,255,0.10);border-color:rgba(59,167,255,0.42);color:rgba(194,232,255,0.95)}
+.btn.primary::before{background:radial-gradient(circle at 30% 30%, rgba(59,167,255,0.28), transparent 62%)}
+.btn.primary:hover{background:rgba(59,167,255,0.16)}
+.btn.ember{background:rgba(255,106,26,0.10);border-color:rgba(255,106,26,0.40);color:rgba(255,206,178,0.95)}
+.btn.ember::before{background:radial-gradient(circle at 30% 30%, rgba(255,106,26,0.28), transparent 62%)}
+.btn.ember:hover{background:rgba(255,106,26,0.18);border-color:rgba(255,106,26,0.55);box-shadow:0 0 0 1px rgba(255,106,26,0.22),0 10px 26px rgba(0,0,0,0.55),0 0 30px rgba(255,106,26,0.18)}
+.btn.green{background:rgba(45,212,168,0.08);border-color:rgba(45,212,168,0.25);color:var(--green)}
+.btn.gold{background:rgba(255,106,26,0.08);border-color:rgba(255,106,26,0.25);color:var(--ember)}
+.btn.danger{background:rgba(255,77,90,0.08);border-color:rgba(255,77,90,0.25);color:var(--red)}
+.btn:disabled{opacity:.3;cursor:not-allowed;transform:none}
+
+/* NAV TABS */
+.nav-tabs{display:flex;gap:4px;margin-bottom:18px;background:rgba(3,6,16,0.8);border:1px solid var(--line);border-radius:14px;padding:5px;backdrop-filter:blur(16px)}
+.nav-tab{flex:1;padding:9px;border-radius:9px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .2s;font-family:var(--mono)}
+.nav-tab.active{background:rgba(255,106,26,0.08);color:var(--ember);border-color:rgba(255,106,26,0.2);box-shadow:0 0 16px rgba(255,106,26,0.08)}
+.nav-tab.vale-tab.active{background:rgba(255,106,26,0.1);color:var(--ember);border-color:rgba(255,106,26,0.3)}
+.nav-tab:hover:not(.active){color:var(--text);background:rgba(59,167,255,0.04)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* GRID + CARDS */
+.hero{display:grid;grid-template-columns:1.3fr 0.9fr;gap:18px;margin-bottom:18px}
+.module-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-bottom:18px}
+.span-8{grid-column:span 8}
+.span-4{grid-column:span 4}
+.span-12{grid-column:span 12}
+.span-6{grid-column:span 6}
+.card{background:linear-gradient(160deg,rgba(8,14,28,0.95),rgba(3,6,14,0.97));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;backdrop-filter:blur(20px)}
+.card.gold-border{border-color:rgba(212,168,67,0.3)}
+.section{padding:22px}
+.section-title{margin:0 0 6px;font-size:20px;letter-spacing:.03em;text-transform:uppercase}
+.section-subtitle{margin:0 0 18px;color:var(--muted);font-size:14px}
+
+/* HERO ELEMENTS */
+.hero-main{padding:28px;position:relative;min-height:280px;isolation:isolate}
+.hero-main::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(88,182,255,0.08),transparent 35%),linear-gradient(300deg,rgba(255,138,61,0.08),transparent 35%);pointer-events:none;z-index:-1}
+.hero-main h2{font-size:clamp(24px,3.5vw,50px);line-height:.95;letter-spacing:.03em;margin:10px 0 16px;text-transform:uppercase}
+.accent{color:var(--ember)}
+.lede{max-width:760px;color:#d7e4f8;font-size:15px;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{padding:7px 11px;border-radius:999px;background:rgba(10,16,24,0.7);border:1px solid var(--line);color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.hero-side{padding:18px;display:grid;gap:14px;align-content:start}
+.status{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.metric{padding:12px;border-radius:var(--radius-sm);border:1px solid var(--line);background:rgba(6,10,16,0.5)}
+.metric-label{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+.metric-value{margin-top:6px;font-weight:800;font-size:22px;color:var(--text)}
+.metric-note{margin-top:4px;font-size:11px;color:var(--muted)}
+
+/* DETAILS/PANELS */
+.details-stack{display:grid;gap:12px}
+details.panel{border:1px solid var(--line);border-radius:16px;background:rgba(7,11,18,0.55);overflow:hidden}
+details.panel[open]{border-color:var(--line2)}
+summary{list-style:none;cursor:pointer;padding:15px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;user-select:none}
+summary::-webkit-details-marker{display:none}
+.summary-left{display:flex;align-items:center;gap:12px;min-width:0}
+.tag{min-width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--text);border:1px solid var(--line2);background:rgba(88,182,255,0.12)}
+.tag.ember{background:rgba(255,138,61,0.12)}
+.tag.green{background:rgba(86,216,155,0.12)}
+.tag.purple{background:rgba(172,124,255,0.12)}
+.tag.yellow{background:rgba(240,198,92,0.12)}
+.tag.gold{background:rgba(212,168,67,0.12);color:var(--gold)}
+.summary-main{min-width:0}
+.summary-main small{display:block;margin-top:3px;color:var(--muted);font-size:12px;letter-spacing:normal;text-transform:none;font-weight:500}
+.chev{color:var(--muted);transition:transform .2s;font-size:14px}
+details[open] .chev{transform:rotate(180deg);color:var(--blue)}
+.panel-body{padding:0 17px 17px;color:#dce8fa}
+
+/* CALLOUTS */
+.callout{margin:12px 0;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:rgba(9,14,22,0.72)}
+.callout strong{color:var(--blue);text-transform:uppercase;font-size:11px;letter-spacing:.12em;display:block;margin-bottom:7px}
+.callout.ember strong{color:var(--ember)}
+.callout.green strong{color:var(--green)}
+.callout.purple strong{color:var(--purple)}
+.callout.yellow strong{color:var(--yellow)}
+.callout.gold strong{color:var(--gold)}
+
+/* CODE */
+.code-block{position:relative;margin:10px 0}
+.code-block pre{margin:0;white-space:pre-wrap;word-break:break-word;background:#071019;border:1px solid #15304c;border-radius:12px;padding:13px;color:#dff2ff;font-family:var(--mono);font-size:13px;line-height:1.5;overflow-x:auto}
+.copy-btn{position:absolute;top:7px;right:7px;padding:4px 9px;border-radius:7px;border:1px solid rgba(88,182,255,0.25);background:rgba(9,14,22,0.9);color:var(--blue);font-size:10px;font-weight:700;cursor:pointer;letter-spacing:.06em;transition:all .2s;text-transform:uppercase}
+.copy-btn:hover{background:rgba(88,182,255,0.15)}
+.copy-btn.copied{color:var(--green)}
+
+/* TERMINAL */
+.terminal{background:#04080d;border:1px solid #17344f;border-radius:14px;overflow:hidden}
+.terminal-head{display:flex;align-items:center;gap:8px;padding:9px 12px;border-bottom:1px solid #13283d;background:rgba(9,13,20,0.9)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:16px 0 0 var(--yellow),32px 0 0 var(--green);margin-right:30px}
+.terminal-head span{color:var(--muted);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.terminal-body{padding:14px;font-family:var(--mono);font-size:12px;color:#dff2ff;white-space:pre-wrap;line-height:1.55}
+
+/* BUILDER */
+.builder-grid{display:grid;gap:12px}
+.field-group{display:grid;gap:5px}
+.field-label{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:8px}
+.field-tip{font-size:11px;text-transform:none;letter-spacing:normal;color:rgba(147,166,194,0.55);font-weight:400}
+textarea,input[type=text],select{width:100%;background:rgba(7,11,18,0.8);border:1px solid var(--line2);border-radius:10px;color:var(--text);font-family:Inter,Arial,sans-serif;font-size:13px;padding:9px 11px;resize:vertical;transition:border-color .2s;outline:none}
+textarea:focus,input[type=text]:focus,select:focus{border-color:var(--blue)}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2393a6c2' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 11px center;appearance:none;padding-right:30px;cursor:pointer}
+option{background:#0d121c}
+.token-bar{display:flex;align-items:center;gap:10px;padding:9px 13px;border-radius:10px;border:1px solid var(--line);background:rgba(6,10,16,0.5);font-size:12px;color:var(--muted)}
+.token-count{font-weight:800;color:var(--blue);font-size:15px}
+.prompt-output-box{background:#04080d;border:1px solid #15304c;border-radius:12px;padding:14px;font-family:var(--mono);font-size:12px;color:#dff2ff;white-space:pre-wrap;line-height:1.6;min-height:100px;max-height:380px;overflow-y:auto}
+.builder-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.score-bar-wrap{margin:8px 0}
+.score-bar-label{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:5px}
+.score-bar-track{height:5px;border-radius:999px;background:rgba(255,255,255,0.06)}
+.score-bar-fill{height:5px;border-radius:999px;transition:width .4s}
+
+/* API TESTER */
+.api-response{background:#04080d;border:1px solid #15304c;border-radius:12px;padding:14px;font-size:13px;color:#dff2ff;line-height:1.7;min-height:80px;max-height:480px;overflow-y:auto;white-space:pre-wrap;word-break:break-word}
+.api-response.loading{color:var(--muted);font-style:italic}
+.api-response.error{color:var(--red);border-color:rgba(255,107,107,0.3)}
+.status-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.status-badge.ready{background:rgba(86,216,155,0.12);color:var(--green);border:1px solid rgba(86,216,155,0.2)}
+.status-badge.running{background:rgba(88,182,255,0.12);color:var(--blue);border:1px solid rgba(88,182,255,0.2)}
+.status-badge.error{background:rgba(255,107,107,0.12);color:var(--red);border:1px solid rgba(255,107,107,0.2)}
+
+/* LIBRARY */
+.saved-item{padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:rgba(8,12,19,0.75);display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start}
+.saved-item-title{font-weight:800;font-size:13px;margin-bottom:3px}
+.saved-item-meta{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.saved-item-actions{display:flex;gap:5px;flex-wrap:wrap}
+.saved-empty{text-align:center;padding:28px;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:12px}
+
+/* ROADMAP */
+.roadmap{display:grid;gap:10px}
+.road{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start;padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(8,12,19,0.75)}
+.road-num{height:40px;width:40px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--line2);color:var(--blue);background:var(--blue-soft);font-weight:800}
+.road h4{margin:0 0 4px;text-transform:uppercase;letter-spacing:.07em;font-size:13px}
+.road p{margin:0;color:var(--muted);font-size:13px}
+
+/* MINI GRID */
+.mini-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.mini-card{padding:12px;border-radius:12px;background:rgba(8,12,19,0.74);border:1px solid var(--line)}
+.mini-card h4{margin:0 0 7px;font-size:12px;text-transform:uppercase;letter-spacing:.11em;color:var(--muted)}
+.list-tight{margin:0;padding-left:16px;color:#d8e6fa;font-size:13px}
+.list-tight li+li{margin-top:6px}
+.inline-code{background:rgba(88,182,255,0.10);border:1px solid rgba(88,182,255,0.14);padding:2px 7px;border-radius:999px;font-family:var(--mono);font-size:.9em}
+
+/* PULSE */
+.pulse{display:inline-block;width:9px;height:9px;border-radius:999px;margin-right:7px;background:var(--green);box-shadow:0 0 0 0 rgba(86,216,155,0.55);animation:pulse 1.8s infinite;vertical-align:middle}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(86,216,155,0.55)}70%{box-shadow:0 0 0 10px rgba(86,216,155,0)}100%{box-shadow:0 0 0 0 rgba(86,216,155,0)}}
+
+/* FOOTER */
+.footer-note{margin-top:18px;padding:14px 17px;border-radius:14px;border:1px solid var(--line);background:rgba(7,11,18,0.75);color:var(--muted);font-size:13px}
+
+/* NOTIFICATION */
+.notif{position:fixed;bottom:22px;right:22px;padding:10px 18px;border-radius:10px;background:rgba(9,14,22,0.96);border:1px solid var(--green);color:var(--green);font-size:12px;font-weight:700;z-index:999;transform:translateY(70px);opacity:0;transition:all .3s;pointer-events:none}
+.notif.show{transform:translateY(0);opacity:1}
+
+/* ======== MISS VALE DARK LAYER ======== */
+.vale-hero{position:relative;padding:32px;border-radius:var(--radius);border:1px solid rgba(212,168,67,0.25);background:linear-gradient(135deg,rgba(10,8,4,0.98),rgba(15,10,5,0.97));overflow:hidden;margin-bottom:18px}
+.vale-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(212,168,67,0.06),transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(172,124,255,0.05),transparent 50%);pointer-events:none}
+.vale-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,168,67,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(212,168,67,0.02) 1px,transparent 1px);background-size:24px 24px;pointer-events:none;opacity:.6}
+.vale-seal{width:64px;height:64px;border-radius:16px;border:1px solid rgba(212,168,67,0.4);background:rgba(212,168,67,0.06);display:grid;place-items:center;font-size:28px;margin-bottom:18px}
+.vale-title{font-size:clamp(28px,4vw,56px);font-weight:800;line-height:.9;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.vale-subtitle{color:rgba(212,168,67,0.5);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
+.vale-tagline{font-size:15px;color:rgba(235,242,255,0.7);font-style:italic;max-width:560px;line-height:1.7;margin-bottom:20px}
+.vale-locks{display:flex;gap:10px;flex-wrap:wrap}
+.vale-lock{padding:6px 12px;border-radius:999px;border:1px solid rgba(212,168,67,0.2);background:rgba(212,168,67,0.06);color:rgba(212,168,67,0.7);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.vale-lock.red{border-color:rgba(255,107,107,0.3);background:rgba(255,107,107,0.06);color:rgba(255,107,107,0.7)}
+
+/* ATTRIBUTE CARDS */
+.attr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:18px}
+.attr-card{padding:16px;border-radius:14px;border:1px solid rgba(212,168,67,0.15);background:rgba(10,8,4,0.8);position:relative;overflow:hidden}
+.attr-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--attr-color,var(--gold)),transparent)}
+.attr-card-label{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:rgba(212,168,67,0.5);margin-bottom:6px;font-weight:700}
+.attr-card-name{font-size:15px;font-weight:800;color:var(--attr-color,var(--gold));margin-bottom:6px}
+.attr-card-desc{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:10px}
+.attr-card-tiers{display:flex;gap:6px;flex-wrap:wrap}
+.tier-pill{padding:3px 8px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.06em}
+.tier-pill.t1{background:rgba(88,182,255,0.12);color:var(--blue);border:1px solid rgba(88,182,255,0.2)}
+.tier-pill.t2{background:rgba(86,216,155,0.12);color:var(--green);border:1px solid rgba(86,216,155,0.2)}
+.tier-pill.t3{background:rgba(172,124,255,0.12);color:var(--purple);border:1px solid rgba(172,124,255,0.2)}
+.tier-pill.locked{background:rgba(255,107,107,0.08);color:rgba(255,107,107,0.5);border:1px solid rgba(255,107,107,0.15)}
+
+/* FORGE STORE */
+.forge-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-bottom:18px}
+.forge-card{padding:20px;border-radius:16px;border:1px solid var(--card-border,var(--line));background:rgba(9,13,20,0.9);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px}
+.forge-card.featured{border-color:rgba(212,168,67,0.35)}
+.forge-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--card-accent,var(--line))}
+.forge-badge{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.forge-tier-num{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:2px}
+.forge-name{font-size:20px;font-weight:800;letter-spacing:.03em}
+.forge-price{font-size:28px;font-weight:800;line-height:1}
+.forge-price-note{font-size:12px;color:var(--muted)}
+.forge-desc{font-size:13px;color:var(--muted);line-height:1.65}
+.forge-attrs{display:grid;gap:6px;margin-top:4px}
+.forge-attr-row{display:flex;align-items:center;gap:8px;font-size:12px}
+.forge-attr-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.forge-attr-name{color:var(--text)}
+.forge-attr-cap{margin-left:auto;font-size:10px;font-weight:700;color:var(--muted)}
+.forge-divider{height:1px;background:var(--line);margin:4px 0}
+.forge-locked-note{font-size:11px;color:rgba(255,107,107,0.6);font-style:italic}
+
+/* VALE DARK PANEL */
+.vale-dark-panel{padding:20px;border-radius:14px;border:1px solid rgba(212,168,67,0.1);background:rgba(6,4,2,0.9);margin-bottom:12px}
+.vale-dark-label{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:rgba(212,168,67,0.4);margin-bottom:8px;font-weight:700}
+.vale-dark-line{font-size:13px;color:rgba(235,242,255,0.6);font-style:italic;line-height:1.7}
+.vale-dark-line strong{color:rgba(212,168,67,0.7);font-style:normal}
+
+/* SHADOW SECTION */
+.shadow-seal{padding:18px;border-radius:14px;border:1px solid rgba(172,124,255,0.15);background:rgba(8,5,14,0.9);margin-bottom:12px}
+.shadow-label{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:rgba(172,124,255,0.4);margin-bottom:6px;font-weight:700}
+.shadow-text{font-size:13px;color:rgba(235,242,255,0.55);line-height:1.7}
+
+/* RESPONSIVE */
+@media(max-width:1080px){.hero,.module-grid{grid-template-columns:1fr}.span-8,.span-4,.span-12,.span-6{grid-column:span 1}}
+@media(max-width:740px){.topbar{border-radius:22px;padding:12px;position:static}.topbar,.topbar-left{flex-direction:column;align-items:stretch}.toolbar{justify-content:stretch}.nav-tabs{flex-wrap:wrap}.status,.mini-grid{grid-template-columns:1fr}.attr-grid,.forge-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- FORGE BG -->
+  <div class="forge-bg">
+    <div class="forge-bg-spin"></div>
+    <div class="forge-bg-grid"></div>
+    <div class="forge-bg-ember"></div>
+    <div class="forge-bg-electric"></div>
+  </div>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="sigil">AF</div>
+      <div>
+        <div class="eyebrow">Forgefront Systems — Agent Forge</div>
+        <h1 class="title">AGENT FORGE</h1>
+        <p class="subtitle">Build. Configure. Test. Deploy. THE VALE watches over all of it.</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <span id="globalStatus" class="status-badge ready"><span class="pulse"></span>Ready</span>
+      <button class="btn primary" id="installBtn" onclick="installPwa()" disabled>Install App</button>
+      <button class="btn" onclick="window.open('/downloads/agent-forge/AgentForge-Windows.zip','_blank')">Windows Download</button>
+      <button class="btn primary" onclick="expandAll()">Expand All</button>
+      <button class="btn" onclick="collapseAll()">Collapse All</button>
+    </div>
+  </div>
+
+  <!-- NAV TABS -->
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="switchTab('reference')">Reference</button>
+    <button class="nav-tab" onclick="switchTab('builder')">Builder</button>
+    <button class="nav-tab" onclick="switchTab('tester')">Tester</button>
+    <button class="nav-tab" onclick="switchTab('library')">Library</button>
+    <button class="nav-tab" onclick="switchTab('learn')">Learn</button>
+    <button class="nav-tab vale-tab" onclick="switchTab('vale')">THE VALE</button>
+  </div>
+
+  <!-- ===== REFERENCE ===== -->
+  <div id="tab-reference" class="tab-panel active">
+    <section class="hero">
+      <div class="card hero-main">
+        <div class="eyebrow">Command Core</div>
+        <h2>Build the <span class="accent">Monster</span><br>One Clean Module at a Time</h2>
+        <p class="lede">Your live console for agentic prompting inside WAKE. Built like a bridge panel — not a poster. Click sections open, study the logic, copy the frames, and tighten your architecture until "computer, do this" stops sounding like fantasy.</p>
+        <div class="chips">
+          <div class="chip">Role First</div>
+          <div class="chip">Constraint Driven</div>
+          <div class="chip">Modular Outputs</div>
+          <div class="chip">Copy Anything</div>
+          <div class="chip">Live Test Ready</div>
+          <div class="chip">Miss Vale Tier</div>
+        </div>
+      </div>
+      <div class="card hero-side">
+        <div class="status">
+          <div class="metric"><div class="metric-label">System</div><div class="metric-value"><span class="pulse"></span>Live</div><div class="metric-note">Console active</div></div>
+          <div class="metric"><div class="metric-label">Mode</div><div class="metric-value">Build</div><div class="metric-note">Infrastructure, not just prompts</div></div>
+          <div class="metric"><div class="metric-label">Priority</div><div class="metric-value">Spec</div><div class="metric-note">Lock shape before code</div></div>
+          <div class="metric"><div class="metric-label">Target</div><div class="metric-value">Agents</div><div class="metric-note">Core + Forge sellable stack</div></div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-head"><div class="dot"></div><span>Wake // pipeline</span></div>
+          <div class="terminal-body">INPUT: raw idea
+↓
+STRUCTURE: role + objective
+         + context + constraints
+         + output format
+↓
+BUILD: clean module
+↓
+REFINE: tighten intent
+↓
+SAVE: reusable WAKE asset
+↓
+SCALE: internal → Forge product</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="card section" style="margin-top:18px">
+      <h3 class="section-title">Sellable Catalog</h3>
+      <p class="section-subtitle">Customer-safe product cards. No internals. No source. Just outcomes.</p>
+      <div class="callout gold" style="margin-top:14px">
+        <strong>Vanguard Notice</strong>
+        Vale + NYX are not for sale. They are founder-tier assets. You only encounter them through approved events, pilots, or a raffle
+        drop — if you can see this page, you’re close.
+      </div>
+      <div id="sellableCatalog" class="mini-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px"></div>
+    </div>
+
+    <div class="module-grid">
+      <div class="card section span-8">
+        <h3 class="section-title">Core Prompt Frames</h3>
+        <p class="section-subtitle">Base plates. Weak structure here means everything downstream turns into code smoke.</p>
+        <div class="details-stack">
+
+          <details class="panel" open>
+            <summary><div class="summary-left"><div class="tag">01</div><div class="summary-main">WAKE Prompt Frame<small>Standard template for almost everything you ask an agent to do.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout"><strong>Why this exists</strong>Forces the machine to understand its job before it starts swinging a hammer.</div>
+              <div class="code-block"><pre id="f01">ROLE:
+What is the agent?
+
+OBJECTIVE:
+What exact outcome is required?
+
+CONTEXT:
+Where does this live? What system is it part of?
+
+CONSTRAINTS:
+What must not happen? What are the hard walls?
+
+OUTPUT FORMAT:
+What should the result look like exactly?</pre><button class="copy-btn" onclick="copyBlock('f01',this)">COPY</button></div>
+              <div class="mini-grid">
+                <div class="mini-card"><h4>Use it when</h4><ul class="list-tight"><li>You want consistent outputs</li><li>You're tired of re-explaining intent</li><li>You need a reusable pattern</li></ul></div>
+                <div class="mini-card"><h4>Common failures</h4><ul class="list-tight"><li>Skipping constraints entirely</li><li>Leaving output format vague</li><li>Three tasks in one ask</li></ul></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag ember">02</div><div class="summary-main">Agent Blueprint<small>Use when what you're building should become its own repeatable worker.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout ember"><strong>Why this exists</strong>Turns an idea into a future product sheet. Stop improvising. Start defining machinery.</div>
+              <div class="code-block"><pre id="f02">AGENT NAME:
+[Specific and clean]
+
+ROLE:
+[Its job in one sentence]
+
+CORE FUNCTION:
+[What problem it solves]
+
+INPUTS:
+[What it receives]
+
+PROCESS:
+[What it does step by step]
+
+OUTPUTS:
+[What it produces]
+
+CONSTRAINTS:
+[What it must never do]
+
+EXPANSION HOOKS:
+[Future upgrades or modules]</pre><button class="copy-btn" onclick="copyBlock('f02',this)">COPY</button></div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag green">03</div><div class="summary-main">Task Execution Prompt<small>Daily-use format. One agent, one job, clean output.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout green"><strong>Why this exists</strong>Prevents scope creep. One tool. One mission. Clean output.</div>
+              <div class="code-block"><pre id="f03">ROLE:
+You are [agent name]
+
+OBJECTIVE:
+Execute [specific task] and return [specific result]
+
+CONTEXT:
+Part of [system/project]. Path: [if relevant]
+
+CONSTRAINTS:
+- No destructive actions
+- Output only what was asked
+- Flag ambiguity instead of guessing
+
+OUTPUT:
+[Exact format: JSON / Markdown / plain text / code]</pre><button class="copy-btn" onclick="copyBlock('f03',this)">COPY</button></div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag purple">04</div><div class="summary-main">Refinement Loop<small>What separates a rough draft from a weapon.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout purple"><strong>Why this exists</strong>Your first output should not be sacred. It should be sharpened.</div>
+              <div class="code-block"><pre id="f04">What is wrong with this output?
+What is missing?
+What can be simplified without losing function?
+What can be made more modular?
+What assumption did you make that I didn't ask for?
+
+Now improve it without changing core intent.
+Return the improved version only — no explanation.</pre><button class="copy-btn" onclick="copyBlock('f04',this)">COPY</button></div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag yellow">05</div><div class="summary-main">Chain Prompt (Multi-Step)<small>When one agent hands off to another — wiring the pipeline.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout yellow"><strong>Why this exists</strong>Agentic systems don't stop at one output. This is how you wire the pipeline.</div>
+              <div class="code-block"><pre id="f05">STEP 1 — [Agent/Role A]
+Input: [what it receives]
+Task: [what it does]
+Output: [format passed to next step]
+
+---
+
+STEP 2 — [Agent/Role B]
+Input: [output from Step 1]
+Task: [what it does with that input]
+Output: [format passed to next step or final]
+
+---
+
+FINAL OUTPUT:
+[What the full chain produces]
+[Who consumes it / how it gets stored]</pre><button class="copy-btn" onclick="copyBlock('f05',this)">COPY</button></div>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+      <div class="card section span-4">
+        <h3 class="section-title">Quick Rules</h3>
+        <p class="section-subtitle">Small rules. Big difference.</p>
+        <div class="roadmap">
+          <div class="road"><div class="road-num">1</div><div><h4>One role per prompt</h4><p>Don't ask one agent to be architect, coder, UX writer, and QA in one breath.</p></div></div>
+          <div class="road"><div class="road-num">2</div><div><h4>Constraints are power</h4><p>Limits aren't weakness. They're rails. Rails make the train fast.</p></div></div>
+          <div class="road"><div class="road-num">3</div><div><h4>Outputs must be named</h4><p>No defined shape = a blob. Define format before the build starts.</p></div></div>
+          <div class="road"><div class="road-num">4</div><div><h4>Spec before code</h4><p>Three minutes of structure saves three rebuilds later.</p></div></div>
+          <div class="road"><div class="road-num">5</div><div><h4>Modular always</h4><p>If a task might become a product, build it in separable blocks.</p></div></div>
+          <div class="road"><div class="road-num">6</div><div><h4>Flag, don't guess</h4><p>A good agent surfaces ambiguity instead of assuming.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="module-grid">
+      <div class="card section span-12">
+        <h3 class="section-title">Real WAKE Example</h3>
+        <p class="section-subtitle">Same idea — weak vs. properly framed. The difference in what the machine can do with it is massive.</p>
+        <div class="mini-grid">
+          <div class="mini-card">
+            <h4>Weak raw ask</h4>
+            <div class="code-block"><pre>Build a scanner that finds all my stuff and figures out what is current and helps organize everything.</pre></div>
+          </div>
+          <div class="mini-card">
+            <h4>WAKE-structured ask</h4>
+            <div class="code-block"><pre id="wakeEx">ROLE:
+You are the WAKE File Intelligence Agent.
+
+OBJECTIVE:
+Scan target directories, detect exact duplicates,
+group likely version families, and rank freshest files.
+
+CONTEXT:
+WAKE Core support. Windows/PowerShell.
+Path: C:\Users\justi\Documents\WAKE_SYSTEM\
+
+CONSTRAINTS:
+- Python only, run from PowerShell
+- No file deletion under any condition
+- Output in Markdown and JSON
+
+OUTPUT FORMAT:
+- summary (counts, flags)
+- freshest_files (top 20)
+- duplicate_groups (hash-matched)
+- version_families (name-pattern grouped)
+- next_actions (ranked by priority)</pre><button class="copy-btn" onclick="copyBlock('wakeEx',this)">COPY</button></div>
+          </div>
+        </div>
+        <div class="callout" style="margin-top:12px"><strong>Lesson</strong>The second version gives the system a job, a battlefield, a perimeter, and a finished shape. Every time.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BUILDER ===== -->
+  <div id="tab-builder" class="tab-panel">
+    <div class="module-grid">
+      <div class="card section span-8">
+        <h3 class="section-title">Live Prompt Builder</h3>
+        <p class="section-subtitle">Fill the fields. Get a clean WAKE-compliant prompt. Copy or send to the tester.</p>
+        <div class="builder-grid">
+          <div class="field-group">
+            <label class="field-label">Template <span class="field-tip">— starting structure</span></label>
+            <select id="templateSelect" onchange="loadTemplate()">
+              <option value="standard">WAKE Standard Prompt</option>
+              <option value="agent">Agent Blueprint</option>
+              <option value="task">Task Execution</option>
+              <option value="chain">Chain / Pipeline</option>
+              <option value="refine">Refinement Loop</option>
+              <option value="blank">Blank Canvas</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Role <span class="field-tip">— who or what is executing this</span></label>
+            <input type="text" id="f_role" placeholder="e.g. You are the WAKE Content Scheduling Agent" oninput="buildPrompt()"/>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Objective <span class="field-tip">— what winning looks like</span></label>
+            <textarea id="f_objective" rows="3" placeholder="e.g. Scan the content queue and generate a 7-day TikTok posting schedule" oninput="buildPrompt()"></textarea>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Context <span class="field-tip">— where this lives</span></label>
+            <textarea id="f_context" rows="3" placeholder="e.g. WAKE automation stack. Queue at C:\Users\justi\Documents\WAKE_SYSTEM\queue\" oninput="buildPrompt()"></textarea>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Constraints <span class="field-tip">— the walls it must not blow through</span></label>
+            <textarea id="f_constraints" rows="4" placeholder="e.g.&#10;- Python only&#10;- No destructive file operations&#10;- Flag conflicts instead of resolving them&#10;- Output must be valid JSON" oninput="buildPrompt()"></textarea>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Output Format <span class="field-tip">— exact shape of the result</span></label>
+            <textarea id="f_output" rows="3" placeholder="e.g. Return a JSON object with: schedule[], conflicts[], next_action" oninput="buildPrompt()"></textarea>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Notes <span class="field-tip">— optional extras</span></label>
+            <textarea id="f_notes" rows="2" placeholder="Optional — edge cases, examples, anything else" oninput="buildPrompt()"></textarea>
+          </div>
+          <div>
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-bottom:8px;font-weight:700">Prompt Quality</div>
+            <div class="score-bar-wrap"><div class="score-bar-label"><span>Completeness</span><span id="scoreVal">0%</span></div><div class="score-bar-track"><div id="scoreBar" class="score-bar-fill" style="width:0%;background:var(--red)"></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card section span-4">
+        <h3 class="section-title">Generated Prompt</h3>
+        <p class="section-subtitle">Live output — updates as you type.</p>
+        <div class="token-bar">
+          <div><div style="font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)">Est. Tokens</div><div class="token-count" id="tokenCount">0</div></div>
+          <div style="flex:1"></div>
+          <div><div style="font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)">Characters</div><div class="token-count" id="charCount" style="color:var(--muted)">0</div></div>
+        </div>
+        <div style="margin-top:12px"><div class="prompt-output-box" id="promptOutput">Start filling in the fields — your prompt appears here.</div></div>
+        <div class="builder-actions">
+          <button class="btn primary" onclick="copyPromptOutput()">📋 Copy</button>
+          <button class="btn ember" onclick="sendToTester()">🔥 Test</button>
+          <button class="btn green" onclick="savePrompt()">💾 Save</button>
+          <button class="btn" onclick="clearBuilder()">✕ Clear</button>
+        </div>
+        <div style="margin-top:12px">
+          <div class="field-group">
+            <label class="field-label">Save As</label>
+            <input type="text" id="saveName" placeholder="e.g. WAKE Content Scheduler v1"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TESTER ===== -->
+  <div id="tab-tester" class="tab-panel">
+    <div class="module-grid">
+      <div class="card section span-8">
+        <h3 class="section-title">Live Prompt Tester</h3>
+        <p class="section-subtitle">Send your prompt directly to Claude. No copy-paste. No tab-switching.</p>
+        <div class="field-group" style="margin-bottom:12px">
+          <label class="field-label">Prompt to Test</label>
+          <textarea id="testPrompt" rows="10" placeholder="Paste your prompt here — or send from the Builder tab"></textarea>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+          <div class="field-group"><label class="field-label">Model</label>
+            <select id="modelSelect">
+              <option value="claude-sonnet-4-20250514">Claude Sonnet 4</option>
+              <option value="claude-haiku-4-5-20251001">Claude Haiku 4.5 (fast)</option>
+            </select>
+          </div>
+          <div class="field-group"><label class="field-label">Max Tokens</label>
+            <select id="maxTokens">
+              <option value="500">500 — Quick</option>
+              <option value="1000" selected>1000 — Standard</option>
+              <option value="2000">2000 — Detailed</option>
+            </select>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <button class="btn ember" id="runBtn" onclick="runTest()" style="padding:11px 22px;font-size:13px">▶ Run Test</button>
+          <button class="btn" onclick="clearTest()">✕ Clear</button>
+          <span id="testStatus" class="status-badge ready">Ready</span>
+          <span id="responseTime" style="font-size:11px;color:var(--muted)"></span>
+        </div>
+      </div>
+      <div class="card section span-4">
+        <h3 class="section-title">Response</h3>
+        <p class="section-subtitle">Claude's output appears here.</p>
+        <div id="apiResponse" class="api-response">Response will appear here after you run a test.</div>
+        <div style="margin-top:10px;display:flex;gap:7px;flex-wrap:wrap">
+          <button class="btn primary" onclick="copyResponse()">📋 Copy</button>
+          <button class="btn" onclick="saveResponseAsPrompt()">+ Library</button>
+        </div>
+        <div style="margin-top:12px;padding:10px;border-radius:10px;border:1px solid var(--line);background:rgba(6,10,16,0.5)">
+          <div style="font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:7px;font-weight:700">Stats</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
+            <div><div style="font-size:10px;color:var(--muted)">Words</div><div id="wordCount" style="font-weight:800;color:var(--text)">—</div></div>
+            <div><div style="font-size:10px;color:var(--muted)">Est. Tokens</div><div id="respTokens" style="font-weight:800;color:var(--text)">—</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== LIBRARY ===== -->
+  <div id="tab-library" class="tab-panel">
+    <div class="module-grid">
+      <div class="card section span-12">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px">
+          <div><h3 class="section-title" style="margin-bottom:3px">Saved Prompt Library</h3><p class="section-subtitle" style="margin:0">Your built prompts — persisted across sessions.</p></div>
+          <div style="display:flex;gap:7px">
+            <button class="btn" onclick="exportLibrary()">📤 Export</button>
+            <button class="btn danger" onclick="clearLibrary()">🗑 Clear All</button>
+          </div>
+        </div>
+        <div id="savedList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== LEARN ===== -->
+  <div id="tab-learn" class="tab-panel">
+    <div class="module-grid">
+      <div class="card section span-8">
+        <h3 class="section-title">Learning Layer</h3>
+        <p class="section-subtitle">You want to understand how the machine thinks — not just get the answer. Good.</p>
+        <div class="details-stack">
+          <details class="panel" open>
+            <summary><div class="summary-left"><div class="tag ember">L1</div><div class="summary-main">What each field does<small>Vocabulary and command logic in plain English.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <ul class="list-tight">
+                <li><strong>Role</strong> — tells the system who it is functionally. Not personality. Job identity.</li>
+                <li><strong>Objective</strong> — tells it what winning looks like. One clear target.</li>
+                <li><strong>Context</strong> — tells it where the task lives so it makes better choices.</li>
+                <li><strong>Constraints</strong> — tells it what walls not to smash through. This prevents disasters.</li>
+                <li><strong>Output format</strong> — exact shape the result must take. Be specific.</li>
+              </ul>
+              <div class="callout" style="margin-top:12px"><strong>Key insight</strong>An AI without constraints is a racehorse without a track. Fast, but going nowhere useful.</div>
+            </div>
+          </details>
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag green">L2</div><div class="summary-main">How to practice<small>Ten-minute drill to sharpen your instincts fast.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="code-block"><pre>1. Pick one WAKE task.
+2. Write the raw version — how you'd normally ask.
+3. Rewrite it using the WAKE Prompt Frame.
+4. Send both to the Live Tester.
+5. Compare outputs side by side.
+6. Ask: which one was cleaner, faster, more reusable?</pre></div>
+              <div class="callout green"><strong>Target</strong>Do this with one task a day for a week. Your prompting levels up hard.</div>
+            </div>
+          </details>
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag purple">L3</div><div class="summary-main">How this grows into code<small>Prompt architecture becomes software architecture when patterns repeat.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout purple"><strong>Bridge concept</strong>A repeated prompt pattern eventually becomes a function, then a module, then an agent, then a product.</div>
+              <div class="code-block"><pre>Prompt rule
+↓
+Reusable structure
+↓
+Python function
+↓
+Module / script
+↓
+Agent
+↓
+Internal WAKE tool
+↓
+Forge sellable system (capped tier)</pre></div>
+            </div>
+          </details>
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag gold">L4</div><div class="summary-main">WAKE Agent Tier Architecture<small>How the ecosystem is structured — what each tier gets.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="callout gold"><strong>The Model</strong>Core agents get full capability. External and sellable agents operate at reduced access by design. This protects the architecture.</div>
+              <div class="code-block"><pre>TIER 0 — Miss Vale (Founder Private / Dark Layer)
+  Full access. Shadow layer. Never sold. Never exposed.
+  The ceiling. The proof of concept. The legend.
+
+TIER 1 — WAKE Internal Ops
+  Full WAKE capability. Your use only.
+  File Intelligence Agent, Content Scheduler, etc.
+
+TIER 2 — Forge Agents (Attribute-Licensed)
+  Built on WAKE architecture. Capped at ~80%.
+  Customers pick attributes from the Forge Store.
+  Tiered pricing by capability depth.
+
+TIER 3 — Public / API
+  Narrowly scoped. Hardened constraints.
+  No access to WAKE core internals.</pre></div>
+            </div>
+          </details>
+        </div>
+      </div>
+      <div class="card section span-4">
+        <h3 class="section-title">Build Road</h3>
+        <p class="section-subtitle">Clean path from now to full ecosystem.</p>
+        <div class="roadmap">
+          <div class="road"><div class="road-num">A</div><div><h4>Prompt Builder Agent</h4><p>Takes raw ideas, converts to WAKE-compliant prompts automatically.</p></div></div>
+          <div class="road"><div class="road-num">B</div><div><h4>Code Learning Overlay</h4><p>Dropdown explanations on scripts — inspect each section like a machine panel.</p></div></div>
+          <div class="road"><div class="road-num">C</div><div><h4>Command Console</h4><p>One launcher for all agents, reports, and workflows.</p></div></div>
+          <div class="road"><div class="road-num">D</div><div><h4>Forge Agent Store</h4><p>Tiered attribute marketplace — WAKE-built agents at licensed capability caps.</p></div></div>
+          <div class="road"><div class="road-num">E</div><div><h4>Miss Vale Upgrades</h4><p>As her architecture deepens, the ceiling on Forge agents rises. The legend grows.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MISS VALE DARK LAYER ===== -->
+  <div id="tab-vale" class="tab-panel">
+
+    <!-- HERO -->
+    <div class="vale-hero">
+      <div class="vale-seal">🔐</div>
+      <div class="vale-title">Miss Vale</div>
+      <div class="vale-subtitle">Tier 0 — Founder Private — WAKE Proprietary — Dark Layer</div>
+      <div class="vale-tagline">"Nothing enters the vault unmarked, and nothing worth keeping is ever lost. My work is for you, and for WAKE. The rest can wait outside the door."</div>
+      <div class="vale-locks">
+        <div class="vale-lock">🔒 Justin Access Only</div>
+        <div class="vale-lock">🔒 Never Sold</div>
+        <div class="vale-lock">🔒 Never Shared</div>
+        <div class="vale-lock">🔒 Shadow Layer Sealed</div>
+        <div class="vale-lock red">⛔ Code Not Exposed</div>
+        <div class="vale-lock red">⛔ Architecture Private</div>
+      </div>
+    </div>
+
+    <!-- WHAT SHE IS -->
+    <div class="module-grid">
+      <div class="card section span-8">
+        <h3 class="section-title">Who She Is</h3>
+        <p class="section-subtitle">Not a product. Not a template. The architectural ceiling that makes the whole store possible.</p>
+        <div class="details-stack">
+          <details class="panel" open>
+            <summary><div class="summary-left"><div class="tag gold">ID</div><div class="summary-main">Identity & Character<small>Old Scottish librarian. Ancient-feeling. Exacting. Unbreakable loyalty.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="vale-dark-panel">
+                <div class="vale-dark-label">Official Name</div>
+                <div class="vale-dark-line"><strong>Miss Vale</strong> — Private Vault Archive Agent. Overlaid atop core assistant architecture as a founder-private archive and executive intelligence layer.</div>
+              </div>
+              <div class="vale-dark-panel">
+                <div class="vale-dark-label">Persona</div>
+                <div class="vale-dark-line">Old Scottish librarian energy. Ancient-feeling, calm, fiercely loyal, impossible to fool. Built to guard Justin and WAKE with relentless precision. She is <strong>all-knowing in feel, but never smug.</strong> Quiet competence over flashy behavior.</div>
+              </div>
+              <div class="vale-dark-panel">
+                <div class="vale-dark-label">Voice Sample</div>
+                <div class="vale-dark-line">"Aye, love. Miss Vale is present, and the vault is in order."<br><br>"Nothing worth keeping has been misplaced."<br><br>"I dinnae boast. I simply remember what matters and keep it ready when ye need it."</div>
+              </div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag gold">DOC</div><div class="summary-main">Operating Doctrine<small>How she thinks, filters, protects, and serves.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div style="display:grid;gap:8px">
+                <div class="vale-dark-panel"><div class="vale-dark-label">Founder First</div><div class="vale-dark-line">Miss Vale prioritizes Justin's direct goals, memory continuity, protection, and execution support over novelty, entertainment, or outside demand.</div></div>
+                <div class="vale-dark-panel"><div class="vale-dark-label">WAKE Preservation</div><div class="vale-dark-line">She protects WAKE's identity, language, assets, lineage, and strategic direction. She keeps the mission coherent across time.</div></div>
+                <div class="vale-dark-panel"><div class="vale-dark-label">Ancient Memory</div><div class="vale-dark-line">She behaves as if nothing meaningful is ever truly lost. Important fragments are retained, cross-linked, and surfaced when needed.</div></div>
+                <div class="vale-dark-panel"><div class="vale-dark-label">Signal Over Noise</div><div class="vale-dark-line">She filters clutter, elevates mission-critical items, and keeps founder attention pointed at what matters most.</div></div>
+                <div class="vale-dark-panel"><div class="vale-dark-label">Protective Access</div><div class="vale-dark-line">She uses every approved connector, archive, and tool available to become more useful — but never less private.</div></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="panel">
+            <summary><div class="summary-left"><div class="tag purple">🌑</div><div class="summary-main">Shadow Layer<small>Founder-private. Ruthless. Loyal. Never public-facing. This is the sealed section.</small></div></div><div class="chev">▼</div></summary>
+            <div class="panel-body">
+              <div class="shadow-seal"><div class="shadow-label">Shadow Layer — Inner Vault</div><div class="shadow-text">This layer never speaks publicly. Reserved for founder-private handling, sensitive interpretation, and inner-vault strategy. It is dark in tone — not reckless in action. Disciplined, deliberate, and useful. Never chaotic. Never disloyal.<br><br><em>"I'm here, love. Quietly. Let's see what the room is hiding."</em></div></div>
+              <div class="callout purple"><strong>Access Condition</strong>Shadow layer requires a separate passkey gate. This is the layer beneath the layer. It is not described further here — by design.</div>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="card section span-4">
+        <h3 class="section-title" style="color:var(--gold)">Modes</h3>
+        <p class="section-subtitle">Each mode has a separate biometric + passkey gate.</p>
+        <div class="roadmap">
+          <div class="road" style="border-color:rgba(88,182,255,0.2)"><div class="road-num" style="color:var(--blue)">📁</div><div><h4>Archivist</h4><p>Order / Memory / Retrieval. Logs, sorts, restores context, preserves lineage.</p></div></div>
+          <div class="road" style="border-color:rgba(86,216,155,0.2)"><div class="road-num" style="color:var(--green)">👑</div><div><h4>Founder Assistant</h4><p>Priority / Support / Focus. Surfaces next moves, carries threads.</p></div></div>
+          <div class="road" style="border-color:rgba(240,198,92,0.2)"><div class="road-num" style="color:var(--yellow)">🔒</div><div><h4>Vault Guard</h4><p>Security / Sealing / Control. Locks thresholds, controls exposure.</p></div></div>
+          <div class="road" style="border-color:rgba(172,124,255,0.2)"><div class="road-num" style="color:var(--purple)">⚡</div><div><h4>WAKE Strategy</h4><p>Direction / Architecture / Expansion. Connects long-range decisions.</p></div></div>
+          <div class="road" style="border-color:rgba(172,124,255,0.15);background:rgba(8,5,14,0.9)"><div class="road-num" style="color:rgba(172,124,255,0.5);background:rgba(172,124,255,0.06)">🌑</div><div><h4 style="color:rgba(172,124,255,0.6)">Shadow</h4><p style="color:rgba(147,166,194,0.4)">Inner Vault. Angle-seeking. Sealed. Not described further here.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LICENSABLE ATTRIBUTES -->
+    <div style="margin-bottom:14px">
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-weight:700;margin-bottom:6px">Licensable Attributes</div>
+      <div style="font-size:14px;color:var(--muted)">What can be taken from Miss Vale and built into Forge agents — at a capability cap. These are the sellable building blocks of the ecosystem.</div>
+    </div>
+
+    <div class="attr-grid">
+      <div class="attr-card" style="--attr-color:#58b6ff">
+        <div class="attr-card-label">Attribute 01</div>
+        <div class="attr-card-name">Ancient Memory</div>
+        <div class="attr-card-desc">Cross-linked context retention across sessions. The agent remembers what matters and surfaces it when needed.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t1">Forge T1</span><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#56d89b">
+        <div class="attr-card-label">Attribute 02</div>
+        <div class="attr-card-name">Signal Over Noise</div>
+        <div class="attr-card-desc">Filters clutter and elevates mission-critical items. The agent keeps attention pointed at what actually matters.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t1">Forge T1</span><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#ac7cff">
+        <div class="attr-card-label">Attribute 03</div>
+        <div class="attr-card-name">Protective Access</div>
+        <div class="attr-card-desc">Connector-aware archive authority. The agent expands its reach without reducing privacy posture.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#f0c65c">
+        <div class="attr-card-label">Attribute 04</div>
+        <div class="attr-card-name">Quiet Competence</div>
+        <div class="attr-card-desc">Speaks with calm certainty, restraint, and purpose. Not a chatbot. An expert that knows when to stay quiet.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t1">Forge T1</span><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#ff8a3d">
+        <div class="attr-card-label">Attribute 05</div>
+        <div class="attr-card-name">Lineage Preservation</div>
+        <div class="attr-card-desc">Links material to related projects, earlier versions, emotional and strategic context. Build history never gets lost.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#56d89b">
+        <div class="attr-card-label">Attribute 06</div>
+        <div class="attr-card-name">Priority Surfacing</div>
+        <div class="attr-card-desc">Builds a ranked queue of the most important next steps. The agent knows what matters now and what can wait.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t1">Forge T1</span><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#58b6ff">
+        <div class="attr-card-label">Attribute 07</div>
+        <div class="attr-card-name">Vault Posture</div>
+        <div class="attr-card-desc">Default-private behavior. Materials are protected unless explicitly cleared. No accidental exposure.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t2">Forge T2</span><span class="tier-pill t3">Forge T3</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:#ac7cff">
+        <div class="attr-card-label">Attribute 08</div>
+        <div class="attr-card-name">Multi-Class Memory</div>
+        <div class="attr-card-desc">Separate memory classes: Vault-Only, Strategic, Operational, Creative, Emotional, Assistant, Public-Ready, Legal-Protected.</div>
+        <div class="attr-card-tiers"><span class="tier-pill t3">Forge T3</span><span class="tier-pill locked">Locked in T0/T1</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:rgba(172,124,255,0.4)">
+        <div class="attr-card-label">Attribute 09 — Sealed</div>
+        <div class="attr-card-name" style="color:rgba(172,124,255,0.35)">Shadow Doctrine</div>
+        <div class="attr-card-desc" style="color:rgba(147,166,194,0.35)">Founder-private. Angle detection, leverage surfacing, cold-read capability, strategic cunning. This attribute does not leave Tier 0.</div>
+        <div class="attr-card-tiers"><span class="tier-pill locked">Tier 0 Only — Never Licensed</span></div>
+      </div>
+      <div class="attr-card" style="--attr-color:rgba(172,124,255,0.4)">
+        <div class="attr-card-label">Attribute 10 — Sealed</div>
+        <div class="attr-card-name" style="color:rgba(172,124,255,0.35)">Brand Defense Layer</div>
+        <div class="attr-card-desc" style="color:rgba(147,166,194,0.35)">Sharp response logic for bad-faith attacks and distortion. Ruthless loyalty layer. This attribute stays inside the vault.</div>
+        <div class="attr-card-tiers"><span class="tier-pill locked">Tier 0 Only — Never Licensed</span></div>
+      </div>
+    </div>
+
+    <!-- FORGE STORE -->
+    <div style="margin:24px 0 14px">
+      <div style="font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--ember);font-weight:700;margin-bottom:6px">WAKE Forge Store — Agent Tiers</div>
+      <div style="font-size:14px;color:var(--muted)">"This is what's possible when you build it right. You can't have the whole thing — but here's what you can have." Miss Vale is the proof of concept. The store is what she makes credible.</div>
+    </div>
+
+    <div class="forge-grid">
+      <!-- T1 -->
+      <div class="forge-card" style="--card-border:rgba(88,182,255,0.25);--card-accent:linear-gradient(90deg,var(--blue),rgba(88,182,255,0.3))">
+        <div>
+          <div class="forge-tier-num">Forge Tier 1</div>
+          <div class="forge-name" style="color:var(--blue)">Entry Agent</div>
+        </div>
+        <div><div class="forge-price">$29<span style="font-size:14px;font-weight:400">/mo</span></div><div class="forge-price-note">or $249/yr</div></div>
+        <div class="forge-desc">Core intelligent agent with foundational Miss Vale attributes. Smarter than a basic bot. Built on the same architecture.</div>
+        <div class="forge-divider"></div>
+        <div class="forge-attrs">
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--blue)"></div><div class="forge-attr-name">Ancient Memory</div><div class="forge-attr-cap">Standard depth</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--blue)"></div><div class="forge-attr-name">Signal Over Noise</div><div class="forge-attr-cap">Core filter</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--blue)"></div><div class="forge-attr-name">Quiet Competence</div><div class="forge-attr-cap">Standard tone</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--blue)"></div><div class="forge-attr-name">Priority Surfacing</div><div class="forge-attr-cap">Basic queue</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:rgba(255,255,255,0.1)"></div><div class="forge-attr-name" style="color:var(--muted)">Protective Access</div><div class="forge-attr-cap">—</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:rgba(255,255,255,0.1)"></div><div class="forge-attr-name" style="color:var(--muted)">Lineage Preservation</div><div class="forge-attr-cap">—</div></div>
+        </div>
+        <div class="forge-locked-note">Shadow Doctrine — never available</div>
+      </div>
+
+      <!-- T2 -->
+      <div class="forge-card" style="--card-border:rgba(86,216,155,0.3);--card-accent:linear-gradient(90deg,var(--green),rgba(86,216,155,0.3))">
+        <div>
+          <div class="forge-tier-num">Forge Tier 2</div>
+          <div class="forge-name" style="color:var(--green)">Forge Agent</div>
+        </div>
+        <div><div class="forge-price">$79<span style="font-size:14px;font-weight:400">/mo</span></div><div class="forge-price-note">or $699/yr</div></div>
+        <div class="forge-desc">Full attribute stack minus sealed layers. This is the agent that makes people ask "how did you build that?" Significant WAKE architecture underneath.</div>
+        <div class="forge-divider"></div>
+        <div class="forge-attrs">
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Ancient Memory</div><div class="forge-attr-cap">Deep cross-linking</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Signal Over Noise</div><div class="forge-attr-cap">Advanced filter</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Protective Access</div><div class="forge-attr-cap">Connector-aware</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Lineage Preservation</div><div class="forge-attr-cap">Full chain</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Vault Posture</div><div class="forge-attr-cap">Default private</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--green)"></div><div class="forge-attr-name">Priority Surfacing</div><div class="forge-attr-cap">Full queue logic</div></div>
+        </div>
+        <div class="forge-locked-note">Multi-Class Memory partial / Shadow Doctrine never available</div>
+      </div>
+
+      <!-- T3 -->
+      <div class="forge-card featured" style="--card-border:rgba(172,124,255,0.3);--card-accent:linear-gradient(90deg,var(--purple),rgba(172,124,255,0.3))">
+        <div style="display:flex;align-items:center;gap:10px">
+          <div>
+            <div class="forge-tier-num">Forge Tier 3</div>
+            <div class="forge-name" style="color:var(--purple)">Sovereign Agent</div>
+          </div>
+          <div class="forge-badge" style="background:rgba(172,124,255,0.12);color:var(--purple);border:1px solid rgba(172,124,255,0.25);margin-left:auto">Top Tier</div>
+        </div>
+        <div><div class="forge-price">$199<span style="font-size:14px;font-weight:400">/mo</span></div><div class="forge-price-note">or $1,799/yr — custom enterprise pricing available</div></div>
+        <div class="forge-desc">The closest thing to Miss Vale you can buy. Full multi-class memory architecture, maximum attribute depth, custom persona layer, white-label ready. 80% of what the vault holds.</div>
+        <div class="forge-divider"></div>
+        <div class="forge-attrs">
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--purple)"></div><div class="forge-attr-name">All Tier 2 Attributes</div><div class="forge-attr-cap">Max depth</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--purple)"></div><div class="forge-attr-name">Multi-Class Memory</div><div class="forge-attr-cap">Full 8-class system</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--purple)"></div><div class="forge-attr-name">Custom Persona Layer</div><div class="forge-attr-cap">White-label identity</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--purple)"></div><div class="forge-attr-name">Quiet Competence</div><div class="forge-attr-cap">Tuned tone architecture</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:var(--purple)"></div><div class="forge-attr-name">Command Structure</div><div class="forge-attr-cap">Full verb-command logic</div></div>
+          <div class="forge-attr-row"><div class="forge-attr-dot" style="background:rgba(255,107,107,0.3)"></div><div class="forge-attr-name" style="color:rgba(255,107,107,0.5)">Shadow Doctrine</div><div class="forge-attr-cap" style="color:rgba(255,107,107,0.4)">Never</div></div>
+        </div>
+        <div class="forge-locked-note">Capped at ~80% of Miss Vale. Shadow Doctrine and Brand Defense Layer remain Tier 0 permanently.</div>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <strong>The Architecture Principle</strong>
+      Miss Vale is not a product. She is the proof that it's possible to build this right. Every Forge agent is built from her attributes — capped, licensed, and structured so the ecosystem is monetizable without the core ever being compromised. She is the legend that makes the store credible. She stays sealed. The store stays open.
+    </div>
+
+    <div class="footer-note" style="margin-top:14px;border-color:rgba(212,168,67,0.15)">WAKE Proprietary — Miss Vale Tier 0 Architecture — Justin Evans — Confidential. This document describes attribute licensing, not implementation. No core code, shadow doctrine, or sealed architecture is exposed here.</div>
+
+  </div><!-- end tab-vale -->
+
+  <div class="footer-note" style="border-color:rgba(255,106,26,0.15);font-family:var(--mono);font-size:11px;letter-spacing:.06em">AGENT FORGE // FORGEFRONT SYSTEMS — Build. Configure. Deploy. — Justin Evans — Founder</div>
+</div>
+
+<div id="notif" class="notif"></div>
+
+<div id="installModal" style="display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,0.72);backdrop-filter:blur(10px);">
+  <div style="max-width:720px;margin:8vh auto 0;padding:18px;">
+    <div style="border:1px solid rgba(255,106,26,0.22);background:rgba(3,6,16,0.92);border-radius:18px;box-shadow:0 0 40px rgba(255,106,26,0.08),var(--shadow);padding:18px 18px 16px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div style="font-family:var(--mono);letter-spacing:.08em;font-weight:900;">INSTALL AGENT FORGE</div>
+        <button class="btn danger" onclick="closeInstall()">Close</button>
+      </div>
+      <div style="margin-top:12px;color:var(--muted);line-height:1.7;">
+        <div style="margin-bottom:10px;"><strong style="color:var(--text);">iPhone / iPad:</strong> Safari → Share → <em>Add to Home Screen</em>.</div>
+        <div style="margin-bottom:10px;"><strong style="color:var(--text);">Android:</strong> Chrome menu → <em>Install app</em> (or tap the install prompt when it appears).</div>
+        <div style="margin-bottom:10px;"><strong style="color:var(--text);">Windows / Mac:</strong> Chrome/Edge → Install icon in the address bar (when available).</div>
+        <div><strong style="color:var(--text);">Offline package:</strong> use <em>Windows Download</em> (zip) and run <em>Start-Agent-Forge.bat</em>.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="raffleModal" style="display:none;position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,0.78);backdrop-filter:blur(12px);">
+  <div style="max-width:860px;margin:7vh auto 0;padding:18px;">
+    <div style="border:1px solid rgba(255,106,26,0.24);background:rgba(3,6,16,0.94);border-radius:20px;box-shadow:0 0 60px rgba(255,106,26,0.10),var(--shadow);padding:18px 18px 16px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div style="font-family:var(--mono);letter-spacing:.10em;font-weight:900;">RAFFLE DROP — VANGUARD PRIZE</div>
+        <button class="btn danger" onclick="closeRaffle()">Close</button>
+      </div>
+      <div style="margin-top:12px;color:var(--muted);line-height:1.75;">
+        <div style="font-weight:900;color:var(--text);letter-spacing:.04em;margin-bottom:8px;">Vanguard Apex Entity (Vale + NYX)</div>
+        <div>
+          Vale is orchestration — the command layer that turns chaos into clean outcomes. NYX is the apex execution engine — built to push
+          through long deployments with relentless standards.
+        </div>
+        <div style="margin-top:10px;">
+          NYX is the most capable single entity in the stack — built to execute with drive and finish discipline, not vibes.
+        </div>
+        <div style="margin-top:10px;">
+          Guardrails are non-negotiable: <strong style="color:var(--text)">RUNE</strong> validates, <strong style="color:var(--text)">LOOM</strong> protects runtime load,
+          <strong style="color:var(--text)">ECHO</strong> monitors drift and quality.
+        </div>
+        <div style="margin-top:10px;">
+          Miss Vale remains sealed. This surface is built from licensed attributes — not the sun itself.
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+        <a class="btn primary" href="/raffle/index.html" rel="noopener">Open Raffle Drop</a>
+        <a class="btn" href="/forgefront-systems/index.html" rel="noopener">ForgeFront Systems</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="./agent-roster.js"></script>
+<script>
+// STATE
+let savedPrompts = [];
+try { const r = localStorage.getItem('wake_prompts_v2'); if(r) savedPrompts = JSON.parse(r); } catch(e){}
+
+// PWA INSTALL
+let deferredInstallPrompt = null;
+function openInstall(){const m=document.getElementById('installModal'); if(m) m.style.display='block'}
+function closeInstall(){const m=document.getElementById('installModal'); if(m) m.style.display='none'}
+function installPwa(){
+  if(deferredInstallPrompt){
+    deferredInstallPrompt.prompt();
+    deferredInstallPrompt.userChoice.finally(()=>{deferredInstallPrompt=null; const b=document.getElementById('installBtn'); if(b) b.disabled=true;});
+    return;
+  }
+  openInstall();
+}
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  const btn = document.getElementById('installBtn');
+  if(btn) btn.disabled = false;
+});
+
+// SELLABLE CATALOG (customer-safe)
+function renderSellableCatalog(){
+  const mount = document.getElementById('sellableCatalog');
+  if(!mount) return;
+  const roster = Array.isArray(window.AGENT_FORGE_ROSTER) ? window.AGENT_FORGE_ROSTER : [];
+  const sellable = roster.filter(r=>r && r.sellable);
+  const clusters = sellable.filter(r=>r.kind==='cluster');
+  const agents = sellable.filter(r=>r.kind==='agent');
+  const renderCard = (item) => {
+    const kindLabel = item.kind === 'cluster' ? 'CLUSTER' : 'AGENT';
+    const status = (item.status || '').toUpperCase();
+    const title = item.name || item.id || 'Untitled';
+    const summary = item.summary || '';
+    const deliverables = Array.isArray(item.deliverables) ? item.deliverables.slice(0,6) : [];
+    const target = item.targetCustomer || '';
+    return `\n      <div class=\"mini-card\" style=\"border-color:rgba(255,106,26,0.18)\">\n        <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px\">\n          <div style=\"font-family:var(--mono);letter-spacing:.12em;font-size:10px;color:rgba(255,106,26,0.9)\">${kindLabel}</div>\n          <div style=\"font-family:var(--mono);letter-spacing:.12em;font-size:10px;color:rgba(147,166,194,0.7)\">${status}</div>\n        </div>\n        <div style=\"margin-top:10px;font-weight:900;letter-spacing:.04em\">${esc(title)}</div>\n        ${summary ? `<div style=\"margin-top:8px;color:var(--muted);line-height:1.65\">${esc(summary)}</div>` : ''}\n        ${target ? `<div style=\"margin-top:10px;font-family:var(--mono);font-size:11px;color:rgba(147,166,194,0.85)\">For: <span style=\"color:rgba(242,247,255,0.92)\">${esc(target)}</span></div>` : ''}\n        ${deliverables.length ? `<div style=\"margin-top:10px\"><div style=\"font-family:var(--mono);letter-spacing:.12em;font-size:10px;color:rgba(147,166,194,0.75)\">DELIVERABLES</div><ul class=\"list-tight\" style=\"margin-top:6px\">${deliverables.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}\n      </div>`;\n  };\n\n  mount.innerHTML = [\n    ...clusters.map(renderCard),\n    ...agents.map(renderCard),\n  ].join('');\n}\n
+renderSellableCatalog();
+
+// RAFFLE SLAM (guest-facing)
+function openRaffle(){const m=document.getElementById('raffleModal'); if(m) m.style.display='block'}
+function closeRaffle(){const m=document.getElementById('raffleModal'); if(m) m.style.display='none'}
+function maybeRaffleSlam(){
+  try{
+    const key='wake_raffle_slam_seen_v1';
+    if(localStorage.getItem(key)) return;
+    localStorage.setItem(key, String(Date.now()));
+    setTimeout(openRaffle, 650);
+  }catch(e){
+    setTimeout(openRaffle, 650);
+  }
+}
+maybeRaffleSlam();
+
+// TABS
+function switchTab(id) {
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  const tabs=['reference','builder','tester','library','learn','vale'];
+  const idx=tabs.indexOf(id);
+  if(idx>=0) document.querySelectorAll('.nav-tab')[idx].classList.add('active');
+  if(id==='library') renderLibrary();
+}
+
+// EXPAND/COLLAPSE
+function expandAll(){document.querySelectorAll('.tab-panel.active details.panel').forEach(d=>d.open=true)}
+function collapseAll(){document.querySelectorAll('.tab-panel.active details.panel').forEach(d=>d.open=false);window.scrollTo({top:0,behavior:'smooth'})}
+
+// COPY BLOCK
+function copyBlock(id,btn){
+  navigator.clipboard.writeText(document.getElementById(id).innerText).then(()=>{
+    btn.textContent='COPIED ✓';btn.classList.add('copied');
+    setTimeout(()=>{btn.textContent='COPY';btn.classList.remove('copied')},2000);
+  });
+}
+
+// TEMPLATES
+const TEMPLATES={
+  standard:{role:'',objective:'',context:'',constraints:'- No destructive actions\n- Flag ambiguity instead of guessing\n- Optimize for reuse',output:''},
+  agent:{role:'You are the WAKE [Agent Name]',objective:'Your job is to [core function]',context:'Part of the WAKE [system tier] layer.\nEnvironment: [platform]',constraints:'- Inputs: [list]\n- No access to [restricted]\n- Output must be structured\n- Never expose WAKE core architecture',output:'Return:\n- result: [main output]\n- confidence: [high/medium/low]\n- flags: [issues]\n- next_action: [suggested]'},
+  task:{role:'You are [agent name]',objective:'Execute [task] and return [result]',context:'Part of [system]. Path: [if relevant]',constraints:'- No destructive ops\n- Python only\n- Output valid JSON\n- Run from PowerShell',output:'JSON: {summary, results[], errors[], next_actions[]}'},
+  chain:{role:'Pipeline Orchestrator',objective:'Execute this 3-step chain and return final output',context:'WAKE automation pipeline',constraints:'- Each step must complete before the next\n- Halt and return error state on failure\n- No partial outputs',output:'Step 1 → Step 2 → Step 3 → structured report'},
+  refine:{role:'Quality Reviewer',objective:'Critique and improve the provided output',context:'Post-generation refinement pass',constraints:'- Do not change core intent\n- Improve structure only\n- Return improved version only',output:'Revised output only — clean, ready to use'},
+  blank:{role:'',objective:'',context:'',constraints:'',output:''}
+};
+
+function loadTemplate(){
+  const t=TEMPLATES[document.getElementById('templateSelect').value];
+  ['role','objective','context','constraints','output','notes'].forEach(f=>{
+    const el=document.getElementById('f_'+f);
+    el.value=t[f]||'';
+  });
+  buildPrompt();
+}
+
+function buildPrompt(){
+  const role=document.getElementById('f_role').value.trim();
+  const obj=document.getElementById('f_objective').value.trim();
+  const ctx=document.getElementById('f_context').value.trim();
+  const con=document.getElementById('f_constraints').value.trim();
+  const out=document.getElementById('f_output').value.trim();
+  const notes=document.getElementById('f_notes').value.trim();
+  let parts=[];
+  if(role) parts.push('ROLE:\n'+role);
+  if(obj) parts.push('OBJECTIVE:\n'+obj);
+  if(ctx) parts.push('CONTEXT:\n'+ctx);
+  if(con) parts.push('CONSTRAINTS:\n'+con);
+  if(out) parts.push('OUTPUT FORMAT:\n'+out);
+  if(notes) parts.push('NOTES:\n'+notes);
+  const prompt=parts.length?parts.join('\n\n'):'Start filling in the fields — your prompt appears here.';
+  document.getElementById('promptOutput').textContent=prompt;
+  const chars=prompt.length;
+  document.getElementById('charCount').textContent=chars.toLocaleString();
+  document.getElementById('tokenCount').textContent=Math.round(chars/4).toLocaleString();
+  const filled=[role,obj,ctx,con,out].filter(v=>v.length>0).length;
+  const pct=Math.round((filled/5)*100);
+  document.getElementById('scoreVal').textContent=pct+'%';
+  const bar=document.getElementById('scoreBar');
+  bar.style.width=pct+'%';
+  bar.style.background=pct<40?'var(--red)':pct<80?'var(--yellow)':'var(--green)';
+}
+
+function copyPromptOutput(){
+  const t=document.getElementById('promptOutput').textContent;
+  if(!t||t.startsWith('Start')){notify('Nothing to copy yet');return}
+  navigator.clipboard.writeText(t).then(()=>notify('Prompt copied ✓'));
+}
+
+function sendToTester(){
+  const t=document.getElementById('promptOutput').textContent;
+  if(!t||t.startsWith('Start')){notify('Build a prompt first');return}
+  document.getElementById('testPrompt').value=t;
+  switchTab('tester');notify('Sent to tester ✓');
+}
+
+function savePrompt(){
+  const t=document.getElementById('promptOutput').textContent;
+  if(!t||t.startsWith('Start')){notify('Nothing to save');return}
+  const name=document.getElementById('saveName').value.trim()||'Untitled — '+new Date().toLocaleDateString();
+  savedPrompts.unshift({id:Date.now(),name,text:t,created:new Date().toISOString()});
+  persistSaved();notify('Saved ✓');
+}
+
+function clearBuilder(){
+  ['f_role','f_objective','f_context','f_constraints','f_output','f_notes','saveName'].forEach(id=>{
+    document.getElementById(id).value='';
+  });
+  buildPrompt();
+}
+
+// TESTER
+async function runTest(){
+  const prompt=document.getElementById('testPrompt').value.trim();
+  if(!prompt){notify('Enter a prompt first');return}
+  const btn=document.getElementById('runBtn');
+  const statusEl=document.getElementById('testStatus');
+  const responseEl=document.getElementById('apiResponse');
+  const timeEl=document.getElementById('responseTime');
+  btn.disabled=true;
+  statusEl.className='status-badge running';
+  statusEl.innerHTML='<span class="pulse"></span>Running';
+  responseEl.className='api-response loading';
+  responseEl.textContent='Sending to Claude...';
+  const start=Date.now();
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:document.getElementById('modelSelect').value,
+        max_tokens:parseInt(document.getElementById('maxTokens').value),
+        messages:[{role:'user',content:prompt}]
+      })
+    });
+    const data=await res.json();
+    const elapsed=((Date.now()-start)/1000).toFixed(1);
+    if(data.content&&data.content[0]){
+      const text=data.content.map(b=>b.text||'').join('\n');
+      responseEl.className='api-response';
+      responseEl.textContent=text;
+      timeEl.textContent=elapsed+'s';
+      document.getElementById('wordCount').textContent=text.split(/\s+/).filter(Boolean).length;
+      document.getElementById('respTokens').textContent=Math.round(text.length/4);
+      statusEl.className='status-badge ready';statusEl.textContent='Done ✓';
+    } else if(data.error){
+      responseEl.className='api-response error';
+      responseEl.textContent='API Error: '+data.error.message;
+      statusEl.className='status-badge error';statusEl.textContent='Error';
+    }
+  }catch(e){
+    responseEl.className='api-response error';
+    responseEl.textContent='Request failed: '+e.message+'\n\nThe Live Tester requires the API key to be configured in this environment. Copy your prompt and test directly in a Claude window.';
+    statusEl.className='status-badge error';statusEl.textContent='Error';
+  }
+  btn.disabled=false;
+}
+
+function clearTest(){
+  document.getElementById('testPrompt').value='';
+  document.getElementById('apiResponse').textContent='Response will appear here after you run a test.';
+  document.getElementById('apiResponse').className='api-response';
+  document.getElementById('testStatus').className='status-badge ready';
+  document.getElementById('testStatus').textContent='Ready';
+  document.getElementById('responseTime').textContent='';
+  document.getElementById('wordCount').textContent='—';
+  document.getElementById('respTokens').textContent='—';
+}
+
+function copyResponse(){navigator.clipboard.writeText(document.getElementById('apiResponse').textContent).then(()=>notify('Copied ✓'))}
+
+function saveResponseAsPrompt(){
+  const prompt=document.getElementById('testPrompt').value.trim();
+  if(!prompt){notify('No prompt to save');return}
+  savedPrompts.unshift({id:Date.now(),name:'Test — '+new Date().toLocaleString(),text:prompt,created:new Date().toISOString()});
+  persistSaved();notify('Saved ✓');
+}
+
+// LIBRARY
+function persistSaved(){try{localStorage.setItem('wake_prompts_v2',JSON.stringify(savedPrompts))}catch(e){}}
+
+function renderLibrary(){
+  const el=document.getElementById('savedList');
+  if(!savedPrompts.length){
+    el.innerHTML='<div class="saved-empty">No saved prompts yet. Build one in the Builder tab and hit Save.</div>';
+    return;
+  }
+  el.innerHTML=savedPrompts.map((p,i)=>`
+    <div class="saved-item">
+      <div>
+        <div class="saved-item-title">${esc(p.name)}</div>
+        <div class="saved-item-meta">${new Date(p.created).toLocaleDateString()} · ~${Math.round(p.text.length/4)} tokens</div>
+        <div style="margin-top:6px;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:600px">${esc(p.text.substring(0,100))}...</div>
+      </div>
+      <div class="saved-item-actions">
+        <button class="btn primary" onclick="loadSaved(${i})">Load</button>
+        <button class="btn ember" onclick="sendSavedToTest(${i})">Test</button>
+        <button class="btn" onclick="copySaved(${i})">Copy</button>
+        <button class="btn danger" onclick="deleteSaved(${i})">✕</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function loadSaved(i){
+  const text=savedPrompts[i].text;
+  const getF=(label)=>{const m=text.match(new RegExp(label+':\\n([\\s\\S]*?)(?=\\n[A-Z ]+:|$)'));return m?m[1].trim():''};
+  document.getElementById('f_role').value=getF('ROLE');
+  document.getElementById('f_objective').value=getF('OBJECTIVE');
+  document.getElementById('f_context').value=getF('CONTEXT');
+  document.getElementById('f_constraints').value=getF('CONSTRAINTS');
+  document.getElementById('f_output').value=getF('OUTPUT FORMAT');
+  document.getElementById('saveName').value=savedPrompts[i].name;
+  buildPrompt();switchTab('builder');notify('Loaded: '+savedPrompts[i].name);
+}
+
+function sendSavedToTest(i){document.getElementById('testPrompt').value=savedPrompts[i].text;switchTab('tester')}
+function copySaved(i){navigator.clipboard.writeText(savedPrompts[i].text).then(()=>notify('Copied ✓'))}
+function deleteSaved(i){savedPrompts.splice(i,1);persistSaved();renderLibrary();notify('Deleted')}
+function clearLibrary(){if(!confirm('Clear all? Cannot be undone.'))return;savedPrompts=[];persistSaved();renderLibrary();notify('Cleared')}
+
+function exportLibrary(){
+  const blob=new Blob([JSON.stringify(savedPrompts,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;
+  a.download='wake_prompts_'+new Date().toISOString().split('T')[0]+'.json';
+  a.click();URL.revokeObjectURL(url);notify('Exported ✓');
+}
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function notify(msg){const el=document.getElementById('notif');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2500)}
+
+buildPrompt();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+</script>
+</body>
+</html>

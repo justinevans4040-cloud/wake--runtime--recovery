@@ -1,0 +1,18 @@
+2026/05/13-04:28:12.224 38d8 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/13-04:28:12.225 38d8 Recovering log #44
+2026/05/13-04:28:12.243 38d8 Reusing old log C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/000044.log 
+2026/05/13-04:28:13.400 4e3c Compacting 1@1 + 5@2 files
+2026/05/13-04:28:13.453 4e3c Generated table #50@1: 16098 keys, 2147913 bytes
+2026/05/13-04:28:13.495 4e3c Generated table #51@1: 1952 keys, 2127425 bytes
+2026/05/13-04:28:13.542 4e3c Generated table #52@1: 2093 keys, 2120507 bytes
+2026/05/13-04:28:13.584 4e3c Generated table #53@1: 1813 keys, 2121569 bytes
+2026/05/13-04:28:13.625 4e3c Generated table #54@1: 2097 keys, 2124577 bytes
+2026/05/13-04:28:13.657 4e3c Generated table #55@1: 6955 keys, 1440222 bytes
+2026/05/13-04:28:13.657 4e3c Compacted 1@1 + 5@2 files => 12082213 bytes
+2026/05/13-04:28:13.660 4e3c compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/05/13-04:28:13.661 4e3c Delete type=2 #42
+2026/05/13-04:28:13.661 4e3c Delete type=2 #43
+2026/05/13-04:28:13.661 4e3c Delete type=2 #45
+2026/05/13-04:28:13.661 4e3c Delete type=2 #46
+2026/05/13-04:28:13.661 4e3c Delete type=2 #47
+2026/05/13-04:28:13.661 4e3c Delete type=2 #48

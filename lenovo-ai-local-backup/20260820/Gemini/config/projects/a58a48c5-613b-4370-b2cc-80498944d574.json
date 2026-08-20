@@ -1,0 +1,31 @@
+{
+  "id": "a58a48c5-613b-4370-b2cc-80498944d574",
+  "name": "excited-carson",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///C:/Users/justi/Documents/antigravity/excited-carson",
+          "defaultBranch": "master"
+        }
+      }
+    ]
+  },
+  "permissionGrants": {
+    "permissionGrants": {
+      "allow": [
+        "read_file(C:\\Users\\justi\\GoogleDrive)",
+        "read_url(justinevans4040-cloud.github.io)",
+        "command(git -C \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\" add .; git -C \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\" commit -m \"Fix canvas initialization timing by executing canvas engines directly\"; git -C \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\" push origin gh-pages)",
+        "command(npm install)"
+      ]
+    }
+  },
+  "settings": {
+    "fileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
+    "internetPolicy": "AGENT_SETTING_POLICY_ASK",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_OFF",
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_ALWAYS"
+  },
+  "updatedAt": "2026-08-14T09:13:30.370250600Z"
+}

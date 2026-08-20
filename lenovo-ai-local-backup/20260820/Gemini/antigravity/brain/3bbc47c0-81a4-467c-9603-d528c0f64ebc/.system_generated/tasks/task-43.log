@@ -1,0 +1,18 @@
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1592 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.55 kB │ gzip:   0.34 kB
+dist/assets/index-BWQHxAfK.css   67.08 kB │ gzip:  12.59 kB
+dist/assets/index-CgZ9ua4I.js   370.67 kB │ gzip: 103.19 kB
+✓ built in 7.33s

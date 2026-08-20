@@ -1,0 +1,10 @@
+
+> cellular-sales-modern@0.0.0 dev
+> vite
+
+6:06:18 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v8.2.1  ready in 695 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose

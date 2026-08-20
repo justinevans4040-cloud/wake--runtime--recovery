@@ -1,0 +1,11 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.875 14.3748H8.125V16.8748H11.875V14.3748Z" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M15.001 7.50001C15.001 4.56251 12.4385 2.18751 9.43853 2.56251C7.18853 2.81251 5.37603 4.62501 5.06353 6.87501C4.81353 8.68751 5.56352 10.3125 6.81352 11.375C7.68852 12.125 8.18853 13.1875 8.18853 14.25V14.375H11.9385V14.25C11.9385 13.125 12.501 12.0625 13.376 11.25C14.3135 10.3125 15.001 9.00001 15.001 7.50001Z" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M16.875 8.12476H18.75" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M1.25 8.12476H3.125" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M14.875 13L16.1875 14.3125" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M3.8125 1.9375L5.125 3.25" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M5.125 13L3.8125 14.3125" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M16.1875 1.9375L14.875 3.25" stroke="white" stroke-width="1.125" stroke-miterlimit="10"/>
+<path d="M11.25 16.8748C11.25 17.5623 10.6875 18.1248 10 18.1248C9.3125 18.1248 8.75 17.5623 8.75 16.8748H11.25Z" fill="white"/>
+</svg>

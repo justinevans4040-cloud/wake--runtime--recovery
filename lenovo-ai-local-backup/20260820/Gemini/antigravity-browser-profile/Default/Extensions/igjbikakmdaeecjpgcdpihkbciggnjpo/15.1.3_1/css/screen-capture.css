@@ -1,0 +1,48 @@
+
+img#fake-image,
+.jcrop-holder,
+.jcrop-holder img,
+.jcrop-tracker {
+  width: 100% !important; height: 100% !important;
+  max-width: 100% !important; max-height: 100% !important;
+  min-width: 100% !important; min-height: 100% !important;
+}
+
+img#fake-image {
+  position: fixed; top: 0; left: 0; z-index: 1;
+}
+
+.jcrop-holder {
+  position: fixed !important; top: 0 !important; left: 0 !important;
+  z-index: 2147483647 !important;
+}
+
+/* Custom styles for Jcrop when 'jcrop-light' class is applied */
+.jcrop-light .jcrop-selection {
+  background-color: rgba(255, 255, 255, 0.8); /* Light selection */
+  border: 2px dashed #fff; /* White dashed border for selection */
+}
+
+.jcrop-light .jcrop-backdrop {
+  background-color: rgba(0, 0, 0, 0.6); /* Darker background around selection */
+}
+.jcrop-light {
+  /* Override default styling for selected area */
+  background: none !important; /* Ensure selected area remains white */
+}
+
+.jcrop-holder {
+  z-index: 9999;
+}
+
+.jcrop-holder > div {
+  border: 2px solid rgba(255, 255, 255, 1) !important; /* White border for the selection */
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.3); /* Dim surrounding area */
+}
+.arrow {
+  position: absolute;
+  height: 2px;
+  background: #FF3B30;
+  transform-origin: 0 0;
+  cursor: move;
+}

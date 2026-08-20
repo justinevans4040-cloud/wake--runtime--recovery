@@ -1,0 +1,20 @@
+
+> cellular-sales-modern@2.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 294 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+2:17:13 AM [vite] page reload index.html
+2:17:15 AM [vite] page reload src/js/app.js
+2:17:20 AM [vite] page reload src/js/planBuilder.js
+2:17:26 AM [vite] page reload src/js/deviceCatalog.js
+2:17:32 AM [vite] page reload src/js/tradeEasy.js
+2:17:38 AM [vite] page reload src/js/storeLocator.js
+2:17:46 AM [vite] page reload src/js/appointmentModal.js
+2:17:52 AM [vite] page reload src/js/recommender.js
+2:17:57 AM [vite] page reload src/js/billDrawer.js
+2:18:01 AM [vite] page reload src/js/businessHub.js
+2:18:09 AM [vite] page reload src/js/coverageChecker.js

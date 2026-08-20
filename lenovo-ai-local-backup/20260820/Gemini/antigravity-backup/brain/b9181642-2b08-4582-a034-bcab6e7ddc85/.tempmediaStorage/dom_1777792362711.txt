@@ -1,0 +1,25 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+FF
+FORGEFRONT
+INDUSTRIAL
+[0] (912,33)<button class='tab-btn active' id='b-build'>Builder />
+[1] (943,33)<button class='tab-btn' id='b-test'>Tester />
+[2] (973,33)<button class='tab-btn' id='b-lib'>Library />
+[3] (500,534)<div class='main' scrollable='true' />
+	01. Primary Objective
+	[4] (497,207)<textarea id='f_obj' placeholder='Mission Persona...' />
+	02. Technical Context
+	[5] (394,385)<textarea id='f_ctx' />
+	03. Operational Constraints
+	[6] (600,385)<textarea id='f_con' />
+	04. Output Format
+	[7] (497,563)<textarea id='f_out' />
+	Awaiting Node Parameters...
+	[8] (445,899)<input id='nodeName' placeholder='Node Name' />
+	[9] (624,899)<button class='btn'>Save Node />
+	[10] (676,899)<button class='btn btn-outline'>Copy All />
+
+</current_dom>

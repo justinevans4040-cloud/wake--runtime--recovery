@@ -1,0 +1,2066 @@
+<html>
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/popup.css">
+    <link href="css/quill.snow.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/quill.bubble.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/quill.snow.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <script src="scripts/lib/jquery.min.js"></script>
+    <script src="scripts/lib/jquery-ui.js"></script>
+    <script src="scripts/lib/moment.min.js"></script>
+    <script src="scripts/lib/popup.js"></script>
+    <script src="scripts/lib/quill.js"></script>
+    <script src="scripts/lib/firebase-compat.js"></script>
+	 <script src="scripts/lib/pdf.min.js"></script>
+	  <script src="scripts/lib/pdf.worker.entry.min.js"></script>
+	   <script src="scripts/lib/pdf.worker.min.js"></script>
+       <!-- <script src="scripts/lib/html2canvas.min.js"></script> -->
+       <!-- <script src="scripts/lib/purify.min.js"></script> -->
+       <script src="scripts/lib/jspdf.umd.min.js"></script>
+
+    <link href='css/font.css' rel='stylesheet'>
+
+
+</head>
+
+<body>
+	<div class="iframe-background hidden"></div>
+	<div id="aiPopup" class="hidden"></div>
+
+    <div class="container">
+        <!-- <div class="extensionTitle"><div id="pagefusionTitle"><Span>Page</Span><Span style="color: #F6B640;">Fusion</Span></div>  -->
+        <div class="extensionTitle">
+            <!-- <div id="pagefusionTitle"><span>&#160;&#160;Prompto</span><span style="color: #F6B640;"></span><span class="betaText" style="font-size: 8px;color: #F6B640;"></span></div> -->
+  <div id="pagefusionTitle" class="header-left">
+
+    <div class="brand-group">
+        <span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 16px; letter-spacing: -0.03em; color: #ffffff;">pro<span style="color: rgb(247, 182, 65);">n</span>oto</span>
+        <span id="membershipIcon" class="membership-badge"></span>
+    </div>
+
+      <!-- <a id="web_app_button" href="https://pronoto.ai" target="_blank" style="display:none;">
+      <button>Open Web App</button>
+  </a> -->
+   <div id="beta_web_badge" style="display:none;" title="Open pronoto.ai">
+        <span class="web-live-dot"></span>pronoto web <img src="images/external_link.svg" style="width:8px;opacity:0.7;vertical-align:middle;margin-left:1px;">
+    </div>
+
+<!-- <div id="syncStatus" class="sync-pill synced" style="display: none;">
+    <span id="syncText">Synced</span>
+</div> -->
+
+</div>
+              
+            <div id="backFromFolderViewHeaderRow">
+                <img src="images/left-arrow.svg" title="Back" />
+                <span></span>
+                <span id="folderBreadcrumb"></span>
+            </div>
+
+          
+
+            <img id="CollapseBox" src="images/collpase-grey.svg" title="Collapse" class="CollapseIcon" />
+            
+            <img id="settingPopup" src="images/setting-btn.svg" title="Settings" />
+
+ 
+            <div class="popup_backdrop" id="shortcut_popup_1" style="display: none;">
+                <div class="shortcut_popup_1" style="width: 80%; position: relative;">
+                    <!-- Toggle Switch to Enable/Disable Shortcuts -->
+                    <label class="toggle_switch">
+                        <input type="checkbox" id="toggleShortcuts" checked>
+                        <span class="slider"></span>
+                    </label>
+                    <!-- Close button always stays at the top-right corner -->
+                    <img src="/images/close-search.svg" alt="Close" class="close_popup1" id="closeShortcutPopup" style="cursor: pointer;">
+                    <img src="/images/shortcut.svg" alt="Shortcut Image" style="width: 100%;">
+                </div>
+            </div>
+
+            <!-- Lock Note/Folder — Plus upgrade gate -->
+            <div class="popup_backdrop" id="lock_upgrade_popup" style="display:none;">
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:88%;max-width:360px;background:#0f1c2a;border-radius:18px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid #1e3048;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+
+                    <!-- Accent bar -->
+                    <div style="height:3px;background:linear-gradient(90deg,#F6B640 0%,#ff9f2f 100%);"></div>
+
+                    <!-- Close -->
+                    <img src="/images/close-upgrade.svg" alt="Close" id="closeLockUpgradePopup" style="position:absolute;top:14px;right:14px;cursor:pointer;width:18px;opacity:0.45;">
+
+                    <div style="padding:24px 22px 20px;">
+
+                        <!-- Badge -->
+                        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(246,182,64,0.12);border:1px solid rgba(246,182,64,0.35);border-radius:20px;padding:3px 11px;margin-bottom:14px;">
+                            <span style="font-size:12px;">&#x1F512;</span>
+                            <span style="font-size:10.5px;font-weight:700;color:#F6B640;letter-spacing:1px;text-transform:uppercase;">Plus Feature</span>
+                        </div>
+
+                        <div style="font-size:18px;font-weight:800;color:#fff;letter-spacing:-0.4px;line-height:1.25;margin-bottom:6px;">Lock Notes &amp; Folders</div>
+                        <div style="font-size:12px;color:#6a8aa8;margin-bottom:20px;line-height:1.6;">Keep your private notes safe with password protection &#8212; available on Pronoto Plus.</div>
+
+                        <!-- Benefits -->
+                        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:22px;">
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(246,182,64,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F512;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Password-protect notes &amp; folders</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Lock any note or folder so only you can access it</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(99,179,237,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F441;&#xFE0F;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Hidden content while locked</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Titles and content are masked until unlocked</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F5C2;&#xFE0F;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Lock entire folders at once</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Protect all notes in a folder with one password</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(246,182,64,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F504;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Session unlock &#8212; enter once per session</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Unlock once and access all locked items until you close</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F9E9;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">AI Flashcards &amp; More on Web App</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Generate study cards from your notes &amp; webpages at pronoto.ai</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- CTAs -->
+                        <a href="https://pronoto.ai/pricing?source=extension" target="_blank" style="display:block;background:#F6B640;color:#111;font-weight:800;font-size:13px;padding:12px;border-radius:10px;text-decoration:none;text-align:center;letter-spacing:0.2px;margin-bottom:9px;">
+                            Upgrade to Plus &#8594;
+                        </a>
+                        <button id="closeLockUpgradePopup2" style="width:100%;background:transparent;border:1px solid #1e3048;color:#6a8aa8;font-size:12px;padding:9px;border-radius:10px;cursor:pointer;">
+                            Maybe later
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post-payment upgrade banner -->
+            <div id="plus_activated_banner" style="display:none;position:fixed;top:0;left:0;right:0;z-index:99999;background:linear-gradient(90deg,#1a3a1a,#1e4a1e);border-bottom:1px solid rgba(72,199,102,0.4);padding:9px 14px;display:none;align-items:center;gap:8px;">
+                <span style="font-size:14px;">&#x26A1;</span>
+                <span style="font-size:12px;font-weight:700;color:#6ee87a;flex:1;">Extension upgraded to Plus — all limits removed.</span>
+                <span id="close_plus_banner" style="cursor:pointer;font-size:16px;color:#6ee87a;opacity:0.7;line-height:1;">&#x2715;</span>
+            </div>
+
+            <div class="popup_backdrop" id="plus_upgrade_popup" style="display: none;">
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:88%;max-width:360px;background:#0f1c2a;border-radius:18px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid #1e3048;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+
+                    <!-- Accent bar -->
+                    <div style="height:3px;background:linear-gradient(90deg,#F6B640 0%,#ff9f2f 100%);"></div>
+
+                    <!-- Close -->
+                    <img src="/images/close-upgrade.svg" alt="Close" id="closeUpgradePopup" style="position:absolute;top:14px;right:14px;cursor:pointer;width:18px;opacity:0.45;">
+
+                    <div style="padding:24px 22px 20px;">
+
+                        <!-- Badge + Title -->
+                        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(246,182,64,0.12);border:1px solid rgba(246,182,64,0.35);border-radius:20px;padding:3px 11px;margin-bottom:14px;">
+                            <span style="font-size:12px;">&#x26A1;</span>
+                            <span style="font-size:10.5px;font-weight:700;color:#F6B640;letter-spacing:1px;text-transform:uppercase;">Plus Activated</span>
+                        </div>
+
+                        <div style="font-size:19px;font-weight:800;color:#fff;letter-spacing:-0.4px;line-height:1.25;margin-bottom:6px;">Welcome to Plus.<br><span style="color:#F6B640;">The full experience is yours.</span></div>
+                        <div style="font-size:12px;color:#6a8aa8;margin-bottom:20px;line-height:1.6;">Extension + web app working together &#8212; everything synced, everywhere.</div>
+
+                        <!-- Unlock rows -->
+                        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:22px;">
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(246,182,64,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F3A4;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Full Teleprompter</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Unlimited scripts, immersive full-screen &amp; voice notes</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F4F8;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Unlimited Screenshots, Sticky Notes &amp; Lock Note</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Capture more, pin notes anywhere &amp; keep private notes locked</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(246,182,64,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F916;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">High AI Usage</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Summarize, ask &amp; analyse pages with a high monthly AI quota</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(99,179,237,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F504;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Full Web Sync</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Full note management, AI history &amp; search at pronoto.ai</div>
+                                </div>
+                            </div>
+
+                            <!-- <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F9E9;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">AI Flashcards</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Auto-generate study cards from notes &amp; webpages — available on pronoto.ai</div>
+                                </div>
+                            </div> -->
+
+                        </div>
+
+                        <!-- CTA -->
+                        <button id="closeUpgradePopup2" style="width:100%;background:#F6B640;border:none;color:#111;font-weight:800;font-size:13px;padding:12px;border-radius:10px;cursor:pointer;letter-spacing:0.2px;">
+                            Let's go &#8594;
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+              
+
+            <!-- Prompter Pro upgrade welcome popup -->
+            <div class="popup_backdrop" id="prompter_upgrade_popup" style="display: none;">
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:88%;max-width:360px;background:#0f1c2a;border-radius:18px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid #1a2e3e;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+
+                    <!-- Accent bar (sky blue) -->
+                    <div style="height:3px;background:linear-gradient(90deg,#38bdf8 0%,#0ea5e9 100%);"></div>
+
+                    <!-- Close -->
+                    <img src="/images/close-upgrade.svg" alt="Close" id="closePrompterUpgradePopup" style="position:absolute;top:14px;right:14px;cursor:pointer;width:18px;opacity:0.45;">
+
+                    <div style="padding:24px 22px 20px;">
+
+                        <!-- Badge + Title -->
+                        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.35);border-radius:20px;padding:3px 11px;margin-bottom:14px;">
+                            <span style="font-size:12px;">&#x1F3A4;</span>
+                            <span style="font-size:10.5px;font-weight:700;color:#38bdf8;letter-spacing:1px;text-transform:uppercase;">Prompter Pro Activated</span>
+                        </div>
+
+                        <div style="font-size:19px;font-weight:800;color:#fff;letter-spacing:-0.4px;line-height:1.25;margin-bottom:6px;">Prompter Pro is live.<br><span style="color:#38bdf8;">Go present something great.</span></div>
+                        <div style="font-size:12px;color:#6a8aa8;margin-bottom:20px;line-height:1.6;">Your full teleprompter suite is unlocked &#8212; voice pacing, PiP &amp; unlimited scripts.</div>
+
+                        <!-- Unlock rows -->
+                        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:22px;">
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(56,189,248,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F4DC;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Unlimited Scripts</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Create and manage as many scripts as you need</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(56,189,248,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F5A5;&#xFE0F;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Immersive Full-Screen Mode</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Distraction-free presenting with smooth auto-scroll</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(56,189,248,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1F3A4;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Voice Pacing &amp; Real-Time Edit</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Control scroll speed with your voice and edit live while presenting</div>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;align-items:flex-start;gap:12px;">
+                                <div style="width:32px;height:32px;background:rgba(56,189,248,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;">&#x1FA9F;</div>
+                                <div>
+                                    <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Floating Window</div>
+                                    <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Floats on top of any window &mdash; screen-share safe, invisible to camera</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- CTA -->
+                        <button id="closePrompterUpgradePopup2" style="width:100%;background:#38bdf8;border:none;color:#0a1628;font-weight:800;font-size:13px;padding:12px;border-radius:10px;cursor:pointer;letter-spacing:0.2px;">
+                            Open Prompter &#8594;
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+            <div id="settingOptionList">
+
+                <div id="upgradeManageSetting" style="display:none">
+                    <!-- <a href="https://pronoto.ai/pricing?source=extension" target="_blank"> -->
+                        Upgrade to Plus <img id="plusLogo" src="images/free_plan.svg" alt="Plus Logo" />
+                    <!-- </a> -->
+                </div>
+                <!-- <div id="upgradeManageSetting1" style="display:none">
+                    <a href="https://www.buymeacoffee.com/my-account/payments/memberships" target="_blank">
+                        Manage Plus <img id="plusLogo1" src="images/pronoto_plus.svg" alt="Plus Logo" />
+                    </a>
+                </div> -->
+                  <div id="upgradeManageSetting1" style="display:none">                                                                                                      
+      <a id="manageLink" href="#" target="_blank">                                                                                                             
+          Manage Plus <img id="plusLogo1" src="images/pronoto_plus.svg" alt="Plus Logo" />                                                                   
+      </a>                                                                                                                                                     
+  </div>    
+                <div id="sidebarIconSetting" title="">
+                    Side Menu Settings
+                    <!-- <label class="switch">
+                        <input type="checkbox" id="sidebarSwitch">
+                        <span class="slider round"></span>
+                    </label> -->
+                    <img src="images/right-arrow.svg" style="width: 12px; height:12px" />
+                </div>
+                <div id="smartSelectionSetting" title="">
+                    Web Action Buttons
+                    <label class="switch">
+                        <input type="checkbox" id="smartSelectionSwitch">
+                        <span class="slider round"></span>
+                    </label>
+                    <!-- <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Quick actions buttons when you select at least 5 words on a webpage."> -->
+                    <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Web action buttons appear when selecting at least 10 words on the webpage.">
+
+
+                </div>
+      
+          
+         
+                <div id="teleprompterCueSetting" title="">
+                    Teleprompter Cue
+                    <label class="switch">
+                        <input type="checkbox" id="teleprompterCueSwitch"> <!-- Toggle switch for teleprompter -->
+                        <span class="slider round"></span>
+                    </label>
+                    <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Enable this setting to show the teleprompter cue arrow on the teleprompter screen.">
+                </div>
+
+                <div id="chatGPTAddSetting" title="" style="display:none;">
+                    ChatGPT Web Connect
+                    <label class="switch">
+                        <input type="checkbox" id="chatGPTAddSwitch">
+                        <span class="slider round"></span>
+                    </label>
+                    <!-- <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Quickly save ChatGPT web answers to Pronoto with a single click. When enabled, 'Add to Pronoto' icon appears with every answer."> -->
+                    <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Easily connect ChatGPT web answers to Pronoto. Enable this to display the 'Add to Pronoto' icon next to ChatGPT answers for seamless integration.">
+                    <img src="/images/beta.svg" alt="Beta Icon"  title= "Beta feature" style="width:35px;margin-left:5px; margin-bottom: -1px;" />
+
+                </div>
+
+                <div id="lockAppSetting" title="">
+                    <label class="switch">
+                        <input type="checkbox" id="lockToggle">
+                        <span class="slider round"></span>
+                    </label>
+                    App Lock
+                    <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Enable app lock to prevent unauthorized access. The app will automatically relock after 30 minutes of inactivity.">
+                    <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" title= "Plus feature" />
+
+                </div>
+
+
+                
+                
+                
+                <div id="appTransparencySetting" title="">
+                    App Transparency
+                    <!-- <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Set the default transparency of the app. You can also adjust transparency within the editor separately."> -->
+                    <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Set the default transparency of the app. You can also adjust transparency within the editor separately. Note: Transparency may not work well on some dark mode websites due to browser limitations.">
+
+                    <input type="range" id="transparencySlider" min="0" max="20" value="10">
+
+                </div>
+
+        
+        
+                
+                <div id="backupRestoreSetting" title="">
+                    Export / Import Data
+                    <img src="images/export.svg" />
+                </div>
+                
+                <!-- <div id="importDemoDataSetting" title="">
+                    Explore with Demo Data
+                    <img src="images/import.svg" style="width: 18px; height:18px" />
+                </div> -->
+
+                <div id="keyboardShortcutSetting" title="">
+                    Keyboard Shortcuts
+                    <img src="images/right-arrow.svg" style="width: 12px; height:12px" />
+                </div>
+
+                <div id="versionSetting" ></div>
+
+            </div>
+
+      
+            <img id="helpPopup" src="images/Help&Feedback.svg" title="Help & Feedback" />
+            <div id="helpOptionList">
+             <div id="startTourSetting" style="display:none"> <a href="#" id="startTourLink">Take a Tour <img src="images/starttour.svg" style="width: 28px; height:28px" /></a></div>
+
+        <div id="tutorialSetting"><a href="https://www.youtube.com/watch?v=OIncz0LIQn0&list=PLxJ83nuM0jITvkxSXFJTZvYau6wERv8oT" target="_blank">Watch Video Tutorials <img src="images/youtube.svg" style="width: 20px; height:20px" /></a></div>
+                <div id="FAQSetting"><a href="https://pronoto.ai/help" target="_blank">FAQs<img src="images/faq.svg" style="width: 19px; height:19px" /></a></div>
+               
+                <div id="visitWebisteSetting2">
+                    <a href="https://pronoto.ai/help" target="_blank">Knowledge Base
+                      <img src="images/knwbase.svg" style="width: 19px; height: 20px;" />
+                    </a>
+                </div>
+                <div id="tutorialSetting"><a href="https://u5qdl7vd6mr.typeform.com/to/NnnkWMbm" target="_blank">Product Feedback Form<img src="images/feedback.svg" style="width: 19px; height: 20px;"/></a></div>
+                <div id="requestFeatureSetting"><a href="https://forms.gle/toum4nekuFedcbZp8" target="_blank">Request New Feature <img src="images/requestfeature.svg" style="width: 20px; height:20px" /></a></div>
+                <!-- <div id="visitWebisteSetting1"><a href="https://www.pronoto.ai" target="_blank">Visit Website<img src="images/Visit_website.svg" style="width: 17px; height:20px" /></a></div> -->
+                                <div id="visitWebisteSetting"><a href="https://forms.gle/UMV5YGLv8srUBse89" target="_blank">Contact Support<img src="images/reportproblem.svg" style="width: 20px; height:20px" /></a></div>
+
+            </div>
+
+            <img id="dock_side" src="images/more-main.svg" title="Dock side" />
+            <div id="dockOptionList">
+                <div id="dock_right">Dock to right</div>
+                <!-- <a href="https://longing-thyme-b99.notion.site/What-s-New-in-PageFusion-Beta-4d24083420cc4c21bc3131c0c74dcedf?pvs=4" style="color: white;position:relative" target="_blank" id="whatsnewLink">What's New  <img id="whatsnewDot" src="images/redEllipse.svg" style="display:none;position: absolute;top: -7px;right: -3px;" /></a> &#10024  &#160 -->
+                <div id="dock_left">Dock to left</div>
+            </div>
+              
+
+        </div>
+  <!-- Popup container for password entry -->
+  <div class="popup_backdrop" id="passwordPopup" style="display: none;">
+    <div class="shortcut_popup" style="width: 350px; position: relative; z-index: 10000;">
+        <h2>Enter Password</h2>
+        <label for="passwordInput">Password:</label>
+        <input type="password" id="passwordInput" required>
+        <button id="unlockButton">Unlock</button>
+        
+        <!-- By default, hide the 'Set New Password' option -->
+        <p id="setNewPasswordContainer" style="display: none;padding-bottom: 5px;">
+            <a href="#" id="setNewPasswordLink">Set New Password/Security Code</a>
+        </p>
+        
+        <p><a href="#" id="forgotPasswordLink">Forgot Password?</a></p>
+    </div>
+</div>
+
+
+<!-- Blur effect -->
+<div id="blurEffect" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.6);"></div>
+
+<div class="popup_backdrop" id="setPasswordPopup" style="display: none;">
+    <div class="shortcut_popup" style="width: 80%; position: relative; z-index: 10000;">
+        <h2>Set Password</h2>
+        
+        <label for="newPassword">New Password:</label>
+        <input type="password" id="newPassword" required><br>
+        
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" required><br>
+
+        <label>Security Question</label><br>
+        <small style="display: block; color: gray; margin-top: 1px; font-size: 0.9em;margin-bottom: 6px;">
+            Required in case you forget your password.
+        </small>
+        <label for="securityQuestion">In which city did your parents meet?</label>
+        <input type="text" id="securityQuestion" required><br><br>
+        
+        <button id="setPasswordButton">Set Password</button>
+        <button id="cancelSetPasswordButton">Cancel</button>
+    </div>
+</div>
+
+
+
+
+<!-- Forgot Password Section -->
+<div id="forgotPasswordPopup" style="display:none;">
+    <div id="blurEffect"></div>
+    <div class="popup">
+        <h2>Forgot Password?</h2>
+        <p>Please enter your security question to retrieve your password:</p>
+        <label for="securityQuestionInput">Security Question:</label>
+        <input type="text" id="securityQuestionInput" />
+        <button id="retrievePasswordButton">Retrieve Password</button>
+        <button id="cancelForgotButton">Cancel</button>
+    </div>
+</div>
+
+<!-- Note/Folder Lock: Set Password Modal -->
+<div id="noteLockSetupPopup" class="popup_backdrop" style="display:none;">
+  <div class="shortcut_popup" style="width:300px;">
+    <h2>Set Lock Password</h2>
+    <p style="font-size:12px;color:gray;margin-bottom:10px;">This password will protect your locked notes and folders.</p>
+    <label>New Password:</label>
+    <input type="password" id="noteLockNewPassword" style="width:100%;margin-bottom:8px;box-sizing:border-box;"><br>
+    <label>Confirm Password:</label>
+    <input type="password" id="noteLockConfirmPassword" style="width:100%;margin-bottom:8px;box-sizing:border-box;"><br>
+    <label style="font-size:12px;">Security question: <em>In which city did your parents meet?</em></label>
+    <small style="display:block;color:gray;margin-bottom:4px;font-size:11px;">Used to recover your password if forgotten.</small>
+    <input type="text" id="noteLockSecurityAnswer" style="width:100%;margin-bottom:14px;box-sizing:border-box;"><br>
+    <button id="noteLockSaveSetupBtn">Set Password</button>
+    <button id="noteLockCancelSetupBtn" style="margin-left:8px;">Cancel</button>
+    <p style="font-size:11px;color:gray;margin-top:14px;line-height:1.5;">⚠️ Lock state is stored locally on this device. Reinstalling the extension will reset all locks and passwords.</p>
+  </div>
+</div>
+
+<!-- Note/Folder Lock: Enter Password Modal -->
+<div id="noteLockPromptPopup" class="popup_backdrop" style="display:none;">
+  <div class="shortcut_popup" style="width:300px;padding:24px;">
+    <h2 style="margin-bottom:14px;"><img src="images/lock.svg" width="15" style="vertical-align:middle;margin-right:6px;">Locked</h2>
+    <p style="font-size:12px;color:gray;margin-bottom:14px;">Enter your lock password to access this content.</p>
+    <label style="display:block;margin-bottom:6px;">Password:</label>
+    <input type="password" id="noteLockPasswordInput" style="width:100%;margin-bottom:14px;box-sizing:border-box;"><br>
+    <div style="display:flex;gap:8px;margin-bottom:12px;">
+      <button id="noteLockConfirmBtn" style="flex:1;">Unlock</button>
+      <button id="noteLockPromptCancelBtn" style="flex:1;">Cancel</button>
+    </div>
+    <p style="font-size:12px;margin-top:4px;"><a href="#" id="noteLockForgotLink">Forgot Password?</a></p>
+    <!-- Security question step -->
+    <div id="noteLockForgotSection" style="display:none;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.08);">
+      <p style="font-size:11.5px;color:gray;margin-bottom:6px;">Answer your security question:</p>
+      <p style="font-size:12px;font-style:italic;margin-bottom:10px;color:#fff;">In which city did your parents meet?</p>
+      <input type="text" id="noteLockSecurityAnswerInput" placeholder="Your answer" style="width:100%;margin-bottom:10px;box-sizing:border-box;font-size:12px;">
+      <button id="noteLockSecuritySubmitBtn" style="font-size:12px;width:100%;">Submit</button>
+      <p id="noteLockSecurityError" style="display:none;margin-top:10px;font-size:11.5px;color:#F6B640;line-height:1.6;background:rgba(246,182,64,0.06);border:1px solid rgba(246,182,64,0.2);border-radius:8px;padding:9px 11px;">
+        🔒 Forgot both password and security answer? Reinstall the extension to reset. Your notes data will be preserved.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+        <div id="fireworks-container"></div>
+
+        <!-- Image drag-drop overlay -->
+        <div id="imageDrop_overlay" style="display:none;position:fixed;inset:0;z-index:99999;background:rgba(16,25,43,0.82);display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;pointer-events:none;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <span style="color:#fff;font-size:14px;font-weight:600;">Drop image to create note</span>
+            <span style="color:rgba(255,255,255,0.5);font-size:11px;">Will save to current space</span>
+        </div>
+
+        <div class="ExistingScriptBoxContainer">
+
+
+
+            <div class="tab-section">
+
+                <div id="showNotes" class="selectedTab tab" data-type="2"><img src="images/notes-selected.svg" height="16" /> Notebook</div>
+                <div id="showTeleprompter" class="tab" data-type="1"><img src="images/teleprompter-unselected.svg" height="16" /> Prompter</div>
+                <div id="showAI" class="tab" data-type="3"><img src="images/ai-icon-unselected.svg" height="16" /> Noto AI</div>
+
+
+
+            </div>
+            <div id="ai_content"></div>
+            <div class="tab-content">
+			
+			
+             <div id="notes_script_content">
+                <!-- <div class="addNewScriptRow"> -->
+                <!-- <span id="addNewScriptRowTitle">My Notes</span> -->
+                <!-- <img id="addNewScript" src="images/add-script.svg" title="Add New"/> -->
+                <!-- <img id="addNewFolder" src="images/add-folder.svg" title="Add New"/> -->
+                <!-- </div> -->
+                <!-- <div class="folder-selected-box">
+                    <div id="selectedFolderName"></div>
+                </div> -->
+                <div class="folder-selected-box">
+                    <img src="images/folder.svg" class="folderIconTitle1"style="width:20px"/>
+                    <div id="selectedFolderName"></div>
+                </div>
+                
+                <div class="searchBox">
+                    <div class="search-input-wrap">
+                        <input type="text" placeholder="Search..." id="search" />
+                        <img src="images/close-search_box.svg" id="searchClose" />
+                    </div>
+
+                    <div class="add_note_drop">
+                        <!-- <div id="add_note_drop"><img src="/images/add_button.svg" style="width: 33px;"/></div> -->
+                        <div style="display:inline-block;padding:10px;" id="AddScriptMain">Add Note</div>  <div style="display:inline-block;padding:3px 8px 3px 6px;right: 0;position: absolute;top: 11px;" id="add_note_drop"><img src="images/down-arrow.svg" /></div>
+
+                    </div>
+
+                    <div id="addNoteOptionList">
+                        <div id="addNewScript"><span>Add Note</span> <img src="images/add-note.svg" /></div>
+                            <div id="addNewScript_ai" style="display:none">
+                                    <span>AI Note</span>
+                                    <img src="/images/ai-icon-unselected.svg" />
+                                </div>
+                   
+                        <div id="addQuickNote"><span>Floating Note</span> <img src="images/sidebar_quick_note.svg" /></div>
+                        <!-- <div id="askAI"><span>Ask AI</span> <img src="images/ai-icon_AddNote.svg" /></div> -->
+                        <div id="addNewWebLink"><span>Bookmark</span> <img src="images/add_link.svg" /></div>
+                        <!-- <div id="addNewScreenCapture"><span>Screenshot Capture</span> <img src="images/screenshot.svg" /></div> -->
+                        <div id="addNewScreenCapture" class="dropdown">
+                            <span>Screenshot</span>
+                            <!-- <img src="images/screenshot.svg" id="addNewScreenCapture-icon" alt="Screenshot Capture Icon" /> -->
+                            <img src="images/right-arrow.svg" id="addScreenCapture-icon" alt="Screenshot Icon" style="width:8px; margin-right: 4px;"  />
+
+                            <!-- Submenu -->
+                            <div class="dropdown-menu">
+                                <div id="captureSelection" class="submenu-item">
+                                    <img src="images/screenshot.svg" alt="Capture Selection" style="width: 16px; height: 16px; margin-right: 8px;">
+                                    <span>Capture Selection</span>
+                                </div>
+                                <div id="captureFullScreen" class="submenu-item">
+                                    <img src="images/fullscreen_screenshot.svg" alt="Capture Full Screen" style="width: 14px; height: 14px; margin-right: 8px;">
+                                    <span>Capture Full Screen</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div id="addWebCaptureNote" title=""><span>Text / Image Capture</span> <img src="images/add_web_capture.svg" /></div> -->
+                        <div id="addWebCaptureNote">
+                            <span>Web Snippet</span>
+                            <img src="images/add_web_capture.svg" id="addWebCaptureNote-icon" alt="Import Document Icon" />
+                        </div>
+					    <div id="importDoc">
+                            <span>Import PDF / TXT </span>
+                            <img src="images/doc_import.svg" id="import-icon" alt="Import Document Icon" />
+                        </div>
+						   <input type="file" id="ImportFile" style="display:none" accept=".pdf,.txt">
+						   <!-- <div id="addNewFolder"><span>New Folder</span> <img src="images/add-folder.svg" /></div> -->
+                           <div id="addNewFolder">
+                            <span>New Space</span>
+                            <img src="images/folder_1.svg" alt="New Folder Icon" style="width:16px"/>
+                            <span class="shortcut" id="newFolderShortcut"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="TabfilterSection">
+
+                    <!-- <div id='AllTab' class="selectedFilterTab FilterTab" data-filter='1'>All <span id="filterLabel">Notes</span></div> -->
+                    <div id='AllTab' class="selectedFilterTab FilterTab" data-filter='1'>All </div>
+
+                                        <div id='FavoriteTab' class="FilterTab" data-filter='3'>Favorites</div>
+                    <!-- <div id='PinnedTab' class="FilterTab" data-filter='2'>Web Pinned</div> -->
+                    <div id='TrashTab' class="FilterTab" data-filter='4'>Trash</div>
+           
+					<img src="images/multi-select.svg" id="moreFilteroption" title="Select" />
+
+                        <div id="moreFilteroptionOption">
+                            <div class="moreFilteroptionOptionItem" data-index="1" id="editMultiselect">Select</div>
+                            <div class="moreFilteroptionOptionItem" data-index="2" id="sortByNew">Sort by Newest</div>
+                            <div class="moreFilteroptionOptionItem" data-index="3" id="sortByTitle">Sort by Title (A-Z)</div>
+
+                        </div>
+						
+						 <!-- <img src="images/show-filtersection.svg" id="filtersectionIcon" data-status="hide" title="More Filters"/> -->
+                        
+						<div id="filterSelectionOption">
+                            <div id="filterSelectionOptionPinnedTab" class="filterSelectionOptionItem"  data-index="8" data-text="Web Pinned">Web Pinned Notes</div>
+                            <div id="filterSelectionOptionCheckList" class="filterSelectionOptionItem" data-index="6" data-text="Checklists">Checklists</div>
+                            <div id="filterSelectionOptionFolder" class="filterSelectionOptionItem" data-index="3" data-text="Spaces">Spaces / Folders</div>
+
+                        </div>
+				
+				</div>
+                <div id="filterSectionContainer">
+                    <div id="filterSection1" class="scrollable">
+                        <button id="filterSelectionOptionAll" class="selectedFilterTab1 filterSelectionOptionItem1" data-index="1" data-text="All Filters">
+                          All
+                        </button>
+                      
+                        <!-- <button id="filterSelectionOptionNote" class="filterSelectionOptionItem1" data-index="2" data-text="Notes">
+                        <img src="images/images.svg" alt="Notes Icon" class="filter-icon" />
+                          Notes
+                        </button> -->
+
+                        <button id="filterSelectionOptionNote" class="filterSelectionOptionItem1" data-index="2" data-text="Notes">
+                            <img src="images/notes11.svg" alt="Notes Icon" class="filter-icon" />
+                            <span class="filter-label">Notes</span>
+                          </button>
+                          
+                          <button id="filterSelectionOptionWebLinks" class="filterSelectionOptionItem1" data-index="4" data-text="Bookmarks">
+                            <img src="images/bookmarks.svg" alt="Bookmarks Icon" class="filter-icon" />
+                            Bookmarks
+                          </button>
+
+                        <button id="filterSelectionOptionImages" class="filterSelectionOptionItem1" data-index="5" data-text="Images">
+                          <img src="images/images.svg" alt="Images Icon" class="filter-icon" />
+                          Images
+                        </button>
+                      
+                     
+                      
+                        <button id="filterSelectionOptionWebSelection" class="filterSelectionOptionItem1" data-index="7" data-text="Web Snippets">
+                          <img src="images/snippets.svg" alt="Snippets Icon" class="filter-icon" />
+                          Snippets
+                        </button>
+                      </div>
+                      
+                    </div>
+                <div class="tab-filter-content">
+                    <div id="filterSection">
+                        <div id="filterSelection"><span>All Filters</span> <img id="filterSelectionClose" src="images/cross-grey.svg" style="vertical-align: middle; margin-left: 5px;margin-top: -1px;padding:4px;    width: 9px;cursor:pointer" /></div>  
+                    </div>
+        
+        
+
+                        <div id="DeleteTrashSection">
+                        
+                        <div id="DeleteTrashSelection"><span>Delete All</span> <img src="images/deleteSelected.svg" style="vertical-align: bottom; margin-left: 5px;" /></div>
+                        
+                    </div>
+
+                    <div id='multiselectoptions'>
+                        <button id='selectAll'>Select All</button>
+                        <button id='moveselected'>Move</button>
+                        <!-- <button id='exportSelected'>Export to Doc</button> New Export Selected button -->
+                        <button id='restoreselected'>Restore</button>
+                        <button id='trashSelected'><img src="images/deleteSelected.svg" /></button>
+                        <button id='deleteSelected'><img src="images/deleteSelected.svg" /></button>
+                        <div id='editMultiselectCancel'>Cancel</div>
+                    </div>
+                    <div class="ScriptBoxContainer"></div>
+                    <div id="nonoteFound" style="display:none"></div>
+                    <div id="noscriptFound" style="display:none"></div>
+                
+                </div>
+				 </div>
+            </div>
+
+
+         <div class="popup_backdrop" id="upgrade_popup">
+                <div class="upgrade_popup" id="NewFeaturePopup1" style="position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);bottom:auto;width:88%;max-width:340px;background:#13202f;border-radius:16px;padding:26px 22px;border:1px solid #1e2f44;">
+                    <img src="/images/close-search.svg" alt="Close" class="close_popup" id="closeUpgradePopup" style="position:absolute;top:14px;right:14px;cursor:pointer;width:20px;opacity:0.5;">
+
+                    <!-- Badge -->
+                    <div style="background:rgba(246,182,64,0.1);border:1px solid rgba(246,182,64,0.3);border-radius:20px;padding:4px 13px;display:inline-block;margin-bottom:16px;">
+                        <span style="color:#F6B640;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;">&#x26A1; Unlock Plus</span>
+                    </div>
+
+                    <!-- Headline -->
+                    <div style="font-size:18px;font-weight:800;color:#fff;margin-bottom:8px;letter-spacing:-0.3px;line-height:1.35;">Do more with Plus.<br><span style="color:#F6B640;">No caps, no limits.</span></div>
+
+                    <!-- Subtext -->
+                    <div style="font-size:12px;color:#7a90a8;margin-bottom:18px;line-height:1.7;">You're currently on <span style="color:#c8d8e8;font-weight:600;">5 teleprompter plays/day</span>, <span style="color:#c8d8e8;font-weight:600;">500-word limit</span> &amp; <span style="color:#c8d8e8;font-weight:600;">20 AI credits/day</span>. Plus removes all caps — on the extension and web.</div>
+
+                    <!-- Feature list -->
+                    <div style="display:flex;flex-direction:column;gap:11px;margin-bottom:22px;">
+
+                        <div style="display:flex;align-items:flex-start;gap:11px;">
+                            <div style="width:30px;height:30px;background:rgba(246,182,64,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">&#x1F3A4;</div>
+                            <div>
+                                <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Unlimited Teleprompter</div>
+                                <div style="font-size:12px;color:#7a90a8;line-height:1.5;">Any-length script, unlimited sessions in the extension. Same overlay, no limits.</div>
+                            </div>
+                        </div>
+
+                        <div style="display:flex;align-items:flex-start;gap:11px;">
+                            <div style="width:30px;height:30px;background:rgba(246,182,64,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">&#x1F916;</div>
+                            <div>
+                                <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Unlimited AI Credits</div>
+                                <div style="font-size:12px;color:#7a90a8;line-height:1.5;">No 20/day cap — summarize, ask &amp; analyse any page</div>
+                            </div>
+                        </div>
+
+                        <div style="display:flex;align-items:flex-start;gap:11px;">
+                            <div style="width:30px;height:30px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">&#x1F4DD;</div>
+                            <div>
+                                <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">All Notes &amp; Spaces</div>
+                                <div style="font-size:12px;color:#7a90a8;line-height:1.5;">Unlimited notes, screenshots &amp; spaces — no monthly cap</div>
+                            </div>
+                        </div>
+
+                  <div style="display:flex;align-items:flex-start;gap:11px;">
+    <div style="width:30px;height:30px;background:rgba(99,179,237,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">&#x1F3A7;</div>
+    
+    <div>
+        <div style="font-size:10.5px;color:#F6B640;font-weight:700;letter-spacing:0.5px;margin-bottom:4px;text-transform:uppercase;">One plan — extension &amp; web</div>
+
+        <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:2px;">
+            Full Web App — pronoto.ai
+        </div>
+
+        <div style="font-size:12px;color:#7a90a8;line-height:1.5;">
+            Unlimited teleprompter, voice control, higher AI usage, flashcards &amp; more.
+        </div>
+    </div>
+</div>
+
+                        <!-- <div style="display:flex;align-items:flex-start;gap:11px;">
+                            <div style="width:30px;height:30px;background:rgba(167,139,250,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">&#x1F9E9;</div>
+                            <div>
+                                <div style="font-size:12.5px;font-weight:700;color:#fff;margin-bottom:1px;">Flashcards</div>
+                                <div style="font-size:11px;color:#7a90a8;line-height:1.5;">Auto-generate study cards from any note or webpage</div>
+                            </div>
+                        </div> -->
+
+                    </div>
+
+                    <!-- CTA -->
+                    <a href="https://pronoto.ai/pricing?source=extension" target="_blank" id="becomeMemberButton" style="display:block;background:#F6B640;color:#111;font-weight:800;font-size:14px;padding:13px;border-radius:10px;text-decoration:none;text-align:center;letter-spacing:0.2px;margin-bottom:10px;">
+                        Unlock Plus &#8594;
+                    </a>
+
+                    <!-- Secondary: learn more about web teleprompter -->
+                    <div style="text-align:center;margin-top:4px;">
+                        <a href="https://pronoto.ai/teleprompter?source=ext_learnmore" target="_blank" style="font-size:11px;color:#4a7a9b;text-decoration:none;">See full-screen, voice control &amp; PiP in action &#8594;</a>
+                    </div>
+
+                </div>
+            </div>
+
+            
+            <div class="popup_backdrop" id="upgrade_popup_gift" style="display:none;">
+                <!-- Redirect to main upgrade popup instead -->
+            </div>
+            
+            <div id="nonbmc_prompter_footer" style="display:none;position:absolute;bottom:50px;left:0;right:0;text-align:center;padding:8px 14px;border-top:1px solid rgba(255,255,255,0.06);background:#13202f;z-index:10;">
+                <a href="https://pronoto.ai/prompter?source=extension" target="_blank" style="color:#A7C7E7;font-weight:400;font-size:12px;text-decoration:none;">Giving a speech or recording? Go fullscreen on pronoto web &#8594;</a>
+            </div>
+
+            <div id="nonbmc_notes_fixed_footer" style="display:none;position:absolute;bottom:50px;left:0;right:0;text-align:center;padding:8px 14px;border-top:1px solid rgba(255,255,255,0.06);background:#13202f;z-index:10;">
+                <a id="nonbmc_notes_fixed_footer_link" href="https://pronoto.ai/notes?source=extension" target="_blank" style="color:#A7C7E7;font-weight:400;font-size:12px;text-decoration:none;"></a>
+            </div>
+
+            <div class="compatibiity_sec">
+                <!-- <div class="CollapseBox">   <img src="images/collapse.png" title="Collapse" class="CollapseIcon" id="collapseP" /> </div> -->
+
+                <div class="CollapseBox">
+    <img src="images/collapse.png" title="Collapse" class="CollapseIcon" id="collapseP" />
+
+<!-- HTML -->
+<div id="syncStatus" class="sync-pill" style="display:none;">
+    <span id="syncIcon"></span>
+    <span id="syncText"></span>
+    <span id="syncTime"></span>
+    <span class="tooltip">Click to sync latest changes</span>
+</div>
+</div>
+
+
+                <div class="version-desc" >
+                    <div class="version-desc-inner" >
+
+
+                        <div class="footer_gift">
+
+                            <img src="images/Upgrade_to_plus.svg" alt="Upgrade to Plus" class="upgrade_to_plus" style="display:none"  />
+
+                            <img src="images/Upgrade_to_plus.svg" alt="Upgrade to Plus" class="upgrade_to_plus_gift" style="display:none"  />
+
+
+                        
+                             <a href="https://forms.gle/toum4nekuFedcbZp8" target="_blank" class="version-desc-link">
+                            <img src="images/requestfeature.svg" alt="Feedback" class="version-desc-icon" title="Share feedback or feature ideas"   />
+                        </a>
+
+                        <a href="https://forms.gle/UMV5YGLv8srUBse89" target="_blank" class="version-desc-link">
+                            <img src="images/reportproblem.svg" alt="Report Issue" class="version-desc-icon" title="Report a Bug or Issue"   />
+                        </a>
+                
+                      
+                        <img src="/images/profile.svg" alt="Sign In" height="25" id="sign_in_button" title="Login or Sign Up" />
+
+                
+                        <img src="" id="account_img" width="24" class="version-desc-icon" style="display:none;" />
+
+                    </div>
+
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+        
+
+
+        <div class="NewScriptBoxContainer">
+
+            <!-- ── Bookmark Detail View ── -->
+            <div id="bookmarkDetailView" style="display:none; padding:0;">
+
+                <div class="NewScriptHeaderRow" id="bookmarkDetailHeader">
+                    <div class="back" id="backFromBookmarkDetail">
+                        <img src="images/left-arrow.svg" />
+                    </div>
+                    <span style="font-size:13px;font-weight:600;color:#c8d6e8;">Bookmark</span>
+                    <div style="width:32px;"></div>
+                </div>
+
+                <div style="padding:16px 14px 20px;">
+
+                    <!-- Favicon + Title + Domain -->
+                    <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:16px;">
+                        <img id="bmFavicon" src="" style="width:36px;height:36px;border-radius:8px;background:#1D2E45;flex-shrink:0;object-fit:contain;padding:4px;"/>
+                        <div style="flex:1;min-width:0;">
+                            <div id="bmTitle" style="font-size:14px;font-weight:700;color:#e8edf5;line-height:1.35;word-break:break-word;margin-bottom:3px;"></div>
+                            <div id="bmDomain" style="font-size:11.5px;color:#6a8aa8;"></div>
+                        </div>
+                    </div>
+
+                    <!-- URL card -->
+                    <div style="background:#0f1c2a;border:1px solid #1e3048;border-radius:10px;padding:10px 12px;margin-bottom:14px;">
+                        <div style="font-size:10px;color:#4a6580;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:4px;">URL</div>
+                        <div id="bmUrl" style="font-size:11.5px;color:#4a9eff;word-break:break-all;line-height:1.5;"></div>
+                    </div>
+
+                    <!-- Saved date -->
+                    <div id="bmDate" style="font-size:11px;color:#4a6580;margin-bottom:20px;">
+                    </div>
+
+                    <!-- Visit button -->
+                    <button id="bmVisitBtn" style="width:100%;background:#F6B640;color:#111;font-weight:700;font-size:13px;padding:11px;border-radius:10px;border:none;cursor:pointer;margin-bottom:9px;letter-spacing:0.1px;">
+                        🌐 Visit Website
+                    </button>
+
+                    <!-- Delete -->
+                    <button id="bmDeleteBtn" style="width:100%;background:transparent;border:1px solid #1e3048;color:#6a8aa8;font-size:12px;padding:9px;border-radius:10px;cursor:pointer;">
+                        🗑 Delete Bookmark
+                    </button>
+
+                </div>
+            </div>
+            <!-- ── End Bookmark Detail View ── -->
+
+            <div class="newScriptBox">
+                <div id="addScriptBox">
+                    <div id="pageFusionPopoutFooterFullScreen">
+                        <div id="pagefusionTitleFullScreen">
+                            <span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.03em; color: #ffffff;">pro<span style="color: rgb(247, 182, 65);">n</span>oto</span><span class="betaText" style="font-size: 8px;"></span>
+                            <span id="DoneFullScreenOption" title="Done (Esc)">Done</span>
+                        </div>
+
+                    </div>
+                    <img src="images/ai-icon-selected.svg" id="ai-icon1" data-status="off" title="" style="display: none;" />
+
+                    <div class="NewScriptHeaderRow" id="addNewScriptAction">
+                        <div class="back" id="backFromaddNewScript">
+                            <img src="images/left-arrow.svg" />
+                            <!-- <span style="position: absolute; top: 9px; font-size: 13px;">My Scripts</span> -->
+                        </div>
+                        <!-- <div class="iframe-background hidden"></div>
+                        <div id="aiPopup" class="hidden">
+						</div> -->
+                        <div class="save" id="editBoxIcons">
+                            <img src="images/ai-icon-selected.svg" id="ai-icon" data-status="off" title="" style="display:none;" /><img src="images/transparent.svg" id="transparentScript" data-status="off" title="Editor Transparency" /><img src="images/star-unselected.svg" id="favoriteScript" data-status="star" title="Favorite" />  <img src="images/pin_icon.svg" id="pinScript" data-status="unpin" title="Pin to Web Page(s)" /> <img id="folderDropDownSelectedValue" data-id="0" src="images/move_to_folder.svg" title="Move to Space" style="display:none;" /> <img src="images/more.svg" id="moreOption" title="More" /><img src="images/play.svg" id="startTeleprompter" title="Start Teleprompter" />  <img src="images/popout.svg" id="popoutNote" title="Floating Window" /> <img src="images/reader_mode.svg" id="readerModeView" title="Reader View" style="display:none;" /> <!-- New Icon --><img id="CollapseBox1" src="images/collpase-grey-editor.svg" title="Collapse" class="CollapseIcon1" /></div>
+                          
+                          
+                            <!-- <img src="images/ai-icon.svg" id="ai-icon" data-status="off" title="Ask AI" /><img src="images/transparent.svg" id="transparentScript" data-status="off" title="Transparency" /><img src="images/star-unselected.svg" id="favoriteScript" data-status="star" title="Favorite" />  <img src="images/pin_icon.svg" id="pinScript" data-status="unpin" title="Pin to Web Page(s)" /> <img id="folderDropDownSelectedValue" data-id="0" src="images/move_to_folder.svg" title="Move to Folder" /> <img src="images/more.svg" id="moreOption" title="More" /><img src="images/play.svg" id="startTeleprompter" title="Start Teleprompter" />  <img src="images/popout.svg" id="popoutNote" title="Expand in Floating view" /> <span id="DoneOption" title="Close Editor">Close</span></div> -->
+
+                            <div id="transparentOption">
+
+                            <input type="range" step="10" min="0" max="60" value="10" class="slider1" id="transparencyRange">
+                        </div>
+                        <!-- <div class="folderSelection">
+
+                            <div id="folderDropDownSelect">
+
+                            </div>
+
+                        </div> -->
+
+
+                        <div id="moreOptionList">
+                            <div id="dockToRightOption" style="display:none;">Dock to right</div>
+                            <div id="dockToLeftOption" style="display:none;">Dock to left</div>
+                            <!-- <div id="readInHtmlOption">Reader Mode <img id="newfeature3" src="images/new.svg"></div>  -->
+                            <div id="copyScriptOption">Copy to Clipboard</div>
+                            <!-- <div id="addToAskAIOption">Send to Ask AI</div> -->
+                            <div id="exportToPdfOption" style="display:none;">Export to PDF <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" title="Plus feature" />
+                            </div>
+                            <div id="exportToDocOption" style="display:none;">Export to DocX</div>
+                            <div id="exportToTxtOption" style="display:none;">Export to Txt</div>
+                            <div id="exportToHtmlOption" style="display:none;">Export to HTML</div>
+                        
+
+                            <div id="trashScriptOption" style="color: #FE5E57;">Delete</div>
+                        </div>
+
+                        <div id="pinOptionList">
+                            <div id="pintoThisPage">Pin to this Webpage <img src="images/pin_to_this_page.svg" /></div>
+                            <div id="pintoAllPage">Pin Globally <img src="images/pin_to_all_page.svg" /></div>
+                        </div>
+                    </div>
+
+                    <img id="openTemplatePopup" src="/images/templates.svg" alt="Templates Icon" class="open-popup-btn" title="Templates" style="display:none;"/>
+
+                    
+                    
+
+
+                    <img src="images/add_more_items.svg" id="addMoreItem" title="" />
+
+                    <div id="addMoreItemList">
+                        <!-- <div id="addWebCapture">Text / Image Capture <img src="images/add_web_capture.svg" /></div> -->
+                        <!-- <div id="addScreenCapture">
+                            <span>Add Screenshot</span>
+                            <img src="images/screenshot_1.svg" id="addScreenCapture-icon" alt="Import Document Icon" />
+                        </div> -->
+                        <div id="addScreenCapture" class="dropdown">
+                            <span>Add Screenshot</span>
+                            <img src="images/right-arrow.svg" id="addScreenCapture-icon" alt="Screenshot Icon" style="width:8px; margin-right: 4px;"  />
+                            <!-- Submenu -->
+                            <div class="dropdown-menu">
+                                <div id="captureSelection_1" class="submenu-item">
+                                    <img src="images/screenshot.svg" alt="Capture Selection" style="width: 16px; height: 16px; margin-right: 8px;">
+                                    <span>Capture Selection</span>
+                                </div>
+                                <div id="captureFullScreen_1" class="submenu-item">
+                                    <img src="images/fullscreen_screenshot.svg" alt="Capture Full Screen" style="width: 14px; height: 14px; margin-right: 8px;">
+                                    <span>Capture Full Screen</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        
+                        
+
+                        <div id="addWebCapture">
+                            <span>Add Web Snippet </span>
+                            <img src="images/add_web_capture.svg" id="addWebCapture-icon" alt="Import Document Icon" />
+                        </div>
+                  
+                        <div id="addLink">
+                            <span>Add Web Link </span>
+                            <img src="images/add_link_11.svg" id="addLink-icon" alt="Import Document Icon" />
+                        </div>
+
+                        <div id="importDocScript" style="display:none">
+                            <span>Import PDF / TXT </span>
+                            <img src="images/doc_import.svg" alt="Import Document Icon" />
+                        </div>
+                        <div id="addImage" style="display:none;">
+                            <span>Upload Image </span>
+                            <img src="images/add_image.svg" id="addImage-icon" alt="Import Document Icon" />
+                        </div>
+                        <div id="addVideo" style="display:none;">
+                            <span>Embed Video </span>
+                            <img src="images/add_video.svg" id="addVideo-icon" alt="Import Document Icon" />
+                        </div>
+                    </div>
+
+                    <div id="mainSection">
+
+                        <input type="text" class="NewScriptTitle" value="" placeholder="Untitled" id="NewScriptTitle" maxlength="70" />
+                        <style>
+                            .hidden-button {
+                                position: absolute;
+                                left: -9999px;
+                                top: -9999px;
+                            }
+                        </style>
+                        <!-- <textarea class="NewScriptDesc" rows="21" id="NewScriptDesc" placeholder="Type or paste your script here..."></textarea> -->
+                        <div id="toolbar">
+                            <select class="ql-size" title="Size"></select>
+                            <button class="ql-bold" title="Bold (&#8984;+b)">Bold</button>
+                            <button class="ql-italic" title="Italic (&#8984;+i)">Italic</button>
+                            <button class="ql-underline" title="Underline (&#8984;+u)">Underline </button>
+                            <button class="ql-strike" title="Strike-through">Strike-through</button> <!-- Added button -->
+                            <select class="ql-color" title="Color (&#8984;&#8679;+c)"></select>
+                            <select class="ql-background" title="Highlight (&#8984;&#8679;+b)"></select>
+                            <button class="ql-list" value="ordered" title="List (&#8984;+1)"></button>
+                            <button class="ql-list" value="bullet" title="Bullet (&#8984;+2)"></button>
+                            <select class="ql-align" style="width: 27px; padding-top: 1px;" title="Alignment (&#8984;+3)"></select>
+                            <button class="ql-list" value="unchecked" style="width: 20px; height: 22px; padding: 4.5px;" title="Checklist(&#8984;&#8679;+l)">
+                                <svg width="16px" height="16px" viewBox="0 0 18 18">
+                                    <defs>
+                                        <rect id="path-1" x="0" y="0" width="16" height="16" rx="2"></rect>
+                                        <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="16" height="16" fill="white">
+                                            <use xlink:href="#path-1"></use>
+                                        </mask>
+                                    </defs>
+                                    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                        <g class="ql-stroke" transform="translate(-812.000000, -667.000000)">
+                                            <!-- Adjusted Y-coordinate by adding 2 -->
+                                            <g transform="translate(812.000000, 669.000000)">
+                                                <use mask="url(#mask-2)" stroke-width="4" xlink:href="#path-1"></use>
+                                                <g transform="translate(4.444444, 5.333333)" stroke-width="2">
+                                                    <polyline points="7.11111111 0 2.22222222 4.88888889 0 2.66666667"></polyline>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </svg>
+                            </button>
+                            <button class="ql-code-block" title="Code Block">Code Block</button>
+                            <button class="ql-blockquote" title="Quote">Quote</button>
+
+
+                            <button class="ql-clean" value="bullet" title="Clear formatting (&#8984;&#8679;+x)"></button>
+
+                            <button class="ql-image hidden-button" value="bullet"></button>
+                            <button class="ql-video hidden-button" value="bullet"></button>
+
+
+                        </div>
+                        <div class="script_date_sec">
+                            <div id="script_date">Jan 20, 2023 </div>
+                            <!-- <div id="script_folder_name" title="Go to Space"><img src="images/folder_name_icon.svg" /><span>Space Name </span></div> -->
+
+                                                    <div id="script_folder_name" >
+                            <img src="images/folder_name_icon.svg" />
+                            <span>Space Name</span>
+                        
+                            <div id="folderDropDownSelect">
+                                Dropdown content here
+                        
+                            </div>
+                        </div>
+
+
+                            <div id="savedText"></div>
+                        </div>
+
+                        <div id="pinnedLink"></div>
+                        <div id="webLink"></div>
+
+                        <div class="NewScriptDesc" rows="21" id="NewScriptDesc"></div>
+                    </div>
+
+                </div>
+
+
+                <button id="pasteHere"><img src="images/paste.svg" /> Paste here</button>
+
+
+            </div>
+
+            <div class="word_count_collapse_sec">
+                <div class="CollapseBox">   <img src="images/collapse.png" title="Collapse" class="CollapseIcon" id="collapseB" /></div>
+                <div id="nextPreButton" style=" display: inline-block; margin-top: 20px;margin-left: -10px;"><i class="arrow left" id="preNote" title="Previous" style="display:none"></i><i class="arrow right" id="nextNote" title="Next" style="display:none"></i></div>
+                <div id="script_char"><span></span></div>
+                <img src="images/focus-mode-orange.svg" id="fullscreen" title="Focus mode" />
+            </div>
+
+        </div>
+
+        <div class="rename_file_sec" id="rename_file_sec" style="display:none">
+            <div>Rename Title</div>
+            <div>
+                <input type="text" placeholder="Title Name" id="renamefileName" data-index=1 name="renamefileName"
+                    maxlength="40" />
+            </div>
+            <div>
+                <button id="updateFile">Update</button>
+                <button id="CanceRenameFile">Cancel</button>
+            </div>
+        </div>
+
+<div id="templatePopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        <h3>Templates</h3>
+        <div class="template-buttons">
+            <button class="template-btn" data-template="general-notes" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">General Notes</div>
+                        <div class="description">A versatile template suitable for any scenario.</div>
+                    </div>
+                    <img src="/images/generalnotes.svg  " alt="Meeting Notes Icon" class="button-icon" />
+                </div>
+            </button>
+            <button class="template-btn" data-template="action-items" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">To-Do List</div>
+                        <div class="description">Organize and track your tasks for better productivity.</div>
+                    </div>
+                    <img src="/images/tasklist.png" alt="Meeting Notes Icon" class="button-icon" />
+                </div>
+            </button>
+            <button class="template-btn" data-template="class-notes" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">Lecture Notes</div>
+                        <div class="description">A structured template for capturing key concepts and lecture summaries.</div>
+                    </div>
+                    <img src="/images/lecture.svg" alt="Daily Journal Icon" class="button-icon" style="width:38px"/>
+                </div>
+            </button>
+   
+            <button class="template-btn" data-template="daily-journal" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">
+                            Daily Journal & Gratitude Diary
+                        </div>
+                        <div class="description">Reflect on your day and capture your thoughts and experiences.</div>
+                    </div>
+                    <img src="/images/gift.svg" alt="Daily Journal Icon" class="button-icon" style="width:38px"/>
+                </div>
+            </button>
+            
+            <button class="template-btn" data-template="meeting-notes" data-premium="true" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">Meeting Notes
+                            <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+                        </div>
+                        <div class="description">Capture essential points and action items from your meetings.</div>
+                    </div>
+                    <img src="/images/meetings.png" alt="Meeting Notes Icon" class="button-icon" />
+                </div>
+            </button>
+      
+            <button class="template-btn" data-template="web-research" data-premium="true" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">
+                            Web Research
+                            <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+                        </div>
+                        <div class="description">Collect and summarize information from your online research.</div>
+                    </div>
+                    <img src="/images/research.svg" alt="Meeting Notes Icon" class="button-icon" />
+                </div>
+            </button>
+            
+            <button class="template-btn" data-template="teleprompter-interview" data-premium="true" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">
+                            Interview Notes
+                            <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+                        </div>
+                        <div class="description">Capture key details, questions, and follow-ups for interviews.</div>
+                    </div>
+                    <img src="/images/intrv.svg" alt="Meeting Notes Icon" class="button-icon" />
+                </div>
+            </button>
+            
+            <button class="template-btn" data-template="developer-notes" data-premium="true" data-type="2">
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">
+                            Developer Notes
+                            <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+                        </div>
+                        <div class="description">Capture key challenges, solutions, code snippets, and resources during development.</div>
+                    </div>
+                    <img src="/images/devtemp.svg" alt="Developer Notes Icon" class="button-icon" />
+                </div>
+            </button>
+            
+ 
+
+            <button class="template-btn" data-template="teleprompter-general" data-type="1"> 
+                <div class="button-content">
+                    <div class="text-content">
+                        <div class="title">General Teleprompter Script</div>
+                        <div class="description">Craft a versatile script for any occasion.</div>
+                    </div>
+                    <img src="/images/clap.svg" alt="Teleprompter Icon" class="button-icon" />
+                </div>
+            </button>
+            
+            
+          
+<button class="template-btn" data-template="teleprompter-presentation" data-premium="true" data-type="1">
+    <div class="button-content">
+        <div class="text-content">
+            <div class="title">
+                Presentation Script
+                <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+            </div>
+            <div class="description">Draft a clear and engaging presentation script.</div>
+        </div>
+        <img src="/images/ppt.svg" alt="Meeting Notes Icon" class="button-icon" />
+    </div>
+</button>
+
+<button class="template-btn" data-template="interview-self-introduction" data-premium="true" data-type="1">
+    <div class="button-content">
+        <div class="text-content">
+            <div class="title">
+                Interview Practice
+                <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+            </div>
+            <div class="description">Prepare a strong self-introduction script for interviews.</div>
+        </div>
+        <img src="/images/intrv.svg" alt="Meeting Notes Icon" class="button-icon" />
+    </div>
+</button>
+
+<button class="template-btn" data-template="teleprompter-youtube-vlog" data-premium="true" data-type="1">
+    <div class="button-content">
+        <div class="text-content">
+            <div class="title">
+                YouTube Video / Vlog
+                <img src="/images/plus_icon.svg" alt="Plus Icon" class="plus-icon" />
+            </div>
+            <div class="description">Outline your YouTube video or vlog with key points.</div>
+        </div>
+        <img src="/images/ytube.svg" alt="Meeting Notes Icon" class="button-icon" />
+    </div>
+</button>
+            <!-- Repeat similar blocks for other templates -->
+        </div>
+    </div>
+</div>
+
+
+              <div class="popup_backdrop" id="welcomeCard" style="display:none; z-index: 9998;">
+                    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:92%;max-width:360px;background:#0e1825;border-radius:20px;overflow:hidden;color:#fff;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.07);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                        <div style="height:3px;background:linear-gradient(90deg,#FF6900 0%,#F6B640 55%,#4fc3f7 100%);"></div>
+                        <div style="padding:22px 20px 20px;">
+
+                            <!-- Title -->
+                            <div style="font-size:20px;font-weight:900;letter-spacing:-0.4px;line-height:1.2;margin-bottom:6px;">Welcome to <span style="color:#F6B640;">Pronoto</span></div>
+                            <div style="font-size:12px;color:#7a9abe;margin-bottom:20px;line-height:1.5;">Your notes, teleprompter &amp; AI — all in one place. Syncs to web automatically.</div>
+
+                            <!-- 3 use cases -->
+                            <div style="display:flex;flex-direction:column;gap:13px;margin-bottom:22px;">
+                                <div style="display:flex;align-items:center;gap:11px;">
+                                    <span style="font-size:20px;flex-shrink:0;">📓</span>
+                                    <div>
+                                        <div style="font-size:12.5px;font-weight:700;color:#fff;">Notes &amp; Captures</div>
+                                        <div style="font-size:11.5px;color:#7a9abe;line-height:1.4;">Clip pages, screenshots &amp; quick notes while browsing</div>
+                                    </div>
+                                </div>
+                                <div style="display:flex;align-items:center;gap:11px;">
+                                    <span style="font-size:20px;flex-shrink:0;">🎤</span>
+                                    <div>
+                                        <div style="font-size:12.5px;font-weight:700;color:#fff;">Floating Teleprompter</div>
+                                        <div style="font-size:11.5px;color:#7a9abe;line-height:1.4;">Invisible to screen share — works on Zoom, Meet &amp; Teams</div>
+                                    </div>
+                                </div>
+                                <div style="display:flex;align-items:center;gap:11px;">
+                                    <span style="font-size:20px;flex-shrink:0;">🧠</span>
+                                    <div>
+                                        <div style="font-size:12.5px;font-weight:700;color:#fff;">AI on Every Page</div>
+                                        <div style="font-size:11.5px;color:#7a9abe;line-height:1.4;">Summarise, ask questions &amp; get insights — sign in required</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Primary CTA: Jump straight in -->
+                            <button id="welcomeCardDone" style="width:100%;background:linear-gradient(90deg,#8b5cf6,#a78bfa);color:#fff;padding:13px;border-radius:12px;font-size:14px;font-weight:800;border:none;cursor:pointer;margin-bottom:9px;">
+                                Try the teleprompter &#x2192;
+                            </button>
+                            <!-- Secondary: Sign in -->
+                            <button id="welcomeSignInBtn" style="width:100%;background:transparent;border:1px solid rgba(255,255,255,0.1);color:#7a9abe;padding:10px;border-radius:12px;font-size:12px;font-weight:600;cursor:pointer;">
+                                Sign in to save scripts
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notebook tab intro card -->
+                <div class="popup_backdrop" id="notebookIntroCard" style="display:none;z-index:9997;">
+                    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:88%;max-width:320px;background:#0f1c2a;border-radius:18px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid #1e3048;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                        <div style="height:3px;background:linear-gradient(90deg,#FF6900 0%,#F6B640 100%);"></div>
+                        <div style="padding:24px 20px 20px;text-align:center;">
+                            <div style="font-size:32px;margin-bottom:12px;">&#x26A1;</div>
+                            <div style="font-size:17px;font-weight:800;color:#fff;letter-spacing:-0.3px;margin-bottom:8px;">Take instant notes while you browse</div>
+                            <div style="font-size:12px;color:#7a9abe;line-height:1.65;margin-bottom:20px;">Quick notes, screenshots, bookmarks, web clips — tap <strong style="color:#F6B640;">+ Add</strong> on any page.<br>Everything syncs to your web workspace automatically.</div>
+                            <button id="notebookIntroCardDone" style="width:100%;background:linear-gradient(90deg,#FF6900,#F6B640);color:#0a1520;padding:12px;border-radius:10px;font-size:13px;font-weight:800;border:none;cursor:pointer;">Got it &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prompter tab intro card (shown when user clicks "Explore first") -->
+                <div class="popup_backdrop" id="prompterIntroCard" style="display:none;z-index:9997;">
+                    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:88%;max-width:320px;background:#0f1c2a;border-radius:18px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,0.6);border:1px solid #1e3048;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                        <div style="height:3px;background:linear-gradient(90deg,#8b5cf6 0%,#a78bfa 100%);"></div>
+                        <div style="padding:24px 20px 20px;text-align:center;">
+                            <div style="font-size:32px;margin-bottom:12px;">&#x1F3A4;</div>
+                            <div style="font-size:17px;font-weight:800;color:#fff;letter-spacing:-0.3px;margin-bottom:8px;">Your teleprompter — right here</div>
+                            <div style="font-size:12px;color:#7a9abe;line-height:1.65;margin-bottom:8px;">Paste your script or tap <strong style="color:#a78bfa;">+ Add</strong> to create one. It floats over Zoom, Meet, or any video call — invisible to others.</div>
+                            <div style="font-size:12px;color:#7a9abe;line-height:1.65;margin-bottom:20px;">Sign in to save your scripts across sessions.</div>
+                            <button id="prompterIntroCardDone" style="width:100%;background:linear-gradient(90deg,#8b5cf6,#a78bfa);color:#fff;padding:12px;border-radius:10px;font-size:13px;font-weight:800;border:none;cursor:pointer;">Got it &#x2192;</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="notification" id="tour">
+
+                <!-- <div class="notesAddButtonIntro tour" style='display:none;position: relative;background: #2E4A6F;border-radius: 8px;width:356px; margin-top: 180px; padding: 25px 16px;text-align: center;color:#fff; float:right'>
+                    <div style='width: 0;height: 0;border-left: 14px solid transparent;border-right: 14px solid transparent;border-bottom: 14px solid #2E4A6F;position: absolute;top: -12px;right: 32px;'></div>
+                    <div style="font-size: 14px; line-height: 24px;">
+                        <span style="color: #f6b640; font-weight: 600; font-size:15px;">
+                        Remember everything. Organize nothing.
+                        </span>
+                        <br> Click here to add notes, screenshots, bookmarks, and more - we'll organize it for you.
+                    </div>
+                    <div style='margin-top: 20px;'>
+                        <button class="doneNotesSection" data-next="smartselectintro" style='background: #F6B640;color: #fff;padding: 8px 20px;border-radius: 6px;margin-left: 10px;border: none;cursor:pointer'>Got it</button>
+                    </div>
+                </div> -->
+                <!-- Notebook add-button intro -->
+                <div class="notesAddIntro tour" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9999;width:90%;max-width:340px;background:#0e1825;border-radius:20px;overflow:hidden;color:#fff;box-shadow:0 16px 48px rgba(0,0,0,0.65);border:1px solid rgba(255,255,255,0.07);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                    <div style="height:3px;background:linear-gradient(90deg,#FF6900,#F6B640);"></div>
+                    <div style="padding:22px 20px 20px;text-align:center;position:relative;">
+                        <span class="doneNotesAddIntro" style="position:absolute;top:0;right:4px;cursor:pointer;font-size:16px;color:#3a5068;line-height:1;padding:4px 6px;" title="Dismiss">&times;</span>
+                        <div style="width:52px;height:52px;background:rgba(255,105,0,0.15);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 14px;">&#x1F4DD;</div>
+                        <div style="font-size:18px;font-weight:800;color:#fff;letter-spacing:-0.3px;margin-bottom:6px;">Tap <span style="color:#F6B640;">+ Add</span> to capture anything</div>
+                        <div style="font-size:12.5px;color:#8fa8be;line-height:1.6;margin-bottom:20px;">Notes, screenshots, bookmarks, web clips — all in one tap. Works on any page you're on.</div>
+                        <button class="doneNotesAddIntro" style="width:100%;background:linear-gradient(90deg,#FF6900,#F6B640);color:#0a1520;padding:12px 18px;border-radius:12px;font-size:14px;font-weight:800;border:none;cursor:pointer;">
+                            Got it &#x2192;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TeleScript Intro -->
+                <!-- Prompter first-use popup -->
+                <div class="teleScriptIntro tour" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9999;width:90%;max-width:380px;background:#0e1825;border-radius:20px;overflow:hidden;color:#fff;box-shadow:0 16px 48px rgba(0,0,0,0.65);border:1px solid rgba(255,255,255,0.07);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                    <div style="height:3px;background:linear-gradient(90deg,#4fc3f7,#7dd3fc);"></div>
+                    <div style="padding:22px 20px 20px;text-align:center;position:relative;">
+                        <span class="doneTeleScriptSection" style="position:absolute;top:0;right:4px;cursor:pointer;font-size:16px;color:#3a5068;line-height:1;padding:4px 6px;" title="Dismiss">&times;</span>
+                        <div style="width:52px;height:52px;background:rgba(79,195,247,0.12);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 14px;">&#x1F3A4;</div>
+                        <div style="font-size:18px;font-weight:800;color:#fff;letter-spacing:-0.3px;margin-bottom:6px;">Teleprompting in seconds</div>
+                        <div style="font-size:12.5px;color:#8fa8be;line-height:1.6;margin-bottom:20px;">Upload a script, write one, or let AI generate it&nbsp;—&nbsp;then just hit <span style="color:#4fc3f7;font-weight:700;">Play</span>.<br>Floats over any window for meetings &amp; screen shares.</div>
+                        <button class="doneTeleScriptSection" style="width:100%;background:linear-gradient(90deg,#4fc3f7,#7dd3fc);color:#0a1520;padding:12px 18px;border-radius:12px;font-size:14px;font-weight:800;border:none;cursor:pointer;">
+                            Got it &#x2192;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Noto AI first-use popup -->
+                <div class="teleScriptIntroAI tour" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9999;width:90%;max-width:380px;background:#0e1825;border-radius:20px;overflow:hidden;color:#fff;box-shadow:0 16px 48px rgba(0,0,0,0.65);border:1px solid rgba(255,255,255,0.07);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+                    <div style="height:3px;background:linear-gradient(90deg,#F6B640,#ffd580);"></div>
+                    <div style="padding:22px 20px 20px;text-align:center;position:relative;">
+                        <span class="closeAIFeaturePopup" style="position:absolute;top:0;right:4px;cursor:pointer;font-size:16px;color:#3a5068;line-height:1;padding:4px 6px;" title="Dismiss">&times;</span>
+                        <div style="width:52px;height:52px;background:rgba(246,182,64,0.12);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 14px;">&#x26A1;</div>
+                        <div style="font-size:18px;font-weight:800;color:#fff;letter-spacing:-0.3px;margin-bottom:6px;">Ask AI About Any Page</div>
+                        <div style="font-size:12.5px;color:#8fa8be;line-height:1.6;margin-bottom:16px;">Summarise, ask questions or get instant insights on whatever you&apos;re reading.</div>
+                        <div style="display:flex;justify-content:center;gap:8px;margin-bottom:20px;">
+                            <div style="background:rgba(246,182,64,0.1);border:1px solid rgba(246,182,64,0.3);padding:7px 14px;border-radius:8px;font-size:13px;color:#F6B640;font-weight:700;">Alt + S <span style="font-weight:400;color:#8fa8be;">(Win)</span></div>
+                            <div style="background:rgba(246,182,64,0.1);border:1px solid rgba(246,182,64,0.3);padding:7px 14px;border-radius:8px;font-size:13px;color:#F6B640;font-weight:700;">⌥ S <span style="font-weight:400;color:#8fa8be;">(Mac)</span></div>
+                        </div>
+                        <button class="closeAIFeaturePopup" style="width:100%;background:linear-gradient(90deg,#F6B640,#ffd580);color:#0a1520;padding:12px 18px;border-radius:12px;font-size:14px;font-weight:800;border:none;cursor:pointer;">
+                            Got it &#x2192;
+                        </button>
+                    </div>
+                </div>
+
+                </div>
+
+           </div>
+
+</div>
+
+
+
+    <div class="activity_notification" id="activity_notification">
+        <img src="images/notify.svg" />
+        <span>Deleted successfuly</span>
+
+
+    </div>
+
+
+    <div class="loading_notification" id="loading_notification">
+        <img id="loading_notification_icon" src="images/loading.svg" alt="Loading" />
+        <span id="loading_notification_text">Processing...</span>
+    </div>
+
+    <div class="loading_notification_added" id="loading_notification_added">
+        <img id="loading_notification_icon_added" src="images/done.svg" alt="Loading" />
+        <span id="loading_notification_text_added">Added</span>
+    </div>
+
+    
+
+    <div class="popup_backdrop" id="activity_notification_welcome">
+    <div class="activity_notification_welcome" id="activity_notification_welcome">
+        <span>Welcome</span>
+    </div>
+</div>
+
+
+    
+    <div class="activity_notification_tips" id="activity_notification_tips">
+
+    </div>
+
+    <div class="activity_notification_rounded" id="activity_notification_rounded">
+        <span>Deleted successfuly</span>
+
+
+    </div>
+    
+    <div class="activity_notification3" id="activity_notification3">
+        <img src="images/notify.svg" />
+        <span>Deleted successfuly</span>
+
+
+    </div>
+
+    <div class="popup_backdrop" id="activity_notification_image">
+    <div class="activity_notification_image" id="activity_notification_image">
+        <!-- <img src="images/notify.svg" /> -->
+        <span>Deleted successfuly</span>
+
+    </div>
+    </div>
+
+    <div class="activity_notification1" id="activity_notification1">
+
+
+        <span>Deleted successfuly</span>
+
+    </div>
+
+        <div class="activity_notification_lending" id="activity_notification_lending">
+
+
+        <span>Deleted successfuly</span>
+
+    </div>
+
+    <div class="activity_notification2" id="activity_notification2">
+
+
+        <span>Deleted successfuly</span>
+
+    </div>
+
+
+    <div class="create_folder_sec" id="create_folder_sec" style="display:none">
+        <div>New Space</div>
+        <div><input type="text" placeholder="Space Name" id="folderName" maxlength="40" /> </div>
+
+        <div><button id="CreateFolder">Create</button> <button id="CancelFolder">Cancel</button> </div>
+    </div>
+
+    <div class="rename_folder_sec" id="rename_folder_sec" style="display:none">
+        <div>Rename Space</div>
+        <div><input type="text" placeholder="Space Name" id="renamefolderName" maxlength="40" /> </div>
+
+        <div><button id="updateFolder">Update</button> <button id="CanceRenameFolder">Cancel</button> </div>
+    </div>
+
+    <div class="popup_backdrop" id="move_to_folder_sec">
+    <div class="move_to_folder_sec" id="move_to_folder_sec" style="display:none">
+        <div class="move_to_folder_title_sec">	<img id="close_move_to_folder_sec" src="images/white-cross.svg" />Move to Space </div>
+
+        <div class="move_to_folder_list_sec">
+
+        </div>
+    </div>
+    </div>
+    <div class="popup_backdrop" id="delete_confirm_box">
+        <div class="delete_confirm">
+    
+            <div class="delete_confirm_title">Confirm Deletion</div>
+            <div class="delete_confirm_desc">Are you sure you want to delete this permanently? </div>
+    
+            <div><button id="DeleteCanecl">Cancel</button> <button id="DeleteConfirm">Delete</button></div>
+    
+        </div>
+        </div>
+    
+    <div class="popup_backdrop" id="delete_confirm_multiple">
+        <div class="delete_confirm_multiple">
+    
+            <div class="delete_confirm_title_multiple">Confirm Deletion</div>
+            <div class="delete_confirm_desc_multiple">Are you sure you want to delete selected items permanently? </div>
+    
+            <div><button id="DeleteCanecl_multiple">Cancel</button> <button id="DeleteConfirm_multiple">Delete</button></div>
+    
+        </div>
+        
+        </div>
+    
+    <div class="popup_backdrop" id="delete_confirm_all_trash">
+        <div class="delete_confirm_all_trash">
+    
+            <div class="delete_confirm_title_multiple">Confirm Deletion</div>
+            <div class="delete_confirm_desc_multiple">Are you sure you want to delete selected items permanently? </div>
+    
+            <div><button id="DeleteCanecl_all_trash">Cancel</button> <button id="DeleteConfirm_all_trash">Delete</button></div>
+    
+        </div>
+        
+        </div>
+    
+
+    <div class="transparentButtonInfoNote" id="transparentButtonInfoNote">
+        <div class="arrow-up"></div>
+        <div style="display:flex;align-items:flex-start;gap:10px;">
+            <div style="width:34px;height:34px;background:rgba(79,195,247,0.15);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">&#x1F4A7;</div>
+            <div>
+                <div style="font-size:13.5px;font-weight:800;color:#fff;margin-bottom:3px;">Transparent Mode</div>
+                <div style="font-size:12px;color:#8fa8be;line-height:1.5;">Adjust transparency to stay focused while taking notes.</div>
+            </div>
+        </div>
+        <button id="transparentButtonInfoNoteClose">Got it &#x2192;</button>
+    </div>
+
+    <div class="transparentButtonInfoNote1" id="transparentButtonInfoNote1" style="display:none;">
+        <div class="arrow-up1"></div>
+        <div><span style='color: #f6b640; font-weight: bold; font-size: 14px;'>AI Teleprompting </span><br>Transform any text into perfect teleprompter scripts with a single click.</div>
+        <button id="transparentButtonInfoNoteClose1">Got It</button>
+    </div>
+
+    <div class="floatingButtonInfoNote" id="floatingButtonInfoNote">
+        <div class="arrow-up-float"></div>
+        <div style="display:flex;align-items:flex-start;gap:10px;">
+            <div style="width:34px;height:34px;background:rgba(246,182,64,0.15);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">&#x1F4CC;</div>
+            <div>
+                <div style="font-size:13.5px;font-weight:800;color:#fff;margin-bottom:3px;">Sticky Notes</div>
+                <div style="font-size:12px;color:#8fa8be;line-height:1.5;">Pin colorful notes to any webpage or across all pages.</div>
+            </div>
+        </div>
+        <button id="floatingButtonInfoNoteClose">Got it &#x2192;</button>
+    </div>
+
+    <div class="SmartSelectButtonInfoNote" id="SmartSelectButtonInfoNote" style="display:none;">
+        <div class="arrow-up-float_ai"></div>
+        <div><span style='color: #f6b640; font-weight: bold;font-size:14px;'>AI Tools</span><br> Designed specifically for note-taking. AI tools creates, rewrites, checks spelling, and do much more.</div>
+
+        <button id="SmartSelectButtonInfoNoteClose">Got It</button>
+    </div>
+
+    <div id="DYK_Navigation" style="display:none;position: fixed; background: #2E4A6F;border-radius: 8px; padding: 15px 16px;color:#fff;left: 14px;bottom:50%;max-width: 250px;">
+        <!-- <div style="width: 0;height: 0;border-left: 10px solid transparent;border-top: 10px solid #2E4A6F;border-right: 10px solid transparent;position: absolute;top: 99px;right: 20px;"></div> -->
+        <div style="width: 0;height: 0;border-bottom: 10px solid transparent;border-right: 10px solid #2E4A6F;border-top: 10px solid transparent;position: absolute;top: 40px;left: -10px;"></div>
+
+        <!-- <div><span style='color: #f6b640; font-weight: bold;'>Did you know: </span><br><br> You can drag the size of the sidebar as desire. </div> -->
+        <span style='color: #f6b640; font-weight: bold; font-size: 14px;'>Did you know:</span><br>
+        <span style='font-size: 13px; line-height: 18px;'>
+            Customize your view! Drag the sidebar to find your perfect width. &#x2194;
+                </span>
+        <img src="images/close-info.svg" id="close_dtk_nvigation_info" style="position: absolute;top: 10px;right: 10px;width: 10px;cursor: pointer;" />
+    </div>
+
+    <div id="join_beta_info" style="display:none;position: fixed; background: #2E4A6F;border-radius: 8px; padding: 15px 16px;color:#fff;left: 14px;bottom:50%;max-width: 250px;">
+        <!-- <div style="width: 0;height: 0;border-left: 10px solid transparent;border-top: 10px solid #2E4A6F;border-right: 10px solid transparent;position: absolute;top: 99px;right: 20px;"></div> -->
+        <div style="width: 0;height: 0;border-bottom: 10px solid transparent;border-right: 10px solid #2E4A6F;border-top: 10px solid transparent;position: absolute;top: 40px;left: -10px;"></div>
+
+        <!-- <div><span style='color: #f6b640; font-weight: bold;'>Did you know: </span><br><br> You can drag the size of the sidebar as desire. </div> -->
+        <span style='color: #f6b640; font-weight: bold; font-size: 13px;font-weight: 800;'>Did you know?</span><br><br>
+        <span style='font-size: 13px; line-height: 18px;'>
+            You can easily drag the sidebar to find your perfect width. &#x2194;
+        </span>
+        <img src="images/close-info.svg" id="close_join_beta_info" style="position: absolute;top: 10px;right: 10px;width: 10px;cursor: pointer;" />
+    </div>
+
+    
+    <!-- <div id="sign_in_reminder" style="display:none;position: fixed; background: #2E4A6F;border-radius: 8px; padding: 15px 16px;color:#fff;right: 14px;bottom:10%;max-width: 250px;"> -->
+        <!-- <div style="width: 0;height: 0;border-left: 10px solid transparent;border-top: 10px solid #2E4A6F;border-right: 10px solid transparent;position: absolute;top: 99px;right: 20px;"></div> -->
+        <!-- <div style="width: 0;height: 0;border-bottom: 10px solid transparent;border-right: 10px solid #2E4A6F;border-top: 10px solid transparent;position: absolute;top: 40px;left: -10px;"></div> -->
+        <!-- <div style="width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 10px solid #2E4A6F; position: absolute; top: 94px; right: 27px;"></div> -->
+        <!-- <div><span style='color: #f6b640; font-weight: bold;'>Did you know: </span><br><br> You can drag the size of the sidebar as desire. </div> -->
+        <!-- <span style='color: #f6b640; font-weight: bold; font-size: 13px;font-weight: 800;'>Don't forget to Sign In</span><br><br> -->
+        <!-- <span style='font-size: 13px; line-height: 18px;'> -->
+            <!-- By Signing in you unlock the full potential of our features and ensure regular backups! &#x1F680; -->
+        <!-- </span> -->
+        <!-- <img src="images/close-info.svg" id="close_sign_in_reminder" style="position: absolute;top: 10px;right: 10px;width: 10px;cursor: pointer;" /> -->
+    <!-- </div> -->
+
+    <div class="backp_restore_popup" id="backp_restore_popup">
+
+        <div class="backp_restore_popup_title">Export / Import Data</div>
+        <div class="backp_restore_popup_desc">Export your data to a Pronoto file for easy backup and import it whenever needed.</div>
+
+        <div><button id="ExportBtn">Export</button> <button id="ImportBtn">Import</button></div>
+        <input type="file" id="importFile" style="display:none" />
+    </div>
+
+
+    <!-- <div class="plus_feature_popup" id="plus_feature_popup">
+        <div class="plus_feature_popup_title">Plus Feature</div>
+        <div class="plus_feature_popup_desc">Upgrade to Plus to use this feature.</div>
+        <div>
+            <button id="CancelBtn">Cancel</button> 
+            <button id="UpgradeBtn">Upgrade</button>
+        </div>
+    </div> -->
+
+    <div class="popup_backdrop" id="plus_feature_popup">
+        <div class="plus_feature_popup" style="background:#1a1a1a;border-radius:14px;padding:22px 20px;border:1px solid #2a2a2a;text-align:center;max-width:280px;">
+            <div style="font-size:22px;margin-bottom:8px;">&#11088;</div>
+            <div style="font-size:15px;font-weight:700;color:#fff;margin-bottom:0px;">Plus Feature</div>
+            <div style="font-size:12px;color:#999;margin-bottom:18px;line-height:1.6;">This feature is available on <span style="font-family:Outfit,sans-serif;font-weight:700;letter-spacing:-0.03em;">pro<span style="color:rgb(247,182,65);">n</span>oto</span> Plus.<br>Founding member pricing &#8212; limited time.</div>
+            <div style="display:flex;gap:10px;justify-content:center;">
+                <button id="CancelBtn" style="background:#2a2a2a;color:#aaa;border:none;border-radius:8px;padding:9px 16px;font-size:12px;cursor:pointer;">Not now</button>
+                <button id="UpgradeBtn" style="background:#F6B640;color:#111;border:none;border-radius:8px;padding:9px 16px;font-size:12px;font-weight:700;cursor:pointer;">View Pricing →</button>
+            </div>
+        </div>
+    </div>
+
+
+        <div class="popup_backdrop" id="membership_confirmation_popup">
+            <div class="membership_confirmation_popup" id="membership_confirmation_popup">
+                <div class="membership_confirmation_popup_title">Sorry!</div>
+                <div class="membership_confirmation_popup_desc">There is nothing to restore. Contact our support for more information.</div>
+                <br>
+                <span style="font-size: 12px;">If you paid using another email than the one used for sign-up, please <u><a href="https://forms.gle/SNDQQAPWrHMcahsX6" target="_blank" rel="noopener noreferrer" style="color: #F6B640;">sync your account</a>.</u> </span>
+
+                <div>
+                    <button id="membership_confirmationCloseBtn">Close</button>
+                    <button id="membership_confirmationBtn">Support</button>
+                </div>
+            </div>
+        </div>
+        
+    
+
+    
+    <!-- <div class="popup_backdrop" id="sign_in_popup">
+        <div class="sign_in_popup">
+    
+            <div class="sign_in_popup_title">Account</div>
+            <div class="sign_in_popup_desc">Sign in for automatic backups, unlimited notes and scripts, unlock AI Buddy, and more. </div>
+    
+            <div class="sign_in_popup_img"><img src="images/sign_in_img.svg" width="280" id="sign_in_google"/></div><br>
+        </p>
+           
+
+            
+        </div>
+        </div> -->
+
+        
+        <div class="popup_backdrop" id="sign_in_popup">
+            <div class="sign_in_popup">
+                <div class="sign_in_popup_title" style="font-size:17px;font-weight:800;margin-bottom:6px;">Notes, Teleprompter &amp; AI &mdash; always in sync</div>
+                <div class="sign_in_popup_desc" style="font-size:12px;color:#8a9ab0;margin-bottom:16px;line-height:1.4;">
+                    Free account &mdash; sign up in seconds
+                </div>
+
+                <div id="browser_warning" style="display: none; background: #fff4e5; border: 1px solid #ffe2b9; padding: 10px; border-radius: 8px; margin-bottom: 12px; font-size: 12px; color: #663c00; text-align: left; line-height: 1.4;">
+    <strong>Note:</strong> Google Sign-In is optimized for Chrome. On this browser, please use <b>Email/Password</b> below to ensure instant access.
+</div>
+                <!-- Primary: SSO via Pronoto web app -->
+                <button id="sign_in_pronoto" style="width:100%;padding:12px 0;background:#C9902A;color:#fff;border:none;border-radius:10px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:'Segoe UI',sans-serif;letter-spacing:0.01em;margin-bottom:10px;transition:opacity 0.15s;">
+                    Sign up / Sign in with Pronoto &rarr;
+                </button>
+
+                <!-- Google Sign-In Button -->
+                <div class="sign_in_popup_google">
+                    <button id="sign_in_google" style="width:100%;padding:9px 0;background:rgba(255,255,255,0.08);color:#c8d4e0;border:1px solid rgba(255,255,255,0.12);border-radius:10px;font-size:12px;font-weight:500;cursor:pointer;font-family:'Segoe UI',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px;transition:opacity 0.15s;">
+                        <svg width="15" height="15" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                        Continue with Google
+                    </button>
+                </div>
+
+                <div class="or-divider">OR CONTINUE WITH EMAIL</div>
+
+                
+                <!-- Email/Password Sign-In Form -->
+                <div class="sign_in_popup_form">
+            
+
+                    <div class="form-container" id="sign_in_form">
+                        <input type="email" id="email" placeholder="Enter your email" required />
+                        <input type="password" id="password" placeholder="Enter your password" required />
+                        <button id="sign_in_email">Sign In</button>
+                        <div class="form-links">
+                            <a href="#" id="show_signup_form" class="toggle-form">Sign Up</a>
+                            <a href="#" id="forgot_password" class="toggle-form">Forgot Password?</a>
+                        </div>
+                    </div>
+                    
+                    <div class="form-container" id="sign_up_form" style="display: none;">
+                        <input type="text" id="signup_name" placeholder="Name" required />
+                        <input type="email" id="signup_email" placeholder="Email" required />
+                        <input type="password" id="signup_password" placeholder="Password" required />
+                        <input type="password" id="confirm_password" placeholder="Confirm Password" required />
+                        <button id="sign_up_email">Sign Up with Email</button>
+                        <div class="form-links">
+                            <a href="#" id="show_signin_form" class="toggle-form">Back to Sign In</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div id="close_popup">&times;</div>
+
+                <!-- Sign-in loading state — shown while auth + sync is in progress -->
+                <div id="signInLoadingState" style="display:none; text-align:center; padding:28px 20px 24px;">
+                    <style>@keyframes si-spin { to { transform: rotate(360deg); } }
+                    @keyframes play-pulse { 0%,100% { transform:scale(1); filter:drop-shadow(0 0 0px #4fc3f7); } 50% { transform:scale(1.35); filter:drop-shadow(0 0 6px #4fc3f7); } }
+                    .first-play-pulse { animation: play-pulse 0.9s ease-in-out 4; }</style>
+                    <div id="signInSpinner" style="width:46px;height:46px;border:3px solid rgba(246,182,64,0.18);border-top-color:#F6B640;border-radius:50%;animation:si-spin 0.75s linear infinite;margin:0 auto 20px;box-sizing:border-box;"></div>
+                    <div id="signInStepText" style="font-size:15px;font-weight:700;color:#fff;margin-bottom:7px;"></div>
+                    <div id="signInSubText" style="font-size:12px;color:#7a8a9a;line-height:1.5;"></div>
+                </div>
+
+                <div class="verification-container" id="verification_container" style="display: none; padding: 12px; text-align: center; font-family: 'Segoe UI', sans-serif;">
+                    
+                    <div style="font-size: 20px; font-weight: 800; color: #f6b63f; margin-bottom: 15px;">Verify your email</div>
+                    
+                    <div style="font-size: 13px; line-height: 1.3; color: #fff; margin-bottom: 15px;">
+                            Open your <b>email in a new tab</b>, verify,<br>then return and click continue.    </div>
+                    
+                    <button id="continue_after_verification" style="background: #f6b63f; color: #000; padding: 10px 25px; border-radius: 6px; font-weight: 800; border: none; cursor: pointer; width: 80%;">
+                        Continue
+                    </button>
+
+                <div style="margin-top: 15px; font-size: 12px; color: #999;">
+        Can't find it? Check your <b>Spam</b> folder or <a href="#" id="resend_verification" style="color: #f6b63f; text-decoration: none; font-weight: 700;">Resend Link</a>
+    </div>
+                    
+                    <div style="margin-top: 10px;">
+                        <a href="#" id="back_to_signup" style="color: #999; text-decoration: none; font-size: 11px;">Use a different email</a>
+                    </div>
+                </div>
+                                <!-- <p class="browser_support_note">
+                    Welcome! By signing in, you accept our <a href='https://pronoto.ai/terms' target='_blank' style='color: #ababab;'>T&C</a> and <a href='https://pronoto.ai/privacy' target='_blank' style='color: #ababab;'>Privacy Policy</a>.<br>
+                    Please use just one sign-in method (Google or Email) to prevent multiple accounts from being created.| <a href='https://docs.google.com/forms/d/16LGB9sh3MLV6D9KmI-LHXLTDlED35imTaKIoTFUtGK8/edit' target='_blank' style='color: #ababab;'>Need Help?</a>
+                </p> -->
+                <p class="browser_support_note">
+                    By signing in you accept our <a href='https://pronoto.ai/terms' target='_blank'>T&amp;C</a> &amp; <a href='https://pronoto.ai/privacy' target='_blank'>Privacy Policy</a> &nbsp;&middot;&nbsp; <a href='https://pronoto.ai/help' target='_blank' style='color: #f6b63f;'>Need Help?</a>
+                </p>
+            </div>
+        </div>
+        
+        <div class="popup_backdrop" id="account_popup">
+        <div class="account_popup">
+    
+            <div class="account_popup_title">Account</div>
+            <div class="account_popup_desc">
+            
+                <img src="" id="account_img1" width="40"/>		
+                <div id="account_detail">
+                <p id="account_name"></p>
+                <p id="account_email"></p>
+                </div>
+            </div>
+
+
+                   
+            
+             <div id="membership_image_container" style="position: relative; display: flex; justify-content: center; margin-top: 20px; align-items: center;">
+                <img id="membership_image" src="" alt="Membership Image" style="vertical-align: middle; display: none;"/>
+                <a id="upgrade_to_plus" href="https://pronoto.ai/pricing?source=extension" target="_blank" style="position: absolute; top: 10px; right: 10px; display: none;">
+                    <img src="/images/Upgrade_to_plus.svg" alt="Upgrade to Plus" style="margin-top: 26px; margin-right: 15px;"/>
+                </a>
+                <a id="manage_membership" href="https://www.buymeacoffee.com/my-account/payments/memberships" target="_blank" style="position: absolute; top: 10px; right: 10px; display: none;">
+                    <img src="/images/manage.svg" alt="Manage Membership" style="margin-top: 22px; margin-right: 12px;"/>
+                </a>
+            </div>
+            
+
+
+            
+            <div style="position: relative;display: flex;margin-top: 15px;">
+                <div class="account_option">
+                     <div class="account_option_title">Sync from Cloud</div>	
+                     <div class="account_option_desc">Sync your latest data and membership status from the cloud anytime.</div>
+                 </div>
+                 <div class="account_option_button">
+                   <button id="account_restore_now">Sync Now</button>
+                 </div>
+             </div>
+
+             
+
+
+            
+
+
+            <div style="position: relative;display: flex;margin-top: 20px;">
+                <div class="account_option">
+                     <div class="account_option_title">Backup your Data</div>	
+                     <div class="account_option_desc">
+                        Auto-backup is ON. For manual backup in case of network issues, click Backup Now.
+
+                    </div>
+                                     </div>
+                 <div class="account_option_button">
+                   <button id="account_backup_now">Backup Now</button>
+                 </div>
+             </div>
+             
+             <div style="position: relative; display: flex; margin-top: 10px; align-items: center;display: none;">
+                <div class="account_option_1">
+                    <div class="account_option_title_1">Membership Status</div>
+                </div>
+                <div class="account_option_button">
+                    <div id="membership_status" class="account_option_badge">Loading...</div>
+                </div>
+            </div>
+            
+            <div style="position: relative; display: flex; margin-top: 10px; align-items: center;display: none;">
+                <div class="account_option_1">
+                    <div class="account_option_title_1">Membership Level</div>    
+                </div>
+                <div class="account_option_button">
+                    <div id="membership_level" class="account_option_badge">Loading...</div>
+                </div>
+            </div>
+      
+       
+    
+            <div class="sign_out_google">
+                <img src="images/delete_account.svg" width="120" id="delete_account" style="display:none;"/>
+                <img src="images/sign_out_img.svg" width="120" id="sign_out_google"/>
+               
+            </div>
+
+            <div id="close_account_popup"
+             style="position: absolute; top: 12px; right: 15px; cursor: pointer; color: #666; font-size: 18px; font-family: Arial, sans-serif; transition: color 0.2s;">
+            &#10005;
+        </div>
+            
+            
+            
+        </div>
+        </div>
+    
+        <div class="popup_backdrop" id="session_expired_popup" style="display: none;">
+            <div class="confirm_sign_out_popup">
+                <div class="confirm_sign_out_popup_title">Session Expired</div>
+                <div class="confirm_sign_out_popup_desc">Please login again to continue.</div>
+                <button id="login_button" style="background: #F6B640; border-radius: 6px; padding: 10px 30px; color: #fff; border: none;  font-family: 'Helvetica Neue', Arial, sans-serif; font-style: normal; font-weight: 500; font-size: 14px; cursor: pointer;">Login</button>
+            </div>
+        </div>
+
+        
+        <div class="popup_backdrop" id="confirm_sign_out">
+        <div class="confirm_sign_out_popup">
+    
+            <div class="confirm_sign_out_popup_title">Confirm Sign Out</div>
+            <div class="confirm_sign_out_popup_desc">Are you sure you want to sign out?</div>
+    
+    <div><button id="confirm_sign_out_cancel">Cancel</button> <button id="confirm_sign_out_ok">Sign Out</button></div>
+    
+              </div>
+        </div>
+        
+        <div class="popup_backdrop" id="confirm_delete_data_After_sign_out">
+        <div class="confirm_sign_out_popup">
+    
+            <div class="confirm_sign_out_popup_title">Danger Zone</div>
+            <div class="confirm_sign_out_popup_desc">Deleting your account will remove all your information from our database. This cannot be undone.</div>
+    
+    <div><button id="confirm_sign_out_delete_yes">Delete</button><button id="confirm_sign_out_cancel_delete">Cancel</button> </div>
+    
+              </div>
+        </div>
+        
+        <div class="popup_backdrop" id="confirm_restore_data_firebase">
+        <div class="confirm_sign_out_popup">
+    
+            <div class="confirm_sign_out_popup_title">Merge or Replace</div>
+            <div class="confirm_sign_out_popup_desc">Would you like to merge or replace your local data with your data in the cloud?</div>
+    
+    <div><button id="confirm_restore_data_firebase_cancel">Merge</button> <button id="confirm_restore_data_firebase_cancel_yes">Replace Local</button></div>
+    
+              </div>
+        </div>
+    
+<!--What's New Feature Popup -->
+
+<!--What's New Feature Popup -->
+
+
+
+
+
+    <!--   <div class="browser_not_supported" id="BrowserNotSupportedPopup" style="display: none;">
+        <div style='position: relative;background: #23353D; border: 1px solid #F6B640;border-radius: 8px; margin-top: 48px; padding: 25px 16px;text-align: center;color:#fff'>
+            <div style='font-size: 14px;line-height: 22px;color:#fff'>
+                <span style='font-size: 18px;line-height:35px;color: #f6b640;font-weight: bold;'>Browser Not Supported &#9888;</span><br />
+                <span style='font-size: 22px;'>We only support Google Chrome</span>
+            </div>
+            <div style='font-size: 14px;line-height: 23px;margin-top: 20px;'>
+                Looks like you are not using the official Google Chrome browser. Some features may not work properly.
+            </div>
+            <div style='margin-top: 20px;'>
+                <button id="closeBrowserNotSupportedPopup" style='background: #F6B640;color: #fff;padding: 8px 20px;border-radius: 6px;border: none;cursor:pointer'>Got it</button>
+            </div>
+        </div>
+    </div>
+     -->
+     <div class="popup_backdrop" id="blurredBackground"></div>
+
+
+    <div id="reloadReminderPopup" style="display:none; position: fixed; 
+    top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: #1e2a33; color: white; padding: 20px; 
+    border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.7); 
+    z-index: 100000; max-width: 320px; font-family: Arial, sans-serif;">
+    
+    <div style="font-weight: 700; font-size: 18px; margin-bottom: 15px;">
+        Global Pin
+    </div>
+    
+    <p style="font-size: 14px; line-height: 1.4; margin-bottom: 20px;">
+        When you pin or unpin a note globally, please reload the page to see the changes take effect.
+    </p>
+    
+    <button id="gotItReloadPopup" style="background:#f6b640; border:none; padding: 10px 18px; color: white; border-radius: 5px; cursor: pointer; font-weight: 600; margin-top: 20px;width: 100%;">
+        Got it
+    </button>
+</div>
+
+<div id="transparencyReminderPopup" style="display:none; position: fixed; 
+    top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: #1e2a33; color: white; padding: 20px; 
+    border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.7); 
+    z-index: 100000; max-width: 320px; font-family: Arial, sans-serif;">
+
+    <div style="font-weight: 700; font-size: 18px; margin-bottom: 15px;">
+        Transparency Notice
+    </div>
+
+    <p style="font-size: 14px; line-height: 1.4; margin-bottom: 20px;">
+        Transparency changes work best on light-themed websites. Results may vary on dark mode.
+    </p>
+
+    <button id="gotItTransparencyPopup" style="background:#f6b640; border:none; padding: 10px 18px; color: white; border-radius: 5px; cursor: pointer; font-weight: 600; margin-top: 20px;width: 100%;">
+        Got it
+    </button>
+</div>
+
+
+	
+	 <div class="popup_backdrop" id="smart_web_confirm">
+        <div class="smart_web_confirm">
+    
+            <div class="smart_web_confirm_title">Confirm Snippet   
+			<img src="images/cross-confirm-box.svg" id="smart_web_confirm_cross"/> 
+			<img src="images/reselect.svg" id="reselect_smart_web" title="Re-select"/>
+			</div>
+            <div class="smart_web_confirm_desc" id="smart_web_confirm_text"></div>
+    
+            <div style="  text-align: center;"><button id="web_select_confirm_copy"><img src="images/copy.svg"/>Copy</button> <button id="web_select_confirm_add">Add to Note</button></div>
+    
+        </div>
+        </div>
+
+        <div class="popup_backdrop" id="smart_web_confirm_screen">
+            <div class="smart_web_confirm">
+        
+                <div class="smart_web_confirm_title">Confirm Screenshot
+                            <img src="images/cross-confirm-box.svg" id="smart_web_confirm_screen_cross"/>
+                            <img src="images/reselect.svg" id="reselect_smart_screen_web" title="Re-select"/>
+                            </div>
+                <div class="smart_web_confirm_desc" id="smart_web_screen_confirm_text"></div>
+        
+                <div style="  text-align: center;"><button id="web_select_confirm_screen_copy"><img src="images/copy.svg"/>Copy</button> <button id="web_select_confirm_screen_add">Add to Note</button></div>
+        
+            </div>
+            </div>
+
+
+            <!-- Inside your HTML body -->
+<div id="confettiContainer"></div>
+
+
+
+</body>
+
+</html>
+

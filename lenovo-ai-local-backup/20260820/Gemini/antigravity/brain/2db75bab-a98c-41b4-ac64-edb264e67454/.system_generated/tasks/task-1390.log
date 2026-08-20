@@ -1,0 +1,72 @@
+
+> wake-engine@0.6.0 audit:ui
+> npm run audit:routes && npm run audit:automation-api && node scripts/ui-button-audit.mjs
+
+
+> wake-engine@0.6.0 audit:routes
+> npm run build && node scripts/route-contract-audit.mjs && node scripts/route-ui-audit.mjs
+
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1591 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.48 kB │ gzip:  0.31 kB
+dist/assets/index-CkHrV8CA.js  350.04 kB │ gzip: 98.93 kB
+✓ built in 1.83s
+Hostile route contract audit passed for 9 routes: console, agent, cluster, vault, library, instructions, automations, tasks, snapshot
+  OK route console -> Console
+  OK route agent -> Agents
+  OK route cluster -> Cluster
+  OK route vault -> Vault
+  OK route library -> Library
+  OK route instructions -> Instructions
+  OK route automations -> Automations
+  OK route tasks -> Monitor
+  OK route snapshot -> Audit
+Error: Instructions invented obsolete Inbox surface: Inspecting Local Runtime
+=========================
+
+To inspect the local runtime, follow these steps:
+
+### Step 1: Open the WAKE Engine V6 Desktop App
+
+Launch the WAKE Engine V6 desktop app.
+
+### Step 2: Navigate to the Monitor Surface
+
+In the WAKE Engine V6 desktop app, click on the **Monitor** surface. This will display live local telemetry, CPU, RAM, GPU, local runtime port, process uptime, logs, Task Monitor, and Capability Truth Map.
+
+### Step 3: Inspect Local Runtime in Monitor
+
+In the **Monitor** surface, you can inspect the local runtime by checking various metrics such as:
+
+* System health
+* Resource utilization (CPU, RAM, GPU)
+* Network activity (local runtime port)
+* Process uptime
+* Logs
+* Task Monitor
+* Capability Truth Map
+
+### Step 4: Inspect Local Runtime in Audit
+
+In addition to **Monitor**, you can also inspect the local runtime by checking the persistent snapshot ledger and exports in the **Audit** surface.
+
+### Note:
+
+WAKE Engine V6 does not currently publish directly to social networks. If you need to share your work on social media, you will need to export locally from the Console or Cluster and then manually publish it.
+
+Also, please note that WAKE does not have a legacy "Inbox" tab. Instead, use the **Vault** surface for managing local folder and drive intake, media asset browser, and saved source search.
+
+By following these steps, you can effectively inspect the local runtime using only the **Monitor** and **Audit** surfaces.
+    at main (file:///C:/Users/justi/.gemini/antigravity/scratch/wake-engine-v6/scripts/route-ui-audit.mjs:256:54)

@@ -1,0 +1,136 @@
+{
+   "checksum": "a4e4a038c9b3f15e739e258404d8fb7c",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13420848811638187",
+            "date_last_used": "0",
+            "guid": "67404e77-2067-4d38-8bd2-c004ff220e19",
+            "id": "8",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Choose Your Learning Path | Google Skills",
+            "type": "url",
+            "url": "https://www.skills.google/paths"
+         }, {
+            "date_added": "13422370105114054",
+            "date_last_used": "0",
+            "guid": "02a71bf2-0f11-4224-ae64-c5c1e16adae1",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "pronoto — AI Notes, Teleprompter & Learning OS | Try Free",
+            "type": "url",
+            "url": "https://pronoto.ai/notes"
+         }, {
+            "date_added": "13422371259205044",
+            "date_last_used": "0",
+            "guid": "dccb6110-a5d9-450c-9b93-dfbc228eb787",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Home | Guidde",
+            "type": "url",
+            "url": "https://app.guidde.com/home"
+         }, {
+            "date_added": "13422601560852099",
+            "date_last_used": "0",
+            "guid": "e664f9f5-51cd-45e0-8338-88448af8871a",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Help Desk Geek - Tech Tips from Trusted Tech Experts",
+            "type": "url",
+            "url": "https://helpdeskgeek.com/"
+         }, {
+            "date_added": "13422946297654832",
+            "date_last_used": "0",
+            "guid": "db153514-9841-43cb-8795-df115052abee",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Respawn Academy — Restorative Discipline for Modern Schools",
+            "type": "url",
+            "url": "https://respawnacademy.com/"
+         }, {
+            "date_added": "13423003715651106",
+            "date_last_used": "0",
+            "guid": "ac72bee0-83c8-4856-8121-7c06c62d3ea4",
+            "id": "14",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Create credentials – APIs & Services – Forgefront – Google Cloud console",
+            "type": "url",
+            "url": "https://console.cloud.google.com/apis/credentials/wizard?api=sheets.googleapis.com&previousPage=%2Fapis%2Fapi%2Fsheets.googleapis.com%2Fmetrics%3Fproject%3Dforgefront-494422%26hl%3Den&hl=en&project=forgefront-494422"
+         } ],
+         "date_added": "13422264418538264",
+         "date_last_used": "0",
+         "date_modified": "13423003715651106",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13422264418538264",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13420047819694761",
+            "date_last_used": "0",
+            "guid": "049b5e4b-56dc-4ede-98a2-6db24664f389",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Wake Forged | Discipline, Purpose, and Personal Rebuild",
+            "type": "url",
+            "url": "https://wakeforged.com/"
+         }, {
+            "date_added": "13420795982254898",
+            "date_last_used": "0",
+            "guid": "56b76786-e02c-4f27-b8f0-57e356abe236",
+            "id": "6",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Registration Dialog - Meta for Developers",
+            "type": "url",
+            "url": "https://developers.facebook.com/async/registration/dialog/?src=default"
+         }, {
+            "date_added": "13420796370353727",
+            "date_last_used": "0",
+            "guid": "2751acb7-6b3e-4226-8a00-544d4e0fcbee",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Currently.com - AT&T Yahoo Email, News, Sports & More",
+            "type": "url",
+            "url": "https://currently.att.yahoo.com/?client=ms-android-att-us-rvc3"
+         } ],
+         "date_added": "13422264418538264",
+         "date_last_used": "0",
+         "date_modified": "13420796370353727",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CqMBCoIBCIiBAhJ8IACSAWkKZwoOY2hyb21lX3N5bmNfYm0SBTUxIWJtGhIJ+jz7T5BRBgAR+jz7T5BRBgAiMQmmfPJPkFEGABABGaKcF2HDtDUbIAEqGTUxIWJtOjQ4MTE3NTI3ODA2MjA4MTEyOTMpDTr8T5BRBgDqAQsIx+6I0AYQ8L2NdxIAKhhCT3Y5cWFoZ05ka2MvSFRLckxsR2xBPT1IAxLsAQgOEucBChxOM3dmRDVMS1lzVGQ1MTUrYm1tRTZkM01URm89EmZaOkFEcXRBWnhoTjhMeVQ0MGZnRzg0V2UvWnpPdW5MMGdISHpzMXRDb2FNd2M5N1EyRCtCR0RIcWVJK1JNZkh6blgrRFMvdFZiNWxPS3ZkNjYzR3FCVDYyN0hCM05kSy9IbHpRPT0YACAAKAAwpvnJ/4SylAM4w8CfxeEzQMPAn8XhM0ocQWVyUTBPaVRyTmZnNTdEclFCZ2swRUZsZHpZPVofIh32eHZ3VWNCNUdmNHZyME1nUWhacG5VYnFGS3JFPWXwoBSAEsMBCAMSvgEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFad09GQm13R2VRUEV6bThrYTdrUFlPakJVaDVlNGVOUjhxb01lbG4zRmU0WTNaQnp5VHhWNWVWR0F4V2RwZHZmY0wvTTdkckhzMlp5NlNTdEhBWWFHbWs2YkV5OGc9PRgAIAAoADDPjb382uOTAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAEuwBCAwS5wEKHDExKzNSL21kOXZCdW1nRHhGWWJEaFRCWk1vWT0SZlo6QURxdEFaeGhOOEx5VDQwZmdHODRXZS9aek91bkFNTjJaZzk0Q0xlK3Zpd3orTUlJRFZBcFJTd1prWGlaSUk3SHlqendFcU1ReVRNTzM2SHFxSzE1YWRBd1RyTXc5T3BGSmc9PRgAIAAoADCDhLeMr7CUAzi3/u6p4TNAt/7uqeEzShxvRWJZejRvTlo5NGN0SHB2NFhBRkFDNUk5bkE9Wh8iHe1XV1E5dUlNL2txT2pWTSsxUjdjWkNkUENVcWc9ZQAAAAAS6wEIBRLmAQocUmtwQU5OZUNzcTIrT1V0SFRNcGFlYjBNRklFPRJmWjpBRHF0QVp4aE44THlUNDBmZ0c4NFdlL1p6T3VuRUFxcUUvRWc0YlJGdGF4QmpQZ1dRQ3duZGZEaHQvS3lxQmZxQVNyMlFPYVM2ODBSb2hZbDRvUVFRRU14ZFZXcTBSQndyZz09GAAgACgAMP/XpLyVsJQDOK/34cPWM0C+psum4TNKHHY2Sms0djhzQVFJU21MTG1IYTRMaTZnV0d3WT1aHiIcRzdGZTNtTGt2dkR0Z2dxV0w2VHhuUTYxOGw0PWWYmZJOEusBCAYS5gEKHEZ6RmdIVlFFYmxsZWFFa201NCtIZXZzNWxQWT0SZlo6QURxdEFaeGhOOEx5VDQwZmdHODRXZS9aek91bmc4VmlRQUJ6Yi9FZFdXcjRFSXFXLzhEK0FadWo3TkZKa2NkSzZmNjFhQTN0WVJXNkNCcnQrdFRWekp0YVJLWnJCcEU0cHc9PRgAIAEoATDJr57U2J+UAzivk8Ko2TNAwrXUmN8zShxtTlZPNmROY2F4THp3a0NBMEtRRmJnNFJ6eWs9Wh4iHGlqRGgvZDkvUVZaRHQ5QzJxRkI1aWhFOFdmcz1l9+AEKRLrAQgHEuYBChwrZkx4RjVCdkw1WllDN0E1VFArTVY4WFcxZnc9EmZaOkFEcXRBWnhoTjhMeVQ0MGZnRzg0V2UvWnpPdW5aL09vaGIwcU5yNmVkZnlOLzB3OEdPL1J0aUNLc1JETHhDNzY2YXYvME1jVXI5ZDNwc3hoLzVzQTN5b0dWMkUzSWJ5SjRRPT0YACAAKAAw4I7f/uXxkwM4tOvZqNkzQLTr2ajZM0occnBwRC9udU1kOVdiVG51cUVwMWVMcG1iVHgwPVoeIhxwUUgxYjk2OUxPcjBtMGZodFhDd00vQ0M1SW89ZbGhfh8S6wEICBLmAQocNHZYL1VoRUtyYlc1RnVtc0N3M2N3elExeXNJPRJmWjpBRHF0QVp4aE44THlUNDBmZ0c4NFdlL1p6T3VuWTl4Y214NmdGSjlHWms2SjRSOWVLK1lucVNQbzBvT1RsZE5ISVBsZU5XQ1NKcGFXYmozazZ6ZVBNTmdjR2p5ekpjNDhkUT09GAAgACgAMPbvtrKp85MDOPbM2sHZM0D2zNrB2TNKHHp6eVd2dUdsdE1nMUFvNWFOMHQxWElOSGpmRT1aHiIcaTFWRDZINHNDak40ZjB6eHNsZWhCbDZYQzhnPWX4zyiqEuwBCAoS5wEKHGtlbng3dHRlUFZtZEdiQVR3ZVFLT2QyL3dvRT0SZlo6QURxdEFaeGhOOEx5VDQwZmdHODRXZS9aek91bktCSXZUWFpneEpvbjcvZ0RUSkZIY2J6TnJjcXhtbFRlZlRJZHFjTWVuR1JjRHlwYUxnbjNxREpURjh6TTR2OFM2T0l1YVE9PRgAIAIoAjCv5Yr00J+UAzjIttWX3zNA7LbVl98zShxqWC82cFM0dmRBVGhxTFNRMGlBT2VNZVBtSEk9Wh8iHbQrUzIvQVk4Ujl1OEJsS2tObXhNTnU4S2FDR2M9ZYgDwD4SqwEIARKmAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRJOWjpBRHF0QVp6aEtBSW1jaUliK01zcFpmOWd5aFRydUIrWXBnYm5RMWY4a080RjJ0OUUvRkt2c0czVkx1NHVQekxCMzdyc0lPdDMzWUpvGAAgACgAMM+Nvfza45MDOABAAEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAAASwwEIAhK+AQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRJmWjpBRHF0QVp5UGRUbzVSM3ZRek44dDQwMTRmUW5zWjk1UEV1dW50a0ZDTGNZenlLdWpHeUtkb21pNWpXK09wbmJ3MWh5SS9XK1p3bG4wNGNhOVUzYmorOFhIOTh1VmJnWmxHQT09GAAgACgAMM+Nvfza45MDOABAAEocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAAAS7AEIDRLnAQocT3BFdUxhMVM3SGpxZ1l2RGVYblpLL1IxVlRzPRJmWjpBRHF0QVp4aE44THlUNDBmZ0c4NFdlL1p6T3VubWNMVzVrczJtOWlwYVMrbmhXNHNJZG5mME9lM0Q4RjBORWhqVXBST0ZqWGRTcTZPLzlWVEJiSzQ3RmVpVkN6TXVNdHFpdz09GAAgACgAMK2SguyqppQDOJj2vYXgM0CY9r2F4DNKHFFXTDh0NkFNTEhKQVJ3NE5OUnRSaGNMbHZlMD1aHyId2lpZRjM5NHRvSmZ1dUdTYk00NWFSZ3dOTXVoOD1loA0TvBLrAQgJEuYBChwvSDRVbnJ0YnBJWE9OS3hNOE1aalROSmJFaTA9EmZaOkFEcXRBWnhoTjhMeVQ0MGZnRzg0V2UvWnpPdW5Ybko5YXl2OHJwZ1cvdWRqeUJhd2N3Vi9odnI4NE8yc3FBMHBiSXExN3VhSVZEN1I0NS9HRDEwTDVmbUxHanJJSFVBbGhnPT0YACACKAIw+s3kzcyflAM4n/6Ol98zQMD+jpffM0ocbU5nNHA5ZVdqYnNweDNZRENiS3UvSHVmVjFvPVoeIhxpeHdoSWVNaElHK0NTMW1JVllLcEMwWW10Ulk9ZcCMomgwATgA",
+   "version": 1
+}

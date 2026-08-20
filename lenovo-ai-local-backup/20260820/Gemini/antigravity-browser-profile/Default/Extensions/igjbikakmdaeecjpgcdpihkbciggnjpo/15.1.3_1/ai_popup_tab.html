@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="./css/ai-popup-tab.css">
+      <link rel="stylesheet" href="./css/jquery-ui.css">
+      <script src="./scripts/lib/jquery-3.3.1.min.js"></script>
+      <script src="./scripts/lib/jquery.autogrow-textarea.js"></script>
+      <script src="./scripts/lib/jquery-ui.js"></script>
+      <script src="./scripts/lib/ai_popup_tab.js"></script>
+      <!-- <script src="./scripts/lib/popup.js"></script> -->
+      <script src="./scripts/lib/moment.min.js"></script>
+      <script src="./scripts/lib/pdf.min.js"></script>
+      <script src="./scripts/lib/pdf.worker.entry.min.js"></script>
+      <script src="./scripts/lib/pdf.worker.min.js"></script>
+      <title>Ai Popup</title>
+   </head>
+   <body>
+      <div id="loadingOverlay" style="display:none;"></div>
+      <div class="container-wrapper">
+         <div style="display: flex; justify-content: space-between; align-items: center; padding: 0px; position: relative;">
+            <!-- Left: AI Buddy -->
+            <div id="ai-buddy-container" style="display: flex; align-items: center; display: none;">
+               <img id="ai-buddy-image" src="images/notoaibig.svg" alt="AI Buddy Icon">
+               <span id="ai-buddy-text">Noto AI</span>
+            </div>
+            <!-- Right: Icons -->
+            <div class="ai-icon-wrapper" style="display:none">
+               <img src="images/switch.svg" id="options-icon" title="Switch to" style="height:18px;margin-top:2px;margin-right:8px;cursor:pointer;"/> 
+               <img src="images/open_sidebar.svg" id="popout-icon" title="Open Sidebar" style="display:none;" /> 
+               <img src="images/ai-cross-icon.svg" id="ai-cross-icon" title="Close" />
+               <!-- <div id="ai-options-menu" style="display: none;"> -->
+               <div id="ai-options-menu" style="display: none;">
+                  <div class="menu-title">Switch to</div>
+                  <div class="ai-menu-item" id="menu-sidebar">
+                     <span class="menu-icon-wrapper"><img src="images/popout_2.svg" class="menu-view-icon" alt="Floating" /></span>
+                     <span class="menu-label">Floating</span>
+                     <span class="menu-status" id="status-sidebar"></span>
+                  </div>
+                  <div class="ai-menu-item" id="menu-fullscreen">
+                     <span class="menu-icon-wrapper"><img src="images/maximize.svg" class="menu-view-icon" alt="Full Screen" /></span>
+                     <span class="menu-label">Full Screen</span>
+                     <span class="menu-status" id="status-fullscreen"></span>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <hr id="divider-pulse" style="margin: 0 -14px; border: none;margin-top:11px; border-top: 0.5px solid #4c7081;display: none;">
+         <div class="child-container">
+            <!-- <h2><b>Ask AI </b><small>BETA</small></h2> -->
+            <!-- <h2><b style="font-size: 20px;">Ask AI</b><small style="font-size: 14px;"> BETA</small></h2> -->
+            <div class="login-container hidden">
+               <div class="login-subcontainer">
+                  <!-- <div class="login-to-chatgpt">
+                     Connect to ChatGPT
+                     <br><br>
+                     To use AI features, please login to ChatGPT <a href="https://chat.openai.com/" target="_blank">Click Here!</a>
+                     </div> -->
+                  <div class="login-to-chatgpt">
+                     <div class="logo-container">
+                        <img src="/images/ChatGPT.svg" alt="ChatGPT Logo">
+                     </div>
+                     <div class="text-container">
+                        <!-- Connect to ChatGPT -->
+                        <span class="larger-text">Connect to ChatGPT</span>
+                        <br>
+                        <!-- To use AI features, please login to ChatGPT  -->
+                        <span class="smaller-text">To use AI features, please login to ChatGPT</span>
+                     </div>
+                     <!-- <a href="https://chat.openai.com/" target="_blank">Click Here!</a> -->
+                     <br><a class="login-button" href="https://chat.openai.com/" target="_blank">Login</a>
+                  </div>
+                  <div class="already-logged-in">
+                     Already logged in?
+                  </div>
+                  <button class="verify-login">Verify Login!</button>
+               </div>
+            </div>
+            <div class="popup_backdrop" id="plus_feature_popup">
+               <div class="plus_feature_popup" id="plus_feature_popup">
+                  <!-- Top accent bar -->
+                  <div style="height:3px;background:linear-gradient(90deg,#F6B640,#ff9f2f);border-radius:4px 4px 0 0;margin:-18px -18px 16px;"></div>
+
+                  <!-- Icon -->
+                  <div style="width:44px;height:44px;background:rgba(246,182,64,0.12);border:1px solid rgba(246,182,64,0.3);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;margin:0 auto 12px;">⚡</div>
+
+                  <!-- Title -->
+                  <div class="plus_feature_popup_title">Daily Credits Over</div>
+
+                  <!-- Description -->
+                  <div class="plus_feature_popup_desc">You've used all your free AI credits for today.<br>Upgrade to <strong style="color:#F6B640;">Plus</strong> for high daily AI usage.</div>
+
+                  <!-- Resets note -->
+                  <div style="font-size:11px;color:#4a6a8a;margin-bottom:16px;">🔄 Free credits reset tomorrow</div>
+
+                  <!-- Buttons -->
+                  <div style="display:flex;gap:10px;">
+                     <button id="CancelBtn">Maybe Later</button>
+                     <button id="UpgradeBtn">Upgrade to Plus ↗</button>
+                  </div>
+               </div>
+            </div>
+            <!-- <div class="popup_backdrop" id="mindChat_upgrade_popup" style="display: none;">
+               <div class="plus_feature_popup_1">
+                 <div class="plus_feature_popup_title_1">Mind Chat – Plus Feature</div>
+                 <div class="plus_feature_popup_desc_1 styled-desc">
+                   <strong>Talk to your notes and scripts with AI</strong><br><br>
+                   <span style="color: #ccc;">Try:</span><br>
+                   <ul class="mindchat-examples">
+                     <li>"Summarize my last 5 notes"</li>
+                     <li>"Create a quiz from my biology notes"</li>
+                     <li>"What did I write about Apple stocks?"</li>
+                   </ul>
+                   <div style="margin-top: 10px;"><strong>Upgrade to Plus for unlimited access.</strong></div>
+                 </div>
+                 <div class="mindchat-popup-buttons">
+                   <button id="mindChatCancelBtn">Cancel</button>
+                   <button id="mindChatUpgradeBtn" class="highlighted-upgrade-btn">Upgrade</button>
+                 </div>
+               </div>
+               </div>
+               -->
+            <div class="popup_backdrop" id="mindChat_upgrade_popup" style="display: none;">
+               <div class="plus_feature_popup_1">
+                  <div class="plus_feature_popup_title_1">MindChat - Trial Ended</div>
+                  <div class="plus_feature_popup_desc_1 styled-desc">
+                     <strong style="font-size: 21px;">Your 3 free MindChat sessions are complete</strong>      <br><br>
+                     Upgrade to chat with your saved notes, scripts, and documents without limits.
+                     <br><br>
+                     <span style="color: #ccc;">What you'll unlock:</span>
+                     <ul class="mindchat-examples">
+                        <li>Ask questions about your notes and scripts</li>
+                        <li>Summarize multiple saved notes</li>
+                        <li>Create actionable insights from meeting notes</li>
+                     </ul>
+                  </div>
+                  <div class="mindchat-popup-buttons">
+                     <button id="mindChatCancelBtn">Maybe Later</button>
+                     <button id="mindChatUpgradeBtn" class="highlighted-upgrade-btn">Upgrade</button>
+                  </div>
+               </div>
+            </div>
+            <!-- <div id="ai-buddy-container" style="position: absolute; top: 15px; left: 15px; display: flex; align-items: center;display:none">
+               <img id="ai-buddy-image" src="images/noto_pulse.svg" alt="AI Buddy Icon" style="width: 19px; height: 19px; margin-right: 5px;">
+               <span id="ai-buddy-text" style="font-size: 15px; font-weight: 600;margin-left:4px;" style="display:none">Noto Pulse</span>
+               </div> -->
+            <div id="notoKeyboardHint" class="noto-keyboard-hint" style="display: none;">
+               <img src="/images/noto_ai_footer.svg" alt="Hint Icon" class="hint-icon" />
+               Press <strong id="shortcutKeys">Alt+N</strong> to launch • <strong>Esc</strong> to close
+            </div>
+            <div class="ai-container hidden">
+               <!-- Updated Header -->
+               <div class="noto-ai-top-section">
+                  <div class="noto-ai-header">
+                     <div class="noto-ai-title"><span class="highlight-noto">Noto AI</span></div>
+                     <div class="noto-ai-description">
+                        <div class="description-line">AI copilot for smart browsing</div>
+                     </div>
+                  </div>
+                  <div class="buttons-container">
+                     <div class="web-view-icon-container" id="webViewButton" title="Open floating AI on this page">
+                        <div class="icon-circle">
+                           <img src="images/notoai.svg" alt="AI Assistant" class="web-view-icon w-8 h-8">
+                        </div>
+                        <span class="web-view-label">Ask on page</span>
+                     </div>
+                     <button id="daily-credits-button" style="display: none;" title="You get 20 daily credits, which reset at midnight. Web prompts use 3 credits, all others use 1 credit each. Upgrade to Plus for unlimited access.">
+                     Credits: <span id="daily-credits-count">20</span>
+                     </button>
+                  </div>
+               </div>
+               <!-- Web Prompts Action Grid (default view) -->
+               <div id="noto-web-prompts-section">
+                  <div class="noto-section-label">
+                     <img src="images/web_prompt.svg" alt="Web" class="noto-section-icon" />
+                     AI on This Page
+                  </div>
+                  <div class="noto-action-grid">
+                     <div class="noto-action-card" data-trigger="summarize">
+                        <img src="/images/ai_web_summary.svg" alt="" class="noto-action-icon" />
+                        <span>Summarize</span>
+                     </div>
+                     <div class="noto-action-card" data-trigger="highlights">
+                        <img src="/images/ai_bulb.svg" alt="" class="noto-action-icon" />
+                        <span>Key Highlights</span>
+                     </div>
+                     <div class="noto-action-card" data-trigger="insight">
+                        <img src="/images/ai_insight.svg" alt="" class="noto-action-icon" />
+                        <span>Deep Insights</span>
+                     </div>
+                     <div class="noto-action-card" data-trigger="chat_with_page">
+                        <img src="/images/ai_qna.svg" alt="" class="noto-action-icon" />
+                        <span>Ask the Page</span>
+                     </div>
+                     <div class="noto-action-card" data-trigger="extract">
+                        <img src="/images/ai_data.svg" alt="" class="noto-action-icon" />
+                        <span>Extract Data</span>
+                     </div>
+                     <div class="noto-action-card" data-trigger="translate">
+                        <img src="/images/ai_translate.svg" alt="" class="noto-action-icon" />
+                        <span>Translate</span>
+                     </div>
+                  </div>
+
+                  <!-- More Prompts Toggle -->
+                  <button id="noto-more-prompts-toggle" class="noto-more-toggle">
+                     <img src="images/quick_prompt.svg" alt="" class="noto-section-icon" />
+                     More prompts
+                     <span class="noto-toggle-chevron">&#9660;</span>
+                  </button>
+
+                  <!-- More prompts list (hidden by default) -->
+                  <div id="noto-quick-actions-section" style="display:none;">
+                     <div class="noto-more-prompt-list">
+                        <div class="noto-more-prompt-item" data-trigger="explain">Explain like I'm 10</div>
+                        <div class="noto-more-prompt-item" data-trigger="aiscript">Teleprompter Script</div>
+                        <div class="noto-more-prompt-item" data-trigger="rewrite">Rewrite</div>
+                        <div class="noto-more-prompt-item" data-trigger="grammar">Check Grammar</div>
+                     </div>
+                  </div>
+
+               </div>
+
+               <!-- Original prompt-container-wrapper kept hidden for JS compatibility -->
+               <div class="prompt-container-wrapper" style="display:none !important;">
+                  <div class="prompt-box">
+                     <div class="prompt-title">
+                        <span class="prompt-icon-box">
+                        <img src="images/web_prompt.svg" alt="Website Icon" class="prompt-icon" />
+                        </span>
+                        AI on This Page
+                     </div>
+                     <div class="prompt-item" data-trigger="summarize">Summarize this Page</div>
+                     <div class="prompt-item" data-trigger="highlights">Page Highlights</div>
+                     <div class="more-hint" data-trigger="more_related">+10 more</div>
+                  </div>
+                  <div class="prompt-box">
+                     <div class="prompt-title">
+                        <span class="prompt-icon-box">
+                        <img src="images/quick_prompt.svg" alt="Quick Icon" class="prompt-icon" />
+                        </span>
+                        Quick Actions
+                     </div>
+                     <div class="prompt-item" data-trigger="explain">Explain like I'm 10</div>
+                     <div class="prompt-item" data-trigger="aiscript">Teleprompter Script</div>
+                     <!-- <div class="prompt-item" data-trigger="writer">AI Writer</div> -->
+                     <div class="more-hint" id="more-hint-quick" data-trigger="more_quick">+10 more</div>
+                  </div>
+               </div>
+               <div class="popup-backdrop" id="popup-backdrop" style="display: none;"></div>
+               <div class="options-container" style="display:none">
+                  <div class="activity_notification1" id="activity_notification1">
+                     <span>Sign Up/Become a memeber to use this feature</span>
+                  </div>
+                  <div class="related-prompts-container" style="display:none">
+                     <div class="prompt-title">
+                        <span class="prompt-icon-box">
+                        <img src="images/web_prompt.svg" alt="Website Icon" class="prompt-icon" />
+                        </span>
+                        <p id="related_prompts">AI on This Page</p>
+                        <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Website specific prompts are dynamically shown based on the site you're visiting, offering summaries, news analysis, stock info, news updates, cover letters, and more.">
+                     </div>
+                     <img src="images/ai-cross-icon.svg" alt="Close" id="close-related-prompts" class="cross-icon hidden" title="Close" />
+                  </div>
+                  <div id="related_prompts_panel" style="display:none;margin-top: -20px;">
+                     <button class="summarize-page-btn" data-title="Summarize Page" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_web_summary.svg" alt="AI Globe Icon" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Summarize Page
+                        <!-- <img src="/images/Vector@3x.svg" alt="Arrow Icon" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 10px; height: 10px;"> -->
+                     </button>
+                     <button class="keytakeaways-page-btn" data-title="Keytakeaways" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_bulb.svg" alt="AI Globe Icon" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Key Highlights
+                        <!-- <img src="/images/Vector@3x.svg" alt="Arrow Icon" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 10px; height: 10px;"> -->
+                     </button>
+                     <button class="insight-with-page-btn " data-title="Insight with Page" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_insight.svg" alt="AI Globe Icon" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Deep Insights
+                        <!-- <img src="/images/Vector@3x.svg" alt="Arrow Icon" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 10px; height: 10px;"> -->
+                     </button>
+                     <button class="chat-with-page-btn hidden more-option-related" data-title="Chat with Page" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_qna.svg" alt="AI Globe Icon" class="button-icon" style="width: 14px; height: 14px;margin-bottom:-3px;">
+                        &nbsp;Ask the Page
+                        <!-- <img src="/images/Vector@3x.svg" alt="Arrow Icon" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 10px; height: 10px;"> -->
+                     </button>
+                     <button class="extract-data-btn hidden more-option-related" data-title="Extract Data" style="position: relative; padding-right: 35px;">
+                     <img src="/images/ai_data.svg" class="button-icon" style="width: 13px; height: 13px; margin-bottom: -2px;">
+                     &nbsp;Extract Data
+                     </button>
+                     <button class="cover-letter-btn hidden more-option-related" data-title="Cover Letter" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_job.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Smart Job Assistant
+                        <!-- <img src="/images/Vector@3x.svg" alt="Arrow Icon" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 10px; height: 10px;"> -->
+                     </button>
+                     <button class="translate-btn hidden  more-option-related" data-title="What would you like to translate-web">
+                        <img src="/images/ai_translate.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Translate
+                        <small class="button-placeholder"></small>
+                        <select name="translate-select" id="translate-select">
+                           <!-- Top 5 Popular Languages -->
+                           <option value="English" selected>English</option>
+                           <option value="Spanish">Spanish</option>
+                           <option value="French">French</option>
+                           <option value="German">German</option>
+                           <option value="Chinese">Chinese</option>
+                           <!-- Sorted Alphabetically -->
+                           <option value="Arabic">Arabic</option>
+                           <option value="Bengali">Bengali</option>
+                           <option value="Dutch">Dutch</option>
+                           <option value="Filipino">Filipino</option>
+                           <option value="Hindi">Hindi</option>
+                           <option value="Indonesian">Indonesian</option>
+                           <option value="Italian">Italian</option>
+                           <option value="Japanese">Japanese</option>
+                           <option value="Korean">Korean</option>
+                           <option value="Malay">Malay</option>
+                           <option value="Persian">Persian</option>
+                           <option value="Polish">Polish</option>
+                           <option value="Portuguese">Portuguese</option>
+                           <option value="Punjabi">Punjabi</option>
+                           <option value="Russian">Russian</option>
+                           <option value="Swedish">Swedish</option>
+                           <option value="Tamil">Tamil</option>
+                           <option value="Thai">Thai</option>
+                           <option value="Turkish">Turkish</option>
+                           <option value="Ukrainian">Ukrainian</option>
+                           <option value="Urdu">Urdu</option>
+                           <option value="Vietnamese">Vietnamese</option>
+                        </select>
+                     </button>
+                     <button class="search-insights-btn hidden more-option-related" data-title="Search Insights" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ggle.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Google Summary
+=                     </button>
+                     <button class="news-insights-btn hidden more-option-related" data-title="News Article Summary" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_insight.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;News Summary
+                     </button>
+                     <button class="stock-market-btn hidden more-option-related" data-title="Stock Market" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_stock.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Stock Market Insights
+                     </button>
+                     <button class="video-insights-btn hidden more-option-related" data-title="Video Insights" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ytb.svg" class="button-icon" style="width: 20px; height: 14px;margin-bottom:-4px;">
+                        &nbsp;YouTube Insights
+                     </button>
+                     <button class="amazon-insights-btn hidden more-option-related" data-title="Amazon Product Details" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_insight.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Amazon Product Details
+                     </button>
+                     <button class="education-insights-btn hidden more-option-related" data-title="Education Course Summary" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_insight.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Coursera Summary
+                     </button>
+                     <button class="content-summary-btn hidden more-option-related" data-title="Content Summary" style="position: relative; padding-right: 35px;">
+                        <img src="/images/ai_movie.svg" alt="AI Globe Icon" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        &nbsp;Movie Review
+                     </button>
+                     <button class="more-btn-related" data-title="More_related" style="text-align: left; padding: 6px 12px; line-height: 1.5;">
+                     <span style="text-decoration: none;">More Prompts</span>
+                     <small class="button-placeholder"></small>
+                     </button>
+                     <!-- <button class="less-btn-related hidden more-option-related" data-title="Less_related"><span style="text-decoration: underline;color:red">Close</span> <small class="button-placeholder"></small></button> -->
+                  </div>
+                  <div class="quick-prompts-container" style="display:none">
+                     <div class="prompt-title">
+                        <span class="prompt-icon-box">
+                        <img src="images/quick_prompt.svg" alt="Website Icon" class="prompt-icon" />
+                        </span>
+                        <p id="quick_prompts">Quick Actions</p>
+                        <img src="images/info-icon.svg" alt="Info Icon" class="info-icon" title="Intelligently crafted prompts for your daily use.">
+                     </div>
+                     <img src="images/ai-cross-icon.svg" alt="Close" id="close-quick-prompts" class="cross-icon_quick hidden" title="Close" />
+                  </div>
+                  <div id="quick_prompts_panel" style="display:none; margin-top: -20px;">
+                     <!-- Buttons for Related Prompts -->
+                     <button class="explain-btn" data-title="What would you like me to explain?">
+                     <img src="/images/ai_explain.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Explain Like I'm 10!
+                     </button>
+                     <button class="summary-text-btn" data-title="What would you like to explore in depth?">
+                     <img src="/images/ai_summary.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Deep Dive into Topic
+                     </button>
+                     <button class="compose-text-btn" data-title="What do you want me to write about?">
+                     <img src="/images/ai_compose.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;AI Writer
+                     </button>
+                     <button class="rewrite-btn hidden more-option-quick" data-title="What would you like me to rewrite?">
+                     <img src="/images/ai_rewrite.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Rephrase (5 ways)
+                     </button>
+                     <button class="check-grammar-btn hidden more-option-quick" data-title="What would you like me to check for grammar?">
+                     <img src="/images/ai_grammar.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Fix Grammar
+                     </button>
+                     <button class="ask-dictionary-btn hidden more-option-quick" data-title="What word would you like me to define?">
+                     <img src="/images/ai_dic.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Word Definition
+                     </button>
+                     <button class="script-btn hidden more-option-quick" data-title="On what topic do you want to create script?">
+                     <img src="/images/ai_prompter.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Create Teleprompter Script
+                     </button>
+                     <button class="interview-question-btn hidden more-option-quick" data-title="Share the job description or role to generate top interview questions with answers. You can also attach a note with your resume for tailored responses.">
+                     <img src="/images/ai_interview.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Interview Prep
+                     </button>
+                     <button class="brd-btn hidden more-option-quick" data-title="What feature do you want to write a BRD for?">
+                     <img src="/images/brd.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Write a Business Document!
+                     </button>
+                     <button class="prd-btn hidden more-option-quick" data-title="What feature do you want to write a PRD for?">
+                     <img src="/images/prd.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Write a Product Document!
+                     </button>
+                     <button class="marketing-plan-btn hidden more-option-quick" data-title="What product or service do you want to create a marketing plan for?">
+                     <img src="/images/marketing.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                     &nbsp;Create a Marketing Plan!
+                     </button>
+                     <button class="translate-btn hidden more-option-quick" data-title="What would you like to translate">
+                        <img src="/images/ai_translate.svg" class="button-icon" style="width: 13px; height: 13px;margin-bottom:-2px;">
+                        Translate
+                        <small class="button-placeholder"></small>
+                        <select name="translate-select" id="translate-select1">
+                           <!-- Top 5 Popular Languages -->
+                           <option value="English" selected>English</option>
+                           <option value="Spanish">Spanish</option>
+                           <option value="French">French</option>
+                           <option value="German">German</option>
+                           <option value="Chinese">Chinese</option>
+                           <!-- Sorted Alphabetically -->
+                           <option value="Arabic">Arabic</option>
+                           <option value="Bengali">Bengali</option>
+                           <option value="Dutch">Dutch</option>
+                           <option value="Filipino">Filipino</option>
+                           <option value="Hindi">Hindi</option>
+                           <option value="Indonesian">Indonesian</option>
+                           <option value="Italian">Italian</option>
+                           <option value="Japanese">Japanese</option>
+                           <option value="Korean">Korean</option>
+                           <option value="Malay">Malay</option>
+                           <option value="Persian">Persian</option>
+                           <option value="Polish">Polish</option>
+                           <option value="Portuguese">Portuguese</option>
+                           <option value="Punjabi">Punjabi</option>
+                           <option value="Russian">Russian</option>
+                           <option value="Swedish">Swedish</option>
+                           <option value="Tamil">Tamil</option>
+                           <option value="Thai">Thai</option>
+                           <option value="Turkish">Turkish</option>
+                           <option value="Ukrainian">Ukrainian</option>
+                           <option value="Urdu">Urdu</option>
+                           <option value="Vietnamese">Vietnamese</option>
+                        </select>
+                     </button>
+                     <!-- More and Less buttons for Related Prompts -->
+                     <!-- <button class="more-btn" data-title="More Related Prompts"><span style="text-decoration: underline;">More Prompts</span><small class="button-placeholder"></small></button> -->
+                     <button class="more-btn-quick" data-title="More_quick" style="text-align: celeftnter; padding: 6px 12px; line-height: 1.5;">
+                     <span style="text-decoration: none;">More Prompts</span>
+                     <small class="button-placeholder"></small>
+                     </button>
+                     <!-- <button class="less-btn-quick hidden more-option-quick" data-title="Less_quick"><span style="text-decoration: underline;">Less Prompts</span> <small class="button-placeholder"></small></button>                    -->
+                  </div>
+               </div>
+
+               <input type="checkbox" id="web-access-toggle" style="display: none;">
+               <input type="checkbox" id="memory-chat-toggle" style="display: none;">
+               <div class="notification" id="webViewNotification" style="display:none">
+                  <div class="arrow-up"></div>
+                  <div><span style='color: #f6b640; font-weight: bold;'>AI On-the-Go:</span> Access floating AI while browsing. Just press <span id="shortcut"></span> to launch!</div>
+                  <button id="webViewNotificationClose">Try Now</button>
+               </div>
+               <div class="response-container hidden"></div>
+               <div class="ai-action-bubbles" style="display:none">
+                  <div class="bubble-title">QUICK ACTIONS</div>
+                  <div class="bubble-row">
+                     <button class="bubble-button color1" data-title="Summarize Page">
+                     <span class="emoji">✨</span>
+                     <span class="label">Summarize this page</span>
+                     </button>
+                     <button class="bubble-button color2" data-title="Keytakeaways">
+                     <span class="emoji">🔍</span>
+                     <span class="label">Key Page Highlights</span>
+                     </button>
+                  </div>
+                  <div class="bubble-row">
+                     <button class="bubble-button color3" data-title="What would you like me to explain?">
+                     <span class="emoji">🎯</span>
+                     <span class="label">Explain Like I'm 10</span>
+                     </button>
+                     <button class="bubble-button color4" data-title="What would you like me to rewrite?">
+                     <span class="emoji">🔄</span>
+                     <span class="label">Rewrite (5 Tones)</span>
+                     </button>
+                  </div>
+               </div>
+            </div>
+           
+
+
+
+         </div>
+         <div class="popup_backdrop" id="mention-menu">
+            <div class="mention-menu" role="listbox">
+               <div class='mention-title'>Select Note</div>
+               <input type="text" placeholder="Search..." id="search_note">
+               <img src="images/close-search.svg" id="searchClose">
+               <div class='mention-items-sec'>
+               </div>
+            </div>
+         </div>
+
+
+         <div class="input-container">
+
+            <div class="ai-notes-editor-intro" id="mindchat-intro" style="display: none;">
+    <div class="ai-header-content">
+        <img src="images/mindchat_panel.svg" class="ai-title-icon" alt="MindChat Icon" />
+         <div class="ai-title-group">
+                        <h1 class='ai-main-title'>MindChat</h1>
+                        <p>Chat with your entire knowledge base and saved notes</p>
+                     </div>
+    </div>
+
+    <div class="try-examples-section">
+        <b>TRY THESE EXAMPLES:</b>
+        <div class="example-btn-mind" data-example="Summarize all my notes on [TOPIC]">
+            Summarize all my notes on [TOPIC]
+        </div>
+        <div class="example-btn-mind" data-example="Extract action items from my recent meeting notes">
+            Extract action items from my recent meeting notes
+        </div>
+        <div class="example-btn-mind" data-example="Highlight key insights from my lecture on AI">
+            Highlight key insights from my lecture on AI
+        </div>
+    </div>
+
+    <div class="tip-container">
+        Tip: Add a title, topic, or keywords to get more accurate results.
+    </div>
+</div>
+
+
+               <div class="ai-notes-editor-intro" id="ai-note-editor-intro" style="display: none;">
+                  <div class='ai-header-content'>
+                     <img src='images/ainoteeditor.svg' class='ai-title-icon' alt="AI Note Builder Icon"/>
+                     <div class="ai-title-group">
+                        <h1 class='ai-main-title'>AI Note Builder</h1>
+                        <p>Transform messy text into polished notes</p>
+                     </div>
+                  </div>
+                      <!-- <div class="demo-link-container">
+        <span id="try-demo" style="color: #F6B640; cursor: pointer; font-weight: bold;">Try demo</span>
+    </div> -->
+
+                  <div class='try-examples-section'>
+                     <b>TRY A DEMO:</b>
+                     <div class='example-btn' data-example='meeting notes jan 15
+- talked about Q1 goals
+- need to increase conversion by 20%
+- sarah mentioned new marketing campaign
+- budget approval pending
+- john will handle analytics dashboard
+- deadline: end of feb??
+- follow up with design team
+- competitor analysis needed
+TODO: send recap email
+important: stakeholder meeting next week'>Meeting notes jan 15, talked about Q1 goals, sarah mentioned...</div>
+                  </div>
+                  <div class='tip-container'>
+                     Tip: Enter for new line, ⌘/Ctrl + Enter to send.
+                  </div>
+                      <div class='example-btn' data-example='Budget approved. Get CEO signature. Call Sarah for pricing. Friday follow-up. Discussed project scope, deliverables, risks, and stakeholders.' style="display:none;"></div>
+
+               </div>
+               <div id="note-mode-selector" style="display: none;">
+                  <button class="note-mode-btn" data-mode="Meeting" title="Type: Meeting Minutes">
+                  <img src="/images/ainotes_meeting.svg" alt="Meeting" />
+                  <span class="label">Meeting</span> 
+                  </button>
+                    <button class="note-mode-btn" data-mode="Lecture" title="Lecture Notes">
+                  <img src="/images/ainotes_lecture.svg" alt="Lecture" />
+                  <span class="label">Lecture</span> 
+                  </button>
+                     <button class="note-mode-btn" data-mode="Tasks" title="Tasks">
+                     <img src="/images/ainotes_list.svg" alt="Tasks" />
+                     <span class="label">Tasks</span> 
+                     </button>
+                  <button class="note-mode-btn" data-mode="Ideas" title="Ideas Structuring">
+                  <img src="/images/ainotes_ideas.svg" alt="Ideas" />
+                  <span class="label">Ideas</span> 
+                  </button>
+                
+                  <!-- <button class="note-mode-btn" data-mode="Research" title="Research">
+                  <img src="/images/ainotes_general.svg" alt="Research" />
+                  <span class="label">Research</span> 
+                  </button> -->
+               </div>
+               <div class="textarea-wrapper">
+                  <img src="images/plus_circle.svg" id="ai-input-icon" />
+                  <div id="commandOptionList_1">
+                     <div class="dropdown-option">
+                        <div id="smart-web-select">
+                           <img src="images/smart-select-ai.svg" alt="Grab Text Icon" class="option-icon"  >
+                           Grab Text from Web
+                        </div>
+                     </div>
+                     <div class="dropdown-option" id="select-note-icon" style="display:none;">
+                        <div>
+                           <img src="images/mention.svg" alt="Attach Note Icon" class="option-icon" >
+                           Attach a Note
+                        </div>
+                     </div>
+                     <div class="dropdown-option" id="file-upload-icon" style="display:none;">
+                        <div>
+                           <img src="images/file-upload.svg" alt="Attach PDF Icon" class="option-icon">
+                           Attach Text or PDF file
+                        </div>
+                     </div>
+                  </div>
+                  <textarea name="input-textarea" id="input-textarea" placeholder="Ask AI anything..."></textarea>
+                  <img src="/images/new-ai-send-icon.svg" id="ai-send-icon" class="disabled" />
+                  <img src="images/stop-generating.svg" id="ai-stop-icon"title="Stop" />
+               </div>
+            </div>
+
+
+          <div class="smart-web-select-container">
+              <div class="left-buttons">
+                  <div id="askai-mode-selector">
+                      <button class="askai-mode-btn" data-mode="Ask Page" title="Ask anything about this page.">
+                          <img src="/images/page_access.svg" />
+                          <span class="label">Ask Page</span>
+                      </button>
+                      <!-- <button class="askai-mode-btn" data-mode="MindChat" title="Ask anything about your notes.">
+                          <img src="/images/mindchat.svg" />
+                          <span class="label">MindChat</span>
+                      </button> -->
+                  </div>
+                  <div id="ai-note-back-wrapper" style="display:none;">
+                      <button id="ai-note-back-btn" class="ai-back-btn">
+                          <img src="/images/back-button.svg" />
+                          <span>Home</span>
+                      </button>
+                  </div>
+              </div>
+              
+              <div class="right-buttons">
+
+                  <button id="btn-memory-chat" class="mode-button" title="MindChat: Chat with your notes" style="display:none;">
+                     <img src="/images/mindchat.svg" alt="mind-chat-icon" />
+                     <span class="label">MindChat</span>
+                  </button>
+
+                  <button id="btn-quick-notes" class="mode-button" title="AI Note Builder" style="display:none;">
+                      <img src="/images/noteeditor.svg" class="quick-notes-icon" />
+                      <span class="label">Note Builder</span>
+                  </button>
+            <div class="auto-save-toggle" title="Auto-save to Notebook" style="display: none;">
+               <span class="toggle-label">Auto-save</span>
+               <label class="switch">
+                  <input type="checkbox" id="autoSaveToggle" checked>
+                  <span class="slider"></span>
+               </label>
+            </div>
+
+                  <!-- Non-BMC web links — shown via ?nonbmc=1 -->
+                  <!-- Non-BMC web links — shown via ?nonbmc=1 -->
+                  <a id="nonbmc_history_link" href="https://pronoto.ai/ai" target="_blank" class="mode-button" title="Chat History on pronoto.ai" style="display:none;text-decoration:none;">
+                      <img src="images/external_link.svg" style="width:12px;opacity:0.75;" />
+                      <span style="display:inline;font-size:11px;">History</span>
+                  </a>
+                  <a id="nonbmc_asknotes_link" href="https://pronoto.ai/ai" target="_blank" class="mode-button" title="Ask Notes on pronoto.ai" style="display:none;text-decoration:none;">
+                      <img src="images/external_link.svg" style="width:12px;opacity:0.75;" />
+                      <span style="display:inline;font-size:11px;">Chat with Notes</span>
+                  </a>
+
+                  <button id="new-chat-button" title="New Chat">
+                      <img src="images/new_chat_icon.svg" alt="New Chat Icon" />
+                  </button>
+              </div>
+          </div>
+
+
+         <div class="popup_backdrop" id="file_select_popup">
+            <div class="file_select_popup" style="  text-align: center;">
+               <img src='images/upload.svg'/>
+               <div style="margin-top: 10px;font-weight: 400;line-height: 8px;">Upload PDF</div>
+               <br>
+               <div style="margin-top: 10px;font-weight: 400;font-size: 13px;line-height: 13px;"> Chat with PDF for intelligent summaries and answers. <br><br> <span style="margin-top: 10px;font-weight: 400;font-size: 12px;color: #9e9e9e;">Supported file types: PDF & TEXT | Max file size: 10MB</span></div>
+               <div>
+                  <button id="file_select_btn">Choose File</button> 
+                  <input type="file" id="ImportFile" style="display:none" accept=".pdf,.txt">
+               </div>
+            </div>
+         </div>
+      </div>
+   </body>
+</html>

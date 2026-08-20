@@ -1,0 +1,64 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+[0] (385,35)<a href='index.html'>Overview />
+[1] (419,35)<a class='active' href='marketplace.html'>Agents />
+[2] (464,35)<a href='index.html#command'>Command Center />
+[3] (522,35)<a href='index.html#quiz'>Selection Engine />
+[4] (886,34)<a class='back-btn' href='index.html'>← Back to Overview />
+AGENT MARKETPLACE
+Vanguard Fleet · Founder Elite
+Meet Your Fleet
+10 purpose-built agents. Two deployment tiers. One goal — remove you from the equation and replace you with infrastructure.
+[5] (433,446)<button class='filter-btn all-filter active'>All Agents />
+[6] (495,446)<button class='filter-btn'>Vanguard Fleet />
+[7] (562,446)<button class='filter-btn elite-filter'>Founder Elite />
+[8] (349,692)<div  />
+	[9] (405,543)<div  />
+		[10] (399,543)<div  />
+		[11] (407,543)<span >LIVE />
+	[12] (300,574)<div >🎯 />
+	[13] (349,628)<div >Vanguard Fleet />
+	[14] (349,651)<div >Sales Closer Clone />
+	[15] (349,721)<div >Mirrors your best closer's script. Books calls, handles objections, and pushes qualified leads to a signed contract — 24/7, without you. />
+	[16] (349,815)<div  />
+		[17] (325,824)<span >CLOSES AUTOMATICALLY />
+		[18] (405,824)<span >→ />
+[19] (500,692)<div  />
+	[20] (555,543)<div  />
+		[21] (549,543)<div  />
+		[22] (558,543)<span >LIVE />
+	[23] (451,574)<div >📡 />
+	[24] (500,628)<div >Vanguard Fleet />
+	[25] (500,651)<div >Cold Outreach Automator />
+	[26] (500,721)<div >Runs coordinated outreach across IG DMs, Email, and SMS. Sequences, warms, and re-engages leads on autopilot. />
+	[27] (500,815)<div  />
+		[28] (466,824)<span >IG + EMAIL + SMS />
+		[29] (556,824)<span >→ />
+[30] (651,692)<div  />
+	[31] (706,543)<div  />
+		[32] (700,543)<div  />
+		[33] (708,543)<span >LIVE />
+	[34] (602,574)<div >🔍 />
+	[35] (651,628)<div >Vanguard Fleet />
+	[36] (651,651)<div >Inbound Lead Qualifier />
+	[37] (651,721)<div >Scores inbound leads by fit, intent, and revenue stage. Only qualified prospects reach your calendar. />
+	[38] (651,815)<div  />
+		[39] (622,824)<span >FILTERS + SCHEDULES />
+		[40] (706,824)<span >→ />
+[41] (405,922)<div  />
+	[42] (399,922)<div  />
+	[43] (407,922)<span >LIVE />
+[44] (300,953)<div >✅ />
+[45] (555,922)<div  />
+	[46] (549,922)<div  />
+	[47] (558,922)<span >LIVE />
+[48] (451,953)<div >🛡️ />
+[49] (697,922)<div  />
+	[50] (683,922)<div  />
+	[51] (700,922)<span >ENTERPRISE />
+[52] (602,953)<div >👑 />
+
+</current_dom>

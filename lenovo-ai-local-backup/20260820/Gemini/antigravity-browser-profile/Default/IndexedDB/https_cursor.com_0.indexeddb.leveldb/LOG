@@ -1,0 +1,5 @@
+2026/04/24-11:43:43.833 7890 Creating DB C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_cursor.com_0.indexeddb.leveldb since it was missing.
+2026/04/24-11:43:43.842 7890 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_cursor.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/24-11:48:41.539 7890 Level-0 table #5: started
+2026/04/24-11:48:41.554 7890 Level-0 table #5: 1597010 bytes OK
+2026/04/24-11:48:41.558 7890 Delete type=0 #3

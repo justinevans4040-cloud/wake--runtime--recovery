@@ -1,0 +1,200 @@
+<html>
+    <head>
+	<meta charset="utf-8">
+        <link rel="stylesheet" href="css/popout_script.css">
+        <link href="css/quill.snow.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/jquery-ui.css">
+        <link rel="stylesheet" href="css/quill.snow.css">
+        <script src="scripts/lib/jquery-3.3.1.min.js"></script>
+        <script src="scripts/lib/jquery-ui.js"></script>
+        <script src="scripts/lib/moment.min.js"></script>
+        <script src="scripts/lib/popout_script.js"></script>
+        <script src="scripts/lib/quill.js"></script>
+       
+        <link href='css/font.css' rel='stylesheet'>
+        
+
+
+    </head>
+    <body style="margin:0">
+	<div id="compactView">
+	<div style="display:block;height:28px;cursor:move;" id="compactViewHeader">
+
+		<div id="titleCompact"></div>
+
+                    <div id="flexContainer">
+                        <img src="images/sticky-color.svg" id="colorPickerIcon">
+                        <img src="images/pin_to_this_page_selected.svg" id="unpinScript" title="Unpin from this page">
+                        <img src="images/cross-black.svg" id="closeTransparentOptionCompact" title="Hide until page reload">
+                    </div>
+                    <div id="colorPickerMenu" class="color-picker-menu">
+                        <div class="color-option" style="background-color: rgba(255, 245, 184, 1);" data-color="rgba(255, 245, 184, 1)"></div>
+                        <div class="color-option" style="background-color: rgba(187, 222, 251, 1);" data-color="rgba(187, 222, 251, 1)"></div>
+                        <div class="color-option" style="background-color: rgba(255, 182, 193, 1);" data-color="rgba(255, 182, 193, 1)"></div>
+                        <div class="color-option" style="background-color: rgba(180, 221, 211, 1);" data-color="rgba(180, 221, 211, 1)"></div>
+                        <div class="color-option" style="background: linear-gradient(to bottom right, rgba(255, 245, 184, 1), rgba(255, 215, 102, 1));" data-color="linear-gradient(to bottom right, rgba(255, 245, 184, 1), rgba(255, 215, 102, 1))"></div>
+                        <div class="color-option" style="background: linear-gradient(to bottom right, rgba(187, 222, 251, 1), rgba(119, 177, 232, 1));" data-color="linear-gradient(to bottom right, rgba(187, 222, 251, 1), rgba(119, 177, 232, 1))"></div>
+                        <div class="color-option" style="background: linear-gradient(to bottom right, rgba(255, 182, 193, 1), rgba(255, 105, 180, 1));" data-color="linear-gradient(to bottom right, rgba(255, 182, 193, 1), rgba(255, 105, 180, 1))"></div>
+                        <div class="color-option" style="background: linear-gradient(to bottom right, rgba(193, 255, 193, 1), rgba(134, 222, 134, 1));" data-color="linear-gradient(to bottom right, rgba(193, 255, 193, 1), rgba(134, 222, 134, 1))"></div>
+                    </div>
+                    
+
+                    <!-- <div id="nextPreButton" style="position: absolute; bottom: 15px; left: 20px;display:none;"><i class="arrow left" id="preNote" title="Previous"></i><i class="arrow right" id="nextNote" title="Next"></i></div> -->
+                    <!-- <div id="nextPreButton1" style="display:none;position: absolute;">
+                        <span id="preNote1" style="margin-right: 15px;">
+                            <i class="arrow left" title="Previous"></i> Previous
+                        </span>
+                        <span id="nextNote1" style="margin-left: 2px;">
+                            Next <i class="arrow right" title="Next"></i>
+                        </span>
+                    </div> -->
+	</div>
+	<div id="mainCompactSection">
+	<div id="titleView"></div>
+	<div id="descView"></div>
+	</div>
+	</div>
+        <div id="pageFusionPopoutContainer" style="display:none">
+		
+		<div id="mainSection">
+		    
+            <input id="scriptTitle" type="text" placeholder="Untitled" maxlength="50">
+            <div id="pn-header-meta">
+                <div id="script_date_char"></div>
+                <div id="pn-folder-select-wrap">
+                    <img src="images/folder_name_icon.svg" id="pn-folder-icon"/>
+                    <select id="pn-space-select">
+                        <option value="0">No Space</option>
+                    </select>
+                </div>
+            </div>
+			<span id="savedText"></span>
+            
+			<!-- <img src="images/add_more_items.svg" id="addMoreItem" /> -->
+
+            <!-- <div id="addMoreItemList">
+                 <div id="addLink">Add Web Link  <img src="images/add_link_11.svg" /></div>
+             
+             </div> -->
+                         
+             <div id="scriptText">
+
+             </div>
+
+
+
+            <div id="toolbar">
+                <button class="ql-bold"></button>
+                <button class="ql-italic"></button>
+                <button class="ql-underline"></button>
+                <button class="ql-list" value="bullet"></button>
+                <button class="ql-list" value="unchecked" style="width: 22px; height: 24px; padding: 0;">
+                    <svg width="14px" height="14px" viewBox="0 0 16 16">
+                        <defs>
+                            <rect id="path-1" x="0" y="0" width="16" height="16" rx="2"></rect>
+                            <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="16" height="16" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                        </defs>
+                        <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                            <g class="ql-stroke" transform="translate(-812.000000, -669.000000)">
+                                <g transform="translate(812.000000, 669.000000)">
+                                    <use mask="url(#mask-2)" stroke-width="4" xlink:href="#path-1"></use>
+                                    <g transform="translate(4.444444, 5.333333)" stroke-width="2">
+                                        <polyline points="7.11111111 0 2.22222222 4.88888889 0 2.66666667"></polyline>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </svg>
+                </button>
+                <button class="ql-clean"></button>
+            </div>
+			
+		</div>
+        <div id="pageFusionPopoutFooter">
+              <!-- <i class="arrow down" id="collapse" title="Collapse"></i>
+			 <i class="arrow right" id="expand"></i> -->
+            <div class="pageFusionPopoutTitle" id="pageFusionPopoutTitle">
+
+            </div>
+            <div class="pageFusionPopoutOption">
+
+                <div class="save" id="editBoxIcons">
+				
+				
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <img src="images/transparent.svg" id="transparentScript" data-status="off" title="Transparency" style="width: 14px; height: 14px; opacity: 0.7;"/>
+
+                        <div id="transparentOption">
+                          <input type="range" step="10" min="0" max="50" value="10" class="slider" id="transparencyRange" style="vertical-align: middle;">
+                        </div>
+
+                        <img src="images/pin_icon.svg" id="pinScript" data-status="unpin" title="Pin to Web Page(s)" style="width: 14px; height: 14px; opacity: 0.7;"/>
+
+                        <img src="images/popoutsidebar.svg" id="popoutNote" title="View in Sidepanel" style="width: 14px; height: 14px; opacity: 0.7;"/>
+
+                        <img src="images/closeoption.svg" id="CloseOption" title="Close" style="width: 15px; height: 15px; opacity: 0.7;"/>
+                      </div>
+                      
+                </div>
+
+				<div id="pinOptionList" >
+                            <div id="pintoThisPage" >Pin to this Webpage <img src="images/pin_to_this_page.svg" /></div>
+                            <div id="pintoAllPage" >Pin Globally <img src="images/pin_to_all_page.svg" /></div>
+                        </div>
+						
+						
+            </div>
+        </div>
+		
+		 <div id="pageFusionPopoutFooterFullScreen">
+		 <div id="pagefusionTitle"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.03em; color: #ffffff;">pro<span style="color: rgb(247, 182, 65);">n</span>oto</span>
+            
+		 <span id="DoneFullScreenOption" title="Done (Esc)">Done</span>
+		 </div>
+             
+		 </div>
+
+        <div class="activity_notification" id="activity_notification">
+            <img src="images/notify.svg" />
+            <span>Deleted successfuly</span>
+        </div>
+		
+        <div id="reloadReminderPopup" style="display:none; position: fixed; 
+        top: 50%; left: 50%; transform: translate(-50%, -50%);
+        background: #1e2a33; color: white; padding: 20px; 
+        border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.7); 
+        z-index: 100000; max-width: 320px; font-family: Arial, sans-serif;">
+        
+        <div style="font-weight: 700; font-size: 18px; margin-bottom: 15px;">
+            Global Pin
+        </div>
+        
+        <p style="font-size: 14px; line-height: 1.4; margin-bottom: 20px;">
+            When you pin or unpin a note globally, please reload the page to see the changes take effect.
+        </p>
+        
+        <button id="gotItReloadPopup" style="background:#f6b640; border:none; padding: 10px 18px; color: white; border-radius: 5px; cursor: pointer; font-weight: 600; margin-top: 20px;width: 100%;">
+            Got it
+        </button>
+    </div>
+    
+		
+    <!-- <div class="transparentButtonInfoNote" id="transparentButtonInfoNote">
+        <div class="arrow-up"></div>
+        <div><span style='color:#F6B640;font-weight:600'>Transparent mode: </span>Click the icon enable it, and view your notes seamlessly while browsing the underlying web page.</div>
+        <button id="transparentButtonInfoNoteClose">Got It</button>
+    </div> -->
+	
+   	
+    <!-- <div class="autoTitleInfo" id="autoTitleInfo"  style='display:none;background: #324C57; border: 1px solid #4F7586;border-radius: 8px;text-align: center;'>
+        <div class="arrow-up-autoTitle"></div>
+        <div> Quickly capture ideas with floating notes - transparent, always on top, and easy to pin to any webpage.
+        </div>
+        <button id="autoTitleInfoClose">Let's begin</button>
+    </div> -->
+    </body>
+
+</html>

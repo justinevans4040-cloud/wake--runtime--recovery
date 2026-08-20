@@ -1,0 +1,34 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+// CORE HUD
+VANGUARD_FLEET
+[0] (46,170)<div  />
+	[1] (46,170)<div >CONTEXT SENTINEL />
+[2] (110,170)<div  />
+	[3] (110,170)<div >ETHICS GUARD />
+[4] (46,223)<div  />
+	[5] (46,223)<div >GOVERNANCE NODE />
+[6] (110,223)<div  />
+	[7] (110,223)<div >AUDIT TRACE />
+[8] (46,276)<div  />
+	[9] (46,276)<div >OPS PILOT />
+[10] (110,276)<div  />
+	[11] (110,276)<div >THE BRITT />
+[12] (46,329)<div  />
+	[13] (46,329)<div >NETWORK GHOST />
+[14] (110,329)<div  />
+	[15] (110,329)<div >GPU CATALYST />
+[16] (46,382)<div  />
+	[17] (46,382)<div >TACTICAL FEED />
+[18] (110,382)<div  />
+	[19] (110,382)<div >SOCIAL PULSE />
+[20] (46,435)<div  />
+	[21] (46,435)<div >SYSTEM RECOVERY />
+CONTEXT_SENTINEL
+[22] (500,569)<button class='ritual-btn'>OVERCLOCK_RITUAL />
+TACTICAL_LOG
+
+</current_dom>

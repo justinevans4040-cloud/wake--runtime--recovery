@@ -1,0 +1,67 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+// CORE HUD
+VERSION
+v3.1
+FLEET
+11
+ROOT
+THE BRITT
+00:24:54
+VANGUARD_FLEET // 11 NODES
+[0] (42,166)<div  />
+	[1] (42,159)<div >CONTEXT SENTINEL />
+	[2] (42,174)<div >CTX_SEN />
+[3] (103,166)<div  />
+	[4] (103,159)<div >ETHICS GUARD />
+	[5] (103,174)<div >ETH_GRD />
+[6] (42,226)<div  />
+	[7] (42,220)<div >GOVERNANCE NODE />
+	[8] (42,235)<div >GOV_NOD />
+[9] (103,226)<div  />
+	[10] (103,220)<div >AUDIT TRACE />
+	[11] (103,235)<div >AUD_TRC />
+[12] (42,287)<div  />
+	[13] (42,280)<div >OPS PILOT />
+	[14] (42,295)<div >OPS_PLT />
+[15] (103,287)<div  />
+	[16] (103,280)<div >THE BRITT />
+	[17] (103,295)<div >ROOT_01 />
+[18] (42,348)<div  />
+	[19] (42,341)<div >NETWORK GHOST />
+	[20] (42,356)<div >NET_GST />
+[21] (103,348)<div  />
+	[22] (103,341)<div >GPU CATALYST />
+	[23] (103,356)<div >GPU_CAT />
+[24] (42,409)<div  />
+	[25] (42,402)<div >TACTICAL FEED />
+	[26] (42,417)<div >TAC_FED />
+[27] (103,409)<div  />
+	[28] (103,402)<div >SOCIAL PULSE />
+	[29] (103,417)<div >SOC_PLS />
+[30] (42,469)<div  />
+	[31] (42,462)<div >SYSTEM RECOVERY />
+	[32] (42,477)<div >SYS_RCV />
+ACTIVE
+1
+/11
+CONTEXT_SENTINEL
+[33] (508,561)<button class='ritual-btn' id='ritualBtn'>OVERCLOCK_RITUAL />
+TACTICAL_LOG
+[00:24:43]
+> Vanguard Core v3.1 initialized.
+[00:24:43]
+> Root authority: The Britt.
+[00:24:43]
+> All 11 fleet nodes online.
+[00:24:43]
+> Awaiting operator directive...
+EVENTS
+4
+SYS
+STABLE
+
+</current_dom>

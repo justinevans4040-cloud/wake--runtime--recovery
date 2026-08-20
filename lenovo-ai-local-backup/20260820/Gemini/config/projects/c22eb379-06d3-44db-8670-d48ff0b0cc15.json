@@ -1,0 +1,10 @@
+{
+  "id": "c22eb379-06d3-44db-8670-d48ff0b0cc15",
+  "name": "Founder%20Elite%20MIssVale%202.1",
+  "projectResources": {},
+  "settings": {
+    "fileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_OFF"
+  },
+  "updatedAt": "2026-04-27T08:29:08.210709500Z"
+}

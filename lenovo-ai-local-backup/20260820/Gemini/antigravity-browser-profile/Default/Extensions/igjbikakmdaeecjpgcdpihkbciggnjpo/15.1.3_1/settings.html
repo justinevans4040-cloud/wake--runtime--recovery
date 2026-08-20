@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Side Menu Settings</title>
+  <link rel="stylesheet" href="./css/settings.css">
+  <link rel="stylesheet" href="./css/font.css">
+  <script src="./scripts/lib/jquery-3.3.1.min.js"></script>
+  <script src="./scripts/lib/jquery-ui.js"></script>
+</head>
+<body>
+
+  <div class="header">
+    <span>Side Menu Settings</span>
+    <img class="close-icon" src="./images/ai-cross-icon.svg" />
+  </div>
+
+  <div class="page-body">
+
+    <!-- Context menu nudge — shown once -->
+    <div id="ctx-nudge" class="ctx-nudge" style="display:none">
+      <span>Tip: Right-click anywhere on the page to access Pronoto actions from the context menu.</span>
+      <button id="ctx-nudge-close">Got it</button>
+    </div>
+
+    <!-- Show Side Action Items toggle -->
+    <div class="side-menu-option">
+      <span>
+        Show Side Menu
+        <img src="images/info-icon.svg" alt="Info" class="info-icon" />
+        <span class="tooltip">
+          Turn this off to hide the Side Menu. You can still access Pronoto from the browser toolbar icon.
+          <br><br>
+          <strong>Keyboard shortcuts continue to work.</strong>
+        </span>
+      </span>
+      <input class="side-menu-input" type="checkbox">
+    </div>
+
+    <!-- Opacity -->
+    <div class="side-menu-option opacity-option" style="display:none">
+      <span>
+        Icon Opacity
+        <img src="images/info-icon.svg" alt="Info" class="info-icon" />
+        <span class="tooltip">
+          Controls how visible the side icon is at rest (not hovered).
+          <br><br>
+          None = hidden until hovered<br>
+          Low = very subtle<br>
+          Medium = noticeable<br>
+          High = always visible
+        </span>
+      </span>
+      <select id="icon-opacity-select" class="side-menu-select">
+        <option value="0.00">None (hidden)</option>
+        <option value="0.10">Very low</option>
+        <option value="0.20">Low (subtle)</option>
+        <option value="0.40">Medium</option>
+        <option value="0.60">High</option>
+        <option value="0.80">Very visible</option>
+      </select>
+    </div>
+
+    <!-- Icon Style -->
+    <div id="icon-style-section" style="display:none">
+      <div class="section-label">Icon Style</div>
+      <div class="icon-style-row">
+        <label class="icon-style-card" data-value="sidebar">
+          <input type="radio" name="icon-style" value="sidebar" style="display:none">
+          <div class="style-icon-preview sidebar-icon-preview"></div>
+          <div class="style-card-info">
+            <div class="style-card-name">Side Bar</div>
+            <div class="style-card-desc">Floating strip on screen edge</div>
+          </div>
+        </label>
+        <label class="icon-style-card" data-value="bubble">
+          <input type="radio" name="icon-style" value="bubble" style="display:none">
+          <div class="style-icon-preview bubble-icon-preview"></div>
+          <div class="style-card-info">
+            <div class="style-card-name">Bubble</div>
+            <div class="style-card-desc">Minimal circle button</div>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <!-- Hidden Sites -->
+    <div id="hidden-sites-section" style="display:none">
+      <div class="section-label">Hidden on Sites</div>
+      <div class="hidden-sites-box">
+        <div id="hidden-sites-list" class="hidden-sites-list">
+          <div class="hidden-sites-empty" id="hidden-sites-empty">No sites hidden yet.</div>
+        </div>
+        <button id="hide-current-site-btn" class="hide-site-btn">Hide on Current Site</button>
+      </div>
+    </div>
+
+    <!-- Sortable action icons list -->
+    <div class="list-container">
+      <ul id="sortable"></ul>
+    </div>
+
+  </div>
+
+  <script src="./scripts/lib/settings.js"></script>
+</body>
+</html>

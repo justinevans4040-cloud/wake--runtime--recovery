@@ -1,0 +1,151 @@
+{
+  "ok": true,
+  "chat": {
+    "id": "chat-msuspytt-veirxv",
+    "projectId": "wake-v6-main",
+    "agentId": "strategist",
+    "agentLabel": "Strategist",
+    "message": "Give me 3 headline hooks for WAKE Engine",
+    "answer": "As a Strategist, I've analyzed the retrieved source evidence to create three headline hooks for WAKE Engine that cater to Justin's needs.\n\n**Headline Hook 1: Unlock Valuable Insights**\n\"Transform Local Folders into Structured Content Packages\"\nThis headline hook leverages the promise angle (WAKE Engine turns approved notes, transcripts, briefs, and local source files into structured content packages) to appeal to creators and small teams looking to organize their valuable source material.\n\n**Headline Hook 2: Streamline Your Workflow**\n\"Effortlessly Create Evidence-Linked Content Packages with WAKE Engine\"\nThis headline hook emphasizes the offer angle (WAKE provides a Windows desktop workflow that enables easy creation of structured content packages) to highlight the benefits of using WAKE Engine for Justin's audience.\n\n**Headline Hook 3: Take Control of Your Content**\n\"Link Your Local Context to Structured, Faithful Content with WAKE Engine\"\nThis headline hook uses the risk angle (create a source-faithful next step from the current local context) to emphasize the importance of having a reliable content management system like WAKE Engine.\n\nThese headline hooks are designed to appeal to Justin's needs and interests, using language and concepts from the retrieved source evidence.",
+    "provider": "ollama",
+    "providerLabel": "llama3.2:3b",
+    "model": "llama3.2:3b",
+    "llmLive": true,
+    "ability": "agent",
+    "mode": "creative",
+    "profile": "balanced agent",
+    "responseBudgetMs": 18000,
+    "quality": {
+      "sourceSupport": 100,
+      "clarity": 100,
+      "usefulness": 100,
+      "marketReady": true,
+      "nextMovePresent": true
+    },
+    "context": {
+      "sources": [
+        {
+          "id": "src-msus2tsp-wl0j74",
+          "title": "[General Source] README.md",
+          "lane": "General Source",
+          "sourceType": "local_disk",
+          "path": "C:\\Users\\justi\\Documents\\antigravity\\keen-hubble\\wake-engine-v6\\README.md",
+          "excerpt": "![WAKE Engine interface](docs/wake-engine/wake-ui-screenshot.png) ## Why it is useful Creators and small teams often have valuable source material scattered across local folders.",
+          "score": 15
+        },
+        {
+          "id": "src-msus2uwe-gjt0ws",
+          "title": "[General Source] SYSTEM_STATE.md",
+          "lane": "General Source",
+          "sourceType": "local_disk",
+          "path": "C:\\Users\\justi\\Desktop\\WAKE_Flagship_Master_Repo\\04_Documents_EvidencePacks\\WAKE_Engine_Truth_Docs\\SYSTEM_STATE.md",
+          "excerpt": "![WAKE Engine interface](docs/wake-engine/wake-ui-screenshot.png) ## Why it is useful Creators and small teams often have valuable source material scattered across local folders.",
+          "score": 14
+        },
+        {
+          "id": "src-msus2ty3-wkygc0",
+          "title": "[General Source] wake_engine_manual.md",
+          "lane": "General Source",
+          "sourceType": "local_disk",
+          "path": "C:\\Users\\justi\\Documents\\antigravity\\keen-hubble\\wake-engine-v6\\docs\\wake-engine\\wake_engine_manual.md",
+          "excerpt": "WAKE Engine V6 ## Local-First Content Operations Manual WAKE Engine turns approved notes, transcripts, briefs, and local source files into structured, evidence-linked content packages.",
+          "score": 14
+        },
+        {
+          "id": "src-msus2tuo-2az706",
+          "title": "[General Source] phase6-chat-runtime.json",
+          "lane": "General Source",
+          "sourceType": "local_disk",
+          "path": "C:\\Users\\justi\\Documents\\antigravity\\keen-hubble\\wake-engine-v6\\evidence\\phase-audit\\phase-00-gatekeeper\\phase6-chat-runtime.json",
+          "excerpt": "Create a source-faithful next step from the current local context.\\n2.",
+          "score": 14
+        },
+        {
+          "id": "src-msus2tsr-1sbwzc",
+          "title": "[General Source] SUBMISSION.md",
+          "lane": "General Source",
+          "sourceType": "local_disk",
+          "path": "C:\\Users\\justi\\Documents\\antigravity\\keen-hubble\\wake-engine-v6\\SUBMISSION.md",
+          "excerpt": "The solution WAKE provides a Windows desktop workflow that: 1.",
+          "score": 14
+        }
+      ],
+      "media": [
+        {
+          "id": "asset-e6d5f96f129ef799",
+          "title": "wake-emblem-original.png",
+          "name": "wake-emblem-original.png",
+          "path": "C:\\Users\\justi\\Desktop\\WAKE_Flagship_Master_Repo\\01_Pictures_Stills\\WAKE_Engine\\wake-emblem-original.png",
+          "extension": ".png",
+          "kind": "image",
+          "lane": "General Source",
+          "tags": [],
+          "sizeBytes": 597530,
+          "modifiedAt": "2026-07-28T00:29:20.988Z",
+          "excerpt": "",
+          "extractStatus": "metadata_only_media",
+          "importKey": "intake:c:\\users\\justi\\desktop\\wake_flagship_master_repo\\01_pictures_stills\\wake_engine\\wake-emblem-original.png",
+          "importedAt": "2026-08-15T19:43:34.344Z",
+          "projectId": "default",
+          "intakeDecision": {
+            "status": "recommended",
+            "recommended": true,
+            "confidence": 0.9,
+            "reason": "matches task/message terms: flagship, master"
+          },
+          "score": 4
+        },
+        {
+          "id": "asset-40b950ce12875921",
+          "title": "wake-emblem-core.svg",
+          "name": "wake-emblem-core.svg",
+          "path": "C:\\Users\\justi\\Desktop\\WAKE_Flagship_Master_Repo\\01_Pictures_Stills\\WAKE_Engine\\wake-emblem-core.svg",
+          "extension": ".svg",
+          "kind": "image",
+          "lane": "General Source",
+          "tags": [],
+          "sizeBytes": 1873,
+          "modifiedAt": "2026-07-28T00:29:20.984Z",
+          "excerpt": "",
+          "extractStatus": "metadata_only_media",
+          "importKey": "intake:c:\\users\\justi\\desktop\\wake_flagship_master_repo\\01_pictures_stills\\wake_engine\\wake-emblem-core.svg",
+          "importedAt": "2026-08-15T19:43:34.344Z",
+          "projectId": "default",
+          "intakeDecision": {
+            "status": "recommended",
+            "recommended": true,
+            "confidence": 0.9,
+            "reason": "matches task/message terms: flagship, master"
+          },
+          "score": 4
+        },
+        {
+          "id": "asset-cdce34c75bd5a86f",
+          "title": "Luxury Black-and-Gold Business Card Mockup.png",
+          "name": "Luxury Black-and-Gold Business Card Mockup.png",
+          "path": "C:\\Users\\justi\\Desktop\\WAKE_Flagship_Master_Repo\\01_Pictures_Stills\\WAKE_Engine\\Luxury Black-and-Gold Business Card Mockup.png",
+          "extension": ".png",
+          "kind": "image",
+          "lane": "General Source",
+          "tags": [],
+          "sizeBytes": 2276386,
+          "modifiedAt": "2026-08-08T18:55:00.83Z",
+          "excerpt": "",
+          "extractStatus": "metadata_only_media",
+          "importKey": "intake:c:\\users\\justi\\desktop\\wake_flagship_master_repo\\01_pictures_stills\\wake_engine\\luxury black-and-gold business card mockup.png",
+          "importedAt": "2026-08-15T19:43:34.343Z",
+          "projectId": "default",
+          "intakeDecision": {
+            "status": "recommended",
+            "recommended": true,
+            "confidence": 0.9,
+            "reason": "matches task/message terms: flagship, master"
+          },
+          "score": 4
+        }
+      ]
+    },
+    "historyStatus": "saved",
+    "createdAt": "2026-08-15T19:55:41.585Z"
+  }
+}

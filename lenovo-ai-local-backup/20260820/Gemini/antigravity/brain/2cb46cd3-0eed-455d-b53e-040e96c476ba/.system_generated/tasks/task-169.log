@@ -1,0 +1,30 @@
+
+> cellular-sales-modern@2.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 299 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+2:32:03 AM [vite] page reload src/data/tradein.json
+2:32:19 AM [vite] page reload src/js/tradeEasy.js
+2:32:35 AM [vite] page reload src/js/planBuilder.js
+2:33:37 AM [vite] page reload src/data/tradein.json
+2:33:42 AM [vite] page reload src/js/tradeEasy.js
+2:33:49 AM [vite] page reload src/js/tradeEasy.js
+2:54:27 AM [vite] page reload src/js/state.js
+2:54:36 AM [vite] page reload src/js/billDrawer.js
+2:54:44 AM [vite] page reload index.html
+2:54:53 AM [vite] page reload src/js/planBuilder.js
+3:03:34 AM [vite] page reload src/data/devices.json
+3:03:41 AM [vite] page reload src/js/deviceCatalog.js
+3:05:45 AM [vite] page reload src/js/deviceCatalog.js
+3:06:07 AM [vite] page reload index.html
+3:06:09 AM [vite] page reload src/js/app.js
+3:10:11 AM [vite] page reload src/js/storeLocator.js
+3:10:16 AM [vite] hmr update /src/css/components.css?direct
+3:24:43 AM [vite] page reload src/data/devices.json
+3:24:46 AM [vite] page reload index.html
+3:49:44 AM [vite] page reload src/data/devices.json
+3:49:52 AM [vite] page reload src/js/deviceCatalog.js

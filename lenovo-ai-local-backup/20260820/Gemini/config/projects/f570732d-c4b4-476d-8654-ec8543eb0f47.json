@@ -1,0 +1,22 @@
+{
+  "id": "f570732d-c4b4-476d-8654-ec8543eb0f47",
+  "name": "keen-hubble",
+  "projectResources": {
+    "resources": [
+      {
+        "gitFolder": {
+          "folderUri": "file:///c%3A/Users/justi/Documents/antigravity/keen-hubble",
+          "defaultBranch": "master"
+        }
+      }
+    ]
+  },
+  "settings": {
+    "fileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "sandboxMode": false,
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO"
+  },
+  "updatedAt": "2026-08-04T01:36:18.553236700Z",
+  "isWorkspaceOnly": false
+}

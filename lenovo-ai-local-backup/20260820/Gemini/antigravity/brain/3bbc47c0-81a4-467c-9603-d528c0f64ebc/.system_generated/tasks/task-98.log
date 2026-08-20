@@ -1,0 +1,26 @@
+WAKE Engine deterministic background scheduler started.
+WAKE Command Console V6 -> http://127.0.0.1:9564/
+{
+  "status": "pass",
+  "checks": [
+    "instructions-runtime-guidance",
+    "instructions-unsupported-capability-refusal",
+    "instructions-word-boundary-regression",
+    "required-fields",
+    "cron-validation",
+    "timezone-validation",
+    "project-validation",
+    "cloud-path-rejection",
+    "public-automation-state-contract",
+    "create-persistence",
+    "create-history-receipt",
+    "update-persistence",
+    "update-history-receipt",
+    "typed-toggle-validation",
+    "toggle-history-receipt",
+    "run-queue-deduplication",
+    "not-found-delete",
+    "delete-persistence",
+    "delete-history-receipt"
+  ]
+}

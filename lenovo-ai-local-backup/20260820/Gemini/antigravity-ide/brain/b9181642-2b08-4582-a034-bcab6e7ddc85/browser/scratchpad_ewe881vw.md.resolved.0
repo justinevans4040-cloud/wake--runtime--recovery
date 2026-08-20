@@ -1,0 +1,13 @@
+# Task: Render and Screenshot ForgeFront HTML Files
+
+## Plan
+1. [ ] Navigate to `file:///C:/Users/justi/Desktop/forgefront-vanguard-neon.html`.
+2. [ ] Wait 3 seconds for animations/fonts.
+3. [ ] Take screenshot of Vanguard Neon.
+4. [ ] Navigate to `file:///C:/Users/justi/Desktop/forgefront-industrial.html` in a new tab.
+5. [ ] Wait 2 seconds.
+6. [ ] Take screenshot of Industrial Core.
+7. [ ] Confirm both tabs are open and provide summary.
+
+## Observations
+- Scratchpad initialized.

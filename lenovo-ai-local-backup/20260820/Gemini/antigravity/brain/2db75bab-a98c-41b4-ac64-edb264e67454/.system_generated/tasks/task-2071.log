@@ -1,0 +1,48 @@
+  OK health
+  OK truth map
+  OK cloud migration preserves valid local content
+  OK Phase 5 generic and unsupported claim gates
+  OK project persistence
+  OK source persistence
+  OK original image provider consent contract
+  OK autonomous project-memory campaign
+  OK pre-consent image generation block
+  OK autonomous unsaved-source campaign isolation
+  OK source document content
+  OK frame generation
+  OK local agent
+  OK tier-zero registry
+  OK tier-zero run
+  OK ollama bridge status
+  OK agent chat with retrieval
+  OK immediate streamed chat draft and saved upgrade
+  OK ip/media intake review gate
+  OK content cluster
+  OK export
+  OK non-Wake universal fixtures
+  OK weak source repair and export block
+  OK snapshot
+  OK history
+  OK ip vault state
+
+26 passed, 0 failed
+
+> wake-engine@0.6.0 audit:chaos
+> node scripts/chaos-ringer-audit.mjs
+
+=======================================================
+ WAKE ENGINE V6: CHAOS RINGER & HOSTILE BREAKING AUDIT
+ Target Port: 9740
+=======================================================
+
+• Running: Fuzzing: /api/transmute with null, undefined, empty, and 1MB payloads... [PASS]
+• Running: Fuzzing: /api/trends/analyze with adversarial strings & malicious injections... [PASS]
+• Running: Fuzzing: /api/waveform/generate with out-of-bounds parameters... [PASS]
+• Running: Fuzzing: /api/publishing with invalid IDs, bad actions, and deleted entities... [PASS]
+• Running: Concurrency: 50 parallel requests across all intelligence endpoints simultaneously... [PASS]
+• Running: Vault & Projects: Exporting and importing corrupted .wake vault packages... [PASS]
+• Running: Stream Chat: Opening and abruptly aborting SSE streaming connections... [PASS]
+
+=======================================================
+ RESULTS: 7 PASSED, 0 FAILED
+=======================================================

@@ -1,0 +1,97 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+VANGUARD
+[0] (416,54)<a href='index.html'>Overview />
+[1] (450,54)<a class='active' href='marketplace.html'>Agents />
+[2] (495,54)<a href='index.html#command'>Command Center />
+[3] (553,54)<a href='index.html#quiz'>Selection Engine />
+[4] (886,52)<a class='back-btn' href='index.html'>← Back to Overview />
+AGENT MARKETPLACE
+Sales Closer Clone
+Mirrors your best closer's script. Books calls, handles objections, and pushes qualified leads to a signed contract — 24/7, without you.
+[5] (349,168)<div  />
+	[6] (325,177)<span >CLOSES AUTOMATICALLY />
+	[7] (405,177)<span >→ />
+Cold Outreach Automator
+Runs coordinated outreach across IG DMs, Email, and SMS. Sequences, warms, and re-engages leads on autopilot.
+[8] (500,168)<div  />
+	[9] (466,177)<span >IG + EMAIL + SMS />
+	[10] (556,177)<span >→ />
+Inbound Lead Qualifier
+Scores inbound leads by fit, intent, and revenue stage. Only qualified prospects reach your calendar.
+[11] (651,168)<div  />
+	[12] (622,177)<span >FILTERS + SCHEDULES />
+	[13] (706,177)<span >→ />
+[14] (349,413)<div  />
+	[15] (405,275)<div  />
+		[16] (399,275)<div  />
+		[17] (407,275)<span >LIVE />
+	[18] (300,306)<div  />
+	[19] (349,360)<div >Vanguard Fleet />
+	[20] (349,383)<div >Fulfillment QA Auditor />
+	[21] (349,442)<div >Monitors delivery quality across all active accounts. Flags SLA breaches and bottlenecks before clients notice. />
+	[22] (349,524)<div  />
+		[23] (320,533)<span >QUALITY ASSURANCE />
+		[24] (405,533)<span >→ />
+[25] (500,413)<div  />
+	[26] (555,275)<div  />
+		[27] (549,275)<div  />
+		[28] (558,275)<span >LIVE />
+	[29] (451,306)<div  />
+	[30] (500,360)<div >Vanguard Fleet />
+	[31] (500,383)<div >Retention Sentinel />
+	[32] (500,442)<div >Tracks client engagement signals in real time. Triggers proactive retention sequences before a client even thinks about leaving. />
+	[33] (500,524)<div  />
+		[34] (467,533)<span >PREVENTS CHURN />
+		[35] (556,533)<span >→ />
+[36] (651,413)<div  />
+	[37] (697,275)<div  />
+		[38] (683,275)<div  />
+		[39] (700,275)<span >ENTERPRISE />
+	[40] (602,306)<div  />
+	[41] (651,360)<div >Founder Elite />
+	[42] (651,383)<div >Miss Vale />
+	[43] (651,442)<div >The command brain of the Founder Elite stack. Routes decisions, synthesizes org-wide data, and issues directives to all sub-agents. />
+	[44] (651,524)<div  />
+		[45] (625,533)<span >EXECUTIVE STRATEGIST />
+		[46] (706,533)<span >→ />
+[47] (349,768)<div  />
+	[48] (396,631)<div  />
+		[49] (382,631)<div  />
+		[50] (399,631)<span >ENTERPRISE />
+	[51] (300,662)<div  />
+	[52] (349,716)<div >Founder Elite />
+	[53] (349,739)<div >NYX Ultra />
+	[54] (349,797)<div >Processes operational telemetry and market signals to surface pattern breaks and risk windows before they're visible to humans. />
+	[55] (349,879)<div  />
+		[56] (316,888)<span >PREDICTIVE INTEL />
+		[57] (405,888)<span >→ />
+[58] (500,768)<div  />
+	[59] (547,631)<div  />
+		[60] (532,631)<div  />
+		[61] (549,631)<span >ENTERPRISE />
+	[62] (451,662)<div  />
+	[63] (500,716)<div >Founder Elite />
+	[64] (500,739)<div >Compliance Sentinel />
+	[65] (500,797)<div >Monitors all operational outputs against compliance rules. Flags deviations before they become incidents. />
+	[66] (500,879)<div  />
+		[67] (473,888)<span >POLICY ENFORCEMENT />
+		[68] (556,888)<span >→ />
+[69] (651,768)<div  />
+	[70] (697,631)<div  />
+		[71] (683,631)<div  />
+		[72] (700,631)<span >ENTERPRISE />
+	[73] (602,662)<div  />
+	[74] (651,716)<div >Founder Elite />
+	[75] (651,739)<div >Research Deep-Dive Agent />
+	[76] (651,797)<div >Synthesizes competitor moves, industry reports, and emerging signals into executive-ready briefs on demand. />
+	[77] (651,879)<div  />
+		[78] (623,888)<span >MARKET INTELLIGENCE />
+		[79] (706,888)<span >→ />
+[80] (396,986)<div  />
+	[81] (382,986)<div  />
+	[82] (399,986)<span >ENTERPRISE />
+
+</current_dom>

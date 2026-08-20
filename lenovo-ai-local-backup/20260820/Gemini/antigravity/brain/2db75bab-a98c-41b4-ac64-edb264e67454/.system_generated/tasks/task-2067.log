@@ -1,0 +1,96 @@
+
+> wake-engine@0.6.0 verify:portable
+> npm run build && npm run audit:claims && npm run audit:runtime && npm run audit:scheduler
+
+
+> wake-engine@0.6.0 build
+> npm run guard:local && vite build
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+vite v6.4.3 building for production...
+transforming...
+✓ 1592 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.55 kB │ gzip:   0.34 kB
+dist/assets/index-BWQHxAfK.css   67.08 kB │ gzip:  12.59 kB
+dist/assets/index-CgZ9ua4I.js   370.67 kB │ gzip: 103.19 kB
+✓ built in 6.29s
+
+> wake-engine@0.6.0 audit:claims
+> npm run guard:local && node scripts/claim-truth-audit.mjs
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+{
+  "status": "pass",
+  "documents": [
+    "README.md",
+    "SUBMISSION.md",
+    "DEMO_SCRIPT.md",
+    "ARCHITECTURE.md",
+    "docs/wake-engine/wake_engine_manual.md",
+    "JUDGING_EVIDENCE.md",
+    "KNOWN_LIMITATIONS.md"
+  ],
+  "checks": [
+    "no-approved-packet-export-overclaim",
+    "no-reviewed-packet-overclaim",
+    "no-human-approval-overclaim",
+    "review-required-is-pending-queue",
+    "auto-export-is-separate",
+    "review-decision-limit-explicit",
+    "architecture-matches-runtime-disposition"
+  ]
+}
+
+> wake-engine@0.6.0 audit:runtime
+> npm run guard:local && node scripts/runtime-contract-audit.mjs
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+{
+  "status": "pass",
+  "runtime": "wake-engine-tier-zero-content-runtime",
+  "runId": "tz-run-msuim5r6-7nookp",
+  "agents": 6,
+  "tools": 27,
+  "evidenceItems": 5,
+  "claims": 6,
+  "toolCalls": 49,
+  "handoffs": 13,
+  "qaVerdict": "pass"
+}
+
+> wake-engine@0.6.0 audit:scheduler
+> npm run guard:local && node scripts/scheduler-audit.mjs
+
+
+> wake-engine@0.6.0 guard:local
+> node scripts/guard-local-workspace.mjs
+
+LOCAL-ONLY GATE PASSED: C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6
+{
+  "status": "pass",
+  "checks": [
+    "cron-validation",
+    "source-loading-and-hashing",
+    "manual-placeholder-reuse",
+    "review-queue",
+    "unchanged-source-skip-without-phantom-run",
+    "markdown-and-json-export",
+    "qa-blocks-auto-export",
+    "missing-source-failure"
+  ],
+  "pipelineCalls": 4
+}

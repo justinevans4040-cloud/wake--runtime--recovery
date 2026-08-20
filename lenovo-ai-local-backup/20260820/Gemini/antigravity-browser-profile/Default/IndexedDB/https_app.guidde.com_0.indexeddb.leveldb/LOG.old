@@ -1,0 +1,6 @@
+2026/05/04-05:15:34.502 5c74 Creating DB C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_app.guidde.com_0.indexeddb.leveldb since it was missing.
+2026/05/04-05:15:34.512 5c74 Reusing MANIFEST C:\Users\justi\.gemini\antigravity-browser-profile\Default\IndexedDB\https_app.guidde.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/04-05:15:34.739 5c74 Level-0 table #5: started
+2026/05/04-05:15:34.747 5c74 Level-0 table #5: 1268 bytes OK
+2026/05/04-05:15:34.754 5c74 Delete type=0 #3
+2026/05/04-05:15:34.755 4284 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

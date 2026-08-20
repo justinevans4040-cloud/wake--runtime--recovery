@@ -1,0 +1,6 @@
+time=2026-08-15T12:54:44.976-07:00 level=INFO source=app_windows.go:282 msg="starting Ollama" app=C:\Users\justi\AppData\Local\Programs\Ollama version=0.31.1 OS=Windows/10.0.26200
+time=2026-08-15T12:54:44.978-07:00 level=INFO source=app.go:235 msg="initialized tools registry" tool_count=0
+time=2026-08-15T12:54:44.985-07:00 level=INFO source=app.go:250 msg="starting ollama server"
+time=2026-08-15T12:54:44.985-07:00 level=INFO source=app.go:281 msg="starting ui server" port=50713
+time=2026-08-15T12:54:45.018-07:00 level=INFO source=.:0 msg="Failed to start: Unable to init instance: Unspecified error"
+Error: timed out waiting for server to start

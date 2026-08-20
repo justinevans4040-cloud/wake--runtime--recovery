@@ -1,0 +1,62 @@
+{
+  "plugins": {
+    "android-cli-plugin": {
+      "enabled": true
+    },
+    "chrome-devtools-plugin": {
+      "enabled": true
+    },
+    "data-agent-kit-plugin": {
+      "enabled": true
+    },
+    "firebase": {
+      "enabled": true
+    },
+    "google-antigravity-sdk": {
+      "enabled": true
+    },
+    "modern-web-guidance-plugin": {
+      "enabled": true
+    },
+    "science": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "conversationWidth": "CONVERSATION_WIDTH_WIDE",
+    "enableTerminalSandbox": false,
+    "globalPermissionGrants": {
+      "allow": [
+        "command(New-Item)",
+        "command($report)",
+        "command($report)",
+        "command(#)",
+        "command($log)",
+        "read_file(C:\\Users\\justi\\WAKE_DOCS\\bridge.py)",
+        "read_file(C:\\Users\\justi\\OneDrive\\Desktop\\Controlled Book Writing Prompt (assistant Rules).pdf)",
+        "read_file(C:\\Users\\justi\\OneDrive\\Desktop\\Agents\\WAKE_UBUNTU_SETUP_MANDATE.md)",
+        "read_file(C:\\Users\\justi\\OneDrive\\Documents)",
+        "read_file(C:\\Users\\justi\\OneDrive\\Desktop)",
+        "read_file(C:\\Users\\justi\\OneDrive\\Desktop\\GodMode)",
+        "read_file(C:\\Users\\justi\\WAKE_DOCS)",
+        "command(Get-ChildItem)",
+        "command($GDRIVE)",
+        "command(node scripts/ui-button-audit.mjs)",
+        "read_file(C:\\Users\\justi\\Documents\\repos\\wake-engine\\src\\main.jsx)",
+        "command(Get-Content -Path \"C:\\Users\\justi\\.gemini\\antigravity\\brain\\c5c69079-a0e2-4c1b-bf4f-99e7325bd294\\.system_generated\\tasks\\task-403.log\" -Tail 20)",
+        "read_file(C:\\Users\\justi\\Documents\\antigravity)",
+        "read_file(C:\\Users\\justi\\CrossDevice\\Justin's S24+\\storage\\TheBritt_Windows_Package\\backend\\src)",
+        "read_file(C:\\Users\\justi\\CrossDevice\\Justin's S24+\\storage\\TheBritt_Windows_Package\\frontend\\src)",
+        "command(git -C \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\" status)",
+        "command(Select-String -Path \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\\forgefront-systems\\index.html\" -Pattern \"footer\" -CaseSensitive:$false)",
+        "command(Select-String -Path \"C:\\Users\\justi\\Documents\\antigravity\\excited-carson\\wakecodex_repo\\forgefront-systems\\*.html\" -Pattern \"wakeforged.com\")"
+      ]
+    },
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "remoteControlHostname": "justinlenovo-drifting-planet",
+    "themeMode": "THEME_MODE_DARK",
+    "useAiCredits": true
+  }
+}
