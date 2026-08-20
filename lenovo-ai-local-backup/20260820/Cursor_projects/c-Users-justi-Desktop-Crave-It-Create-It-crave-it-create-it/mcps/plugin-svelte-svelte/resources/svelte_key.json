@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/key.md",
+  "name": "svelte/key",
+  "description": "animations, transitions, component reinitialization, forcing component remount, value-based ui updates, resetting component state"
+}

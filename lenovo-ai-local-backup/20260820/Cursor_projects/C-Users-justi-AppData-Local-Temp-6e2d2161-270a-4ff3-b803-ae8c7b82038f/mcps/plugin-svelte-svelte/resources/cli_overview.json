@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/overview.md",
+  "name": "cli/overview",
+  "description": "project setup, creating new svelte apps, scaffolding, cli tools, initializing projects"
+}

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/compiler-errors.md",
+  "name": "svelte/compiler-errors",
+  "description": "animation, transitions, keyed each blocks, list animations"
+}

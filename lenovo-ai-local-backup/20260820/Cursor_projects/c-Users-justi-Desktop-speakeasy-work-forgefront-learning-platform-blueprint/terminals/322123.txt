@@ -1,0 +1,67 @@
+---
+pid: 77964
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "npx playwright test tests/e2e/smoke.spec.ts -g \"module exams stay locked\""
+title: "Playwright-prove module exams are locked"
+status: failed   
+started_at: 2026-08-12T17:04:19.439Z
+running_for_ms: 73269    
+---
+
+Running 1 test using 1 worker
+
+(node:84264) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › tests\e2e\smoke.spec.ts:164:7 › ForgeFront subject-app learning loop › module exams stay locked until that module’s lessons are mastered (1.0m)
+
+
+  1) [chromium] › tests\e2e\smoke.spec.ts:164:7 › ForgeFront subject-app learning loop › module exams stay locked until that module’s lessons are mastered 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.click: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for getByTestId('ff-open-lesson-foundations-exam-01')
+        - locator resolved to <a aria-disabled="true" href="/lesson/foundations-exam-01" data-testid="ff-open-lesson-foundations-exam-01" class="lesson-card lesson-card-media lesson-card-locked">…</a>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+          - waiting 100ms
+        103 × waiting for element to be visible, enabled and stable
+            - element is not enabled
+          - retrying click action
+            - waiting 500ms
+
+
+      173 |
+      174 |     await page.getByTestId(TestIds.navModule("foundations")).click();
+    > 175 |     await page.getByTestId("ff-open-lesson-foundations-exam-01").click();
+          |                                                                  ^
+      176 |     await expect(page.getByTestId("ff-lesson-id-foundations-exam-01")).toBeAttached();
+      177 |     await expect(page.getByTestId("ff-exam-locked")).toBeVisible();
+      178 |     await expect(page.locator(".exam-item")).toHaveCount(0);
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:175:66
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-5046a-dule’s-lessons-are-mastered-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-5046a-dule’s-lessons-are-mastered-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-5046a-dule’s-lessons-are-mastered-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\e2e\smoke.spec.ts:164:7 › ForgeFront subject-app learning loop › module exams stay locked until that module’s lessons are mastered 
+
+---
+exit_code: 1
+elapsed_ms: 73265
+ended_at: 2026-08-12T17:05:32.704Z
+---

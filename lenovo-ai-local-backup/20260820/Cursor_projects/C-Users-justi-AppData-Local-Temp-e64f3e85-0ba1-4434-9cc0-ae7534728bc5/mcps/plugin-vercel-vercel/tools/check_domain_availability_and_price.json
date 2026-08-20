@@ -1,0 +1,27 @@
+{
+  "name": "check_domain_availability_and_price",
+  "description": "Check if domain names are available for purchase and get pricing information",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "names": {
+        "minItems": 1,
+        "maxItems": 10,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": "Array of domain names to check availability for (e.g., [\"example.com\", \"test.org\"])"
+      }
+    },
+    "required": [
+      "names"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

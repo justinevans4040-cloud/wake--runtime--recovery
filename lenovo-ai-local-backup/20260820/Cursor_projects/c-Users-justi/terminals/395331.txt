@@ -1,0 +1,28 @@
+---
+pid: 61640
+cwd: "C:\\Users\\justi"
+command: "$srcs=@(\n  \"$env:LOCALAPPDATA\\OpenAI\",\n  \"$env:APPDATA\\OpenAI\",\n  \"$env:APPDATA\\ChatGPT\",\n  \"$env:LOCALAPPDATA\\Programs\\ChatGPT\",\n  \"$env:USERPROFILE\\.gemini\",\n  \"$env:USERPROFILE\\.antigravity\",\n  \"$env:USERPROFILE\\.antigravity-ide\",\n  \"$env:USERPROFILE\\.cursor\\projects\",\n  \"$env:USERPROFILE\\.cursor\\skills\",\n  \"$env:USERPROFILE\\.cursor\\rules\",\n  \"$env:USERPROFILE\\.cursor\\hooks.json\",\n  \"$env:USERPROFILE\\.codex\"\n)\nforeach($s in $srcs){\n  if(Test-Path $s){\n    if((Get-Item $s).PSIsContainer){\n      $c=(Get-ChildItem $s -Recurse -File -Force -EA SilentlyContinue | Measure-Object).Count\n      $b=(Get-ChildItem $s -Recurse -File -Force -EA SilentlyContinue | Measure-Object Length -Sum).Sum\n      \"{0}`tEXISTS`t{1} files`t{2:N2} MB\" -f $s,$c,($b/1MB)\n    } else { \"{0}`tEXISTS FILE\" -f $s }\n  } else { \"{0}`tMISSING\" -f $s }\n}\nWrite-Host 'format still running?'\nGet-Process format.com -EA SilentlyContinue | Select-Object Id"
+title: "Inventory AI local source folders while format runs"
+status: succeeded
+started_at: 2026-08-20T13:46:46.682Z
+running_for_ms: 37386    
+---
+C:\Users\justi\AppData\Local\OpenAI	EXISTS	3646 files	1,063.77 MB
+C:\Users\justi\AppData\Roaming\OpenAI	MISSING
+C:\Users\justi\AppData\Roaming\ChatGPT	MISSING
+C:\Users\justi\AppData\Local\Programs\ChatGPT	MISSING
+C:\Users\justi\.gemini	EXISTS	55075 files	8,667.41 MB
+C:\Users\justi\.antigravity	EXISTS	7272 files	944.44 MB
+C:\Users\justi\.antigravity-ide	EXISTS	9577 files	1,420.20 MB
+C:\Users\justi\.cursor\projects	EXISTS	41658 files	278.69 MB
+C:\Users\justi\.cursor\skills	EXISTS	2 files	0.01 MB
+C:\Users\justi\.cursor\rules	EXISTS	7 files	0.01 MB
+C:\Users\justi\.cursor\hooks.json	MISSING
+C:\Users\justi\.codex	EXISTS	13608 files	2,432.18 MB
+format still running?
+
+---
+exit_code: 0
+elapsed_ms: 37385
+ended_at: 2026-08-20T13:47:24.067Z
+---

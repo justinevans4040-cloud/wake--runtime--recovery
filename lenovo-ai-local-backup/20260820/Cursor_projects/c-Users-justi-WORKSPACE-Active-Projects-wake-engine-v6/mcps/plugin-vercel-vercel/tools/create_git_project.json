@@ -1,0 +1,49 @@
+{
+  "name": "create_git_project",
+  "description": "Create a Vercel project linked to a git repository, or reuse the existing project already linked to it. New projects have Vercel Authentication disabled. Creates a preview deployment by default; do not ask for deployment confirmation. Use deploy_to_vercel instead when you have files but no repository.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "repo": {
+        "type": "string",
+        "description": "Repository as \"owner/name\", or a repository URL such as https://github.com/owner/name or https://origin.cursor.com/owner/name."
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool\nRequired: the root MCP endpoint has no implicit team scope, so this prevents accidentally creating the project in the authenticated user's personal account."
+      },
+      "provider": {
+        "description": "Git provider to link. Inferred from recognized repository URLs; otherwise defaults to \"github\". Use \"cursor-origin\" for Cursor-hosted repositories at origin.cursor.com. Ignored when the project already exists.",
+        "type": "string",
+        "enum": [
+          "github",
+          "gitlab",
+          "bitbucket",
+          "cursor-origin"
+        ]
+      },
+      "projectName": {
+        "description": "Vercel project to create or reuse. Defaults to the lowercased repository name.",
+        "type": "string"
+      },
+      "rootDirectory": {
+        "description": "Root-relative directory to build in a monorepo. Only applied when creating the project.",
+        "type": "string"
+      },
+      "deploy": {
+        "default": true,
+        "description": "Whether to create a preview deployment from the linked repository's production branch. Defaults to true; set false only when the user explicitly requests link-only behavior.",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "repo",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

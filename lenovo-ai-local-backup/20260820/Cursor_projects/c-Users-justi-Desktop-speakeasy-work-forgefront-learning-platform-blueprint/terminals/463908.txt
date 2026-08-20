@@ -1,0 +1,316 @@
+---
+pid: 129104
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "cd \"C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder\"; npm run build -w @forgefront/lesson-engine; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; node examples/ai-ml/scripts/cert-course/compile.mjs; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm test; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run forge -- validate examples/ai-ml; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; $env:CI='1'; npm run smoketest"
+title: "Rebuild engine, compile, unit+validate+e2e"
+status: failed   
+started_at: 2026-08-12T02:24:35.747Z
+running_for_ms: 87557    
+---
+
+> @forgefront/lesson-engine@0.1.0 build
+> tsc -p tsconfig.json
+
+Compiled AI/ML certification course → C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\content
+TF inbound labs: 21
+
+> forgebuilder@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 C:/Users/justi/Desktop/_speakeasy-work/forgebuilder
+
+ ✓ packages/lesson-engine/src/index.test.ts (9 tests) 13ms
+ ✓ packages/schema/src/index.test.ts (6 tests) 19ms
+ ✓ packages/terminal-forge-sdk/src/index.test.ts (4 tests) 43ms
+ ✓ packages/store-packaging/src/index.test.ts (4 tests) 7ms
+ ✓ packages/learner-state/src/index.test.ts (3 tests) 19ms
+ ✓ packages/localization/src/index.test.ts (2 tests) 5ms
+
+ Test Files  6 passed (6)
+      Tests  28 passed (28)
+   Start at  19:24:39
+   Duration  1.91s (transform 1.57s, setup 0ms, collect 2.30s, tests 107ms, environment 3ms, prepare 3.02s)
+
+
+> forgebuilder@0.1.0 forge
+> node apps/cli/dist/bin.js validate examples/ai-ml
+
+Validated ai-ml @ C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml
+Packaging canRelease=false
+Blockers: partnerCenterIdentity, finalStoreIcons, privacyPolicyUrl, ageRatingsQuestionnaire, packageIdentityNameMustNotContainPlaceholder
+(Expected) Store release blocked until placeholders resolved.
+
+> forgebuilder@0.1.0 smoketest
+> playwright test
+
+
+Running 4 tests using 1 worker
+(node:129196) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+·×(node:123292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+×(node:128632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+F
+::error file=tests\e2e\helpers.ts,title=[chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson,line=94,col=62::  1) [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson %0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-types-of-ml')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-types-of-ml')%0A        24 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>%0A           - unexpected value "hidden"%0A%0A%0A       at helpers.ts:94%0A%0A      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();%0A      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();%0A    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();%0A         |                                                              ^%0A      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();%0A      96 | }%0A      97 |%0A        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+::error file=tests\e2e\helpers.ts,title=[chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson,line=94,col=62::  1) [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson %0A%0A    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────%0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-types-of-ml')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-types-of-ml')%0A        24 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>%0A           - unexpected value "hidden"%0A%0A%0A       at helpers.ts:94%0A%0A      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();%0A      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();%0A    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();%0A         |                                                              ^%0A      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();%0A      96 | }%0A      97 |%0A        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+::error file=tests\e2e\helpers.ts,title=[chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson,line=94,col=62::  1) [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson %0A%0A    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────%0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-types-of-ml')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-types-of-ml')%0A        23 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>%0A           - unexpected value "hidden"%0A%0A%0A       at helpers.ts:94%0A%0A      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();%0A      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();%0A    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();%0A         |                                                              ^%0A      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();%0A      96 | }%0A      97 |%0A        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+(node:131048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+·×(node:121684) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+×(node:130192) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+F
+::error file=tests\e2e\smoke.spec.ts,title=[chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF,line=79,col=65::  2) [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF %0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-cert-exam-01')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-cert-exam-01')%0A        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>%0A           - unexpected value "hidden"%0A%0A%0A      77 |     await page.getByTestId(TestIds.navModule("certification")).click();%0A      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();%0A    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();%0A         |                                                                 ^%0A      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();%0A      81 |   });%0A      82 | });%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+::error file=tests\e2e\smoke.spec.ts,title=[chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF,line=79,col=65::  2) [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF %0A%0A    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────%0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-cert-exam-01')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-cert-exam-01')%0A        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>%0A           - unexpected value "hidden"%0A%0A%0A      77 |     await page.getByTestId(TestIds.navModule("certification")).click();%0A      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();%0A    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();%0A         |                                                                 ^%0A      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();%0A      81 |   });%0A      82 | });%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+::error file=tests\e2e\smoke.spec.ts,title=[chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF,line=79,col=65::  2) [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF %0A%0A    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────%0A    Error: expect(locator).toBeVisible() failed%0A%0A    Locator:  getByTestId('ff-lesson-id-cert-exam-01')%0A    Expected: visible%0A    Received: hidden%0A    Timeout:  10000ms%0A%0A    Call log:%0A      - Expect "toBeVisible" with timeout 10000ms%0A      - waiting for getByTestId('ff-lesson-id-cert-exam-01')%0A        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>%0A           - unexpected value "hidden"%0A%0A%0A      77 |     await page.getByTestId(TestIds.navModule("certification")).click();%0A      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();%0A    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();%0A         |                                                                 ^%0A      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();%0A      81 |   });%0A      82 | });%0A        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+
+
+  1) [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-types-of-ml')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-types-of-ml')
+        24 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>
+           - unexpected value "hidden"
+
+
+       at helpers.ts:94
+
+      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();
+      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();
+    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();
+         |                                                              ^
+      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();
+      96 | }
+      97 |
+        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-types-of-ml')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-types-of-ml')
+        24 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>
+           - unexpected value "hidden"
+
+
+       at helpers.ts:94
+
+      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();
+      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();
+    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();
+         |                                                              ^
+      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();
+      96 | }
+      97 |
+        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-types-of-ml')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-types-of-ml')
+        23 × locator resolved to <div data-testid="ff-lesson-id-types-of-ml"></div>
+           - unexpected value "hidden"
+
+
+       at helpers.ts:94
+
+      92 |   await page.getByTestId("ff-open-lesson-types-of-ml").click();
+      93 |   await expect(page.getByTestId(TestIds.lesson)).toBeVisible();
+    > 94 |   await expect(page.getByTestId("ff-lesson-id-types-of-ml")).toBeVisible();
+         |                                                              ^
+      95 |   await expect(page.getByTestId("ff-lesson-block-theory")).toBeAttached();
+      96 | }
+      97 |
+        at openSecondFoundationsLesson (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:94:62)
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:31:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-0900b-a-second-foundations-lesson-chromium-retry2\error-context.md
+
+  2) [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-cert-exam-01')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-cert-exam-01')
+        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>
+           - unexpected value "hidden"
+
+
+      77 |     await page.getByTestId(TestIds.navModule("certification")).click();
+      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();
+    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();
+         |                                                                 ^
+      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();
+      81 |   });
+      82 | });
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-cert-exam-01')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-cert-exam-01')
+        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>
+           - unexpected value "hidden"
+
+
+      77 |     await page.getByTestId(TestIds.navModule("certification")).click();
+      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();
+    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();
+         |                                                                 ^
+      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();
+      81 |   });
+      82 | });
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('ff-lesson-id-cert-exam-01')
+    Expected: visible
+    Received: hidden
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByTestId('ff-lesson-id-cert-exam-01')
+        23 × locator resolved to <div data-testid="ff-lesson-id-cert-exam-01"></div>
+           - unexpected value "hidden"
+
+
+      77 |     await page.getByTestId(TestIds.navModule("certification")).click();
+      78 |     await page.getByTestId("ff-open-lesson-cert-exam-01").click();
+    > 79 |     await expect(page.getByTestId("ff-lesson-id-cert-exam-01")).toBeVisible();
+         |                                                                 ^
+      80 |     await expect(page.getByTestId("ff-cert-locked")).toBeVisible();
+      81 |   });
+      82 | });
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:79:65
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium-retry2\error-context.md
+
+  2 failed
+    [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson 
+    [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF 
+  2 passed (1.3m)
+::notice title=🎭 Playwright Run Summary::  2 failed%0A    [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson %0A    [chromium] › tests\e2e\smoke.spec.ts:44:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF %0A  2 passed (1.3m)
+
+---
+exit_code: 1
+elapsed_ms: 87556
+ended_at: 2026-08-12T02:26:03.303Z
+---

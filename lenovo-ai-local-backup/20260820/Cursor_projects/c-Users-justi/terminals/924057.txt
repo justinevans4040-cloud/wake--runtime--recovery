@@ -1,0 +1,497 @@
+---
+pid: 32488
+cwd: "C:\\Users\\justi"
+command: "$dest='D:\\AI_LOCAL_BACKUP'; New-Item -ItemType Directory -Force -Path $dest | Out-Null; $log=Join-Path $dest 'BACKUP_LOG.txt'; $map=@(\n  @(\"$env:LOCALAPPDATA\\OpenAI\", (Join-Path $dest 'GPT_OpenAI_Local')),\n  @(\"$env:USERPROFILE\\.gemini\", (Join-Path $dest 'Gemini')),\n  @(\"$env:USERPROFILE\\.antigravity\", (Join-Path $dest 'Antigravity')),\n  @(\"$env:USERPROFILE\\.antigravity-ide\", (Join-Path $dest 'Antigravity_IDE')),\n  @(\"$env:USERPROFILE\\.cursor\\projects\", (Join-Path $dest 'Cursor_projects')),\n  @(\"$env:USERPROFILE\\.cursor\\skills\", (Join-Path $dest 'Cursor_skills')),\n  @(\"$env:USERPROFILE\\.cursor\\rules\", (Join-Path $dest 'Cursor_rules')),\n  @(\"$env:USERPROFILE\\.cursor\\skills-cursor\", (Join-Path $dest 'Cursor_skills_cursor'))\n)\n\"BACKUP START $(Get-Date -Format o)\" | Out-File $log -Encoding utf8\n$results=@()\nforeach($m in $map){\n  $src=$m[0]; $dst=$m[1]\n  if(-not (Test-Path -LiteralPath $src)){ \"SKIP missing $src\" | Tee-Object $log -Append; continue }\n  New-Item -ItemType Directory -Force -Path $dst | Out-Null\n  \"COPY $src -> $dst\" | Tee-Object $log -Append\n  $srcCount=(Get-ChildItem -LiteralPath $src -Recurse -File -Force -EA SilentlyContinue | Measure-Object).Count\n  robocopy $src $dst /E /COPY:DAT /DCOPY:T /R:2 /W:2 /XJ /MT:8 /NP /NFL /NDL\n  $code=$LASTEXITCODE\n  $dstCount=(Get-ChildItem -LiteralPath $dst -Recurse -File -Force -EA SilentlyContinue | Measure-Object).Count\n  $line=\"RESULT src=$srcCount dst=$dstCount robocopy=$code srcPath=$src\"\n  $line | Tee-Object $log -Append\n  $results += [pscustomobject]@{Source=$src; Dest=$dst; SrcFiles=$srcCount; DstFiles=$dstCount; RobocopyExit=$code; Match=($srcCount -eq $dstCount)}\n}\n$results | Format-Table -AutoSize | Out-String | Tee-Object $log -Append\n$fail=@($results | Where-Object { -not $_.Match })\nif($fail.Count -eq 0){ 'VERIFY PASS all source file counts match destination' | Tee-Object $log -Append } else { 'VERIFY FAIL' | Tee-Object $log -Append; $fail | Format-Table -AutoSize | Out-String | Tee-Object $log -Append }\n\"BACKUP END $(Get-Date -Format o)\" | Tee-Object $log -Append\nGet-Volume D | Format-List DriveLetter,FileSystem,SizeRemaining,HealthStatus\nGet-ChildItem $dest | Select-Object Name"
+title: "Copy AI local data to D and verify file counts"
+status: failed   
+started_at: 2026-08-20T15:03:46.253Z
+running_for_ms: 2391067  
+---
+COPY C:\Users\justi\AppData\Local\OpenAI -> D:\AI_LOCAL_BACKUP\GPT_OpenAI_Local
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:03:48 AM
+   Source : C:\Users\justi\AppData\Local\OpenAI\
+     Dest = D:\AI_LOCAL_BACKUP\GPT_OpenAI_Local\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :       672       672         1         0         0         0
+   Files :      3646      3646         0         0         0         0
+   Bytes :   1.038 g   1.038 g         0         0         0         0
+   Times :   0:15:57   0:01:52                       0:00:00   0:00:17
+
+
+   Speed :           9,900,469 Bytes/sec.
+   Speed :             566.509 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:05:58 AM
+
+RESULT src=3646 dst=3646 robocopy=1 srcPath=C:\Users\justi\AppData\Local\OpenAI
+COPY C:\Users\justi\.gemini -> D:\AI_LOCAL_BACKUP\Gemini
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:06:03 AM
+   Source : C:\Users\justi\.gemini\
+     Dest = D:\AI_LOCAL_BACKUP\Gemini\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :      3798      3798         1         0         0         0
+   Files :     55075     55075         0         0         0         0
+   Bytes :   8.464 g   8.464 g         0         0         0         0
+   Times :   2:48:33   0:18:36                       0:00:00   0:02:41
+
+
+   Speed :           8,137,608 Bytes/sec.
+   Speed :             465.638 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:27:21 AM
+
+RESULT src=55075 dst=55075 robocopy=1 srcPath=C:\Users\justi\.gemini
+COPY C:\Users\justi\.antigravity -> D:\AI_LOCAL_BACKUP\Antigravity
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:27:25 AM
+   Source : C:\Users\justi\.antigravity\
+     Dest = D:\AI_LOCAL_BACKUP\Antigravity\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :      1232      1232         1         0         0         0
+   Files :      7272      7272         0         0         0         0
+   Bytes :  944.43 m  944.43 m         0         0         0         0
+   Times :   0:24:09   0:02:37                       0:00:00   0:00:22
+
+
+   Speed :           6,296,665 Bytes/sec.
+   Speed :             360.298 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:30:25 AM
+
+RESULT src=7272 dst=7272 robocopy=1 srcPath=C:\Users\justi\.antigravity
+COPY C:\Users\justi\.antigravity-ide -> D:\AI_LOCAL_BACKUP\Antigravity_IDE
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:30:32 AM
+   Source : C:\Users\justi\.antigravity-ide\
+     Dest = D:\AI_LOCAL_BACKUP\Antigravity_IDE\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :      1735      1735         1         0         0         0
+   Files :      9577      9577         0         0         0         0
+   Bytes :   1.386 g   1.386 g         0         0         0         0
+   Times :   0:35:42   0:03:50                       0:00:00   0:00:32
+
+
+   Speed :           6,462,196 Bytes/sec.
+   Speed :             369.770 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:34:54 AM
+
+RESULT src=9577 dst=9577 robocopy=1 srcPath=C:\Users\justi\.antigravity-ide
+COPY C:\Users\justi\.cursor\projects -> D:\AI_LOCAL_BACKUP\Cursor_projects
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:35:08 AM
+   Source : C:\Users\justi\.cursor\projects\
+     Dest = D:\AI_LOCAL_BACKUP\Cursor_projects\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\INSTRUCTIONS.md
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\SERVER_METADATA.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_cdp.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_click.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_drag.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_fill.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_get_bounding_box.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_highlight.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_lock.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_mouse_click_xy.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_navigate.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_press_key.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_scroll.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_select_option.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_snapshot.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_tabs.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_take_screenshot.json
+The system cannot find the path specified.
+
+2026/08/20 08:38:12 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_type.json
+The system cannot find the path specified.
+Waiting 2 seconds... Retrying...
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\INSTRUCTIONS.md
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\SERVER_METADATA.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_cdp.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_click.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_drag.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_fill.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_get_bounding_box.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_highlight.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_lock.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_mouse_click_xy.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_navigate.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_press_key.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_scroll.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_select_option.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_snapshot.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_tabs.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_take_screenshot.json
+The system cannot find the path specified.
+
+2026/08/20 08:43:19 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_type.json
+The system cannot find the path specified.
+Waiting 2 seconds... Retrying...
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\INSTRUCTIONS.md
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\SERVER_METADATA.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 2 (0x00000002) Time-Stamping Destination Directory C:\Users\justi\.cursor\projects\empty-window\mcps\cursor-ide-browser\
+The system cannot find the file specified.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_cdp.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_click.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_drag.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_fill.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_get_bounding_box.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_highlight.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_lock.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_mouse_click_xy.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_navigate.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_press_key.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_scroll.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_select_option.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_snapshot.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_tabs.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_take_screenshot.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+2026/08/20 08:43:21 ERROR 3 (0x00000003) Copying File C:\Users\justi\.cursor\projects\c-Users-justi\mcps\cursor-ide-browser\tools\browser_type.json
+The system cannot find the path specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :      6650      6650         1         0         1         0
+   Files :     41262     41244         0         0        18         0
+   Bytes :  278.68 m  278.66 m         0         0    21.3 k         0
+   Times :   1:03:50   0:07:10                       0:00:00   0:01:03
+
+
+   Speed :             679,244 Bytes/sec.
+   Speed :              38.867 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:43:21 AM
+
+RESULT src=41278 dst=41244 robocopy=9 srcPath=C:\Users\justi\.cursor\projects
+COPY C:\Users\justi\.cursor\skills -> D:\AI_LOCAL_BACKUP\Cursor_skills
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:43:27 AM
+   Source : C:\Users\justi\.cursor\skills\
+     Dest = D:\AI_LOCAL_BACKUP\Cursor_skills\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         3         3         1         0         0         0
+   Files :         2         2         0         0         0         0
+   Bytes :     5.2 k     5.2 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :             300,777 Bytes/sec.
+   Speed :              17.211 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:43:27 AM
+
+RESULT src=2 dst=2 robocopy=1 srcPath=C:\Users\justi\.cursor\skills
+COPY C:\Users\justi\.cursor\rules -> D:\AI_LOCAL_BACKUP\Cursor_rules
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:43:27 AM
+   Source : C:\Users\justi\.cursor\rules\
+     Dest = D:\AI_LOCAL_BACKUP\Cursor_rules\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         1         1         1         0         0         0
+   Files :         7         7         0         0         0         0
+   Bytes :    11.1 k    11.1 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :             242,425 Bytes/sec.
+   Speed :              13.872 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:43:27 AM
+
+RESULT src=7 dst=7 robocopy=1 srcPath=C:\Users\justi\.cursor\rules
+COPY C:\Users\justi\.cursor\skills-cursor -> D:\AI_LOCAL_BACKUP\Cursor_skills_cursor
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Thursday, August 20, 2026 8:43:27 AM
+   Source : C:\Users\justi\.cursor\skills-cursor\
+     Dest = D:\AI_LOCAL_BACKUP\Cursor_skills_cursor\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /NP /XJ /MT:8 /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :        28        28         1         0         0         0
+   Files :        42        42         0         0         0         0
+   Bytes :   252.3 k   252.3 k         0         0         0         0
+   Times :   0:00:17   0:00:01                       0:00:00   0:00:00
+
+
+   Speed :             141,652 Bytes/sec.
+   Speed :               8.105 MegaBytes/min.
+   Ended : Thursday, August 20, 2026 8:43:29 AM
+
+RESULT src=42 dst=42 robocopy=1 srcPath=C:\Users\justi\.cursor\skills-cursor
+
+Source                               Dest                                    SrcFiles DstFiles RobocopyExit Match
+------                               ----                                    -------- -------- ------------ -----
+C:\Users\justi\AppData\Local\OpenAI  D:\AI_LOCAL_BACKUP\GPT_OpenAI_Local         3646     3646            1  True
+C:\Users\justi\.gemini               D:\AI_LOCAL_BACKUP\Gemini                  55075    55075            1  True
+C:\Users\justi\.antigravity          D:\AI_LOCAL_BACKUP\Antigravity              7272     7272            1  True
+C:\Users\justi\.antigravity-ide      D:\AI_LOCAL_BACKUP\Antigravity_IDE          9577     9577            1  True
+C:\Users\justi\.cursor\projects      D:\AI_LOCAL_BACKUP\Cursor_projects         41278    41244            9 False
+C:\Users\justi\.cursor\skills        D:\AI_LOCAL_BACKUP\Cursor_skills               2        2            1  True
+C:\Users\justi\.cursor\rules         D:\AI_LOCAL_BACKUP\Cursor_rules                7        7            1  True
+C:\Users\justi\.cursor\skills-cursor D:\AI_LOCAL_BACKUP\Cursor_skills_cursor       42       42            1  True
+
+
+
+VERIFY FAIL
+
+Source                          Dest                               SrcFiles DstFiles RobocopyExit Match
+------                          ----                               -------- -------- ------------ -----
+C:\Users\justi\.cursor\projects D:\AI_LOCAL_BACKUP\Cursor_projects    41278    41244            9 False
+
+
+
+BACKUP END 2026-08-20T08:43:30.4228295-07:00
+
+
+DriveLetter   : D
+FileSystem    : exFAT
+SizeRemaining : 15475048448
+HealthStatus  : Healthy
+
+
+
+
+
+---
+exit_code: 1
+elapsed_ms: 2391067
+ended_at: 2026-08-20T15:43:37.320Z
+---

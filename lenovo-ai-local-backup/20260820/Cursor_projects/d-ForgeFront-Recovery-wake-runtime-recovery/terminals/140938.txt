@@ -1,0 +1,38 @@
+---
+pid: 31044
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "Get-Process Robocopy,rclone -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize\n# Quick size of big movers (top-level only, no AppData recurse)\n$names = 'scoop','Downloads','Videos','GoogleDrive','WORKSPACE','WAKE_DOCS','Wake_Repository','toms-internet-guide','speakeasy','Crave-It-Create-It','Git-Commit-Hub','Desktop','Documents','CODE','npm-cache','.cursor','.codex','.antigravity','Wake_SystemsRnD','athere-mesh','Miss Vale Personnel Vault','The_Architects_Renaissance','wakecodex-raffle-clone-redesign'\nforeach ($n in $names) {\n  $p = Join-Path 'C:\\Users\\justi' $n\n  if (-not (Test-Path $p)) { continue }\n  $sum = 0L; $cnt = 0\n  Get-ChildItem $p -Recurse -File -Force -EA SilentlyContinue | ForEach-Object { $sum += $_.Length; $cnt++ }\n  if ($sum -gt 50MB) { '{0,-40} {1,6:N2} GB  {2} files' -f $n, ($sum/1GB), $cnt }\n}\n'READY'"
+title: "Stop jobs; size C: movers for D: offload"
+status: failed   
+started_at: 2026-08-16T07:58:41.755Z
+running_for_ms: 42892    
+---
+
+Name FreeGB
+---- ------
+C      3.95
+D     38.15
+
+
+scoop                                      1.38 GB  24895 files
+Downloads                                  0.82 GB  37 files
+Videos                                     0.19 GB  4 files
+GoogleDrive                                2.68 GB  28374 files
+WORKSPACE                                  1.93 GB  101939 files
+WAKE_DOCS                                  0.34 GB  4350 files
+Wake_Repository                            0.54 GB  1247 files
+toms-internet-guide                        2.88 GB  6683 files
+speakeasy                                  0.28 GB  5110 files
+Crave-It-Create-It                         0.28 GB  3098 files
+Git-Commit-Hub                             0.44 GB  578 files
+Desktop                                    9.52 GB  18428 files
+Documents                                  5.64 GB  94383 files
+CODE                                       0.25 GB  384 files
+npm-cache                                  0.18 GB  6144 files
+.cursor                                    0.50 GB  61480 files
+
+---
+exit_code: 4294967295
+elapsed_ms: 42891
+ended_at: 2026-08-16T07:59:24.646Z
+---

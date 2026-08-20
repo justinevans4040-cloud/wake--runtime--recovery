@@ -1,0 +1,16 @@
+---
+pid: 43312
+cwd: "C:\\Users\\justi"
+command: "Get-ChildItem 'C:\\Users\\justi\\AppData\\Local\\Programs' -EA SilentlyContinue | Select Name\ncmd /c \"where /R C:\\Users\\justi\\AppData ChatGPT.exe 2>nul\" | Select-Object -First 5\ncmd /c \"where /R C:\\Users\\justi ChatGPT.exe 2>nul\" | Select-Object -First 5"
+title: "Find ChatGPT.exe under user profile"
+status: failed   
+started_at: 2026-08-20T02:53:25.041Z
+running_for_ms: 177041   
+---
+
+
+---
+exit_code: 1
+elapsed_ms: 177040
+ended_at: 2026-08-20T02:56:22.081Z
+---

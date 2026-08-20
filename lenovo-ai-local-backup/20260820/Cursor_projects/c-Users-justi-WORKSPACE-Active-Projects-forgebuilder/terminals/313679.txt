@@ -1,0 +1,16 @@
+---
+pid: 45272
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "$src = 'C:\\Users\\justi\\WORKSPACE\\Active_Projects\\_repo_template_rollout'\n$dest = 'F:\\github'\nNew-Item -ItemType Directory -Force -Path $dest | Out-Null\nWrite-Output \"COPY_START $(Get-Date -Format s)\"\nrobocopy $src $dest /E /XD cursor-github-smoke-20260728 /NFL /NDL /NJH /NJS /nc /ns /np\n$code = $LASTEXITCODE\nWrite-Output \"robocopy_exit=$code\"\nGet-ChildItem $dest -Directory | Select-Object -ExpandProperty Name\nWrite-Output (\"COUNT={0}\" -f @(Get-ChildItem $dest -Directory).Count)\nWrite-Output 'GITHUB_VAULT_DONE'"
+title: "Copy GitHub clones onto F: Justins vault"
+status: failed   
+started_at: 2026-08-17T11:30:12.233Z
+running_for_ms: 52484    
+---
+COPY_START 2026-08-17T04:30:12
+
+---
+exit_code: 4294967295
+elapsed_ms: 52484
+ended_at: 2026-08-17T11:31:04.717Z
+---

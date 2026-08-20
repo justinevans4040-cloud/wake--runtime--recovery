@@ -1,0 +1,93 @@
+---
+pid: 26648
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "$stage = 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816'\n$log = Join-Path $stage 'robocopy_batchA.log'\n$jobs = @(\n  @{Src='C:\\Users\\justi\\Downloads'; Dst=\"$stage\\01_DOWNLOADS_COLD\\Downloads\"},\n  @{Src='C:\\Users\\justi\\Videos'; Dst=\"$stage\\04_MEDIA\\Videos\"},\n  @{Src='C:\\Users\\justi\\Music'; Dst=\"$stage\\04_MEDIA\\Music\"},\n  @{Src='C:\\Users\\justi\\Desktop\\Screenshots'; Dst=\"$stage\\03_DESKTOP_NON_FF\\Screenshots\"},\n  @{Src='C:\\Users\\justi\\Desktop\\portfolio pics'; Dst=\"$stage\\03_DESKTOP_NON_FF\\portfolio_pics\"},\n  @{Src='C:\\Users\\justi\\Desktop\\Email_Packages_For_Mom'; Dst=\"$stage\\00_PERSONAL_COLD\\Email_Packages_For_Mom\"},\n  @{Src='C:\\Users\\justi\\Desktop\\IMMUTABLE_BACKUP_SNAPSHOT_2026-08-15_09-37-52'; Dst=\"$stage\\03_DESKTOP_NON_FF\\IMMUTABLE_BACKUP_SNAPSHOT_2026-08-15_09-37-52\"},\n  @{Src='C:\\Users\\justi\\PERSONAL'; Dst=\"$stage\\00_PERSONAL_COLD\\PERSONAL\"},\n  @{Src='C:\\Users\\justi\\BLOG_ASSETS'; Dst=\"$stage\\00_PERSONAL_COLD\\BLOG_ASSETS\"},\n  @{Src='C:\\Users\\justi\\LOCAL_DESKTOP'; Dst=\"$stage\\03_DESKTOP_NON_FF\\LOCAL_DESKTOP\"},\n  @{Src='C:\\Users\\justi\\CONTENT'; Dst=\"$stage\\00_PERSONAL_COLD\\CONTENT\"}\n)\n$manifest = @()\nforeach ($j in $jobs) {\n  if (-not (Test-Path $j.Src)) { \"SKIP missing $($j.Src)\"; continue }\n  New-Item -ItemType Directory -Force -Path $j.Dst | Out-Null\n  # /E copy subdirs including empty; /COPY:DAT; /R:1 /W:1; /NFL /NDL quieter; /NP\n  $rc = & robocopy $j.Src $j.Dst /E /COPY:DAT /R:1 /W:1 /XO /MT:8 /NFL /NDL /NP /TEE /LOG+:$log\n  $code = $LASTEXITCODE\n  $srcCount = (Get-ChildItem $j.Src -Recurse -File -ErrorAction SilentlyContinue | Measure-Object).Count\n  $dstCount = (Get-ChildItem $j.Dst -Recurse -File -ErrorAction SilentlyContinue | Measure-Object).Count\n  $srcSum = (Get-ChildItem $j.Src -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum\n  $dstSum = (Get-ChildItem $j.Dst -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum\n  $ok = ($srcCount -eq $dstCount) -and ($srcSum -eq $dstSum)\n  $row = [PSCustomObject]@{ Source=$j.Src; Dest=$j.Dst; SrcFiles=$srcCount; DstFiles=$dstCount; SrcBytes=$srcSum; DstBytes=$dstSum; RobocopyExit=$code; Match=$ok }\n  $manifest += $row\n  $row | Format-List\n}\n$manifest | Export-Csv -NoTypeInformation -Path (Join-Path $stage 'MANIFEST_batchA.csv')\n$manifest | Format-Table Source, SrcFiles, DstFiles, Match, RobocopyExit -AutoSize\n\"LOG=$log\"\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize"
+title: "Robocopy Batch A cold files to D: stage"
+status: aborted  
+started_at: 2026-08-16T07:32:42.404Z
+running_for_ms: 1427789  
+---
+
+
+Source       : C:\Users\justi\Downloads
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\01_DOWNLOADS_COLD\Downloads
+SrcFiles     : 37
+DstFiles     : 37
+SrcBytes     : 879497836
+DstBytes     : 879497836
+RobocopyExit : -1
+Match        : True
+
+
+
+
+
+Source       : C:\Users\justi\Videos
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\04_MEDIA\Videos
+SrcFiles     : 2
+DstFiles     : 2
+SrcBytes     : 200176254
+DstBytes     : 200176254
+RobocopyExit : 9
+Match        : True
+
+
+
+
+
+Source       : C:\Users\justi\Music
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\04_MEDIA\Music
+SrcFiles     : 3
+DstFiles     : 3
+SrcBytes     : 53478
+DstBytes     : 53478
+RobocopyExit : 1
+Match        : True
+
+
+
+
+
+Source       : C:\Users\justi\Desktop\Screenshots
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\03_DESKTOP_NON_FF\Screenshots
+SrcFiles     : 5
+DstFiles     : 5
+SrcBytes     : 5087674
+DstBytes     : 5087674
+RobocopyExit : 0
+Match        : True
+
+
+
+
+
+Source       : C:\Users\justi\Desktop\portfolio pics
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\03_DESKTOP_NON_FF\portfolio_pics
+SrcFiles     : 42
+DstFiles     : 42
+SrcBytes     : 97784032
+DstBytes     : 97784032
+RobocopyExit : 1
+Match        : True
+
+
+
+
+
+Source       : C:\Users\justi\Desktop\Email_Packages_For_Mom
+Dest         : D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\00_PERSONAL_COLD\Email_Packages_For_Mom
+SrcFiles     : 5
+DstFiles     : 5
+SrcBytes     : 112171633
+DstBytes     : 112171633
+RobocopyExit : 0
+Match        : True
+
+
+
+
+---
+exit_code: unknown
+elapsed_ms: 1427789
+ended_at: 2026-08-16T07:56:30.193Z
+---

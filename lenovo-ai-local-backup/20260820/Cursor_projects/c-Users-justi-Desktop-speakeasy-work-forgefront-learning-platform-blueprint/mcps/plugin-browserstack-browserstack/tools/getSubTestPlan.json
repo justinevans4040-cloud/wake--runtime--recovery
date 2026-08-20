@@ -1,0 +1,31 @@
+{
+  "name": "getSubTestPlan",
+  "description": "Fetch a sub-test-plan (STP-*) under a parent plan (TP-*). Returns metadata and linked test runs.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Project identifier (PR-*)."
+      },
+      "parent_test_plan_identifier": {
+        "type": "string",
+        "description": "Parent test plan identifier (TP-*)."
+      },
+      "sub_test_plan_identifier": {
+        "type": "string",
+        "description": "Sub-test-plan identifier (STP-*)."
+      }
+    },
+    "required": [
+      "project_identifier",
+      "parent_test_plan_identifier",
+      "sub_test_plan_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

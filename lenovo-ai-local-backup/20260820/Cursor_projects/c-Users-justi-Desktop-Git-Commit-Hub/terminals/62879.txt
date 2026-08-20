@@ -1,0 +1,17 @@
+---
+pid: 18308
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "cmd /c \"dir /s /b C:\\Users\\justi\\.cursor\\*ODIN_LINEFORGE_CORE* 2>nul\" | Select-Object -First 30\ncmd /c \"dir /s /b C:\\Users\\justi\\AppData\\Roaming\\Cursor\\*ODIN_LINEFORGE_CORE* 2>nul\" | Select-Object -First 30\n# Nuitka: find largest .const and search for odin_compile\npython -c \"\nfrom pathlib import Path\nroots=[Path(r'D:\\offload-review\\Odin v6\\Codex\\ODIN_v6_build\\dist_compiled\\ODIN_LINEFORGE_CORE.build'),\n Path(r'D:\\offload-review\\Odin v6\\Codex\\ODIN_v6_build\\dist_installer_build\\ODIN_LINEFORGE_CORE.build')]\nneed=b'odin_compile_daily_picks'\nfor root in roots:\n  if not root.exists():\n    print('missing',root); continue\n  print('scan',root)\n  hits=0\n  for p in root.rglob('*'):\n    if not p.is_file(): continue\n    if p.suffix.lower() not in {'.const','.c','.bin','.txt',''}: \n      if p.stat().st_size < 100000: continue\n    try:\n      data=p.read_bytes()\n    except Exception:\n      continue\n    if need in data or b'run_mlb_parlay_picks' in data:\n      print('HIT',p.name,p.stat().st_size)\n      hits+=1\n  print('hits',hits)\n\"\n"
+started_at: 2026-07-25T01:44:47.246Z
+running_for_ms: 100234   
+---
+scan D:\offload-review\Odin v6\Codex\ODIN_v6_build\dist_compiled\ODIN_LINEFORGE_CORE.build
+hits 0
+scan D:\offload-review\Odin v6\Codex\ODIN_v6_build\dist_installer_build\ODIN_LINEFORGE_CORE.build
+hits 0
+
+---
+exit_code: 0
+elapsed_ms: 100486
+ended_at: 2026-07-25T01:46:27.732Z
+---

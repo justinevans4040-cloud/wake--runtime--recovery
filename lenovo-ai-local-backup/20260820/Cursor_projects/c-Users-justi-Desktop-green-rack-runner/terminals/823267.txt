@@ -1,0 +1,17 @@
+---
+pid: 25480
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "# Known suspects - check existence and quick size\n$suspects = @(\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\dist\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\out\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\release\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\build\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\dist\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\.git\",\n  \"C:\\Users\\justi\\Desktop\\python-pal\\dist\",\n  \"C:\\Users\\justi\\Desktop\\python-pal\\release\",\n  \"C:\\Users\\justi\\Desktop\\python-pal\\.git\",\n  \"C:\\Users\\justi\\Desktop\\python-pal\\public\",\n  \"C:\\Users\\justi\\Desktop\\python-pal\\store-submission\",\n  \"C:\\Users\\justi\\Desktop\\green-rack-runner\\app\\dist\",\n  \"C:\\Users\\justi\\Desktop\\green-rack-runner\\.git\",\n  \"C:\\Users\\justi\\Desktop\\green-rack-runner\\store-submission\",\n  \"C:\\Users\\justi\\Desktop\\green-rack-runner\\app\\release\",\n  \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\win-unpacked\"\n)\nforeach ($s in $suspects) {\n  if (Test-Path $s) {\n    $tmp=\"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\_q.txt\"\n    cmd /c \"robocopy `\"$s`\" `\"$s`\" /L /S /NJH /NDL /NC /NFL /BYTES /NP > `\"$tmp`\" 2>&1\"\n    $t=Get-Content $tmp -Raw\n    $b=0; if ($t -match 'Bytes\\s*:\\s*([\\d,]+)') { $b=[int64]($Matches[1] -replace ',','') }\n    \"{0,8:N1} MB  {1}\" -f ($b/1MB), $s\n  }\n}\n# list Speakeasy\\electron dirs\nWrite-Host \"`nSpeakeasy\\electron children:\"\ncmd /c \"dir /b C:\\Users\\justi\\Desktop\\Speakeasy\\electron\"\nWrite-Host \"`npython-pal children:\"\ncmd /c \"dir /b C:\\Users\\justi\\Desktop\\python-pal\"\nWrite-Host \"`nGRR children:\"\ncmd /c \"dir /b C:\\Users\\justi\\Desktop\\green-rack-runner\"\nWrite-Host \"`nGRR\\app children:\"\ncmd /c \"dir /b C:\\Users\\justi\\Desktop\\green-rack-runner\\app\"\n"
+title: "Size known large subdirs still on C:"
+status: failed   
+started_at: 2026-08-07T12:53:08.116Z
+running_for_ms: 164511   
+---
+    38.1 MB  C:\Users\justi\Desktop\Speakeasy\electron\dist
+   694.4 MB  C:\Users\justi\Desktop\Speakeasy\electron\build
+
+---
+exit_code: 4294967295
+elapsed_ms: 164510
+ended_at: 2026-08-07T12:55:52.626Z
+---

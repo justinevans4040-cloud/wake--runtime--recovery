@@ -1,0 +1,32 @@
+---
+pid: 2728
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\npython -c @\"\nimport os, sys, traceback\nsys.path.insert(0,'odin_lineforge')\nos.environ['ODIN_TEST_MODE']='1'\nimport ODIN_LINEFORGE_CORE as c\n# Probe raven watch\ntry:\n  r = c.run_raven_watch('mlb')\n  print('raven', {k:r.get(k) for k in list(r)[:20]})\nexcept Exception as e:\n  print('raven fail', e)\n# Try insert what quant might insert - run quant in-process briefly with logging\ntry:\n  q = c.run_mlb_quant_pipeline('', 'prematch')\n  print('quant', q.get('status'), q.get('reason_codes'), q.get('error'), str(q)[:500])\nexcept Exception as e:\n  traceback.print_exc()\n\"@\n"
+started_at: 2026-07-25T02:04:15.518Z
+running_for_ms: 45060    
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+raven fail invalid raven alert shape
+Traceback (most recent call last):
+  File "<string>", line 13, in <module>
+  File "C:\Users\justi\Desktop\Odin LineForge\odin_lineforge\ODIN_LINEFORGE_CORE.py", line 12478, in run_mlb_quant_pipeline
+    raven = run_raven_watch("mlb")
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\Desktop\Odin LineForge\odin_lineforge\ODIN_LINEFORGE_CORE.py", line 9662, in run_raven_watch
+    created += int(_raven_insert_alert(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\Desktop\Odin LineForge\odin_lineforge\ODIN_LINEFORGE_CORE.py", line 9384, in _raven_insert_alert
+    connection.execute("""
+sqlite3.IntegrityError: invalid raven alert shape
+
+---
+exit_code: 0
+elapsed_ms: 45609
+ended_at: 2026-07-25T02:05:01.127Z
+---

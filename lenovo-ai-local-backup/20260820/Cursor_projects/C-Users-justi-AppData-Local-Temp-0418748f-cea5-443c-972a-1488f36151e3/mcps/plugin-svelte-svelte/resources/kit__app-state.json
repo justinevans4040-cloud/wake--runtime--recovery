@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-state.md",
+  "name": "kit/$app-state",
+  "description": "routing, navigation, multi-page apps, loading states, url parameters, form handling, error states, version updates, page metadata, shallow routing"
+}

@@ -1,0 +1,33 @@
+---
+pid: 25712
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "for ($i=1; $i -le 12; $i++) { $b = gh api repos/justinevans4040-cloud/wakecodex/pages/builds --jq \".[0].status\" 2>$null; Write-Host \"try $i status=$b\"; if ($b -eq \"built\") { break }; Start-Sleep -Seconds 10 }; curl.exe -sI \"https://justinevans4040-cloud.github.io/wakecodex/forgefront-systems/terminal-forge.html\" | Select-Object -First 6; curl.exe -sL \"https://justinevans4040-cloud.github.io/wakecodex/forgefront-systems/products.html\" | findstr /c:\"id:'terminal-forge'\""
+title: "Poll Pages until built then verify URLs"
+status: failed   
+started_at: 2026-08-06T11:05:19.407Z
+running_for_ms: 129813   
+---
+try 1 status=building
+try 2 status=building
+try 3 status=building
+try 4 status=building
+try 5 status=building
+try 6 status=building
+try 7 status=building
+try 8 status=building
+try 9 status=building
+try 10 status=building
+try 11 status=building
+try 12 status=building
+HTTP/1.1 404 Not Found
+Connection: keep-alive
+Content-Length: 9379
+Server: GitHub.com
+Content-Type: text/html; charset=utf-8
+Access-Control-Allow-Origin: *
+
+---
+exit_code: 1
+elapsed_ms: 129813
+ended_at: 2026-08-06T11:07:29.220Z
+---

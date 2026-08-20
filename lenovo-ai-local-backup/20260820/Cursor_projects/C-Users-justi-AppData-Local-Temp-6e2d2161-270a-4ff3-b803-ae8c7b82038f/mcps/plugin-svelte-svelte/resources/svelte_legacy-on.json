@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-on.md",
+  "name": "svelte/legacy-on",
+  "description": "legacy mode, event handling, button clicks, forms, user interactions, component communication, event forwarding, event modifiers"
+}

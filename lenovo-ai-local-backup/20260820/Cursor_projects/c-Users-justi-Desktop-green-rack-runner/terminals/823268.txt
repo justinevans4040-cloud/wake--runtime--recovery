@@ -1,0 +1,59 @@
+---
+pid: 23680
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Write-Host \"C free:\" ([math]::Round((Get-Volume C).SizeRemaining/1GB,2)) \"GB\"\nWrite-Host \"D free:\" ([math]::Round((Get-Volume D).SizeRemaining/1GB,2)) \"GB\"\nWrite-Host \"`n=== running ===\"\nGet-CimInstance Win32_Process -Filter \"Name='robocopy.exe'\" -EA SilentlyContinue | Select-Object ProcessId, @{N='Cmd';E={$_.CommandLine.Substring(0,[Math]::Min(120,$_.CommandLine.Length))}} | Format-List\nGet-Process tar,ssh -EA SilentlyContinue | Format-Table Id,ProcessName -AutoSize\nWrite-Host \"`n=== D offload ===\"\ncmd /c \"dir /b D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\desktop-apps 2>nul\"\ncmd /c \"dir /b D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\store-builds 2>nul\"\ncmd /c \"dir /b D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\other-desktop 2>nul\"\ncmd /c \"dir /b D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\partner-center-packs 2>nul\"\nWrite-Host \"`n=== offload job tail ===\"\nGet-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-green-rack-runner\\terminals\\823264.txt\" -Tail 12\nWrite-Host \"`n=== Desktop still there ===\"\ncmd /c \"dir /b /ad C:\\Users\\justi\\Desktop\"\n"
+title: "Check offload ETA status and free space"
+status: succeeded
+started_at: 2026-08-07T12:57:19.358Z
+running_for_ms: 137889   
+---
+C free: 20.38 GB
+D free: 39.72 GB
+
+=== running ===
+
+=== D offload ===
+python-pal
+terminal-forge
+green-rack-runner
+Speakeasy
+Speakeasy-build-130
+Speakeasy-build-tilefix
+python-pal-release-clean
+python-pal-release-v2
+ATHERE_MESH_CONSOLIDATION
+Sovereign_Releases
+Python-Pal-DRAG-INTO-PARTNER-CENTER
+Green-Rack-Runner-DRAG-INTO-PARTNER-CENTER
+
+=== offload job tail ===
+  exit=1
+
+==== 3) OTHER DESKTOP HEAVIES ====
+COPY ATHERE_MESH_CONSOLIDATION
+  exit=1
+COPY Sovereign_Releases
+
+---
+exit_code: 4294967295
+elapsed_ms: 2352256
+ended_at: 2026-08-07T12:59:14.238Z
+---
+
+=== Desktop still there ===
+ATHERE_MESH_CONSOLIDATION
+green-rack-runner
+python-pal
+Screenshots
+Sovereign_Releases
+Speakeasy
+SpeakEasy-CERT-REPORT
+terminal-forge
+WAKE_Registry
+_TEMP_PULLS
+
+---
+exit_code: 0
+elapsed_ms: 137888
+ended_at: 2026-08-07T12:59:37.246Z
+---

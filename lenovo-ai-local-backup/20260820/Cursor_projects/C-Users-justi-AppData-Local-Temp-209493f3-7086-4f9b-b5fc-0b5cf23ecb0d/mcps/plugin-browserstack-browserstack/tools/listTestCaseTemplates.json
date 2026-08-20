@@ -1,0 +1,18 @@
+{
+  "name": "listTestCaseTemplates",
+  "description": "List test-case templates with their numeric template_id. Use the id with createTestCase to apply a custom template (the 'template' slug only selects system templates).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "description": "Case-insensitive substring filter on template name.",
+        "type": "string"
+      }
+    },
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

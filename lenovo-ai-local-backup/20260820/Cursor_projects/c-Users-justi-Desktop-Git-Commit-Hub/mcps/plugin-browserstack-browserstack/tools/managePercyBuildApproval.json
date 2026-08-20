@@ -1,0 +1,31 @@
+{
+  "name": "managePercyBuildApproval",
+  "description": "Approve or reject a Percy build",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "buildId": {
+        "type": "string",
+        "description": "The ID of the Percy build to approve or reject."
+      },
+      "action": {
+        "type": "string",
+        "enum": [
+          "approve",
+          "unapprove",
+          "reject"
+        ],
+        "description": "The action to perform on the Percy build."
+      }
+    },
+    "required": [
+      "buildId",
+      "action"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

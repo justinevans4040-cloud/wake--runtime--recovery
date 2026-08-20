@@ -1,0 +1,29 @@
+---
+pid: 17504
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Google Drive + OneDrive: list candidate paths by content-ish names first, then deeper search\n# rclone can search with --include; also dump file lists for content keywords in path AND we'll fetch promising docs\n$out = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\00_INDEX'\nNew-Item -ItemType Directory -Force -Path $out | Out-Null\n\nWrite-Host '=== GDRIVE path-keyword listing (first pass; content fetch follows) ==='\n# Broad path filter — still only a lead list; content verify on copy\n$filters = '*athere*','*aether*','*titan*','*houston*','*forgefront*','*miss*vale*','*vale*prime*','*wlm*','*wake*mesh*','*decentralize*ai*','*positronic*','*resonance*'\n$glist = Join-Path $out 'GDRIVE_PATH_LEADS_20260727.txt'\nRemove-Item $glist -Force -EA SilentlyContinue\nforeach ($f in $filters) {\n  Write-Host \"gdrive filter $f\"\n  rclone lsf \"gdrive:\" --recursive --files-only --include $f 2>$null | ForEach-Object { \"$_\" } | Add-Content $glist\n}\n# Dedup\nif (Test-Path $glist) {\n  $u = Get-Content $glist | Sort-Object -Unique\n  $u | Set-Content $glist\n  Write-Host \"gdrive unique path leads: $($u.Count)\"\n}\n\nWrite-Host '=== ONEDRIVE path-keyword listing ==='\n$olist = Join-Path $out 'ONEDRIVE_PATH_LEADS_20260727.txt'\nRemove-Item $olist -Force -EA SilentlyContinue\nforeach ($f in $filters) {\n  Write-Host \"onedrive filter $f\"\n  rclone lsf \"onedrive:\" --recursive --files-only --include $f 2>$null | ForEach-Object { \"$_\" } | Add-Content $olist\n}\nif (Test-Path $olist) {\n  $u2 = Get-Content $olist | Sort-Object -Unique\n  $u2 | Set-Content $olist\n  Write-Host \"onedrive unique path leads: $($u2.Count)\"\n}\n"
+title: "List gdrive/onedrive path leads for mesh IP"
+status: running  
+started_at: 2026-07-27T16:35:17.292Z
+running_for_ms: 6054697  
+---
+=== GDRIVE path-keyword listing (first pass; content fetch follows) ===
+gdrive filter *athere*
+gdrive filter *aether*
+gdrive filter *titan*
+gdrive filter *houston*
+gdrive filter *forgefront*
+gdrive filter *miss*vale*
+gdrive filter *vale*prime*
+gdrive filter *wlm*
+gdrive filter *wake*mesh*
+gdrive filter *decentralize*ai*
+gdrive filter *positronic*
+gdrive filter *resonance*
+gdrive unique path leads: 32
+=== ONEDRIVE path-keyword listing ===
+onedrive filter *athere*
+onedrive filter *aether*
+onedrive filter *titan*
+onedrive filter *houston*
+onedrive filter *forgefront*

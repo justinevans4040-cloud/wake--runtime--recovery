@@ -1,0 +1,20 @@
+{
+  "name": "slack_search_emojis",
+  "description": "Search custom emojis available in this workspace by name. Useful for discovering workspace-specific emojis related to a topic, or checking if a custom emoji exists when unsure. Standard Unicode emojis (e.g., :thumbsup:, :heart:) are always available and don't need to be searched.\n\nA query is required. Supports comma-separated terms to search for multiple emojis at once (e.g., \"partyblob,shipit,taco\"). Each term is matched as a case-insensitive substring against emoji names. Returns up to 200 results. Alias emojis point to another emoji (e.g., :shipit: is an alias for :squirrel:).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "Search emoji names by case-insensitive substring match. Supports comma-separated terms (e.g., \"party,wave,rocket\")."
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "plugin": "slack",
+  "marketplace": "cursor-public",
+  "pluginId": "674",
+  "marketplaceId": "34"
+}

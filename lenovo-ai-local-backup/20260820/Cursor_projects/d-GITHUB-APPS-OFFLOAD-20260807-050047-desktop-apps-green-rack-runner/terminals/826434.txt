@@ -1,0 +1,27 @@
+---
+pid: 20948
+cwd: "C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-appx-build"
+command: "# Find JDK / Android build tools\n@(\n  \"C:\\Program Files\\Android\\Android Studio\\jbr\\bin\\java.exe\",\n  \"C:\\Program Files\\Java\",\n  \"C:\\Program Files\\Microsoft\\jdk*\",\n  \"C:\\Users\\justi\\AppData\\Local\\Programs\\Eclipse Adoptium\",\n  \"D:\\AndroidSDK\\cmdline-tools\",\n  \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\\build-tools\"\n) | ForEach-Object { Get-Item $_ -EA SilentlyContinue | Select-Object FullName }\nGet-ChildItem \"C:\\Program Files\\Android\\Android Studio\\jbr\\bin\\java.exe\" -EA SilentlyContinue\nGet-ChildItem \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\\build-tools\" -EA SilentlyContinue | Select-Object Name\nGet-ChildItem \"D:\\AndroidSDK\\build-tools\" -EA SilentlyContinue | Select-Object Name\n# existing keystore?\nGet-ChildItem \"C:\\Users\\justi\",\"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\" -Recurse -Include *.jks,*.keystore -EA SilentlyContinue 2>$null | Select-Object -First 15 FullName\n"
+title: "Locate JDK, build-tools, and keystores"
+status: failed   
+started_at: 2026-08-07T16:57:55.733Z
+running_for_ms: 124560   
+---
+
+FullName                                                                                
+--------                                                                                
+D:\AndroidSDK\cmdline-tools                                                             
+C:\Users\justi\AppData\Local\Android\Sdk\build-tools                                    
+                                                                                        
+                                                                                        
+C:\Users\justi\.android\debug.keystore                                                  
+C:\Users\justi\Documents\antigravity\keen-hubble\python-pal\android\app\release.keystore
+C:\Users\justi\Documents\antigravity\keen-hubble\Toms-Internet-Guide\toms-internet-gu...
+C:\Users\justi\Documents\antigravity\keen-hubble\wake-engine-v6\android\app\release.k...
+C:\Users\justi\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\keystore\speakeasy...
+
+---
+exit_code: 4294967295
+elapsed_ms: 124559
+ended_at: 2026-08-07T17:00:00.292Z
+---

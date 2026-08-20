@@ -1,0 +1,30 @@
+---
+pid: 22604
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "echo '---ubuntu redis---'; ssh -o BatchMode=yes -o ConnectTimeout=8 the_founder@ichabodcrane \"systemctl is-active redis-server 2>/dev/null; redis-cli ping 2>/dev/null; ss -ltnp | grep 6379 || netstat -ltnp 2>/dev/null | grep 6379\"; echo '---s24 ssh 8022---'; ssh -o BatchMode=yes -o ConnectTimeout=6 -o StrictHostKeyChecking=accept-new -p 8022 u0_aXXX@100.83.225.17 \"echo hi\" 2>&1 | Select-Object -First 5; echo '---port scan s24---'; foreach ($p in 22,8022,6379,8080) { $r = Test-NetConnection -ComputerName 100.83.225.17 -Port $p -WarningAction SilentlyContinue; \"$p open=$($r.TcpTestSucceeded)\" }"
+title: "Check Ubuntu Redis and S24 SSH/Redis ports"
+status: failed   
+started_at: 2026-08-13T01:09:19.744Z
+running_for_ms: 32802    
+---
+---ubuntu redis---
+failed
+---s24 ssh 8022---
+ssh : u0_aXXX@100.83.225.17: Permission denied (publickey,password,keyboard-interactive).
+At C:\Users\justi\AppData\Local\Temp\ps-script-f3cd190b-cbd6-4ee7-a8b2-d13ff2140a7f.ps1:90 char:260
++ ... h 8022---'; ssh -o BatchMode=yes -o ConnectTimeout=6 -o StrictHostKey ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (u0_aXXX@100.83....d-interactive).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+---port scan s24---
+22 open=False
+8022 open=True
+6379 open=False
+8080 open=True
+
+---
+exit_code: 255
+elapsed_ms: 32802
+ended_at: 2026-08-13T01:09:52.546Z
+---

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/project-types.md",
+  "name": "kit/project-types",
+  "description": "deployment, project setup, choosing adapters, ssg, spa, ssr, serverless, mobile apps, desktop apps, pwa, offline apps, browser extensions, separate backend, docker containers"
+}

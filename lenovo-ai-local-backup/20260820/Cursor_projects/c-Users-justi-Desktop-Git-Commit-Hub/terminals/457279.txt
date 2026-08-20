@@ -1,0 +1,16 @@
+---
+pid: 24452
+cwd: "C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan"
+command: "$env:REDIS_EMBEDDED='1'; $env:PORT='5050'; corepack pnpm --filter @athere/api-server exec tsx src/index.ts"
+title: "Start Titan API+UI on port 5050"
+status: failed   
+started_at: 2026-07-27T19:34:43.033Z
+running_for_ms: 1656400  
+---
+[athere-titan] api+ui on http://127.0.0.1:5050 fabric=embedded bus=on ui=/
+
+---
+exit_code: 4294967295
+elapsed_ms: 1656400
+ended_at: 2026-07-27T20:02:19.433Z
+---

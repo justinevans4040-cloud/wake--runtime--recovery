@@ -1,0 +1,20 @@
+---
+pid: 19952
+cwd: "C:\\Users\\justi\\Desktop\\python-pal"
+command: "cd \"C:\\Users\\justi\\Desktop\\python-pal\"; npm run preview -- --host 127.0.0.1 --port 4173"
+title: "Start Vite preview for screenshot capture"
+status: failed   
+started_at: 2026-08-06T06:38:46.610Z
+running_for_ms: 7345310  
+---
+
+> python-pal@1.1.2 preview
+> vite preview --host 127.0.0.1 --port 4173
+
+  ➜  Local:   http://127.0.0.1:4173/
+
+---
+exit_code: 4294967295
+elapsed_ms: 7345309
+ended_at: 2026-08-06T08:41:11.919Z
+---

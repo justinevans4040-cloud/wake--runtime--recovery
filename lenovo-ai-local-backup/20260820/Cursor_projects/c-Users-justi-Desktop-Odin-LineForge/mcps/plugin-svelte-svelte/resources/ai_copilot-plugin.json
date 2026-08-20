@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://ai/copilot-plugin.md",
+  "name": "ai/copilot-plugin",
+  "description": "use title and path to estimate use case"
+}

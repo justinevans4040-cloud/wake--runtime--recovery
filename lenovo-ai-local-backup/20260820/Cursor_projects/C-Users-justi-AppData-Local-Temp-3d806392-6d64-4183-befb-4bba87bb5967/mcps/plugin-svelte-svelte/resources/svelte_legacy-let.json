@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-let.md",
+  "name": "svelte/legacy-let",
+  "description": "migration, legacy svelte projects, upgrading from svelte 4, understanding old reactivity, maintaining existing code, learning runes differences"
+}

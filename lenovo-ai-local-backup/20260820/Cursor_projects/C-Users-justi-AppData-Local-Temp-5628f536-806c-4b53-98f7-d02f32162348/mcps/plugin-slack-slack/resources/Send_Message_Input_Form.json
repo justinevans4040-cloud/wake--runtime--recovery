@@ -1,0 +1,6 @@
+{
+  "uri": "ui://send-message-input.html",
+  "name": "Send Message Input Form",
+  "description": "Input form for sending Slack messages with To and Message fields",
+  "mimeType": "text/html;profile=mcp-app"
+}

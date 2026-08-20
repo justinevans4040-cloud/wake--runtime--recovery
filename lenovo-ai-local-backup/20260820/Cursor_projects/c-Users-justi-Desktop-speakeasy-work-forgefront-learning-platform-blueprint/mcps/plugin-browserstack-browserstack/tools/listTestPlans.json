@@ -1,0 +1,25 @@
+{
+  "name": "listTestPlans",
+  "description": "List test plans in a BrowserStack Test Management project. Returns each plan's identifier (TP-*), name, status, description, dates, and active/closed test-run counts. Supports pagination.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project to fetch test plans from (starts with PR- followed by a number)."
+      },
+      "p": {
+        "description": "Page number.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "project_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

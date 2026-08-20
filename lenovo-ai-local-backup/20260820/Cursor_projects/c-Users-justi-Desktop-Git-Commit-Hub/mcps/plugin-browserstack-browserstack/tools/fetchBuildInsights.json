@@ -1,0 +1,21 @@
+{
+  "name": "fetchBuildInsights",
+  "description": "Fetches insights about a BrowserStack build by combining build details and quality gate results.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "buildId": {
+        "type": "string",
+        "description": "The build UUID of the BrowserStack build"
+      }
+    },
+    "required": [
+      "buildId"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

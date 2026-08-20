@@ -1,0 +1,48 @@
+{
+  "name": "atlas-local-list-deployments",
+  "description": "List MongoDB Atlas local deployments",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "number"
+      },
+      "deployments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            },
+            "mongodbVersion": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "state",
+            "mongodbVersion"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "count",
+      "deployments"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ads_search_icons",
+  "description": "Searches the bundled Atlassian Design System **icon** catalog. Returns JSON with **componentName**, **package**, and **usage** for each match.\n\nWHEN TO USE:\n**Choosing an icon** for a control, nav item, empty state, or illustration—find `@atlaskit/icon` import paths and usage notes. Prefer `ads_plan` when you also need tokens and components together.\n\nExample:\n```tsx\nimport AddIcon from '@atlaskit/icon/core/add';\n<AddIcon label=\"Add work item\" size=\"small\" />\n```",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "terms": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Required: one or more terms; fuzzy match on icon **componentName**, **iconName**, **keywords**, **categorization**, **type**, and **usage**. Example: `[\"search\", \"folder\", \"user\"]`."
+      },
+      "limit": {
+        "type": "number",
+        "default": 2,
+        "description": "Max matches **per term** (default 2)."
+      }
+    },
+    "required": [
+      "terms"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

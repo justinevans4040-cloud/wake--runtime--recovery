@@ -1,0 +1,67 @@
+{
+  "name": "aggregate-db",
+  "description": "Run an aggregation against a MongoDB database",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "connectionId": {
+        "type": "string"
+      },
+      "database": {
+        "type": "string"
+      },
+      "pipeline": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": {}
+        }
+      },
+      "responseBytesLimit": {
+        "default": 1048576,
+        "type": "number"
+      }
+    },
+    "required": [
+      "connectionId",
+      "database",
+      "pipeline"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "documents": {
+        "type": "array",
+        "items": {}
+      },
+      "aggResultsCount": {
+        "type": "number"
+      },
+      "appliedLimits": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "config.maxDocumentsPerQuery",
+            "config.maxBytesPerQuery",
+            "tool.responseBytesLimit"
+          ]
+        }
+      }
+    },
+    "required": [
+      "documents",
+      "appliedLimits"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

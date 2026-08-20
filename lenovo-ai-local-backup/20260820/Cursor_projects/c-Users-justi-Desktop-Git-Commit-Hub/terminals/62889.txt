@@ -1,0 +1,37 @@
+---
+pid: 24020
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\npython -c @\"\nimport os, sys, json\nsys.path.insert(0,'odin_lineforge')\nos.environ['ODIN_TEST_MODE']='1'\nimport ODIN_LINEFORGE_CORE as c\nprint('local today', c.operator_local_today())\nprint('utc now', __import__('datetime').datetime.now(__import__('datetime').timezone.utc))\n# Run quant for the slate that actually has games\nq = c.run_mlb_quant_pipeline('2026-07-25', 'prematch')\nprint('quant25', q.get('status'), 'pick_cards', q.get('pick_cards'), 'reasons', (q.get('reason_codes') or [])[:8])\nfuel = c._live_forge_fuel_state('mlb', '2026-07-25')\nprint('fuel25', fuel)\nbuilt = c.build_mlb_parlay_picker(slate_date='2026-07-25', include_props=False, leg_counts=list(range(2,10)))\nprint('cands', built.get('candidate_legs'), 'tickets', len(built.get('tickets') or []))\n# compile with explicit date\ncomp = c.odin_compile_daily_picks('mlb', date='2026-07-25', fast=True)\nprint('compile', comp.get('status'), comp.get('pick_count'), comp.get('ready'))\nwith c.sports_db_connection() as conn:\n  print('open count', conn.execute(\\\"SELECT COUNT(*) FROM quant_pick_cards WHERE sport='mlb' AND status='OPEN'\\\").fetchone()[0])\n  for r in conn.execute(\\\"SELECT event_key, selection, edge_probability, risk_status FROM quant_pick_cards WHERE sport='mlb' AND status='OPEN'\\\"):\n    print(dict(r))\n\"@\n"
+started_at: 2026-07-25T02:08:31.942Z
+running_for_ms: 215403   
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+local today 2026-07-24
+utc now 2026-07-25 02:08:34.229867+00:00
+quant25 QUANT_PIPELINE_READY pick_cards 10 reasons ['BOX_SCORE_INCOMPLETE:401816100', 'BOX_SCORE_INCOMPLETE:401816144', 'BOX_SCORE_INCOMPLETE:401816157', 'BOX_SCORE_INCOMPLETE:401816201', 'BOX_SCORE_INCOMPLETE:401816204', 'MLB_FREE_CONTEXT_REQUIRED', 'MLB_MARKET_BACKTEST_REQUIRED', 'MLB_MARKET_PROFIT_NOT_PROVEN']
+fuel25 {'ready': True, 'odds_rows': 714, 'open_cards': 10, 'events_today': 15, 'active_pregame_count': 15, 'active_board_count': 15, 'detail': 'Live fuel: 10 OPEN scored cards + 714 recent odds rows.', 'reason_codes': ['LIVE_OPEN_CARDS']}
+cands 10 tickets 8
+compile MLB_PARLAY_PICKS_READY 8 True
+open count 10
+{'event_key': 'mlb|2026-07-25|sanfranciscogiants|losangelesangels', 'selection': 'San Francisco Giants', 'edge_probability': 0.027388901094362983, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|detroittigers|kansascityroyals', 'selection': 'Detroit Tigers', 'edge_probability': 0.04274842233732856, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|texasrangers|seattlemariners', 'selection': 'Seattle Mariners', 'edge_probability': 0.03772624607329844, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|milwaukeebrewers|coloradorockies', 'selection': 'Colorado Rockies', 'edge_probability': 0.032584162184733534, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|stlouiscardinals|cincinnatireds', 'selection': 'Cincinnati Reds', 'edge_probability': 0.049412999999999985, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|baltimoreorioles|atlantabraves', 'selection': 'Baltimore Orioles', 'edge_probability': 0.0603642459300312, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|washingtonnationals|arizonadiamondbacks', 'selection': 'Arizona Diamondbacks', 'edge_probability': 0.05549300611113206, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|newyorkmets|losangelesdodgers', 'selection': 'New York Mets', 'edge_probability': 0.0898087654206331, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|minnesotatwins|athletics', 'selection': 'Minnesota Twins', 'edge_probability': 0.13813477261321538, 'risk_status': 'THREAD_CUT'}
+{'event_key': 'mlb|2026-07-25|bostonredsox|torontobluejays', 'selection': 'Boston Red Sox', 'edge_probability': 0.2318048695652174, 'risk_status': 'THREAD_CUT'}
+
+---
+exit_code: 0
+elapsed_ms: 219881
+ended_at: 2026-07-25T02:12:11.823Z
+---

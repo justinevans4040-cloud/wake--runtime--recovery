@@ -1,0 +1,25 @@
+---
+pid: 43200
+cwd: "C:\\Users\\justi"
+command: "Start-Sleep -Seconds 40\nWrite-Host (\"C_FREE_GB=\" + [math]::Round((Get-PSDrive C).Free/1GB,1))\n@(\n  '.gradle','.android','scoop','Apple','iCloudPhotos','CrossDevice','WORKSPACE'\n) | ForEach-Object {\n  $p = \"C:\\Users\\justi\\$_\"\n  $ex = Test-Path $p\n  $j = $false\n  if ($ex) { $j = ((Get-Item $p).Attributes.ToString() -match 'ReparsePoint') }\n  \"$_ exists=$ex junction=$j\"\n}\nTest-Path 'C:\\hiberfil.sys'\nGet-ChildItem 'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW' | Select-Object Name"
+title: "Recheck move progress and junctions"
+status: succeeded
+started_at: 2026-08-20T00:37:12.293Z
+running_for_ms: 43447    
+---
+C_FREE_GB=39
+.gradle exists=True junction=False
+.android exists=True junction=False
+scoop exists=True junction=False
+Apple exists=True junction=False
+iCloudPhotos exists=True junction=False
+CrossDevice exists=True junction=False
+WORKSPACE exists=True junction=False
+True
+
+
+---
+exit_code: 0
+elapsed_ms: 43446
+ended_at: 2026-08-20T00:37:55.739Z
+---

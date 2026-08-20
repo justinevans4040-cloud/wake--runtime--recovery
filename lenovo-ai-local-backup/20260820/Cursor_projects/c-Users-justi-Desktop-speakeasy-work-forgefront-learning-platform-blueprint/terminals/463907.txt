@@ -1,0 +1,57 @@
+---
+pid: 113960
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder\\examples\\ai-ml"
+command: "cd \"C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder\"; node scripts/generate-app-ico.mjs; cd examples\\ai-ml; npm run pack:win:smoke"
+title: "Regenerate 256 ICO and retry pack smoke"
+status: succeeded
+started_at: 2026-08-12T01:29:32.823Z
+running_for_ms: 42182    
+---
+wrote templates/subject-app/assets/icons/app.ico (270398 bytes)
+wrote examples/ai-ml/assets/icons/app.ico (270398 bytes)
+wrote examples/smoke-app/assets/icons/app.ico (270398 bytes)
+wrote examples/data-analytics/assets/icons/app.ico (270398 bytes)
+
+> ai-ml-app@0.1.0 pack:win:smoke
+> npm run build && electron-builder --win nsis --dir --config electron-builder.json
+
+
+> ai-ml-app@0.1.0 build
+> tsc -b && vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 68 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:  0.29 kB
+dist/assets/index-CmnPMxh3.css    3.61 kB │ gzip:  1.30 kB
+dist/assets/index-CPEcid-q.js   268.99 kB │ gzip: 81.38 kB
+✓ built in 921ms
+  • electron-builder  version=25.1.8 os=10.0.26200
+  • loaded configuration  file=C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\electron-builder.json
+  • executing @electron/rebuild  electronVersion=34.3.0 arch=x64 buildFromSource=false appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=win32 arch=x64 electron=34.3.0 appOutDir=release\win-unpacked
+  • updating asar integrity executable resource  executablePath=release\win-unpacked\AI  ML.exe
+  • signing with signtool.exe  path=release\win-unpacked\AI  ML.exe
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+  • building        target=nsis file=release\AI  ML Setup 0.1.0.exe archs=x64 oneClick=false perMachine=false
+  • downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.1/nsis-3.0.4.1.7z size=1.3 MB parts=1
+  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.1/nsis-3.0.4.1.7z duration=686ms
+  • signing with signtool.exe  path=release\win-unpacked\resources\elevate.exe
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+  • downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z size=731 kB parts=1
+  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z duration=605ms
+  • signing with signtool.exe  path=release\__uninstaller-nsis-ai-ml-app.exe
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+  • signing with signtool.exe  path=release\AI  ML Setup 0.1.0.exe
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+  • building block map  blockMapFile=release\AI  ML Setup 0.1.0.exe.blockmap
+
+---
+exit_code: 0
+elapsed_ms: 42182
+ended_at: 2026-08-12T01:30:15.005Z
+---

@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd.exe /c \"scp -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=30 C:\\Users\\justi\\AppData\\Local\\Temp\\ff_focus_content_hash.py the_founder@100.77.131.28:/tmp/ff_focus_content_hash.py && echo SCP_OK || echo SCP_FAIL & ssh -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes -o ConnectTimeout=30 the_founder@100.77.131.28 python3 /tmp/ff_focus_content_hash.py > D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt 2>&1 & echo SSH_DONE EXIT=%ERRORLEVEL% & echo ===SUMMARY=== & findstr /i /c:\\\"unique_sha256\\\" /c:\\\"UNIQUE\\\" /c:\\\"sha256\\\" /c:\\\"target\\\" D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt & echo ===FILE_HEAD=== & more +0 < D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt\""
+title: "Full SCP+SSH hash pipeline background"
+status: failed   
+started_at: 2026-08-16T13:14:48.790Z
+running_for_ms: 13       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 13
+ended_at: 2026-08-16T13:14:48.803Z
+---

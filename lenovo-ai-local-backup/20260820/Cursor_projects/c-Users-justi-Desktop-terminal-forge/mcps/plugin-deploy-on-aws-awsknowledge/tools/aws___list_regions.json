@@ -1,0 +1,12 @@
+{
+  "name": "aws___list_regions",
+  "description": "Retrieve a list of all AWS regions.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "deploy-on-aws",
+  "marketplace": "cursor-public",
+  "pluginId": "650",
+  "marketplaceId": "34"
+}

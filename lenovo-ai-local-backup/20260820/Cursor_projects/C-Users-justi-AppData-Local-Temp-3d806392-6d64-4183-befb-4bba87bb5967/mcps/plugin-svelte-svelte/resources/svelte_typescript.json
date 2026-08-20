@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/typescript.md",
+  "name": "svelte/typescript",
+  "description": "typescript setup, type safety, component props typing, generic components, wrapper components, dom type augmentation, project configuration"
+}

@@ -1,0 +1,24 @@
+---
+pid: 26672
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "npm run dev"
+started_at: 2026-07-25T03:56:11.470Z
+running_for_ms: 350613   
+---
+
+> crave-it-create-it@0.2.0 dev
+> node scripts/dev.mjs
+
+Fleet API running at http://localhost:8788
+Website running at http://localhost:4173
+Error: Invalid JSON request body.
+    at IncomingMessage.<anonymous> (file:///C:/Users/justi/Desktop/Crave-It-Create-It/crave-it-create-it/services/api/server.mjs:68:22)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+---
+exit_code: 4294967295
+elapsed_ms: 352660
+ended_at: 2026-07-25T04:02:04.130Z
+---

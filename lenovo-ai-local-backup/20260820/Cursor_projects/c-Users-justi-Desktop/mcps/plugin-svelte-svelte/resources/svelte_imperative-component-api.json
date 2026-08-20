@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/imperative-component-api.md",
+  "name": "svelte/imperative-component-api",
+  "description": "project setup, client-side rendering, server-side rendering, ssr, hydration, testing, programmatic component creation, tooltips, dynamic mounting"
+}

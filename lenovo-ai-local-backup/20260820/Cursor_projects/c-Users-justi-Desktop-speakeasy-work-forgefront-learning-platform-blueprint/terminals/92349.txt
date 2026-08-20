@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd.exe /c \"echo START> C:\\Users\\justi\\Desktop\\_tig-run.log & gh release list -R justinevans4040-cloud/toms-internet-guide >> C:\\Users\\justi\\Desktop\\_tig-run.log 2>&1 & echo ---VIEW--- >> C:\\Users\\justi\\Desktop\\_tig-run.log & gh release view -R justinevans4040-cloud/toms-internet-guide --json tagName,name,assets >> C:\\Users\\justi\\Desktop\\_tig-run.log 2>&1 & echo ---API--- >> C:\\Users\\justi\\Desktop\\_tig-run.log & gh api repos/justinevans4040-cloud/toms-internet-guide/releases >> C:\\Users\\justi\\Desktop\\_tig-releases.json 2>> C:\\Users\\justi\\Desktop\\_tig-run.log & echo ---DIRTOM--- >> C:\\Users\\justi\\Desktop\\_tig-run.log & dir /s /b D:\\LENOVO_C_OFFLOAD\\FROM_C\\*tom* >> C:\\Users\\justi\\Desktop\\_tig-run.log 2>&1 & echo ---APK--- >> C:\\Users\\justi\\Desktop\\_tig-apk-find.txt & for /d %D in (D:\\LENOVO_C_OFFLOAD\\FROM_C\\*tom*) do @dir /s /b %D\\*.apk >> C:\\Users\\justi\\Desktop\\_tig-apk-find.txt 2>nul & for /d %D in (D:\\LENOVO_C_OFFLOAD\\FROM_C\\*Tom*) do @dir /s /b %D\\*.apk >> C:\\Users\\justi\\Desktop\\_tig-apk-find.txt 2>nul & dir /s /b D:\\LENOVO_C_OFFLOAD\\FROM_C\\*.apk 2>nul | findstr /i tom >> C:\\Users\\justi\\Desktop\\_tig-apk-find.txt & echo DONE>> C:\\Users\\justi\\Desktop\\_tig-run.log\""
+title: "Background cmd: releases + local APK hunt"
+status: failed   
+started_at: 2026-08-16T12:00:40.001Z
+running_for_ms: 13       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 13
+ended_at: 2026-08-16T12:00:40.014Z
+---

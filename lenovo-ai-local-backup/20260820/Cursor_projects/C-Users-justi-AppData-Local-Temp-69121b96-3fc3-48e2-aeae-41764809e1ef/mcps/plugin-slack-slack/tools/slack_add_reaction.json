@@ -1,0 +1,30 @@
+{
+  "name": "slack_add_reaction",
+  "description": "Adds a reaction (emoji) to a Slack message.\n\nRequires the channel_id and message_ts of the target message, plus the emoji name without colons (e.g. \"thumbsup\", \"eyes\", \"white_check_mark\"). Adding a duplicate reaction succeeds silently.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "channel_id": {
+        "type": "string",
+        "description": "The ID of the channel containing the message"
+      },
+      "message_ts": {
+        "type": "string",
+        "description": "Timestamp of the message to react to"
+      },
+      "emoji": {
+        "type": "string",
+        "description": "Reaction (emoji) name without colons"
+      }
+    },
+    "required": [
+      "channel_id",
+      "message_ts",
+      "emoji"
+    ]
+  },
+  "plugin": "slack",
+  "marketplace": "cursor-public",
+  "pluginId": "674",
+  "marketplaceId": "34"
+}

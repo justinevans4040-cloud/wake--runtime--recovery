@@ -1,0 +1,16 @@
+---
+pid: 101436
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "npx electron ."
+title: "Open AI/ML Electron window on Vite"
+status: failed   
+started_at: 2026-08-17T20:20:10.616Z
+running_for_ms: 3319789  
+---
+
+
+---
+exit_code: 4294967295
+elapsed_ms: 3319789
+ended_at: 2026-08-17T21:15:30.405Z
+---

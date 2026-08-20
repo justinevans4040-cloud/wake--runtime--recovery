@@ -1,0 +1,28 @@
+{
+  "name": "slack_create_conversation",
+  "description": "Create a channel, DM, or group DM. Returns a channel_id for use with slack_send_message, slack_send_message_draft, or slack_schedule_message. If a user asks to message people and no channel exists, use this tool only if the user allows it.\n\nTwo modes:\n- Channel: provide `channel_name` (optionally `is_private`, `user_ids` to invite)\n- DM/MPDM: provide only `user_ids` (1 user=DM, 2-8 users=group DM, caller auto-included)\n\nArgs:\n\tchannel_name (Optional[str]): Channel name (lowercase, hyphens, max 80 chars). Auto-sanitized.\n\tis_private (Optional[bool]): Private channel. Only with channel_name. Default: false.\n\tuser_ids (Optional[list[str]]): For DM/MPDM: max 8 user IDs. For channel invite: up to 1000.\n\nExamples:\n\tDM: slack_create_conversation(user_ids=[\"U123\"])\n\tGroup DM: slack_create_conversation(user_ids=[\"U123\",\"U456\"])\n\tChannel: slack_create_conversation(channel_name=\"project-x\")\n\tChannel+invite: slack_create_conversation(channel_name=\"project-x\", user_ids=[\"U123\",\"U456\"])\n\nNote: If inviting users to a channel fails, ask the user to manually add them via the Slack UI — there is no separate invite tool available.\n\nErrors: invalid_arguments, user_not_found, name_taken, restricted_action, cannot_dm_bot, too_many_users",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "user_ids": {
+        "type": "array",
+        "description": "User IDs. For DM/MPDM (no channel_name): 1=DM, 2-8=group DM. For channel creation: users to invite (up to 1000).",
+        "items": {
+          "type": "string"
+        }
+      },
+      "channel_name": {
+        "type": "string",
+        "description": "Name for the new channel. If provided, creates a channel instead of a DM/MPDM. Lowercase, no spaces (use hyphens), max 80 chars."
+      },
+      "is_private": {
+        "type": "boolean",
+        "description": "If true, creates a private channel. Only used with channel_name. Default: false."
+      }
+    }
+  },
+  "plugin": "slack",
+  "marketplace": "cursor-public",
+  "pluginId": "674",
+  "marketplaceId": "34"
+}

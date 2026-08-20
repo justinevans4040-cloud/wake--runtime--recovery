@@ -1,0 +1,42 @@
+---
+pid: 20484
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$results = @()\n$targets = @(\n  'C:\\Users\\justi\\AppData\\Local\\Temp',\n  'C:\\Users\\justi\\AppData\\Local\\Cursor',\n  'C:\\Users\\justi\\AppData\\Local\\Programs',\n  'C:\\Users\\justi\\AppData\\Local\\Google',\n  'C:\\Users\\justi\\AppData\\Local\\Microsoft',\n  'C:\\Users\\justi\\AppData\\Local\\Packages',\n  'C:\\Users\\justi\\AppData\\Local\\Docker',\n  'C:\\Users\\justi\\AppData\\Local\\ollama',\n  'C:\\Users\\justi\\AppData\\Roaming\\Cursor',\n  'C:\\Users\\justi\\.cursor',\n  'C:\\Users\\justi\\.codex',\n  'C:\\Users\\justi\\.ollama',\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\WAKE',\n  'C:\\Users\\justi\\OneDrive',\n  'C:\\Users\\justi\\Desktop\\Odin v6',\n  'C:\\Users\\justi\\Desktop\\ODIN_LINEFORGE_WAR_ROOM',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\odin_lineforge',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\ODIN_War_Room',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\ODIN_War_Room.zip',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan'\n)\nforeach ($t in $targets) {\n  if (-not (Test-Path -LiteralPath $t)) { $results += [PSCustomObject]@{ Path=$t; GB='missing' }; continue }\n  $isFile = -not (Get-Item -LiteralPath $t).PSIsContainer\n  if ($isFile) {\n    $results += [PSCustomObject]@{ Path=$t; GB=[math]::Round((Get-Item -LiteralPath $t).Length/1GB,2) }\n    continue\n  }\n  $stats = & robocopy $t $t /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n  $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n  $total = $null\n  if ($byteLine) {\n    $parts = ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' }\n    if ($parts.Count -ge 1) { $total = [int64]$parts[0] }\n  }\n  $gb = if ($null -ne $total) { [math]::Round($total/1GB,2) } else { \"fail:$byteLine\" }\n  $results += [PSCustomObject]@{ Path=$t; GB=$gb }\n}\n$results | Sort-Object { if ($_.GB -is [double]) { -$_.GB } else { 0 } } | Format-Table -AutoSize\nWrite-Host '=== D free ===' ( [math]::Round((Get-PSDrive D).Free/1GB,2) )\n"
+title: "Robocopy size key bloat paths"
+status: succeeded
+started_at: 2026-07-27T13:14:54.617Z
+running_for_ms: 33837    
+---
+
+Path                                                             GB
+----                                                             --
+C:\Users\justi\AppData\Local\Packages                         12.06
+C:\Users\justi\AppData\Local\Programs                         10.39
+C:\Users\justi\AppData\Roaming\Cursor                          8.97
+C:\Users\justi\AppData\Local\Google                            6.96
+C:\Users\justi\AppData\Local\Microsoft                         4.96
+C:\Users\justi\.codex                                           2.4
+C:\Users\justi\.ollama                                         1.88
+C:\Users\justi\Desktop\Odin v6                                 1.65
+C:\Users\justi\AppData\Local\ollama                            1.41
+C:\Users\justi\WORKSPACE                                       0.78
+C:\Users\justi\OneDrive                                        0.68
+C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM                  0.5
+C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan         0.41
+C:\Users\justi\.cursor                                         0.33
+C:\Users\justi\AppData\Local\Temp                              0.09
+C:\Users\justi\WORKSPACE\Internal_Systems\ODIN_War_Room           0
+C:\Users\justi\WORKSPACE\Internal_Systems\ODIN_War_Room.zip       0
+C:\Users\justi\AppData\Local\Cursor                         missing
+C:\Users\justi\AppData\Local\Docker                               0
+C:\WAKE                                                           0
+C:\Users\justi\WORKSPACE\Internal_Systems\odin_lineforge          0
+
+
+=== D free === 46.51
+
+---
+exit_code: 0
+elapsed_ms: 33836
+ended_at: 2026-07-27T13:15:28.453Z
+---

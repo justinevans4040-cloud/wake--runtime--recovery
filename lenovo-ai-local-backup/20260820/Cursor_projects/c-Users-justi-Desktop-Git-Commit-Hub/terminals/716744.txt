@@ -1,0 +1,16 @@
+---
+pid: 17220
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Restart watch if dead\n$w = Get-CimInstance Win32_Process -Filter \"Name='powershell.exe'\" -EA SilentlyContinue | Where-Object { $_.CommandLine -like '*gdrive_offload_watch*' }\nif (-not $w) {\n  powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\gdrive_offload_watch.ps1\" *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_WATCH_CONSOLE_20260727.txt\"\n  'watch restarted'\n} else { \"watch ok pid=$($w.ProcessId)\" }\nSet-Content 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_STATUS_LATEST.txt' @\"\nUPDATED: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')\nMODE: ZIP-THEN-UPLOAD (per-file rclone STOPPED — that was the slow path)\nSTAGE: D:\\LENOVO_C_OFFLOAD\\ZIP_STAGE\nLOG: C&C COMS\\GDRIVE_ZIP_OFFLOAD_LOG_20260727.txt\nKEEP_ON_C: Git-Commit-Hub, athere-mesh, Miss Vale Personnel Vault, WAKE_Registry\n\"@ -Encoding UTF8\n"
+title: "Restart watch; mark ZIP mode on status board"
+status: succeeded
+started_at: 2026-07-27T13:47:50.742Z
+running_for_ms: 4277     
+---
+watch ok pid=1996
+
+---
+exit_code: 0
+elapsed_ms: 4276
+ended_at: 2026-07-27T13:47:55.018Z
+---

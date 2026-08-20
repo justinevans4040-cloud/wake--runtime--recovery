@@ -1,0 +1,27 @@
+---
+pid: 14556
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "npm run build; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; $conns = Get-NetTCPConnection -LocalPort 4174 -ErrorAction SilentlyContinue; foreach ($c in $conns) { Stop-Process -Id $c.OwningProcess -Force -ErrorAction SilentlyContinue }; Start-Sleep -Seconds 1; npm run preview -- --host 127.0.0.1 --port 4174"
+title: "Rebuild and restart preview 4174"
+status: running  
+started_at: 2026-08-06T10:34:24.278Z
+running_for_ms: 3159695  
+---
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 40 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.39 kB
+dist/assets/index-CWVCJtfe.css   14.37 kB │ gzip:  3.55 kB
+dist/assets/index-DI7tvSIq.js   256.72 kB │ gzip: 82.03 kB
+✓ built in 629ms
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4174
+
+  ➜  Local:   http://127.0.0.1:4174/

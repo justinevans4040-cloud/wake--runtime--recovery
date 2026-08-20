@@ -1,0 +1,15 @@
+---
+pid: 24464
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command @\"\n`$log = 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\SMART_CACHE_PURGE_LOG_20260727.txt'\nfunction L(`$m){ `$line=`\"`$(Get-Date -Format 'HH:mm:ss') `$m`\"; Add-Content `$log `$line; Write-Output `$line }\n`$prevFree = (Get-PSDrive C).Free\n`$stall = 0\nfor (`$i=1; `$i -le 40; `$i++) {\n  Start-Sleep -Seconds 15\n  `$free = (Get-PSDrive C).Free\n  `$deltaMB = [math]::Round((`$free - `$prevFree)/1MB,1)\n  `$robo = @(Get-Process robocopy -EA SilentlyContinue)\n  `$uvLocks = @(Get-CimInstance Win32_Process -EA SilentlyContinue | Where-Object { `$_.ExecutablePath -and `$_.ExecutablePath -like '*\\AppData\\Local\\uv\\*' })\n  `$uvExists = Test-Path 'C:\\Users\\justi\\AppData\\Local\\uv'\n  L `\"watchB `$i freeGB=`$([math]::Round(`$free/1GB,2)) deltaMB=`$deltaMB robo=`$(`$robo.Count) uvLocks=`$(`$uvLocks.Count) uvExists=`$uvExists`\"\n  foreach (`$p in `$uvLocks) { L `\"KICK `$(`$p.Name) `$(`$p.ProcessId)`\"; Stop-Process -Id `$p.ProcessId -Force -EA SilentlyContinue }\n  if (`$deltaMB -le 1 -and `$uvExists) {\n    `$stall++\n    if (`$stall -ge 2) {\n      L 'KICK restart robocopy'\n      `$robo | Stop-Process -Force -EA SilentlyContinue\n      Get-Process uv -EA SilentlyContinue | Stop-Process -Force -EA SilentlyContinue\n      `$empty = 'C:\\Users\\justi\\AppData\\Local\\Temp\\__EMPTY_PURGE__'\n      New-Item -ItemType Directory -Force -Path `$empty | Out-Null\n      Start-Process robocopy -ArgumentList @(`$empty,'C:\\Users\\justi\\AppData\\Local\\uv','/MIR','/R:0','/W:0','/NFL','/NDL','/NJH','/NJS','/NP','/MT:16') -WindowStyle Hidden\n      `$stall = 0\n    }\n  } else { `$stall = 0 }\n  if (-not `$uvExists) {\n    L 'UV GONE'\n    `$empty = 'C:\\Users\\justi\\AppData\\Local\\Temp\\__EMPTY_PURGE__'\n    New-Item -ItemType Directory -Force -Path `$empty | Out-Null\n    foreach (`$p in @('npm-cache','pip','pnpm','ms-playwright','Bytedance','moises-live-windows-updater')) {\n      `$t = `\"C:\\Users\\justi\\AppData\\Local\\`$p`\"\n      if (-not (Test-Path `$t)) { continue }\n      L `\"wipe `$p`\"\n      & robocopy `$empty `$t /MIR /R:0 /W:0 /NFL /NDL /NJH /NJS /NP /MT:8 | Out-Null\n      cmd /c `\"rd /s /q `\"`$t`\"`\" | Out-Null\n    }\n    L (`\"ALL DONE free=`\" + [math]::Round((Get-PSDrive C).Free/1GB,2))\n    break\n  }\n  `$prevFree = `$free\n}\n\"@ *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\WATCHDOG_B_CONSOLE.txt\"\n"
+title: "Restart 15s uv wipe watchdog round B"
+status: failed   
+started_at: 2026-07-27T14:56:05.435Z
+running_for_ms: 11386    
+---
+
+---
+exit_code: 1
+elapsed_ms: 11380
+ended_at: 2026-07-27T14:56:16.815Z
+---

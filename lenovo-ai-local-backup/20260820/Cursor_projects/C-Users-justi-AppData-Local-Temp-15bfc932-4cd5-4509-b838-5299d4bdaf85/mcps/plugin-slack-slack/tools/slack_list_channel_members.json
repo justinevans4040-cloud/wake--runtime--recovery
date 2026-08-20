@@ -1,0 +1,40 @@
+{
+  "name": "slack_list_channel_members",
+  "description": "Lists members of a Slack channel, group, or group DM (MPIM). Returns profile details or just user IDs. Your user_id: U0AV89PG4A2. Does not support DMs.\n\nFormats: 'detailed' (default) = full profile, 'concise' = @username + display name, 'ids_only' = user IDs only (fastest, skip profile fetch).\nFilters out deleted users and bots by default (use include_deleted/include_bots to include) for 'detailed' and 'concise' formats. 'ids_only' returns all member IDs without filtering (no profile data is fetched). Returns up to 30 members per page (limit is capped at 30). Use cursor from pagination_info to fetch next page.\n\nUse slack_search_channels to find a channel ID first. Use slack_search_users to find users across the workspace. Use slack_read_user_profile for detailed info on a specific user.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "channel_id": {
+        "type": "string",
+        "description": "ID of the channel to list members from"
+      },
+      "limit": {
+        "type": "integer",
+        "description": "Number of members to return per page (default: 30, max: 30)"
+      },
+      "cursor": {
+        "type": "string",
+        "description": "Pagination cursor from previous response"
+      },
+      "response_format": {
+        "type": "string",
+        "description": "Level of detail (default: 'detailed'). Options: 'detailed', 'concise', 'ids_only'"
+      },
+      "include_deleted": {
+        "type": "boolean",
+        "description": "Include deleted/deactivated users in the member list (default: false)"
+      },
+      "include_bots": {
+        "type": "boolean",
+        "description": "Include bots and apps in the member list (default: false)"
+      }
+    },
+    "required": [
+      "channel_id"
+    ]
+  },
+  "plugin": "slack",
+  "marketplace": "cursor-public",
+  "pluginId": "674",
+  "marketplaceId": "34"
+}

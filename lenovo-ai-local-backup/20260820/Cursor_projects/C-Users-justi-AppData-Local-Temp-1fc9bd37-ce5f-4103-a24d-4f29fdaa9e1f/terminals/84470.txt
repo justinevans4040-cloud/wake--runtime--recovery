@@ -1,0 +1,13 @@
+---
+pid: 23620
+cwd: "C:\\Users\\justi"
+command: "# Find files modified Jul 23-24 that look like web apps\n$start=Get-Date '2026-07-23 20:00'; $end=Get-Date '2026-07-24 02:00'\n$searchRoots=@('C:\\Users\\justi\\WORKSPACE','C:\\Users\\justi\\Documents','C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Downloads','C:\\Users\\justi\\.cursor','C:\\WAKE-Sovereign','C:\\Users\\justi\\AppData\\Local\\Temp')\nforeach($r in $searchRoots){\n  if(-not (Test-Path $r)){continue}\n  Get-ChildItem $r -Recurse -Force -ErrorAction SilentlyContinue -Include *.html,*.tsx,*.jsx,*.vue,package.json,manifest.webmanifest,manifest.json |\n    Where-Object { $_.LastWriteTime -ge $start -and $_.LastWriteTime -le $end -and $_.FullName -notmatch 'node_modules|\\.git\\\\|AppData\\\\Local\\\\Google|AppData\\\\Local\\\\Microsoft' } |\n    Select-Object FullName, LastWriteTime, Length |\n    ForEach-Object { $_ }\n}\n"
+started_at: 2026-07-25T03:45:05.650Z
+running_for_ms: 45043    
+---
+
+---
+exit_code: 0
+elapsed_ms: 46376
+ended_at: 2026-07-25T03:45:52.026Z
+---

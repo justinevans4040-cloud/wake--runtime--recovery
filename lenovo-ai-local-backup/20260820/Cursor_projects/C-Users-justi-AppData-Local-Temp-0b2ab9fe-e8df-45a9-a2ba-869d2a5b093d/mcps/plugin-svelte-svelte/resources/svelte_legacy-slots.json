@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-slots.md",
+  "name": "svelte/legacy-slots",
+  "description": "legacy mode, migrating from svelte 4, component composition, reusable components, passing content to components, modals, layouts, wrappers"
+}

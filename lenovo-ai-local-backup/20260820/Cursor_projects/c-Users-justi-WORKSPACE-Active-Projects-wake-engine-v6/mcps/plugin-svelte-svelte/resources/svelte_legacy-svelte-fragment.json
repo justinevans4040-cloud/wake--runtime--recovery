@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-svelte-fragment.md",
+  "name": "svelte/legacy-svelte-fragment",
+  "description": "named slots, component composition, layout systems, avoiding wrapper divs, legacy svelte projects, slot content organization"
+}

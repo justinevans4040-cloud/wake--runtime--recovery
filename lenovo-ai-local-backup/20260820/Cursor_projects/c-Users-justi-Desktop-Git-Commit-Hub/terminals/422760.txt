@@ -1,0 +1,49 @@
+---
+pid: 14956
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Pull Google Drive leads into harvest; content-verify text after download\n$ErrorActionPreference = 'Continue'\n$outBase = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST'\n$gDest = Join-Path $outBase '01_STAGED_COPIES\\gdrive'\n$index = Join-Path $outBase '00_INDEX'\nNew-Item -ItemType Directory -Force -Path $gDest | Out-Null\n$leads = Get-Content (Join-Path $index 'GDRIVE_PATH_LEADS_20260727.txt') | Where-Object { $_ -and $_.Trim() }\n\n# Prefer unique/high-value first (not entire LENOVO mirror if huge)\n$priority = $leads | Where-Object {\n  $_ -notmatch '^LENOVO_C_OFFLOAD/' -or\n  $_ -match '(?i)athere|aether|miss.?vale|forgefront|positronic|houston|vale.?prime'\n}\n# Actually pull ALL 32 leads — small set\nWrite-Host \"GDRIVE_LEADS=$($leads.Count)\"\n$manifest = Join-Path $index 'COPY_MANIFEST_GDRIVE_20260727.csv'\n$rows = @()\n$i = 0\nforeach ($rel in $leads) {\n  $i++\n  $safeRel = $rel -replace '[<>:\"|?*]', '_'\n  $dest = Join-Path $gDest $safeRel\n  $destDir = Split-Path $dest -Parent\n  New-Item -ItemType Directory -Force -Path $destDir | Out-Null\n  Write-Host \"[$i/$($leads.Count)] $rel\"\n  rclone copyto \"gdrive:$rel\" $dest --retries 3 2>&1 | Out-Null\n  $ok = Test-Path -LiteralPath $dest\n  $meta = Join-Path $destDir ('_PROVENANCE_' + [IO.Path]::GetFileName($dest) + '.txt')\n  if ($ok) {\n    $len = (Get-Item -LiteralPath $dest).Length\n    @\"\nprovenance_label: mirror\nsource_channel: gdrive_rclone\nsource_path: gdrive:$rel\nsize_bytes: $len\ncopied_utc: $([DateTime]::UtcNow.ToString('o'))\nnote: path lead then copied; content verify separately for text\n\"@ | Set-Content -LiteralPath $meta -Encoding UTF8\n    $rows += [pscustomobject]@{ Status='copied'; Source=\"gdrive:$rel\"; Dest=$dest; Size=$len }\n  } else {\n    $rows += [pscustomobject]@{ Status='failed'; Source=\"gdrive:$rel\"; Dest=$dest; Size=0 }\n  }\n}\n$rows | Export-Csv $manifest -NoTypeInformation -Encoding UTF8\nWrite-Host \"GDRIVE_COPY_DONE ok=$((($rows|? Status -eq 'copied').Count)) fail=$((($rows|? Status -eq 'failed').Count))\"\n"
+title: "Download all gdrive mesh path leads"
+status: succeeded
+started_at: 2026-07-27T16:39:29.356Z
+running_for_ms: 278603   
+---
+GDRIVE_LEADS=32
+[1/32] ALL PYTHON FILES G�� CONSOLIDATED 2026-07-21/Copy of miss_vale_client.py.docx
+[2/32] ALL PYTHON FILES G�� CONSOLIDATED 2026-07-21/Copy of miss_vale_daemon.py.docx
+[3/32] athere mesh.docx
+[4/32] forgefront_branded.png
+[5/32] forgefront_cosmic.png
+[6/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/_robocopy_athere-titan.log
+[7/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/_robocopy_MT_athere-titan.log
+[8/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Apps/wake-site-dist/agent-forge/forgefront-emblem.svg
+[9/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Apps/wake-site-dist/agent-forge/forgefront-logo.svg
+[10/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Apps/wake-site-dist/assets/forgefront-emblem.svg
+[11/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Apps/wake-site-dist/assets/forgefront-logo.svg
+[12/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Apps/wake-site-dist/forgefront-emblem.svg
+[13/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/agent forge code/forgefront emblems.png
+[14/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/assets/058_2026-04-16_positronic-agent_signal-grid_BC66410B39.svg
+[15/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/forgefront-industrial.html
+[16/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/forgefront-vanguard-neon.html
+[17/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/Founder Elite MIssVale 2.1/forge-product-pack/forgefront_ai_offer_stack.json
+[18/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/Founder Elite MIssVale 2.1/forge-product-pack/Google_Docs_Export/forgefront_ai_offer_stack.json.docx
+[19/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/logo/logo_001_forgefront_systems__logo_001_forgefront_systems_animated_logo.png
+[20/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/social_creative/social_creative_001_wake_visual__social_creative_001_2026_04_16_positronic.svg
+[21/32] LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE_VISUALS_INVESTIGATION_20260422_025438/01_brand_matched_existing_visuals/1484__2026-04-16_positronic-agent_signal-grid.svg
+[22/32] LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/assets/miss-vale.png
+[23/32] LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/assets/miss-vale-close.png
+[24/32] Miss Vale Daemon/miss_vale_client.py.docx
+[25/32] Miss Vale Daemon/miss_vale_daemon.py.docx
+[26/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/Copy of athere mesh.docx
+[27/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/Copy of Copy of miss_vale_client.py.docx
+[28/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/Copy of Copy of miss_vale_daemon.py.docx
+[29/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/Copy of miss_vale_client.py.docx
+[30/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/Copy of miss_vale_daemon.py.docx
+[31/32] MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21/miss_vale_prime_and_agents.zip
+[32/32] miss_vale_prime_and_agents.zip
+GDRIVE_COPY_DONE ok=24 fail=8
+
+---
+exit_code: 0
+elapsed_ms: 278602
+ended_at: 2026-07-27T16:44:07.958Z
+---

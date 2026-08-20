@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/@sveltejs-kit.md",
+  "name": "kit/@sveltejs-kit",
+  "description": "forms, form actions, server-side validation, form submission, error handling, redirects, json responses, http errors, server utilities"
+}

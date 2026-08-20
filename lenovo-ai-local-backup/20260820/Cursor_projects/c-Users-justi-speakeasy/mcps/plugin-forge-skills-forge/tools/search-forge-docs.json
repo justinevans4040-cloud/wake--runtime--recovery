@@ -1,0 +1,24 @@
+{
+  "name": "search-forge-docs",
+  "description": "Search Forge documentation for specific details like component props, API methods with required scopes, manifest syntax, and code examples. Returns focused documentation snippets.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250,
+        "description": "The query to search for in the knowledge fragments."
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

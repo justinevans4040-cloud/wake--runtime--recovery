@@ -1,0 +1,37 @@
+{
+  "name": "atlas-local-connect-deployment",
+  "description": "Connect to a MongoDB Atlas Local deployment",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "deploymentName": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "deploymentName"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "connected": {
+        "type": "boolean"
+      },
+      "deploymentName": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "connected",
+      "deploymentName"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

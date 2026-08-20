@@ -1,0 +1,5 @@
+{
+  "uri": "debug://mongodb",
+  "name": "debug-mongodb",
+  "description": "Debugging information for MongoDB connectivity issues. Lists the active connections, their state, and the error from their last failed connection attempt."
+}

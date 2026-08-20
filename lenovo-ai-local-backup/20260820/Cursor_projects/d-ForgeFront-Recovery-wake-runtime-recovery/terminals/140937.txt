@@ -1,0 +1,54 @@
+---
+pid: 31636
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "# What's in the stage folders?\nGet-ChildItem 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816' -ErrorAction SilentlyContinue | Select-Object Name\nGet-ChildItem 'D:\\ForgeFront_Recovery' -ErrorAction SilentlyContinue | Select-Object Name\nTest-Path 'D:\\ForgeFront_Recovery\\wake--runtime--recovery'\nTest-Path 'D:\\ForgeFront_Recovery\\00_KEEP_AND_PLANS\\KEEP_FORGEFRONT.md'\n# Push staged Batch A from D -> gdrive (runs off D, not C)\n$stage = 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816'\n$dest = 'gdrive:LENOVO_ARCHIVE/2026-08-16'\nif (Test-Path $stage) {\n  rclone copy $stage $dest --transfers 4 --checkers 8 --fast-list --exclude \"robocopy*.log\" --log-file \"D:\\LENOVO_C_OFFLOAD\\rclone_batchA_to_gdrive.log\" --log-level INFO --stats 30s 2>&1 | Select-Object -Last 30\n}\n\"RCLONE_EXIT=$LASTEXITCODE\"\nrclone size $dest 2>&1 | Select-Object -Last 10\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize\n\"PUSH_DONE\""
+title: "Push D: staged archive to Google Drive"
+status: succeeded
+started_at: 2026-08-16T07:57:51.250Z
+running_for_ms: 57774    
+---
+
+Name                            
+----                            
+00_PERSONAL_COLD                
+01_DOWNLOADS_COLD               
+02_TOOLS_CACHE                  
+03_DESKTOP_NON_FF               
+04_MEDIA                        
+robocopy_batchA.log             
+robocopy_batchA_cont.log        
+WAKE_ARTIFACT_14_15_FULL_COMPARE
+WAKE_SALES_REVISION_COMPARE     
+WAKE_ARTIFACT_SCAN              
+wake--runtime--recovery         
+00_KEEP_AND_PLANS               
+True
+True
+RCLONE_EXIT=-1
+rclone : 2026/08/16 00:58:42 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is being 
+retired and will stop working during 2026. Create your own client_id to avoid interruption: 
+https://rclone.org/drive/#making-your-own-client-id
+At C:\Users\justi\AppData\Local\Temp\ps-script-08b11c45-b282-4150-b88a-5803be35d54a.ps1:101 char:1
++ rclone size $dest 2>&1 | Select-Object -Last 10
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/08/16 00:5...r-own-client-id:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Total objects: 23
+Total size: 203.852 MiB (213753800 Byte)
+
+
+
+Name FreeGB
+---- ------
+C      3.95
+D     38.15
+
+
+PUSH_DONE
+
+---
+exit_code: 0
+elapsed_ms: 57773
+ended_at: 2026-08-16T07:58:49.023Z
+---

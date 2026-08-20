@@ -1,0 +1,88 @@
+{
+  "name": "createTestRun",
+  "description": "Create a test run in BrowserStack Test Management.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project in which to create the test run."
+      },
+      "test_run": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the test run"
+          },
+          "description": {
+            "description": "Brief information about the test run",
+            "type": "string"
+          },
+          "run_state": {
+            "description": "State of the test run. One of new_run, in_progress, under_review, rejected, done, closed",
+            "type": "string",
+            "enum": [
+              "new_run",
+              "in_progress",
+              "under_review",
+              "rejected",
+              "done",
+              "closed"
+            ]
+          },
+          "issues": {
+            "description": "Linked issue IDs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "issue_tracker": {
+            "description": "Issue tracker configuration",
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "host": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "name",
+              "host"
+            ]
+          },
+          "test_cases": {
+            "description": "List of test case IDs",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "folder_ids": {
+            "description": "Folder IDs to include",
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    },
+    "required": [
+      "project_identifier",
+      "test_run"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

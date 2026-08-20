@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"ping -n 60 127.0.0.1 >nul & echo BEGIN_SCHEMA_DUMP & type D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_MANUS_SCHEMA.txt & echo END_SCHEMA_DUMP & echo BEGIN_JOB527 & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\348527.txt & echo END_JOB527\""
+title: "After 60s dump schema and job log"
+status: failed   
+started_at: 2026-08-16T11:16:28.118Z
+running_for_ms: 12       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 12
+ended_at: 2026-08-16T11:16:28.130Z
+---

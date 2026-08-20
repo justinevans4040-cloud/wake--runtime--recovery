@@ -1,0 +1,59 @@
+---
+pid: 5144
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Zip contents\n$z = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\01_AGENTS\\Mesh_Fleet\\Miss Vale Prime\\FROM_HARVEST_SORTED\\9D9A466433\\miss_vale_prime_and_agents.zip'\n(Get-Item $z).Length\ntar -tf $z 2>&1 | Select-Object -First 50\n\nWrite-Host '==== athere-titan anywhere on D/C common ==== '\n# fast name search via where.exe / Get-ChildItem limited depth\nGet-ChildItem 'D:\\LENOVO_C_OFFLOAD' -Recurse -Directory -Filter '*athere-titan*' -EA SilentlyContinue | Select-Object -First 20 FullName\nGet-ChildItem 'D:\\WAKE' -Recurse -Directory -Filter '*athere*' -Depth 4 -EA SilentlyContinue | Select-Object -First 30 FullName\nGet-ChildItem 'C:\\Users\\justi' -Directory -Filter '*athere*' -EA SilentlyContinue | Select-Object FullName\n# Check if gdrive has titan zip\nrclone lsf \"gdrive:\" --recursive --dirs-only --include '*athere*' --include '*titan*' 2>$null | Select-Object -First 40\n"
+title: "Inspect Vale zip; search Titan source trees"
+status: failed   
+started_at: 2026-07-27T17:01:10.420Z
+running_for_ms: 37351    
+---
+2083
+prime_agent.py
+README.md
+==== athere-titan anywhere on D/C common ==== 
+LENOVO_C_OFFLOAD/
+V PRIME — Founder Edition/
+MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/
+ALL PYTHON FILES — CONSOLIDATED 2026-07-21/
+Resume Archive — Consolidated 2026-07-21/
+Python Files/
+Needs investigated /
+Gpt/
+Ethical hacking .py /
+Audio overviews/
+Saved from Chrome/
+Miss Vale Daemon/
+super agent／kimi/
+Project Pipeline/
+LENOVO_C_OFFLOAD/08_CLEAR_CACHES_AND_APPS/
+LENOVO_C_OFFLOAD/07_FROM_SANDISK_D/
+LENOVO_C_OFFLOAD/06_DESKTOP_MISC/
+LENOVO_C_OFFLOAD/05_INSTALLERS_AND_TOOLS/
+LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/
+LENOVO_C_OFFLOAD/03_PROJECTS/
+LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/
+LENOVO_C_OFFLOAD/01_ODIN_LINEFORGE/
+LENOVO_C_OFFLOAD/00_INDEX/
+Job Applications/
+Google AI Studio/
+Google play/
+Outlook/
+LENOVO_C_OFFLOAD/06_DESKTOP_MISC/loose/
+LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/loose/
+LENOVO_C_OFFLOAD/05_INSTALLERS_AND_TOOLS/loose/
+LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/assets/
+LENOVO_C_OFFLOAD/04_MEDIA_DOCUMENTS_REPORTS/Screenshots/
+LENOVO_C_OFFLOAD/03_PROJECTS/Crave-It-Create-It/
+LENOVO_C_OFFLOAD/03_PROJECTS/rack-runner-spectator-host/
+LENOVO_C_OFFLOAD/02_WAKE_IP_AND_REGISTRY/WAKE_IP_ALL_OFFLOAD_20260717/
+LENOVO_C_OFFLOAD/01_ODIN_LINEFORGE/ODIN_LINEFORGE_WAR_ROOM/
+Gpt/marketplace/
+Gpt/frontend/
+Gpt/docs/
+Gpt/backend/
+
+---
+exit_code: 4294967295
+elapsed_ms: 37351
+ended_at: 2026-07-27T17:01:47.771Z
+---

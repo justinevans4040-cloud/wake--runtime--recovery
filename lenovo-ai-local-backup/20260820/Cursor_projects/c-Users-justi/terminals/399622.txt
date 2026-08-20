@@ -1,0 +1,23 @@
+---
+pid: 54416
+cwd: "C:\\Users\\justi"
+command: "powershell -NoProfile -ExecutionPolicy Bypass -Command \"\n$Log='C:\\Users\\Public\\Documents\\ForgeFront\\forensics\\RESTORE_C_FROM_OFFLOAD_20260819.log'\n$ProfileRoot='C:\\Users\\justi'\n$Off='D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW'\nfunction Log([string]`$m){ Add-Content `$Log \\\"`$(Get-Date -Format o)  `$m\\\"; Write-Host `$m }\nfunction Restore([string]`$Src,[string]`$Dest){\n  if(-not (Test-Path -LiteralPath `$Src)){ Log \\\"SKIP `$Src\\\"; return }\n  `$p=Split-Path `$Dest -Parent; if(`$p -and -not (Test-Path `$p)){ New-Item -ItemType Directory -Force -Path `$p | Out-Null }\n  if(-not (Test-Path -LiteralPath `$Dest)){ New-Item -ItemType Directory -Force -Path `$Dest | Out-Null }\n  Log \\\"RESTORE `$Src -> `$Dest\\\"\n  robocopy `$Src `$Dest /E /MOVE /R:1 /W:1 /MT:8 /XJ /NP | Out-Null\n  Log \\\"  exit=`$LASTEXITCODE\\\"\n}\nLog '======== RESTORE PASS 2 (fixed) ========'\nGet-ChildItem -LiteralPath `$Off -Force | Where-Object { `$_.Name -ne 'WORKSPACE' } | ForEach-Object {\n  `$item=`$_\n  `$name=`$item.Name\n  if(`$name -match '^Documents__(.+)$'){ Restore `$item.FullName (Join-Path `$ProfileRoot \\\"Documents\\`$(`$Matches[1])\\\") }\n  elseif(`$name -eq 'Desktop_REMAINING'){ Restore `$item.FullName (Join-Path `$ProfileRoot 'Desktop') }\n  else { Restore `$item.FullName (Join-Path `$ProfileRoot `$name) }\n}\n$NotWake='D:\\LENOVO_C_OFFLOAD\\NOT_WAKE_FORGEFRONT'\nif(Test-Path `$NotWake){ Get-ChildItem `$NotWake -Force | ForEach-Object { Restore `$_.FullName (Join-Path `$ProfileRoot `$_.Name) } }\n$DUsers='D:\\Users\\justi'\nif(Test-Path `$DUsers){ Get-ChildItem `$DUsers -Force | ForEach-Object {\n  if(`$_.Name -eq 'Documents'){ Get-ChildItem `$_.FullName -Force -EA SilentlyContinue | ForEach-Object { Restore `$_.FullName (Join-Path `$ProfileRoot \\\"Documents\\`$(`$_.Name)\\\") } }\n  else { Restore `$_.FullName (Join-Path `$ProfileRoot `$_.Name) }\n}}\nLog '======== RESTORE PASS 2 END ========'\n\""
+title: "Run fixed restore for all folders except WORKSPACE"
+status: succeeded
+started_at: 2026-08-20T03:07:45.743Z
+running_for_ms: 2957     
+---
+$Matches[1] : The term '$Matches[1]' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At C:\Users\justi\AppData\Local\Temp\ps-script-a7b40825-d57d-4f10-916a-960374dccf51.ps1:115 char:106
++ ... m.FullName (Join-Path `$ProfileRoot \"Documents\`$(`$Matches[1])\") }
++                                                        ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: ($Matches[1]:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+---
+exit_code: 0
+elapsed_ms: 2957
+ended_at: 2026-08-20T03:07:48.700Z
+---

@@ -1,0 +1,22 @@
+---
+pid: 21452
+cwd: "C:\\Users\\justi"
+command: "Get-ChildItem -Path 'C:\\Users\\justi','D:\\','E:\\' -Filter 'AndroidManifest.xml' -Recurse -Depth 8 -ErrorAction SilentlyContinue | Where-Object { $_.FullName -match 'speak|SpeakEasy|wakeforged' } | Select-Object -First 20 FullName; Get-ChildItem -Path 'C:\\Users\\justi\\source','C:\\Users\\justi\\projects','C:\\Users\\justi\\dev','C:\\Users\\justi\\code','C:\\Users\\justi\\Documents','C:\\Users\\justi\\AppData\\Local\\Temp' -Filter '*speakeasy*' -Recurse -Depth 5 -ErrorAction SilentlyContinue | Select-Object -First 25 FullName; Get-ChildItem 'C:\\Users\\justi\\Desktop\\APPS_MOVED_TO_UBUNTU.txt' -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Raw }"
+title: "Find Speakeasy Android source location"
+status: failed   
+started_at: 2026-08-10T19:28:32.227Z
+running_for_ms: 51539    
+---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-4e68f3b9-2ada-4409-8e08-2a20b986b1ac.ps1:89 char:1
++ Get-ChildItem -Path 'C:\Users\justi','D:\','E:\' -Filter 'AndroidMani ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+---
+exit_code: 4294967295
+elapsed_ms: 51539
+ended_at: 2026-08-10T19:29:23.766Z
+---

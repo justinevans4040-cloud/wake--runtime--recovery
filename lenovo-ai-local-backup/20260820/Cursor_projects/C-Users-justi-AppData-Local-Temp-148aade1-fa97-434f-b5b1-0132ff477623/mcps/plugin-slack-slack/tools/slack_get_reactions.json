@@ -1,0 +1,25 @@
+{
+  "name": "slack_get_reactions",
+  "description": "Retrieves all reactions (emoji) on a specific Slack message. Read-only.\n\nRequires channel_id and message_ts of the target message. Returns each reaction's emoji name, count, and the users who reacted (with display names and user IDs). Up to 50 users are shown per reaction. The count is always accurate even if the user list is truncated. Messages can have up to 50 unique emoji reactions. If no reactions exist, returns a \"no reactions\" message.\n\nUse slack_read_channel or slack_read_thread to find channel_id and message_ts. Use slack_add_reaction to add a reaction.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "channel_id": {
+        "type": "string",
+        "description": "The ID of the channel containing the message"
+      },
+      "message_ts": {
+        "type": "string",
+        "description": "Timestamp of the message to get reactions for"
+      }
+    },
+    "required": [
+      "channel_id",
+      "message_ts"
+    ]
+  },
+  "plugin": "slack",
+  "marketplace": "cursor-public",
+  "pluginId": "674",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,19 @@
+---
+pid: 27540
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "npm run dev"
+started_at: 2026-07-25T04:02:09.483Z
+running_for_ms: 425617   
+---
+
+> crave-it-create-it@0.2.0 dev
+> node scripts/dev.mjs
+
+Fleet API running at http://127.0.0.1:8788
+Website running at http://localhost:4173
+
+---
+exit_code: 4294967295
+elapsed_ms: 430538
+ended_at: 2026-07-25T04:09:20.021Z
+---

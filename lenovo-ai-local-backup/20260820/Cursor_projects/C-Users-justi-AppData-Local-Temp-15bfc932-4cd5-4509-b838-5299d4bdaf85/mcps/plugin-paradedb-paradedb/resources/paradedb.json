@@ -1,0 +1,6 @@
+{
+  "uri": "mintlify://skills/paradedb",
+  "name": "paradedb",
+  "description": "Use when building search functionality into Postgres applications, optimizing full-text search queries, implementing vector search, combining text and vector search (hybrid search), creating indexes for fast retrieval, or migrating from Elasticsearch. ParadeDB is a search engine built into Postgres via the pg_search extension.",
+  "mimeType": "text/markdown"
+}

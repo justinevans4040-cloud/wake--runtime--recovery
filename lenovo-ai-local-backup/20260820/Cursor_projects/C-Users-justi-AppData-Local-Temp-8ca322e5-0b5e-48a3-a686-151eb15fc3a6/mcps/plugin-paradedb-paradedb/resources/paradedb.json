@@ -1,0 +1,6 @@
+{
+  "uri": "mintlify://skills/paradedb",
+  "name": "paradedb",
+  "description": "Use when building search functionality into Postgres applications, implementing full-text search, vector search, hybrid search, or analytics aggregations. Reach for this skill when optimizing search performance, configuring indexes, tuning tokenizers, or migrating from external search engines like Elasticsearch.",
+  "mimeType": "text/markdown"
+}

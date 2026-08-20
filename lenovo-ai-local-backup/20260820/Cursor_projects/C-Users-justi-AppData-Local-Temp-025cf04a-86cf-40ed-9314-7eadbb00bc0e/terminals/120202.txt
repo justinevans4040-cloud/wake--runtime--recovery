@@ -1,0 +1,21 @@
+---
+pid: 21716
+cwd: "C:\\Users\\justi"
+command: "cmd /c \"dir /a \\\"C:\\Users\\justi\\Desktop\\SpeakEasy-UPTODOWN\\\" & echo --- & dir /a \\\"C:\\Users\\justi\\Desktop\\RackRunner-UPTODOWN\\\" & echo --- & dir /a /s /b \\\"C:\\Users\\justi\\Desktop\\SpeakEasy-UPTODOWN\\\" 2>nul & echo --- & where /r C:\\Users\\justi speakeasy 2>nul | more +0\""
+title: "CMD dir Speakeasy packs and search"
+status: succeeded
+started_at: 2026-08-10T19:27:24.842Z
+running_for_ms: 97470    
+---
+The filename, directory name, or volume label syntax is incorrect.
+--- 
+The filename, directory name, or volume label syntax is incorrect.
+--- 
+--- 
+
+
+---
+exit_code: 0
+elapsed_ms: 97470
+ended_at: 2026-08-10T19:29:02.312Z
+---

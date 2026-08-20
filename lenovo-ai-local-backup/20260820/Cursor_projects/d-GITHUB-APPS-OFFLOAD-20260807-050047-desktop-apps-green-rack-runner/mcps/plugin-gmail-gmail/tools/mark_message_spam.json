@@ -1,0 +1,26 @@
+{
+  "name": "mark_message_spam",
+  "description": "Marks a specific message as Spam in the authenticated user's Gmail account.\n\nTo find the message ID, use tools like `search_threads` or `get_thread`.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "messageId": {
+        "description": "Required. The ID of the message to mark as Spam.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "messageId"
+    ],
+    "description": "Request message for MarkMessageSpam RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {},
+    "description": "Response message for MarkMessageSpam RPC."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

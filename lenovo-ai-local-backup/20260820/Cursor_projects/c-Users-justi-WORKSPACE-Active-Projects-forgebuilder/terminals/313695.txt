@@ -1,0 +1,25 @@
+---
+pid: 83692
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "npx electron ."
+title: "Open Electron window against running Vite"
+status: succeeded
+started_at: 2026-08-17T16:50:02.008Z
+running_for_ms: 11337    
+---
+
+[75820:0817/095006.549:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[75820:0817/095006.549:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[75820:0817/095006.549:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[75820:0817/095006.558:ERROR:disk_cache.cc(216)] Unable to create cache
+[75820:0817/095006.558:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+[75820:0817/095006.558:ERROR:disk_cache.cc(216)] Unable to create cache
+[75820:0817/095006.558:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+[75820:0817/095006.558:ERROR:disk_cache.cc(216)] Unable to create cache
+[75820:0817/095006.558:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+
+---
+exit_code: 0
+elapsed_ms: 11337
+ended_at: 2026-08-17T16:50:13.345Z
+---

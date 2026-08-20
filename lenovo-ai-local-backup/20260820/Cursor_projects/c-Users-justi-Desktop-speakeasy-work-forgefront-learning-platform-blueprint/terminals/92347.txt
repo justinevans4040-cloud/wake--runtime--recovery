@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"timeout /t 45 /nobreak >nul & echo ====LOG==== & type C:\\Users\\justi\\Desktop\\_tig-download-log.txt & echo ====SUMMARY==== & type C:\\Users\\justi\\Desktop\\_tig-FINAL-SUMMARY.txt & echo ====TERM46==== & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\92346.txt & echo RESULT_COMPLETE\""
+title: "After 45s dump log and summary"
+status: failed   
+started_at: 2026-08-16T11:58:21.600Z
+running_for_ms: 13       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 12
+ended_at: 2026-08-16T11:58:21.612Z
+---

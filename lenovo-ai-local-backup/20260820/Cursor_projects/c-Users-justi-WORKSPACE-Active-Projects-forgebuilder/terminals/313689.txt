@@ -1,0 +1,16 @@
+---
+pid: 64396
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "New-Item -ItemType Directory -Force -Path \"$env:TEMP\\lenovo-dup-count\" | Out-Null; rclone hashsum QuickXorHash \"onedrive:Desktop/WAKE_IP_DUMP\" --output-file \"$env:TEMP\\lenovo-dup-count\\od-wake-ip.qxh\"; Write-Output \"wake_ip_lines=$((Get-Content \"$env:TEMP\\lenovo-dup-count\\od-wake-ip.qxh\" | Measure-Object).Count)\""
+title: "Hash OneDrive WAKE_IP_DUMP via QuickXorHash"
+status: succeeded
+started_at: 2026-08-17T14:33:27.162Z
+running_for_ms: 419766   
+---
+wake_ip_lines=105916
+
+---
+exit_code: 0
+elapsed_ms: 419715
+ended_at: 2026-08-17T14:40:26.877Z
+---

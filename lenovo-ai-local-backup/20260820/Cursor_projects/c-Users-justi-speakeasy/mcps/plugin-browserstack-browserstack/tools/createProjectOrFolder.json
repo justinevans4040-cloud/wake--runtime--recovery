@@ -1,0 +1,38 @@
+{
+  "name": "createProjectOrFolder",
+  "description": "Create a project and/or folder in BrowserStack Test Management.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_name": {
+        "description": "Name of the project to create.",
+        "type": "string"
+      },
+      "project_description": {
+        "description": "Description for the new project.",
+        "type": "string"
+      },
+      "project_identifier": {
+        "description": "Existing project identifier to use for folder creation.",
+        "type": "string"
+      },
+      "folder_name": {
+        "description": "Name of the folder to create.",
+        "type": "string"
+      },
+      "folder_description": {
+        "description": "Description for the new folder.",
+        "type": "string"
+      },
+      "parent_id": {
+        "description": "Parent folder ID; if omitted, folder is created at root.",
+        "type": "number"
+      }
+    },
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

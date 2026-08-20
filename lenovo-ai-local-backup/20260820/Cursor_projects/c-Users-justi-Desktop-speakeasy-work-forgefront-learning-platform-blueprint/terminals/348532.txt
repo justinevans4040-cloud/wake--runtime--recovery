@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"$ErrorActionPreference='Stop'; $dir='D:\\LENOVO_C_OFFLOAD'; New-Item -ItemType Directory -Force -Path $dir | Out-Null; $py=@'\nimport sqlite3\nc = sqlite3.connect('/mnt/storage/forgefront-vault/10_DATABASE/dell_forensic_catalog_20260807.sqlite')\nfor (sql,) in c.execute('SELECT sql FROM sqlite_master WHERE sql IS NOT NULL ORDER BY type, name'):\n    print(sql)\n    print()\n'@; Set-Content -LiteralPath 'C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py' -Value $py -Encoding utf8NoBOM; Write-Output 'LOCAL_SCRIPT_OK'; Get-Content 'C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py'; Write-Output 'SCP_START'; & scp.exe -i 'C:\\Users\\justi\\.ssh\\id_ed25519' -o BatchMode=yes -o IdentitiesOnly=yes 'C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py' 'the_founder@100.77.131.28:/tmp/ff_schema.py'; Write-Output ('SCP_EXIT=' + $LASTEXITCODE); Write-Output 'LSDB_START'; & ssh.exe -i 'C:\\Users\\justi\\.ssh\\id_ed25519' -o BatchMode=yes -o IdentitiesOnly=yes 'the_founder@100.77.131.28' 'ls -la /mnt/storage/forgefront-vault/10_DATABASE/dell_forensic_catalog_20260807.sqlite'; Write-Output ('LSDB_EXIT=' + $LASTEXITCODE); Write-Output 'SCHEMA_START'; $schema = & ssh.exe -i 'C:\\Users\\justi\\.ssh\\id_ed25519' -o BatchMode=yes -o IdentitiesOnly=yes 'the_founder@100.77.131.28' 'python3 /tmp/ff_schema.py' 2>&1; Write-Output ('SCHEMA_EXIT=' + $LASTEXITCODE); $out = Join-Path $dir 'OFFLOAD_SITREP_MANUS_SCHEMA.txt'; Set-Content -LiteralPath $out -Value ($schema | Out-String) -Encoding utf8; Write-Output '===FULL_SCHEMA_BELOW==='; Write-Output $schema; Write-Output '===FULL_SCHEMA_ABOVE==='; Write-Output 'FF_SCHEMA_JOB_DONE'\""
+title: "PowerShell write py, scp, ssh schema"
+status: failed   
+started_at: 2026-08-16T11:16:44.563Z
+running_for_ms: 17       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 17
+ended_at: 2026-08-16T11:16:44.580Z
+---

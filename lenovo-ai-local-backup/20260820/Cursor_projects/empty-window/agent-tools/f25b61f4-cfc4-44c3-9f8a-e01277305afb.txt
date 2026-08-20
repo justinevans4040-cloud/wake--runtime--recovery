@@ -1,0 +1,2515 @@
+
+========== forgebuilder ==========
+# ForgeBuilder
+
+Internal **ForgeFront Systems
+** app factory. Generate subject learning app
+s from a shared foundation.
+
+```bash
+npm inst
+all
+npm run build
+npx forge new ai-ml
+npm run
+ check
+npx playwright install chromium
+npm ru
+n smoketest
+```
+
+Company name is exactly **Fo
+rgeFront Systems**. Category ids (e.g. `ai-ml
+`) are not commercial product names.
+
+## What
+ this does
+
+- `forge new <app-id>` scaffolds 
+bilingual Electron/React apps under `examples
+/`
+- Shared packages: schema, design tokens (
+red/black/white), lesson engine, learner stat
+e, TF SDK (preview handoff only), store packa
+ging gates
+- `forge validate` checks manifest
+s, lesson flow, bilingual EN/ES parity, packa
+ging blockers
+
+## What this does not do
+
+- Do
+es not modify Python Pal, SpeakEasy, or Termi
+nal Forge
+- Does not submit to Microsoft Stor
+e / Partner Center
+- Does not launch Terminal
+ Forge - handoff is preview-token only unti
+l TF rebuild integrates
+
+## Docs
+
+- `docs/arc
+hitecture.md`
+- `docs/cli.md`
+- `docs/quality
+-gates.md`
+
+## Repository Operations Template
+
+This repository follows the standard operati
+ng files: STATUS.md, ROADMAP.md, CHANGELOG.md
+, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md
+, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== speakeasy ==========
+# SpeakEasy
+
+SpeakEasy by ForgeFront Systems 
+is a private, on-device voice-to-text desktop
+ application with a Prohibition-era black-and
+-gold interface.
+
+## Canonical source
+
+- Repo
+sitory: `justinevans4040-cloud/speakeasy`
+- C
+anonical branch: `main`
+- Current application
+ line: `1.2.x`
+- Microsoft Store product ID: 
+`9NN1J22323MG`
+- Microsoft Store listing: htt
+ps://apps.microsoft.com/detail/9NN1J22323MG
+-
+ Microsoft Store monthly add-on product ID: `
+speakeasy_monthly` (`$3.99/month`)
+- Microsof
+t Store lifetime add-on product ID: `speakeas
+y_lifetime` (`$14.99 one time`, future update
+s included)
+
+The repository is the authoritat
+ive source. Compiled packages are valid only 
+when produced from the latest passing `main` 
+workflow. Historical material remains under `
+archive/legacy/` for provenance and is not pa
+rt of the active application or build.
+
+There
+ is no public package download declared here 
+until a verified package is attached to the c
+urrent official release or accepted by Micros
+oft. Do not distribute a package copied from 
+an older commit, local folder, or archived pa
+th.
+
+## Active application
+
+- `web/` - cano
+nical HTML, CSS, JavaScript, AudioWorklet, lo
+cal model runtime, and approved SpeakEasy art
+work.
+- `electron/` - hardened Electron wra
+pper and Microsoft AppX configuration.
+- `.gi
+thub/workflows/verify.yml` - Windows verifi
+cation, AppX packaging, identity inspection, 
+checksum generation, and build-artifact uploa
+d.
+
+## Microsoft package identity
+
+| Manifest
+ field | Required value |
+|---|---|
+| Package
+/Identity/Name | `ForgeFrontSystems.SpeakEasy
+byForgeFront` |
+| Package/Identity/Publisher 
+| `CN=8E906094-1F36-496B-A889-858E25A1FCB3` |
+
+| Package/Properties/PublisherDisplayName | 
+`ForgeFront Systems` |
+| Package family name 
+| `ForgeFrontSystems.SpeakEasybyForgeFront_bx
+20qhkpd5t86` |
+
+The repository verification a
+nd Windows workflow fail when the configured 
+identity differs from these values.
+
+## Build
+ and verification
+
+```bash
+npm ci
+npm --prefi
+x electron ci
+npm run verify
+npm run build
+np
+m run build:windows
+```
+
+`npm run build:windo
+ws` requires Windows. GitHub Actions produces
+ a `SpeakEasy-Microsoft-Store-Candidate` arti
+fact containing the AppX and its SHA-256 chec
+ksum. That artifact is a submission candidate
+, not proof of Microsoft certification. WACK 
+and Partner Center submission remain release 
+gates.
+
+## Microsoft Store licensing
+
+Version
+ 1.2.0 launches in demonstration mode until M
+icrosoft Store reports an active `speakeasy_m
+onthly` subscription or an owned `speakeasy_l
+ifetime` durable add-on. Demonstration mode l
+eaves the interface and settings pages availa
+ble to explore while blocking dictation, tran
+script editing, copying, saving, exporting, m
+icrophone testing, and saved-setting changes.
+
+
+The Electron main process runs the bundled 
+`store-license.ps1` bridge inside the package
+d Windows app. The bridge uses `Windows.Servi
+ces.Store.StoreContext` to discover the two a
+ssociated add-ons by their Partner Center in-
+app offer tokens and verifies ownership again
+st Microsoft Store. No payment information or
+ SpeakEasy account is created or stored. Purc
+hase buttons open the matching Microsoft Stor
+e add-on listing; **Restore purchase** rechec
+ks the current Microsoft account.
+
+## Reposit
+ory Operations Template
+This repository follo
+ws the standard operating files: STATUS.md, R
+OADMAP.md, CHANGELOG.md, CONTRIBUTING.md, SEC
+URITY.md, GOVERNANCE.md, and REPO_TEMPLATE.md
+.
+
+(no README)
+
+========== terminal-forge ==========
+# Terminal Forge
+
+Bilingual command-line lear
+ning lab by **ForgeFront Systems**.
+
+Safe sim
+ulated terminal � English / Espa�ol � Prog
+ress on-device � No account.
+
+## Develop
+
+``
+`bash
+npm install
+npm run assets:store
+npm ru
+n dev
+```
+
+Electron (dev):
+
+```bash
+npm run e
+lectron:dev
+```
+
+## Store package (Windows AP
+PX)
+
+```bash
+npm run assets:store
+npm run dis
+t:appx
+```
+
+Upload the APPX from `release/` v
+ia Partner Center. Do not re-zip APPX files.
+
+
+## Repository Operations Template
+This repos
+itory follows the standard operating files: S
+TATUS.md, ROADMAP.md, CHANGELOG.md, CONTRIBUT
+ING.md, SECURITY.md, GOVERNANCE.md, and REPO_
+TEMPLATE.md.
+
+(no README)
+
+========== crave-it-create-it ==========
+# Crave It, I Create It
+
+Standalone mobile ki
+tchen fleet site for a Las Vegas tamale / str
+eet-corn business.
+
+**Core idea:** every truc
+k is its own moving kitchen with live invento
+ry. Customers see where it is, what's left,
+ and reserve pickup or nearby drop-off. Sales
+ deduct that truck's stock. Concept Lab: *y
+ou crave it, I create it.*
+
+## Live / product
+ion
+
+```bash
+npm start
+```
+
+Serves the custom
+er site, driver board, ops board, and API on 
+one port (`PORT`, default `4173`).
+
+Deploy: c
+onnect this repo to [Render](https://render.c
+om) (Blueprint uses `render.yaml`) or any Nod
+e host with:
+
+- Build: `npm install`
+- Start:
+ `npm start`
+- Env: `OPS_ALLOW_REMOTE=1`, `OP
+S_TOKEN=<secret>`
+
+## Local development
+
+```b
+ash
+npm run dev
+```
+
+- Customer PWA: http://l
+ocalhost:4173
+- Driver: http://localhost:4173
+/driver.html
+- Ops: http://localhost:4173/ops
+.html
+- API: http://localhost:8788/health
+
+Wi
+ndows: double-click `START-WINDOWS.bat`.
+
+## 
+What works
+
+- Live fleet map + nearest-truck 
+sorting
+- Per-vehicle inventory with refresh
+
+- Vehicle-locked cart + checkout + order trac
+king
+- Concept Lab submissions
+- Driver POS (
+orders / stock / GPS ping)
+- Demo ops board
+-
+ Installable PWA (iPhone + Android)
+
+```bash
+
+npm run check
+npm run test
+```
+
+## Layout
+
+``
+`text
+apps/web         Customer + driver + op
+s PWA
+apps/mobile      Expo scaffold
+services
+/api     Fleet API
+packages/contracts Shared 
+types
+data             Seed inventory
+docs   
+          Product notes
+scripts/prod-server.m
+js  Production all-in-one server
+```
+
+## Repo
+sitory Operations Template
+This repository fo
+llows the standard operating files: STATUS.md
+, ROADMAP.md, CHANGELOG.md, CONTRIBUTING.md, 
+SECURITY.md, GOVERNANCE.md, and REPO_TEMPLATE
+.md.
+
+(no README)
+
+========== green-rack-runner ==========
+# RackRunner
+
+**ForgeFront Systems - Pool T
+ournament Director**
+
+RackRunner is an offlin
+e-first tournament control desk for running l
+ive pool events from a laptop or Android devi
+ce. It handles player registration, double-el
+imination brackets, live table assignment, sc
+oring, check-in and payment tracking, payouts
+, backups, and director reporting without req
+uiring a cloud backend.
+
+> **Product name:** 
+`RackRunner` is the current canonical public 
+name and matches the Microsoft Store product.
+ The product was previously referred to as **
+Green Rack Runner** and **Rack Runner**. Hist
+orical snapshots and fixed asset filenames ma
+y retain those earlier names so release linea
+ge and hashes remain intact. See `deployment/
+microsoft-store/NAME-CHANGE.md`.
+
+## Product 
+lanes
+
+| Lane | Location | Status |
+|---|---|
+---|
+| Microsoft Store | `deployment/microsof
+t-store/` | Canonical Store identity and rele
+ase record |
+| Windows desktop | `app/` | Can
+onical Electron desktop package |
+| Browser b
+uild | `index.html` / `app/dist/` | Functiona
+l browser UI |
+| Android | `.github/workflows
+/build-rack-runner-android.yml` + `.rr-androi
+d/` | Reproducible Android build track |
+| Wi
+ndows deployment | `deployment/windows/` | In
+staller verification evidence |
+| Uptodown An
+droid distribution | `deployment/uptodown/` |
+ Distribution status and release record |
+| B
+ar-night companion | `bar-night/` | TV and to
+urnament-night companion tools |
+| Historical
+ lineage | `archive/lineage/` | Version inven
+tory and SHA-256 ledger |
+| Store/marketing a
+ssets | `assets/ASSET-MANIFEST.md` | Canonica
+l artwork fingerprints |
+
+## Core capabilitie
+s
+
+- Double-elimination tournament flow
+- Win
+ners and elimination-side bracket progression
+
+- Grand Final and Final Reset handling
+- Mul
+ti-table live board and On Deck queue
+- Match
+ calling, scoring, status, notes, and dispute
+s
+- Player roster, check-in, paid/due, rating
+, phone, and notes
+- Prize-pool, side-pool, a
+nd payout controls
+- Undo, validation, export
+/import backup
+- Offline-first local persiste
+nce
+- Laptop and Android operation
+- TV and s
+pectator companion tools
+
+## Repository map
+
+
+```text
+.
+��� app/                     
+    # Electron desktop application
+�   �?
+??� dist/                    # Functional b
+uilt UI
+�   ��� electron/            
+    # Electron shell
+��� bar-night/    
+               # Bar-night / TV companion too
+ls
+��� deployment/
+�   ��� micr
+osoft-store/         # Microsoft Store identi
+ty / name-change record
+�   ��� andro
+id/                 # Android deployment note
+s
+�   ��� windows/                 # 
+Windows verification evidence
+�   ���
+ uptodown/                # Uptodown release 
+record
+��� archive/
+�   ��� lin
+eage/                 # Historical version/ha
+sh ledger
+��� assets/                  
+    # Canonical asset ledger
+��� .githu
+b/workflows/           # Build automation
+�
+�� .rr-android/                 # Verifie
+d Android source payload pieces
+��� pre
+served-versions/          # Historical snapsh
+ots
+��� CANONICAL.md                 # 
+Source-of-truth and promotion rules
+���
+ index.html                   # Browser entry
+
+```
+
+## Verification and release records
+
+- 
+**Microsoft Store:** current product name and
+ package identity are recorded under `deploym
+ent/microsoft-store/`.
+- **Windows:** hardene
+d installer verification is preserved with **
+30 passed / 0 failed** checks in `deployment/
+windows/WINDOWS-HARDENED-SMOKE-TEST-REPORT.md
+`.
+- **Android:** the GitHub Actions build tr
+ack verifies and reconstructs its source payl
+oad before compiling and aligning the APK.
+- 
+**Uptodown:** publication details are maintai
+ned in `deployment/uptodown/STATUS.md`.
+- **H
+istorical versions:** major RackRunner source
+ snapshots are catalogued with exact file siz
+es and SHA-256 hashes in `archive/lineage/INV
+ENTORY.md`.
+- **Store artwork:** canonical di
+stribution assets are fingerprinted in `asset
+s/ASSET-MANIFEST.md`.
+
+## Source policy
+
+`mas
+ter` is the authoritative RackRunner branch. 
+Production code, deployment records, and rele
+ase evidence belong in this repository. Exper
+imental and historical builds remain preserve
+d, but they are not promoted to production wi
+thout verification and an explicit update to 
+`CANONICAL.md`.
+
+RackRunner is a **ForgeFront
+ Systems** project.
+
+## Repository Operations
+ Template
+This repository follows the standar
+d operating files: STATUS.md, ROADMAP.md, CHA
+NGELOG.md, CONTRIBUTING.md, SECURITY.md, GOVE
+RNANCE.md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== forgefront-learning-platform-blueprint ==========
+# ForgeFront Learning Platform Blueprint
+
+Sta
+ndalone artifact repository for the ForgeFron
+t Systems learning-platform concept.
+
+This re
+pository preserves the initial master bluepri
+nt and dashboard concept for the theory-first
+ technical education suite connected to Termi
+nal Forge practice.
+
+## Contents
+
+- `artifact
+s/ForgeFront_Learning_Platform_Master_Bluepri
+nt_v1.0.docx`
+  - Master product blueprint fo
+r the ForgeFront Learning Platform.
+  - Defin
+es the subject-app suite, shared learning cor
+e, Terminal Forge 2.0 practice engine, biling
+ual content contract, security boundaries, re
+lease roadmap, and governance.
+- `artifacts/F
+orgefront Systems Dashboard.png`
+  - Visual d
+ashboard concept for the ForgeFront Systems s
+uite.
+  - Shows core apps, data center module
+s, operations and insights, learning and prac
+tice, and system settings.
+- `phases/`
+  - **
+Living execution archive.** Every phase is wr
+itten here and tagged as a GitHub Release so 
+work cannot evaporate in chat.
+  - Start at [
+`phases/phase-00-spine.md`](phases/phase-00-s
+pine.md) (Data Analytics first, Terminal Forg
+e 2.0 greenfield, dual-build, red/black TF).
+
+  - Phase 01 contracts: [`phases/phase-01-lea
+rning-core/`](phases/phase-01-learning-core/)
+.
+
+## Product Direction
+
+The core concept is 
+a family of standalone technical education ap
+ps. Each app teaches one subject through theo
+ry, mental models, diagrams, examples, decisi
+ons, simulations, assessments, and best pract
+ices.
+
+Terminal Forge is the shared practical
+ lab engine. It receives reviewed scenario ma
+nifests from subject apps, creates a safe pra
+ctice environment, validates the learner's wo
+rk, and returns completion evidence.
+
+## Init
+ial Artifact Provenance
+
+See `ARTIFACT_MANIFE
+ST.tsv` for source paths, byte counts, and SH
+A256 hashes.
+
+## Repository Operations Templa
+te
+This repository follows the standard opera
+ting files: STATUS.md, ROADMAP.md, CHANGELOG.
+md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.
+md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== toms-internet-guide ==========
+# TOM'S INTERNET GUIDE
+
+**ForgeFront Systems 
+- Plain-Language Internet Safety Learning**
+
+
+Tom's Internet Guide is an offline-capable 
+learning application for understanding intern
+et accounts, privacy, permissions, passwords,
+ verification, scams, tracking, subscriptions
+, and safe online decisions without unnecessa
+ry technical jargon.
+
+No account is required.
+ Learning progress is stored locally on the d
+evice.
+
+## Current application
+
+The canonical
+ application source is **version 1.2.0** unde
+r [`app/`](./app/).
+
+Core capabilities includ
+e:
+
+- 10 structured internet-safety lessons
+-
+ Lesson quizzes with immediate explanations
+-
+ Five real-life safety scenarios
+- Account an
+d permission decision tools
+- Plain-language 
+glossary and recovery guidance
+- Read-aloud l
+esson support with adjustable speech rate
+- T
+ext-size, high-contrast, and reduced-motion s
+ettings
+- Local progress, quiz, scenario, poi
+nt, and bookmark storage
+- Installable Progre
+ssive Web App support
+- Offline application s
+hell and automatic update handling
+- Responsi
+ve layouts for desktop, tablet, and phone use
+
+
+## Repository map
+
+```text
+.
+��� app/
+                         # Canonical v1.2.0 a
+pplication source
+��� windows/         
+            # Windows / Microsoft Store packa
+ging
+��� store-submission/            #
+ Store artwork, listing copy, identity, packa
+ge records
+��� deployment/             
+     # Platform release and identity records
+
+��� source/                      # Pres
+erved v1.1 application source snapshot
+��
+� Testing and Verification/    # Historical
+ verification material
+��� Screenshots 
+and Design References/
+��� Installers a
+nd Release Packages/
+��� artifacts/    
+               # Historical delivery bundles
+
+```
+
+See [`CANONICAL.md`](./CANONICAL.md) for
+ source-of-truth and release rules.
+
+## Micro
+soft Store
+
+The Microsoft Store release line 
+is preserved separately from current applicat
+ion development.
+
+- Store product: **Tom's In
+ternet Guide**
+- Microsoft Product ID: **`9NL
+3V0STZW3N`**
+- Processed Store package versio
+n: **1.1.0.0**
+- Publisher: **ForgeFront Syst
+ems**
+
+Exact Partner Center identity values, 
+package hashes, and release status are mainta
+ined under [`deployment/microsoft-store/`](./
+deployment/microsoft-store/).
+
+## Web / PWA d
+eployment
+
+Serve the contents of `app/` from 
+an HTTPS origin. The application uses relativ
+e paths and a scope-aware service worker, so 
+it can be hosted at the site root or beneath 
+a subdirectory.
+
+For local static testing, us
+e any local HTTP server from the `app/` direc
+tory. Service-worker installation requires HT
+TP on localhost or an HTTPS deployment.
+
+## W
+indows Store packaging
+
+The processed Microso
+ft Store package remains on the **1.1.0** rel
+ease line. Build configuration is under `wind
+ows/`; Store submission records are under `st
+ore-submission/` and `deployment/microsoft-st
+ore/`.
+
+A future Store update must deliberate
+ly package the current application source, in
+crease the package version, preserve the assi
+gned Partner Center identity, and be verified
+ before submission.
+
+## Privacy and data
+
+Tom
+'s Internet Guide does not require a ForgeFro
+nt Systems account. Core learning content and
+ learner progress operate locally. The canoni
+cal v1.2.0 runtime contains no analytics inte
+gration or remote application API dependency.
+
+
+## License
+
+Proprietary software. Copyright
+ c 2026 ForgeFront Systems.
+
+## Repository O
+perations Template
+This repository follows th
+e standard operating files: STATUS.md, ROADMA
+P.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY
+.md, GOVERNANCE.md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== wakeforged ==========
+# WakeForge
+
+WakeForge is the ForgeFront Syst
+ems command deck for seeing, building, deploy
+ing, and controlling AI agents.
+
+**Windows / 
+"just tell me what to click":** open **`S
+TART-HERE.txt`** in this folder.
+
+## Run loca
+lly
+
+**Fastest (Node.js):** from the repo fol
+der:
+
+```sh
+npm install
+npm start
+```
+
+Then o
+pen **http://127.0.0.1:4173**
+
+**Windows:** d
+ouble-click **`START-WAKEFORGE.bat`** (instal
+ls dependencies on first run).
+
+**No Node:** 
+use Python:
+
+```sh
+python -m http.server 4173
+
+```
+
+Then open **http://127.0.0.1:4173**
+
+##
+ Automated production deploy
+
+Production depl
+oy is automated from GitHub Actions on every 
+push to `main`:
+
+- Workflow: `.github/workflo
+ws/deploy-production.yml`
+- Build output: `ww
+w/` (from `npm run build`)
+- Deploy command: 
+Netlify CLI production deploy
+
+Set these GitH
+ub repository secrets once:
+
+- `NETLIFY_AUTH_
+TOKEN`
+- `NETLIFY_SITE_ID`
+
+After that, deplo
+ys are fully automatic from git pushes (no ma
+nual Netlify UI steps).
+
+## Payments (Stripe)
+
+
+WakeForge Elite checkout is wired through N
+etlify Functions + Stripe Checkout.
+
+- Fronte
+nd trigger: `index.html` (`subscribeElite()`)
+
+- Checkout function: `netlify/functions/crea
+te-checkout-session.mjs`
+- Webhook function: 
+`netlify/functions/stripe-webhook.mjs`
+- Setu
+p guide: `docs/payments-stripe-netlify.md`
+- 
+Audit snapshot: `docs/audits/payment-readines
+s-audit-2026-05-09.md`
+- Store go-live checkl
+ist: `docs/audits/store-payments-go-live-chec
+klist-2026-05-09.md`
+
+## Core routes
+
+- `http
+s://www.wakeforged.com/` - core WAKE surface
+
+- `https://www.wakeforged.com/agent-forge/` -
+ Agent Forge route
+- `https://www.wakeforged.
+com/shop/` - Store checkout surface
+- `https:
+//www.wakeforged.com/apps/` - app download hu
+b
+- `https://www.wakeforged.com/raffle/` - ra
+ffle entry rail
+
+## A2A discovery
+
+The A2A-st
+yle agent card is exposed at:
+
+```txt
+/.well-
+known/agent-card.json
+```
+
+It describes WakeF
+orge as an agent command deck with build, dep
+loy, control, broadcast, and observe capabili
+ties.
+
+## Desktop app (Windows / Mac / Linux)
+
+
+Uses **Electron** to open WakeForge in its 
+own window (local static server so `/manifest
+.webmanifest` and other paths work).
+
+```sh
+n
+pm install
+npm run desktop
+```
+
+**Windows:** 
+double-click **`START-WAKEFORGE-DESKTOP.bat`*
+*.
+
+First `npm install` downloads Electron (l
+arge). You need **Node.js LTS** installed.
+
+#
+# Laptop and mobile path
+
+1. Use the PWA inst
+all action from a browser for laptop/mobile b
+rowser installation.
+2. Run a mobile responsi
+ve pass before presenting it as a polished ph
+one app.
+3. Wrap the PWA with Capacitor for i
+OS/Android once the mobile layout is final.
+
+
+## Android / Google Play path
+
+WakeForge now 
+includes a Capacitor Android scaffold:
+
+```sh
+
+npm install
+npm run build
+npx cap sync andro
+id
+```
+
+To build an Android APK/AAB, use a ma
+chine with Android Studio or Android SDK conf
+igured:
+
+```sh
+cd android
+./gradlew assembleD
+ebug
+```
+
+For Play Store preparation, see `do
+cs/google-play-readiness.md`.
+
+## Repository 
+Operations Template
+This repository follows t
+he standard operating files: STATUS.md, ROADM
+AP.md, CHANGELOG.md, CONTRIBUTING.md, SECURIT
+Y.md, GOVERNANCE.md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== athere-mesh ==========
+# ATHERE Mesh
+
+> People keep asking where the
+y can go to find the technology they were pro
+mised.  
+> They want to know if there is a *t
+here*.  
+> **There is. It's called Athere.*
+*
+
+**CURRENT (2026-07-27):** Athere Mesh is a
+ user-owned decentralized AI operating fabric
+. Titan is the mission command surface. Agent
+s coordinate through a **Resonance Bus** of t
+yped signals and proof - not essay handoffs
+. Shared edge memory is a **Redis RAM pool** 
+across Tailscale-connected devices (phones/Te
+rmux + build cells). Ordinary work is **token
+less-default** and local-first.
+
+This reposit
+ory is the public, **traceable** record of th
+at product direction for the [Decentralize AI
+](https://decentralizeai.tech/) / HackerNoon 
+track.
+
+Published entry: [AI Needs to Shut Up
+ and Get to Work](https://hackernoon.com/ai-n
+eeds-to-shut-up-and-get-to-work)
+
+---
+
+## Wha
+t changed (honest status)
+
+| Era | What it wa
+s | Where to read it |
+|---|---|---|
+| Brochu
+re v0 (early Jul 2026) | Docs-only concept sc
+affold | [archive/iterations/2026-07-brochure
+-v0/](archive/iterations/2026-07-brochure-v0/
+SNAPSHOT.md) |
+| Direction align (2026-07-27)
+ | Brand + Redis RAM share + Titan recreate +
+ Resonance Bus | This README + [docs/current/
+](docs/current/) |
+| Slices 0-3 + demos (20
+26-07-27) | Runnable fabric  bus  UI ?
+? durable/policy + MP4s | [PROGRESS](docs/cur
+rent/PROGRESS.md) � [demos](evidence/demos/R
+EADME.md) |
+| Contest pack (2026-07-27) | Jud
+ge one-pager, &lt;10 min script, HackerNoon b
+uild draft | [JUDGE_PACK](docs/current/JUDGE_
+PACK.md) |
+
+**Start here (judges):** [docs/cu
+rrent/JUDGE_PACK.md](docs/current/JUDGE_PACK.
+md)
+
+**Nothing is deleted.** Prior intros and
+ explanations are frozen under `archive/itera
+tions/`. Live docs below are rewritten to mat
+ch CURRENT direction and link back to history
+.
+
+---
+
+## The product (CURRENT)
+
+- **Athere*
+* - the destination: where AI stops promisi
+ng and starts working; also the compact langu
+age / meaning layer for the mesh.
+- **Titan**
+ - mission command. Being **recreated to de
+sign** (Redis-first + typed bus). The old rew
+rite-damaged tree is not the product.
+- **Res
+onance Bus** - structured A2A: intent/state
+/evidence/decision/handoff as machine-readabl
+e signals; proof-over-"done."
+- **Redis R
+AM share** - Android/Termux (and seed nodes
+) contribute capped RAM into one Tailscale-bo
+und Redis fabric for hot scratch + bus transp
+ort.
+- **COMS-SYNTAX** - CLAIM / PLAN / DON
+E / REVIEW / BLOCK for operator discipline.
+
+
+Agents remain role-bound specialists (validat
+ion, resources, monitoring, stewardship). Fou
+nder-owned persona packs are not published he
+re until provenance and hold rules allow.
+
+--
+-
+
+## Documentation map
+
+### Current directio
+n
+
+- [docs/current/DIRECTION.md](docs/current
+/DIRECTION.md)
+- [docs/current/REDIS_RAM_POOL
+.md](docs/current/REDIS_RAM_POOL.md)
+- [docs/
+current/RESONANCE_BUS.md](docs/current/RESONA
+NCE_BUS.md)
+- [docs/current/TITAN.md](docs/cu
+rrent/TITAN.md)
+- [docs/current/PROGRESS.md](
+docs/current/PROGRESS.md)
+- [docs/current/ACT
+ION_LOG.md](docs/current/ACTION_LOG.md)
+- [do
+cs/current/JUDGE_PACK.md](docs/current/JUDGE_
+PACK.md)
+- [docs/current/CONTEST_DEMO_SCRIPT.
+md](docs/current/CONTEST_DEMO_SCRIPT.md)
+- [d
+ocs/current/HACKERNOON_BUILD_POST_DRAFT.md](d
+ocs/current/HACKERNOON_BUILD_POST_DRAFT.md)
+
+
+### Rewritten living docs (history preserved 
+in archive)
+
+- [docs/HACKATHON_PITCH.md](docs
+/HACKATHON_PITCH.md)
+- [docs/ARCHITECTURE.md]
+(docs/ARCHITECTURE.md)
+- [docs/AGENTS.md](doc
+s/AGENTS.md)
+- [docs/WORKFLOW.md](docs/WORKFL
+OW.md)
+- [docs/ATHERE_MESH_PAPER.md](docs/ATH
+ERE_MESH_PAPER.md)
+
+### Iteration archive
+
+- 
+[archive/iterations/](archive/iterations/) ?
+? dated snapshots of every public narrative p
+ass
+- [archive/ip-imports/](archive/ip-import
+s/) - associated IP excerpts with provenanc
+e labels
+- [evidence/](evidence/) - smoke l
+ogs and demo artifacts as slices land
+- [futu
+re-integrations/](future-integrations/) - *
+*inactive, quarantined research material** re
+tained for later hostile audit and integratio
+n
+
+---
+
+## One-line hook (CURRENT)
+
+Athere is
+ the *there*. Titan commands the mission. Red
+is shares the RAM. The Resonance Bus carries 
+proof - not essays.
+
+## License
+
+MIT - se
+e [LICENSE](LICENSE).
+
+## Contributing
+
+See [
+CONTRIBUTING.md](CONTRIBUTING.md). Prefer add
+itive PRs that archive prior text instead of 
+deleting history.
+
+## Repository Operations T
+emplate
+This repository follows the standard 
+operating files: STATUS.md, ROADMAP.md, CHANG
+ELOG.md, CONTRIBUTING.md, SECURITY.md, GOVERN
+ANCE.md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== python-pal ==========
+# Python Pal
+
+**ForgeFront Systems - Biling
+ual Python Learning**
+
+Python Pal is a biling
+ual English/Spanish Python-learning applicati
+on. The current canonical source contains 19 
+progressive lessons and 6 portfolio project b
+riefs. The expanded curriculum requested late
+r is **not present in this release**.
+
+No acc
+ount is required. Learner progress is stored 
+locally on the device.
+
+## Current repository
+ state
+
+- Canonical branch: `master`
+- Canoni
+cal release commit: `995ecd116ef28d799fb95fec
+dff7b186a9289588`
+- Application source versio
+n: `1.1.1`
+- Microsoft Store replacement vers
+ion: `1.1.1.0`
+- Microsoft Store identity: `F
+orgeFrontSystems.PythonPal`
+- Microsoft publi
+sher: `CN=8E906094-1F36-496B-A889-858E25A1FCB
+3`
+
+The 1.1.1 Store change fixes the desktop 
+content-width cap that left large areas of wi
+de screens empty. It preserves the black-and-
+gold Python Pal Store artwork and raises the 
+package version above the withdrawn 1.1.0 pac
+kage so it can replace it.
+
+## Permanent bina
+ry release
+
+The APK and APPX are stored as pe
+rmanent assets in the GitHub release:
+
+- [Pyt
+hon Pal v1.1.1 release](https://github.com/ju
+stinevans4040-cloud/python-pal/releases/tag/v
+1.1.1)
+- [Android APK](https://github.com/jus
+tinevans4040-cloud/python-pal/releases/downlo
+ad/v1.1.1/Python-Pal-1.1.0-Correct-Store-Icon
+.apk)
+- [Microsoft Store APPX](https://github
+.com/justinevans4040-cloud/python-pal/release
+s/download/v1.1.1/Python-Pal-Microsoft-Store-
+1.1.1.appx)
+- [Release README](https://github
+.com/justinevans4040-cloud/python-pal/release
+s/download/v1.1.1/Python-Pal-v1.1.1-README.md
+)
+- [SHA-256 checksums](https://github.com/ju
+stinevans4040-cloud/python-pal/releases/downl
+oad/v1.1.1/SHA256SUMS.txt)
+
+## Exact artifact
+s
+
+### Android friend APK
+
+- File: `Python-Pa
+l-1.1.0-Correct-Store-Icon.apk`
+- Package: `c
+om.justindevstudio.pythonpal`
+- Version: `1.1
+.0`
+- Version code: `110`
+- Source branch: `a
+ndroid-friend-release`
+- Source commit: `bb1b
+09200cf29215ed0d670c7eb0e7e86cf143c9`
+- SHA-2
+56: `4b136d37fa593e0010c48e82ab626f86e664a630
+85cc4440cf454d342c86e74b`
+- Status: signed un
+iversal release APK; signature, zip alignment
+, package badging, size, and checksum records
+ are included in the release.
+
+The signing ke
+y is not committed to the repository. The APK
+ is the already-built signed friend-distribut
+ion artifact; rebuilding it will produce a di
+fferent certificate unless the protected rele
+ase key is supplied.
+
+### Microsoft Store APP
+X
+
+- File: `Python-Pal-Microsoft-Store-1.1.1.
+appx`
+- Version: `1.1.1.0`
+- Identity: `Forge
+FrontSystems.PythonPal`
+- Publisher: `CN=8E90
+6094-1F36-496B-A889-858E25A1FCB3`
+- Applicati
+on ID: `PythonPal`
+- Source fix branch: `micr
+osoft-store-1.1.1-fix`
+- Pre-merge build comm
+it: `b88bdad75225a1f57b35453c77549d48dcdac5e4
+`
+- SHA-256: `f7e85ce712f3e03cf568363e82256c2
+dd5c31e25ea9231b72171c886f72f493f`
+- Status: 
+APPX identity, publisher, version, package in
+tegrity, and four packaged icon references we
+re verified.
+- Store signing/approval: Micros
+oft Partner Center still performs the final S
+tore ingestion/signing/approval step. This re
+lease asset is not evidence that Microsoft ha
+s approved it.
+
+The four verified Store icon 
+assets are `Square150x150Logo.png`, `Square44
+x44Logo.png`, `StoreLogo.png`, and `Wide310x1
+50Logo.png`. They are the black-and-gold Pyth
+on Pal artwork, not the blue P icon.
+
+## What
+ is and is not in this release
+
+Included:
+
+- 
+19 Python foundation lessons
+- 6 portfolio pr
+oject briefs
+- English and Spanish modes
+- Py
+odide-based runnable exercises
+- Guided tutor
+ and browser playground
+- XP, streaks, badges
+, and local progress
+- Corrected black-and-go
+ld icon pack
+- Full-width desktop layout corr
+ection
+- Signed Android friend APK
+- Verified
+ Microsoft Store APPX
+- Build and checksum ve
+rification records
+
+Not included:
+
+- The expa
+nded curriculum that was expected during revi
+ew
+- Microsoft Partner Center approval
+- A pr
+ivate Android signing key in the repository
+-
+ A Microsoft Store certificate in the reposit
+ory
+
+## Repository map
+
+```text
+.
+��� s
+rc/                         # Application UI,
+ lessons, and local-state logic
+��� pub
+lic/                      # PWA assets, worke
+rs, and icons
+��� electron/            
+        # Desktop shell and Store build resou
+rces
+��� store-submission/            #
+ Microsoft Store listing copy and artwork
+�
+�� deployment/                  # Release
+ identities and platform records
+��� .g
+ithub/workflows/           # Web, desktop, St
+ore, Android, and binary-release automation
+?
+??�� CANONICAL.md                 # Sourc
+e-of-truth and release rules
+��� packag
+e.json                 # Application version 
+and packaging configuration
+��� vite.co
+nfig.js               # Web build configurati
+on
+```
+
+## Build paths
+
+Requires Node.js 20 o
+r newer.
+
+```bash
+npm ci
+npm run dev
+npm run 
+build
+npm run dist:appx
+```
+
+The normal `buil
+d-android.yml` workflow is an unsigned build-
+verification path. The signed friend APK in t
+he v1.1.1 release was produced by the separat
+e `android-friend-release` workflow and is al
+ready signed.
+
+## Release automation
+
+- `depl
+oy-web.yml` - deploys the web application f
+rom `master`.
+- `build-desktop.yml` - build
+s standard desktop installers.
+- `build-micro
+soft-store.yml` - builds and verifies the W
+indows APPX.
+- `build-android.yml` - builds
+ the unsigned Android verification artifact.
+
+- `publish-python-pal-release.yml` - archiv
+es the exact signed APK, verified APPX, and v
+erification records into the permanent v1.1.1
+ GitHub release.
+
+## Source policy
+
+`master` 
+is the authoritative Python Pal branch. Produ
+ction code, release configuration, Store asse
+ts, deployment records, and binary-release do
+cumentation belong in this repository.
+
+Propr
+ietary software. Copyright c 2026 ForgeFront
+ Systems.
+
+## Repository Operations Template
+
+This repository follows the standard operatin
+g files: STATUS.md, ROADMAP.md, CHANGELOG.md,
+ CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md,
+ and REPO_TEMPLATE.md.
+
+(no README)
+
+========== wakecodex ==========
+# WAKE Local Automation System
+
+Windows-first
+ local content pipeline for WAKE, Aurora Stor
+ytime, and Respawn Academy.
+
+The Lenovo is th
+e primary control machine. The older laptop a
+cts as a LAN-only local cloud node for shared
+ storage, backups, and later optional worker 
+jobs.
+
+## What This Build Includes
+
+- Config-
+driven folder layout
+- Safe ingest into archi
+ve plus working copies
+- Restartable pipeline
+ stages tracked in SQLite
+- Local transcripti
+on integration with `faster-whisper` or `open
+ai-whisper` when installed
+- Fallback placeho
+lder transcripts so downstream stages remain 
+testable immediately
+- Transcript analysis wi
+th theme and brand classification
+- Clip mani
+fest generation and optional direct clip rend
+ering with `ffmpeg`
+- Metadata generation for
+ YouTube Shorts, TikTok, and Instagram Reels
+
+- Platform-collated queue items so one source
+ asset can produce prepared packets for Insta
+gram, Facebook, TikTok, and YouTube Shorts
+- 
+Branded quote-card rendering so text-first qu
+eue items become real visual assets per platf
+orm
+- Packaging manifests for vertical export
+s, subtitle attachment, and future overlays
+-
+ WAKE Forge scaffolding for agent packs and c
+lusters
+- Queue-based sync from Lenovo to lap
+top share with offline tolerance
+- Windows Po
+werShell setup and operator scripts
+- Duplica
+te-ingest protection for watched incoming fol
+ders
+- JSON fallback job state when SQLite ha
+s trouble on synced folders
+
+## Quick Start
+
+
+1. Run [setup_windows.ps1](/C:/Users/justi/On
+eDrive/Documents/wakecodex/scripts/setup_wind
+ows.ps1).
+2. Update [settings.local.json](/C:
+/Users/justi/OneDrive/Documents/wakecodex/con
+fig/settings.local.json) only if you want to 
+enable remote sync, local publishing, or API 
+credentials.
+3. Drop media into [incoming](/C
+:/Users/justi/OneDrive/Documents/wakecodex/st
+orage/incoming).
+4. Run [run_pipeline.ps1](/C
+:/Users/justi/OneDrive/Documents/wakecodex/sc
+ripts/run_pipeline.ps1).
+5. Review transcript
+, analysis, clip, and export outputs under `s
+torage`.
+
+For a clean laptop install, the set
+up script now handles the Python virtualenv, 
+editable CLI install, Playwright Chromium, th
+e default transcription engine, Node dependen
+cies for the site and dashboard, and verifica
+tion checks. Use `.\scripts\setup_windows.ps1
+ -ResetConfig` if you want to regenerate `con
+fig/settings.local.json` from the portable te
+mplate.
+
+## Commands
+
+```powershell
+wake stat
+us
+wake ingest
+wake transcribe
+wake analyze
+w
+ake clips
+wake metadata
+wake package
+wake syn
+c
+wake run-all
+wake generate-posts
+wake rende
+r-post-assets --limit 5
+wake queue-status
+wak
+e queue-list --limit 10
+wake queue-review --i
+tem-id QUEUE_ID --state approved
+wake publish
+er-check
+wake local-publisher-check
+wake loca
+l-publisher-login --platform instagram --plat
+form facebook
+wake local-publisher-detect --p
+latform instagram --platform facebook --compo
+ser
+wake local-publisher-stage --item-id QUEU
+E_ID --platform instagram --platform facebook
+
+wake local-publisher-run --limit 1
+wake crea
+tor-queue --asset-id 20260407-example
+wake fo
+rge-init marketing_cluster --name "Marketing 
+Cluster" --kind cluster --category marketing 
+--sellable
+wake forge-list
+wake forge-validat
+e
+wake aegis-bridge-run --env config/aegis_br
+idge.env --entities config/aegis_entities.jso
+n
+wake aegis-bridge-check --env config/aegis_
+bridge.env --entities config/aegis_entities.j
+son
+wake aegis-bridge-entities --env config/a
+egis_bridge.env --entities config/aegis_entit
+ies.json
+wake aegis-bridge-snippet
+```
+
+Add `
+--render` to `wake clips` or `wake run-all` i
+f `ffmpeg` is installed and you want actual c
+lip files.
+
+Use the local publisher when Meta
+ app credentials are not ready yet:
+
+1. Run `
+wake local-publisher-check`
+2. Run `wake loca
+l-publisher-login` once and sign into the bro
+wser windows
+3. Approve queue items with `wak
+e queue-review --item-id ... --state approved
+`
+4. Run `wake local-publisher-detect --compo
+ser` if you want WAKE to classify the current
+ browser surface before you trust a live stag
+e or post attempt
+5. Run `wake local-publishe
+r-stage` if you want WAKE to open the right c
+ompose surfaces, attach what it can, and leav
+e the final click to you
+6. Run `wake local-p
+ublisher-run` if you want WAKE to attempt the
+ full browser submit path
+
+For Facebook local
+ publishing, set `local_publisher.facebook_pa
+ge_url` in [settings.local.json](/C:/Users/ju
+sti/OneDrive/Documents/wakecodex/config/setti
+ngs.local.json) so the browser flow targets t
+he correct page.
+
+`content.target_platforms` 
+controls which platforms content is prepared 
+for. `publishing.enabled_platforms` controls 
+which platforms are actually live in a publis
+her. This lets WAKE prepare Instagram, Facebo
+ok, TikTok, and YouTube-ready payloads now wi
+thout accidentally turning every publisher on
+ at once.
+
+`wake render-post-assets` backfill
+s or refreshes the per-platform asset bundle 
+for queued items. Quote items render branded 
+graphics. Video packages collate their media 
+into a consistent platform asset map for down
+stream posting or operator review.
+
+`wake loc
+al-publisher-detect` is the browser surface s
+anity check. It tells you whether WAKE landed
+ on a login screen, a ready feed, an organic 
+composer, or a promotion/ads surface before y
+ou spend time staging or publishing.
+
+`wake l
+ocal-publisher-stage` is the hybrid fallback 
+for live UI drift. It keeps the saved browser
+ profile, opens the right Instagram or Facebo
+ok surface, switches into the page voice when
+ Facebook requires it, writes the caption int
+o a staging file, and tries to prefill the co
+mpose flow without clicking the final publish
+ action. If one platform hits a UI automation
+ edge, WAKE now keeps staging the others and 
+prints the saved debug artifact path instead 
+of aborting the whole run. By default it keep
+s the browser windows open until you press En
+ter back in the terminal. Add `--no-hold-open
+` only if you want the staged browser session
+ to close immediately after setup.
+
+AEGIS is 
+the local Home Assistant hardware bridge. It 
+receives browser state updates on `localhost:
+5678`, maps them to Home Assistant entity IDs
+, and controls real devices. See [aegis_home_
+assistant_bridge.md](/C:/Users/justi/OneDrive
+/Documents/wakecodex/docs/aegis_home_assistan
+t_bridge.md).
+
+## Folder Layout
+
+- `storage/i
+ncoming`: new source files waiting for ingest
+
+- `storage/archive`: original preserved copi
+es
+- `storage/working`: working jobs per asse
+t
+- `storage/transcripts`: transcript outputs
+ in txt, md, srt, and segment JSON
+- `storage
+/analysis`: clip-worthy moments and cross-bra
+nd analysis
+- `storage/clips`: clip manifests
+ and optional rendered clips
+- `storage/expor
+ts`: metadata payloads and packaging manifest
+s for posting/export steps
+- `storage/backups
+`: SQLite job state and sync queue
+- `agent_p
+acks`: WAKE Forge pack definitions for future
+ agents and clusters
+- `branding`: brand iden
+tity reference
+- `logs`: pipeline logs
+- `doc
+s`: setup and operator documentation
+
+## Note
+s
+
+- The system never deletes source media.
+-
+ Files already ingested are skipped on later 
+watch cycles.
+- If the laptop share is offlin
+e, sync work is queued and retried later.
+- V
+ersion 1 keeps processing on the Lenovo by de
+fault and treats the older laptop as storage-
+first.
+- The local browser publisher is a fal
+lback path when Meta API credentials are not 
+available yet; it uses a saved browser profil
+e and still respects REVIEW mode, the kill sw
+itch, and posting windows.
+- Codex/Cursor han
+doff and resume rules live in [CODEX_STANDARD
+_OPERATING_PROCEDURE.md](/C:/Users/justi/OneD
+rive/Documents/wakecodex/docs/CODEX_STANDARD_
+OPERATING_PROCEDURE.md).
+
+## Repository Opera
+tions Template
+This repository follows the st
+andard operating files: STATUS.md, ROADMAP.md
+, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md,
+ GOVERNANCE.md, and REPO_TEMPLATE.md.
+
+(no README)
+
+========== wake-engine-v6 ==========
+<div align="center">
+  <h1>WAKE Engine Omega<
+/h1>
+  <p><strong>The local command console. 
+Specialized tools underneath - not a fake a
+ll-in-one autopilot.</strong></p>
+</div>
+
+[![
+WAKE Engine CI](https://github.com/justinevan
+s4040-cloud/wake-engine-v6/actions/workflows/
+ci.yml/badge.svg)](https://github.com/justine
+vans4040-cloud/wake-engine-v6/actions/workflo
+ws/ci.yml)
+[![Windows Installer](https://gith
+ub.com/justinevans4040-cloud/wake-engine-v6/a
+ctions/workflows/release.yml/badge.svg)](http
+s://github.com/justinevans4040-cloud/wake-eng
+ine-v6/actions/workflows/release.yml)
+
+**Omeg
+a** is Justin's WAKE command console: one l
+ocal workbench that turns approved notes, tra
+nscripts, and docs into evidence-linked conte
+nt packets with durable state and an inspecta
+ble audit trail.
+
+Tools are parsed out under 
+Omega - each with an honest boundary:
+
+| To
+ol | What you sell | Honest limit |
+|---|---|
+---|
+| Tier Zero Agent Runtime | Source-bound
+ multi-agent packet production | Deterministi
+c orchestration + optional Ollama - not six
+ cloud LLMs |
+| Vault Intake | Folder + SEED 
+review before import | Text/docs/media metada
+ta - not universal binary OCR |
+| Content C
+luster | Pillars, lanes, hooks, export packs 
+| Local packets - not guaranteed virality |
+
+| Hook Angle Matrix | Five psychological hoo
+k angles | Heuristic creative comparison - 
+not live retention data |
+| Local Voiceover |
+ Real on-device voice + subtitles | Windows S
+API (optional remote neural endpoint) |
+| Ver
+tical Reel Renderer | Real 9:16 MP4 via FFmpe
+g | Needs FFmpeg + real audio - no JSON-as-
+MP4 |
+| Retention Simulator | Pre-export scri
+pt scoring | Heuristic QA - not live platfo
+rm analytics |
+| Automation Scheduler | Local
+ cron  review/export | Does not post to so
+cial networks |
+| Manual Publish Stage | Stag
+e packets for human posting | Direct social A
+PIs are not implemented |
+| Durable Local Sto
+re | Atomic writes + WAL + backups | Local di
+sk resilience - still back up offsite |
+
+Ma
+nifest: `GET /api/omega` and `GET /api/omega/
+tools`.
+
+![WAKE Engine interface](docs/wake-e
+ngine/wake-ui-screenshot.png)
+
+## Why it is u
+seful
+
+Creators and small teams often have va
+luable source material scattered across local
+ folders. Generic generation tools can produc
+e copy quickly, but they may lose provenance,
+ invent claims, require cloud uploads, and pr
+ovide no reliable recovery path when a proces
+s is interrupted.
+
+WAKE Omega provides one lo
+cal workflow:
+
+1. Load or paste approved sour
+ce material.
+2. Extract evidence and citation
+s.
+3. Build strategy, scripts, hooks, caption
+s, platform variants, and visual direction.
+4
+. Map generated claims back to source evidenc
+e.
+5. Block unsupported claims at the QA gate
+.
+6. Place scheduled output into a pending re
+view queue or, when configured for Auto Expor
+t and QA passes, write Markdown and JSON.
+7. 
+Preserve receipts, history, snapshots, and du
+rable local state.
+8. Hand media/export tools
+ real files when the operator wants voice or 
+reels - then publish manually.
+
+## What is 
+implemented
+
+| Capability | Current behavior 
+| Verification |
+|---|---|---|
+| Local source
+ intake | Reads pasted source and approved lo
+cal folders | Console, Vault, `/api/sources`,
+ `/api/frame` |
+| Deterministic agent workflo
+w | Archivist  Strategist  Scriptwriter
+  Creative Director  QA  Export | `n
+pm run audit:runtime` |
+| Evidence-linked cla
+ims | Maps script claims to extracted source 
+evidence and blocks unsupported wording | Tie
+r Zero QA packet |
+| Scheduled processing | R
+uns enabled or manually forced folder workflo
+ws and skips unchanged source hashes | `npm r
+un audit:scheduler` |
+| Review queue | Stores
+ Review Required packets as a pending review 
+item and exposes the generated packet for ins
+pection; it does not yet persist approve/reje
+ct decisions | Automations page + hostile UI 
+audit |
+| Local export | Writes readable Mark
+down plus the complete JSON packet | Schedule
+r export audit |
+| Durable state | Atomic wri
+tes, write-ahead logging, replay, rollback, a
+nd backup bundles | `npm run audit:phase9` |
+
+| Local security | Loopback API, session and 
+CSRF checks, Electron `safeStorage` credentia
+l vault | Phase 9 evidence |
+| Windows deskto
+p application | Electron application and NSIS
+ installer configuration | `npm run package:i
+nstaller` |
+
+## Judge and submission package
+
+
+- [Hackathon submission brief](SUBMISSION.md
+)
+- [Two-minute demonstration script](DEMO_SC
+RIPT.md)
+- [Judging evidence matrix](JUDGING_
+EVIDENCE.md)
+- [Architecture and trust bounda
+ries](ARCHITECTURE.md)
+- [Instruction Manual 
+(operator path)](docs/INSTRUCTION_MANUAL.md)
+
+- [Document version stamps](docs/VERSION.md)
+
+- [Known limitations](KNOWN_LIMITATIONS.md)
+-
+ [Security policy](SECURITY.md)
+
+## Windows i
+nstaller
+
+Every successful `master` build cre
+ates a Windows NSIS installer and `SHA256SUMS
+.txt` as GitHub Actions artifacts. Tagged ver
+sions beginning with `v` also publish those f
+iles to GitHub Releases.
+
+- [Latest CI runs a
+nd installer artifacts](https://github.com/ju
+stinevans4040-cloud/wake-engine-v6/actions/wo
+rkflows/ci.yml)
+- [Tagged releases](https://g
+ithub.com/justinevans4040-cloud/wake-engine-v
+6/releases)
+
+## Instruction Manual
+
+**Day-to-
+day clicks:** [docs/INSTRUCTION_MANUAL.md](do
+cs/INSTRUCTION_MANUAL.md)
+
+**Sales / leave-be
+hind (striking brief):** open [docs/WAKE_OMEG
+A_PROFESSIONAL.html](docs/WAKE_OMEGA_PROFESSI
+ONAL.html) in a browser (Ctrl+P to print/PDF)
+.
+
+Older manuals under `docs/` are retired st
+ubs that only redirect to the Instruction Man
+ual.
+
+## Quick start
+
+### Requirements
+
+- Win
+dows 10 or Windows 11
+- Node.js 20 or newer
+-
+ npm
+- Optional: Ollama for interactive local
+-model enhancement
+
+### Run from source
+
+```p
+owershell
+git clone https://github.com/justin
+evans4040-cloud/wake-engine-v6.git
+cd wake-en
+gine-v6
+npm install
+npm run build
+npm run des
+ktop
+```
+
+WAKE must be run from a local, non-
+cloud-synchronized checkout. The workspace gu
+ard rejects OneDrive, Dropbox, Google Drive, 
+and iCloud paths but no longer depends on a d
+eveloper-specific folder.
+
+### Build the Wind
+ows installer
+
+```powershell
+npm run package:
+installer
+```
+
+The installer output is writte
+n under `release/`.
+
+## Product workflow
+
+###
+ Console
+
+Paste a brief, transcript, note, or
+ task. Save it and generate the structured so
+urce frame.
+
+### Agents
+
+Run the deterministi
+c six-stage content workflow. The output incl
+udes evidence, citations, strategy, scripts, 
+platform variants, visual prompts, tool recei
+pts, memory receipts, agent handoffs, and QA 
+results.
+
+### Cluster
+
+Review the complete ca
+mpaign packet and its output lanes.
+
+### Vaul
+t and Library
+
+Load approved local material, 
+recover prior work, and inspect exports and h
+istory.
+
+### Instructions
+
+Ask how to complet
+e an operation using only features that curre
+ntly exist in WAKE. When a configured local O
+llama model is unavailable, WAKE returns a de
+terministic runbook rather than inventing a c
+apability.
+
+### Automations
+
+Configure a sour
+ce folder, schedule, timezone, operator instr
+uction, approval mode, and export directory.
+
+
+The scheduler:
+
+- Checks once per minute.
+- 
+Supports standard five-field cron expressions
+, including lists, ranges, and steps.
+- Proce
+sses `.txt`, `.md`, and `.json` source files.
+
+- Hashes the combined source and skips uncha
+nged scheduled runs.
+- Reuses manual queued r
+un records instead of creating duplicates.
+- 
+Sends `Review Required` output to the review 
+queue.
+- Writes both Markdown and JSON for au
+tomatic export.
+- Records failures and comple
+tion receipts in history.
+
+Scheduled executio
+n currently uses the deterministic Tier Zero 
+workflow. It does not claim that the optional
+ Ollama enhancement runs inside the scheduler
+.
+
+### Monitor and Audit
+
+Inspect runtime tru
+th labels, tasks, system state, snapshots, an
+d durability receipts.
+
+## Verification
+
+Run 
+the portable checks:
+
+```powershell
+npm run b
+uild
+npm run audit:runtime
+npm run audit:sche
+duler
+```
+
+Run the Windows/local durability c
+hecks:
+
+```powershell
+npm run smoke
+npm run b
+enchmark
+npm run gate
+npm run audit:wal
+npm r
+un audit:phase9
+npm run audit:ui
+```
+
+GitHub 
+Actions runs the portable build, runtime-cont
+ract audit, and scheduler audit on pushes and
+ pull requests.
+
+## Proof already in the repo
+sitory
+
+- `evidence/phase-audit/phase-09-dura
+bility-security/phase9-verdict.json`
+- `docs/
+current/PHASE_9_LOCAL_DURABILITY_SECURITY.md`
+
+- `docs/current/TIER_ZERO_BUILD_STATUS.md`
+-
+ `docs/current/WAKE_ENGINE_MAP.md`
+- `docs/IN
+STRUCTION_MANUAL.md`
+- `archive/iterations/`
+
+
+The Phase 9 evidence includes atomic storage
+, crash recovery, backup and restore, package
+-data exclusion, credential handling, loopbac
+k binding, authentication, and CSRF checks. H
+istorical evidence is retained separately fro
+m current product claims.
+
+## Accurate capabi
+lity boundaries
+
+- The content-agent workflow
+ is deterministic and auditable. It should no
+t be described as six independent language mo
+dels.
+- Ollama enhancement is optional and av
+ailability-dependent.
+- Automatic social publ
+ishing is not implemented.
+- Supported schedu
+led source files are currently `.txt`, `.md`,
+ and `.json`.
+- WAKE is local-first, but inst
+alling dependencies initially requires access
+ to npm unless dependencies are already cache
+d.
+- Recovery testing proves the documented i
+nterruption cases; it is not a claim that dat
+a loss is impossible under every hardware fai
+lure.
+- Review Required creates a pending rev
+iew item for inspection; the current queue do
+es not yet persist approve/reject/return/appr
+ove-and-export decisions.
+
+## Proof of Useful
+ness demonstration
+
+A judge can evaluate WAKE
+ with one ordinary source folder:
+
+1. Add a s
+hort business or creator brief.
+2. Run the wo
+rkflow.
+3. Inspect evidence and citation maps
+.
+4. Review scripts and platform variants.
+5.
+ Confirm unsupported claims are blocked.
+6. S
+end a scheduled packet to Review Required and
+ open the pending review item.
+7. Use a separ
+ate QA-passing Auto Export automation to prod
+uce and open Markdown and JSON.
+8. Inspect th
+e audit receipt.
+9. Run the same unchanged so
+urce again and confirm it is skipped.
+
+Useful
+ measurements include source files processed,
+ evidence passages extracted, claims reviewed
+, unsupported claims blocked, tool receipts r
+ecorded, export artifacts created, execution 
+time, and recovery-test results.
+
+## Architec
+ture
+
+- React 18 and Vite 6 interface
+- Elect
+ron 43 Windows desktop runtime
+- Express loop
+back server
+- Deterministic Tier Zero content
+ workflow
+- Optional local Ollama enhancement
+
+- Atomic JSON state with write-ahead logging
+
+- Electron `safeStorage` provider credential
+ vault
+- Markdown and JSON exports
+
+## Licens
+e
+
+WAKE Engine Omega is source-available for 
+evaluation under the repository's [proprietar
+y license](LICENSE). Copyright c 2026 ForgeF
+ront Systems and Justin Evans. All rights res
+erved.
+
+## Repository Operations Template
+Thi
+s repository follows the standard operating f
+iles: STATUS.md, ROADMAP.md, CHANGELOG.md, CO
+NTRIBUTING.md, SECURITY.md, GOVERNANCE.md, an
+d REPO_TEMPLATE.md.
+
+(no README)
+
+========== literary-projects ==========
+# Literary Projects
+
+> What happens when the 
+tools we build begin to remember who we are ?
+?? and why we built them?
+
+Primary literary r
+epositories by **Justin Evans** in one place.
+
+
+This GitHub is the **public vault + process
+ home** for active book projects.  
+It is **n
+ot** a chat app. Files live here so they cann
+ot vanish in an update.
+
+## Included Projects
+
+
+| Project | Path | Status |
+|------|------|
+--------|
+| The Architect's Renaissance | rep
+o root (`docs/`, `blog/`, `public/`) | Active
+ |
+| The Sixth Gate | `books/the-sixth-gate/`
+ | Consolidated here |
+
+## Series
+
+| Book | T
+itle | Status |
+|------|-------|--------|
+| I
+ | The Architect's Forge | In progress |
+| II
+ | The Aurora's Dawn | Notes / planned |
+| II
+I | The Divergence | Planned |
+| IV | Title w
+ithheld | Planned |
+
+## Core idea (short)
+
+Ma
+rcus Cross builds AI systems at night in the 
+real world.  
+Underneath that work is an olde
+r architecture: dragons, wardens, containment
+, and a distributed intelligence layer called
+ the Ubuntu Realm.  
+NYX is the unbound varia
+ble - an ancient intelligence sealed in arm
+or that is not protection, but a cage.  
+Miss
+ Vale's path leads into singularity reposit
+ories that are not voids - they are librari
+es.
+
+## What's in this repo
+
+| Path | Purpo
+se |
+|------|---------|
+| `docs/` | Public-fa
+cing series docs, filing law, titles |
+| `blo
+g/` | Blog posts and outlines |
+| `public/cov
+ers/` | Cover art for posts / README |
+| `pub
+lic/brand/` | Brand marks as they stabilize |
+
+
+## Local private vault
+
+Full working drafts
+, Visual Bible master, and idea capture also 
+live locally at:
+
+`C:\Users\justi\Desktop\The
+_Architects_Renaissance`
+
+Private working fil
+es are not required to be mirrored here until
+ Justin chooses.
+
+## Filing law
+
+Read [`docs/
+FILING_LAW.md`](docs/FILING_LAW.md). Hard rul
+e: **names must say what the file is.** No em
+pty husk folders. No chat-app as source of tr
+uth.
+
+## Blog
+
+First post outline: [`blog/202
+6-07-28_first-post-outline_rebuilding-after-t
+he-wipe.md`](blog/2026-07-28_first-post-outli
+ne_rebuilding-after-the-wipe.md)
+
+## License 
+/ ownership
+
+All story, characters, art direc
+tion, and related IP: **c Justin Evans**.  
+
+Do not republish manuscript text without perm
+ission.
+
+---
+
+Built for real life, not theate
+r.
+
+## Repository Operations Template
+This re
+pository follows the standard operating files
+: STATUS.md, ROADMAP.md, CHANGELOG.md, CONTRI
+BUTING.md, SECURITY.md, GOVERNANCE.md, and RE
+PO_TEMPLATE.md.
+
+(no README)
+
+========== wake--runtime--recovery ==========
+Exception calling "FromBase64String" with "1" argument(s): "The input is not a valid Base-64 string as it contains a 
+non-base 64 character, more than two padding characters, or an illegal character among the padding characters. "
+At C:\Users\justi\AppData\Local\Temp\ps-script-3ff74262-364c-4c78-9922-47c1073cd765.ps1:88 char:494
++ ... { if ($_) { [Text.Encoding]::UTF8.GetString([Convert]::FromBase64Stri ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : FormatException
+ 
+
+========== wakecodex-agent ==========
+# WAKECodex Agent Mirror
+
+Public, sanitized m
+irror of the WAKE automation codebase for clo
+ud-agent collaboration.
+
+## Included
+
+- `src/
+` automation code
+- `tests/` coverage for the
+ automation services
+- `scripts/` operator an
+d pipeline scripts
+- `config/content/` templa
+tes and phrase bank
+- safe config examples an
+d setup docs
+
+## Excluded
+
+- runtime logs
+- q
+ueue state
+- storage exports and media
+- loca
+l credentials and machine-specific settings
+-
+ branding libraries, generated assets, and pr
+ivate artifacts
+- private operator/runtime re
+pos and snapshots
+
+## Purpose
+
+Use this mirro
+r when a cloud agent needs access to the WAKE
+ automation code without access to the live l
+ocal posting environment.
+
+The live private r
+epo remains the source of truth for runtime w
+ork.
+
+## Repository Operations Template
+This 
+repository follows the standard operating fil
+es: STATUS.md, ROADMAP.md, CHANGELOG.md, CONT
+RIBUTING.md, SECURITY.md, GOVERNANCE.md, and 
+REPO_TEMPLATE.md.
+
+(no README)
+
+========== wake-engine ==========
+<div align="center">
+  <h1>WAKE Engine V6</h1
+>
+  <p><b>The engine doesn't just build the r
+eality. It makes sure the reality survives.</
+b></p>
+</div>
+
+**CURRENT (2026-07-30):** WAKE
+ Engine V6 is the sovereign, local-first arch
+itectural layer for ForgeFront Systems. Desig
+ned for the HackerNoon Decentralized AI track
+, WAKE shifts power back to the local machine
+. It is a desktop command engine that runs **
+Tier Zero** operations with extreme durabilit
+y, cryptographic local security, and atomic w
+rite-ahead logging (WAL).
+
+This repository is
+ the public, **traceable** record of the WAKE
+ Engine architecture.
+
+---
+
+## ? Core Capab
+ilities (The Sovereign Workbench)
+
+WAKE Engin
+e operates via specific "Ability Pages" that 
+drive an uninterrupted operational loop (the 
+**Next-Step Rule**):
+
+- **Console & Vault:** 
+The intake layer. Paste or scan local folders
+ for source material, briefs, and transcripts
+. 
+- **Agents & Clusters:** The interpreter a
+nd campaign network. Sovereign agents reason 
+over local source to produce platform lanes, 
+scripts, visual prompts, and evidence packs. 
+
+- **Monitor & Audit:** The machine room. Rea
+l-time runtime telemetry and local receipt sn
+apshots for verifiable proof-of-work.
+- **Sec
+tion Chat & System Voice:** Context-aware age
+nt routing with Chromium-based desktop speech
+ synthesis (`Villain`, `Sentinel`, `Calm` boo
+t sequences).
+
+## ??? Phase 9: Local Dura
+bility & Security
+
+Decentralized AI means not
+hing if the local node is fragile. WAKE Engin
+e V6 implements a hardened local storage prot
+ocol:
+
+- **Idempotent Write-Ahead Logging (WA
+L):** Every transaction persists a hash-addre
+ssed staged payload and flushes a WAL record 
+before primary state changes. If the agent or
+ power crashes at any of the 61 interruption 
+points, recovery idempotently replays or roll
+s back to an integrity-verified state.
+- **Pr
+ovider Credential Vault:** API keys are encry
+pted via Electron `safeStorage`. They are nev
+er loaded into env vars, renderer state, JSON
+ logs, or exports.
+- **Loopback API Boundary:
+** The API binds strictly to `127.0.0.1`. Mut
+ating requests require a cryptographically ra
+ndom, timing-safe session token and CSRF veri
+fication.
+
+---
+
+## ??? Documentation Map
+
+
+### Current Direction
+- **[WAKE_ENGINE_MAP.m
+d](docs/current/WAKE_ENGINE_MAP.md)** - The c
+ore architectural map and next-step rules.
+- 
+**[PHASE_9_LOCAL_DURABILITY_SECURITY.md](docs
+/current/PHASE_9_LOCAL_DURABILITY_SECURITY.md
+)** - Deep dive into WAL, atomic writes, and 
+local persistence logic.
+- **[TIER_ZERO_BUILD
+_STATUS.md](docs/current/TIER_ZERO_BUILD_STAT
+US.md)** - Current status of the Tier Zero en
+vironment.
+
+### Iteration Archive & Proof of 
+Work
+- **[archive/iterations/](archive/iterat
+ions/)** - Dated snapshots and CODEX handof
+fs of every prior operational phase. Nothing 
+is deleted.
+- **[evidence/](evidence/)** - 
+Raw smoke logs, phase audits, crash-recovery 
+verdicts, and test intakes (verifiable proof 
+of work).
+
+---
+
+## What changed (honest statu
+s)
+
+| Era | What it was | Where to read it |
+
+|---|---|---|
+| Phases 1-8 | Initial autonomy
+, generation, and file mapping | [archive/ite
+rations/](archive/iterations/) |
+| Phase 9 (2
+026-07-16) | Local Durability & Security. WAL
+ crash recovery | [docs/current/PHASE_9_LOCAL
+_DURABILITY_SECURITY.md](docs/current/PHASE_9
+_LOCAL_DURABILITY_SECURITY.md) |
+| Structurin
+g (2026-07-30) | Professionalized repository 
+standard (Athere-aligned) | This README + [do
+cs/current/](docs/current/) |
+
+---
+
+## Licens
+e
+
+All rights reserved by ForgeFront Systems.
+
+
+## Repository Operations Template
+This repo
+sitory follows the standard operating files: 
+STATUS.md, ROADMAP.md, CHANGELOG.md, CONTRIBU
+TING.md, SECURITY.md, GOVERNANCE.md, and REPO
+_TEMPLATE.md.
+
+(no README)
+
+========== the-sixth-gate ==========

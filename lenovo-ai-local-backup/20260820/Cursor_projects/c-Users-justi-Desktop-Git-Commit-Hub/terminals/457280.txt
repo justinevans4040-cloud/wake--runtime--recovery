@@ -1,0 +1,16 @@
+---
+pid: 16664
+cwd: "C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan"
+command: "$env:REDIS_EMBEDDED='1'; $env:PORT='5050'; corepack pnpm --filter @athere/api-server exec tsx src/index.ts"
+title: "Restart Titan API+UI on 5050"
+status: failed   
+started_at: 2026-07-27T20:03:42.805Z
+running_for_ms: 282105   
+---
+[athere-titan] api+ui on http://127.0.0.1:5050 fabric=embedded durable=C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan\workspace\durable policy=deny-by-default
+
+---
+exit_code: 4294967295
+elapsed_ms: 282104
+ended_at: 2026-07-27T20:08:24.909Z
+---

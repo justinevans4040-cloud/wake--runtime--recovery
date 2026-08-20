@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-window.md",
+  "name": "svelte/svelte-window",
+  "description": "keyboard shortcuts, scroll tracking, window resize handling, responsive layouts, online/offline detection, viewport dimensions, global event listeners"
+}

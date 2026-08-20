@@ -1,0 +1,71 @@
+---
+pid: 10552
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "python -c @\"\nfrom pathlib import Path\np = Path(r'C:\\Users\\justi\\Desktop\\Odin LineForge\\odin_lineforge\\ODIN_LINEFORGE_CORE.py')\ntext = p.read_text(encoding='utf-8')\ntext2 = text.replace(\n  'slate = str(date or operator_local_today().isoformat())[:10]',\n  'slate = str(date or _mlb_target_date().isoformat())[:10]',\n)\n# research_ready_for_forge today\ntext2 = text2.replace(\n'''    sport_key = _canonical_sport(sport or \\\"mlb\\\")\n    today = str(slate_date or operator_local_today().isoformat())\n    live = _live_forge_fuel_state(sport_key, today)''',\n'''    sport_key = _canonical_sport(sport or \\\"mlb\\\")\n    today = str(slate_date or _mlb_target_date().isoformat())\n    live = _live_forge_fuel_state(sport_key, today)''',\n)\n# odin_fast_refill if any\nprint('replacements', text.count('operator_local_today().isoformat())[:10]'), '->', text2.count('_mlb_target_date().isoformat())[:10]'))\nprint('research local left', 'slate_date or operator_local_today()' in text2)\np.write_text(text2, encoding='utf-8')\n\"@\n\ncd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\n# Fresh compile (no odds refresh needed - data exists) then dual audits\npython scripts\\odin_compile_once.py 2>&1 | Select-Object -Last 25\nWrite-Host \"C9=$LASTEXITCODE\"\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\hostile_completion_audit.ps1 2>&1 | Select-Object -Last 18\nWrite-Host \"C1=$LASTEXITCODE\"\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\odin_elite_product_audit.ps1 2>&1 | Select-Object -Last 25\nWrite-Host \"C2=$LASTEXITCODE\"\npython scripts\\odin_diy_price_identity_check.py 2>&1 | Select-Object -Last 8\nWrite-Host \"C11=$LASTEXITCODE\"\npython scripts\\odin_ask_odin_harness.py 2>&1 | Select-Object -Last 8\nWrite-Host \"C12=$LASTEXITCODE\"\n"
+started_at: 2026-07-25T02:12:44.627Z
+running_for_ms: 75471    
+---
+replacements 2 -> 2
+research local left False
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"step": "fetch_espn_public_odds", "ok": true, "summary": {"status": "AVAILABLE", "record_count": 60, "error": null}}
+{"ok": true, "status": "MLB_PARLAY_PICKS_READY", "pick_count": 8, "ready": true, "keys": ["blockers", "board_status", "candidate_legs", "created_at", "export_path", "grade_backfill", "odin_compile", "ok", "pick_count", "picks", "pipeline_reason_codes", "pipeline_status", "price_note", "raven_feed_used", "ready", "status", "ticket_count", "tickets", "used_existing_open_cards"]}
+C9=0
+========================================
+ODIN HOSTILE AUDIT: PASS
+========================================
+[PASS] no_orphan_compile - no odin_compile/odin_self_repair orphans
+[PASS] proof_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_DAILY_PICKS_PROOF_LATEST.json
+[PASS] proof_fresh - finished_at=2026-07-25T02:13:46+00:00 age_min=0.0 honest_empty=False
+[PASS] proof_steps - steps=[raven_watch,raven_odin_feed,odins_eye_board,forge_picks] missing=[]
+[PASS] picks_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_MLB_PARLAY_PICKS_LATEST.json
+[PASS] ready_true_with_zero_picks - ready=True pick_count=8
+[PASS] open_cards_query - open_cards=10
+[PASS] picks_compile_stamp - odin_compile present
+[PASS] ready_vs_open_cards - open_cards=10 or honest no-edge
+[PASS] free_odds_only - sources=ESPN Public Scoreboard|espn_pickcenter
+[PASS] audit_wall_clock - elapsed_s=0.5
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_HOSTILE_AUDIT_LATEST.json
+C1=0
+ODIN ELITE AUDIT: ELITE_LIVE exit=0
+[PASS] skill_hashes - ok
+[PASS] no_orphan_compile - ok
+[PASS] active_pregame_count_present - active_pregame_count=8
+[PASS] ready_lie - ready=True pick_count=8 status=MLB_PARLAY_PICKS_READY
+[PASS] open_cards_query - open_cards=10
+[PASS] free_odds_only - ok
+[PASS] paid_odds_flag - paid_odds_provider_enabled=0
+[PASS] research_hard_gate_absent - hits=0
+[PASS] caesars_product_path_absent - hits=0
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_ELITE_PRODUCT_AUDIT_LATEST.json
+C2=0
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"wrote": "C:\\Users\\justi\\Desktop\\ODIN_LINEFORGE_WAR_ROOM\\exports\\ODIN_DIY_PRICE_IDENTITY_LATEST.json", "status": "FAIL", "checked": 84, "fail_count": 17}
+C11=2
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"fails": [], "a1_head": "BOARD_3 \u2014 29.4% to cash\n  1. Boston Red Sox (-120) \u2014 75.4%\n  2. Minnesota Twins (-168) \u2014 73.8%\n  3. New York Mets (+135) \u2014 49.7%\nODIN: BOARD_3: 29.4% to cash. Clean ML stack. Edges hold across the slip. Higher cash % shape \u2014 one of the clea", "a2_head": "I will not invent book ticket prices, parlays, legs, teams, or lines. Use Forge Tickets / compiled picks priced on free PickCenter/SX board truth only."}
+C12=0
+
+---
+exit_code: 0
+elapsed_ms: 77594
+ended_at: 2026-07-25T02:14:02.221Z
+---

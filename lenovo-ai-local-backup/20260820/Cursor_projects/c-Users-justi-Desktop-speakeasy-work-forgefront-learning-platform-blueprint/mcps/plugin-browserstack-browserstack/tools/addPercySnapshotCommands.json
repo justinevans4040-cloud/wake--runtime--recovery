@@ -1,0 +1,21 @@
+{
+  "name": "addPercySnapshotCommands",
+  "description": "Adds Percy snapshot commands to the specified test files.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "index": {
+        "type": "number",
+        "description": "Index of the test file to update"
+      }
+    },
+    "required": [
+      "index"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

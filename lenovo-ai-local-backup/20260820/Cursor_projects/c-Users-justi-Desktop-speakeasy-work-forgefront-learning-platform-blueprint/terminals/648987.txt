@@ -1,0 +1,42 @@
+---
+pid: 46208
+cwd: "C:\\Users\\justi\\Desktop"
+command: "Get-Process robocopy -ErrorAction SilentlyContinue | Format-List Id,ProcessName; if (-not (Get-Process robocopy -ErrorAction SilentlyContinue)) { Write-Host 'ROBOCOPY=NOT_RUNNING' }; Write-Host 'C_scoop_exists=' (Test-Path 'C:\\Users\\justi\\scoop'); Write-Host 'D_scoop_exists=' (Test-Path 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop'); [System.IO.DriveInfo]::new('C:').AvailableFreeSpace; [System.IO.DriveInfo]::new('D:').AvailableFreeSpace; cmd /c \"dir /s /-c C:\\Users\\justi\\scoop\" 2>&1 | Select-Object -Last 8; Write-Host '====DEST===='; cmd /c \"dir /s /-c D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop\" 2>&1 | Select-Object -Last 8"
+status: succeeded
+started_at: 2026-08-16T10:17:42.119Z
+running_for_ms: 2326152  
+---
+
+
+Id          : 45596
+ProcessName : Robocopy
+
+
+
+C_scoop_exists= True
+D_scoop_exists= True
+15250124800
+21447180288
+08/16/2026  02:46 AM    <DIR>          .
+08/16/2026  03:05 AM    <DIR>          ..
+06/21/2026  11:16 PM    <JUNCTION>     current [\??\C:\Users\justi\scoop\apps\scoop-search\2.1.0]
+               0 File(s)              0 bytes
+
+     Total Files Listed:
+               0 File(s)              0 bytes
+              37 Dir(s)     15250124800 bytes free
+====DEST====
+08/15/2026  03:44 AM               343 scoop
+08/15/2026  03:44 AM               342 scoop.cmd
+08/15/2026  03:44 AM               235 scoop.ps1
+              15 File(s)         818444 bytes
+
+     Total Files Listed:
+           24895 File(s)     1481042464 bytes
+           12794 Dir(s)     18584043520 bytes free
+
+---
+exit_code: 0
+elapsed_ms: 2326151
+ended_at: 2026-08-16T10:56:28.270Z
+---

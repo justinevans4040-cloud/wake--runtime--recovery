@@ -1,0 +1,4 @@
+{
+  "name": "purchase_vercel_product",
+  "description": "Guide a real-money Vercel purchase safely. Use this whenever the user wants to BUY something on Vercel. It enforces the two-step preview→confirm flow so the cost is surfaced and approved before any charge."
+}

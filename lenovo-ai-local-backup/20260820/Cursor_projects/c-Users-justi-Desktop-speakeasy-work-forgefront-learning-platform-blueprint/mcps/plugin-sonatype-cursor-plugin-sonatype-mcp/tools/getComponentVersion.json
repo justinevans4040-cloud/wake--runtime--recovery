@@ -1,0 +1,24 @@
+{
+  "name": "getComponentVersion",
+  "description": "Returns detailed analysis of a specific dependency or multiple dependencies with metadata about quality, license\nand security. Dependencies can be referred to as packages, components or libraries. They\ncan be transitive (brought in by other dependencies) or direct (explicitly added to the\nproject).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "packageUrls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Package URL (PURL) or list of PURLs identifying the component(s). Maven requires namespace (groupId). Version\nis required. When providing multiple package URLs, limit to 20 maximum."
+      }
+    },
+    "required": [
+      "packageUrls"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "sonatype-cursor-plugin",
+  "marketplace": "cursor-public",
+  "pluginId": "10089",
+  "marketplaceId": "34"
+}

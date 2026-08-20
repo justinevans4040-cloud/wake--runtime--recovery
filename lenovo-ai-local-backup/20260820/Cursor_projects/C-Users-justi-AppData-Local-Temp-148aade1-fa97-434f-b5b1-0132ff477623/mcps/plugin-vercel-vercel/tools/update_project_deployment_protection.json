@@ -1,0 +1,178 @@
+{
+  "name": "update_project_deployment_protection",
+  "description": "Partially update password protection, Vercel Authentication, and Trusted IPs for a Vercel project. Omitted settings are preserved. Availability depends on the Vercel team plan and caller permissions.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "projectId": {
+        "type": "string",
+        "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      },
+      "passwordProtection": {
+        "description": "Enable or disable password protection. Omit to preserve the current setting.",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": true
+              },
+              "deploymentType": {
+                "type": "string",
+                "enum": [
+                  "all",
+                  "preview",
+                  "prod_deployment_urls_and_all_previews"
+                ],
+                "description": "Where protection applies: all deployments, previews only, or production deployment URLs and all previews."
+              },
+              "password": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The new password. This value is write-only and redacted."
+              }
+            },
+            "required": [
+              "enabled",
+              "deploymentType",
+              "password"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": false
+              }
+            },
+            "required": [
+              "enabled"
+            ]
+          }
+        ]
+      },
+      "ssoProtection": {
+        "description": "Enable or disable Vercel Authentication. Omit to preserve the current setting.",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": true
+              },
+              "deploymentType": {
+                "type": "string",
+                "enum": [
+                  "all",
+                  "preview",
+                  "prod_deployment_urls_and_all_previews"
+                ],
+                "description": "Where protection applies: all deployments, previews only, or production deployment URLs and all previews."
+              }
+            },
+            "required": [
+              "enabled",
+              "deploymentType"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": false
+              }
+            },
+            "required": [
+              "enabled"
+            ]
+          }
+        ]
+      },
+      "trustedIps": {
+        "description": "Enable or disable Trusted IPs. Omit to preserve the current setting.",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": true
+              },
+              "deploymentType": {
+                "type": "string",
+                "enum": [
+                  "all",
+                  "preview",
+                  "production",
+                  "prod_deployment_urls_and_all_previews"
+                ],
+                "description": "Where the Trusted IP allowlist applies."
+              },
+              "addresses": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "string"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "value"
+                  ]
+                }
+              },
+              "protectionMode": {
+                "type": "string",
+                "enum": [
+                  "additional",
+                  "exclusive"
+                ],
+                "description": "Whether an IP match is required in addition to other protection or can bypass it."
+              }
+            },
+            "required": [
+              "enabled",
+              "deploymentType",
+              "addresses",
+              "protectionMode"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean",
+                "const": false
+              }
+            },
+            "required": [
+              "enabled"
+            ]
+          }
+        ]
+      }
+    },
+    "required": [
+      "projectId",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/migrating.md",
+  "name": "kit/migrating",
+  "description": "migrating from sapper, upgrading legacy projects, sapper to sveltekit conversion, project modernization"
+}

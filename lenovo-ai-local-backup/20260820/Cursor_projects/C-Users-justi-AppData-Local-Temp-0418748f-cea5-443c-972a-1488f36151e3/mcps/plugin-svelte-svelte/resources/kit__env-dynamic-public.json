@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$env-dynamic-public.md",
+  "name": "kit/$env-dynamic-public",
+  "description": "environment variables, client-side config, runtime configuration, public api keys, deployment-specific settings, multi-environment apps"
+}

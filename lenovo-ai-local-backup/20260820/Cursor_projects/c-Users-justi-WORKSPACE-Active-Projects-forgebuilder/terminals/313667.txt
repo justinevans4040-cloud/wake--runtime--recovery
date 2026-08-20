@@ -1,0 +1,23 @@
+---
+pid: 4776
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "function Copy-TreeToIchabod($src, $destRel) {\n  if (!(Test-Path -LiteralPath $src)) { Write-Output \"SKIP_MISSING $src\"; return }\n  $files = (Get-ChildItem -LiteralPath $src -Recurse -File -ErrorAction SilentlyContinue | Measure-Object).Count\n  if ($files -lt 1) { Write-Output \"SKIP_EMPTY $src\"; return }\n  ssh -o BatchMode=yes ichabodcrane \"mkdir -p '$destRel'\"\n  Write-Output \"COPY_START $src -> $destRel files=$files\"\n  cmd /c \"tar.exe -cf - --exclude=node_modules --exclude=.next --exclude=dist --exclude=release -C `\"$src`\" . | ssh.exe -o BatchMode=yes ichabodcrane tar -xf - -C `\"$destRel`\"\"\n  if ($LASTEXITCODE -ne 0) { Write-Output \"COPY_FAIL $src exit=$LASTEXITCODE\"; return }\n  ssh -o BatchMode=yes ichabodcrane \"find '$destRel' -type d -empty -delete; echo COUNT=`$(find '$destRel' -type f | wc -l); du -sh '$destRel'\"\n  Write-Output \"COPY_OK $src\"\n}\n\nCopy-TreeToIchabod 'D:\\ForgeFront_Recovery' '/mnt/storage/archive/lenovo/FROM_D/ForgeFront_Recovery'"
+title: "Proof-copy ForgeFront_Recovery to Ubuntu archive"
+status: succeeded
+started_at: 2026-08-17T09:21:24.618Z
+running_for_ms: 38032    
+---
+COPY_START D:\ForgeFront_Recovery -> /mnt/storage/archive/lenovo/FROM_D/ForgeFront_Recovery files=2198
+tar: Ignoring unknown extended header keyword 'SCHILY.fflags'
+tar: Ignoring unknown extended header keyword 'SCHILY.fflags'
+tar: Ignoring unknown extended header keyword 'SCHILY.fflags'
+tar: Ignoring unknown extended header keyword 'SCHILY.fflags'
+COUNT=2229
+279M	/mnt/storage/archive/lenovo/FROM_D/ForgeFront_Recovery
+COPY_OK D:\ForgeFront_Recovery
+
+---
+exit_code: 0
+elapsed_ms: 38032
+ended_at: 2026-08-17T09:22:02.650Z
+---

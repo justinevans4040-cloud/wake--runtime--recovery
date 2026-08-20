@@ -1,0 +1,503 @@
+==== CRITICAL / ERROR (Application+System) last 6h ====
+
+TimeCreated             Id ProviderName                                           LevelDisplayName Msg                 
+-----------             -- ------------                                           ---------------- ---                 
+7/27/2026 8:39:08 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {6FA05A
+                                                                                                   24-B1DF-4155-909E-7B
+                                                                                                   424F2D2BB5} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:08 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {740FE9
+                                                                                                   37-01F7-4482-AA62-C8
+                                                                                                   3F0AD3D6D0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {297FDB
+                                                                                                   DE-595D-4083-82B1-76
+                                                                                                   8BEE65F6C9} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:02 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {6FA05A
+                                                                                                   24-B1DF-4155-909E-7B
+                                                                                                   424F2D2BB5} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:02 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {740FE9
+                                                                                                   37-01F7-4482-AA62-C8
+                                                                                                   3F0AD3D6D0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:01 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:00 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:00 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:39:00 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {297FDB
+                                                                                                   DE-595D-4083-82B1-76
+                                                                                                   8BEE65F6C9} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:33:49 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:33:49 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:31:38 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:31:37 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:30:13 AM 15005 Microsoft-Windows-HttpEvent                            Error            Unable to bind to   
+                                                                                                   the underlying      
+                                                                                                   transport for       
+                                                                                                   [::]:50130. The IP  
+                                                                                                   Listen-Only list    
+                                                                                                   may contain a       
+                                                                                                   reference to an     
+                                                                                                   interface which may 
+                                                                                                   not exist on this   
+                                                                                                   machine.  The data  
+                                                                                                   field cont          
+7/27/2026 8:30:13 AM 15005 Microsoft-Windows-HttpEvent                            Error            Unable to bind to   
+                                                                                                   the underlying      
+                                                                                                   transport for       
+                                                                                                   [::]:50129. The IP  
+                                                                                                   Listen-Only list    
+                                                                                                   may contain a       
+                                                                                                   reference to an     
+                                                                                                   interface which may 
+                                                                                                   not exist on this   
+                                                                                                   machine.  The data  
+                                                                                                   field cont          
+7/27/2026 8:30:13 AM 15005 Microsoft-Windows-HttpEvent                            Error            Unable to bind to   
+                                                                                                   the underlying      
+                                                                                                   transport for       
+                                                                                                   [::]:50128. The IP  
+                                                                                                   Listen-Only list    
+                                                                                                   may contain a       
+                                                                                                   reference to an     
+                                                                                                   interface which may 
+                                                                                                   not exist on this   
+                                                                                                   machine.  The data  
+                                                                                                   field cont          
+7/27/2026 8:23:41 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:41 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:20 AM    87 Microsoft-Windows-CertificateServicesClient-CertEnroll Error            SCEP Certificate    
+                                                                                                   enrollment for      
+                                                                                                   Local system via htt
+                                                                                                   ps://STM-KeyId-662d8
+                                                                                                   f1cecdff147a8b6f0ea2
+                                                                                                   96af7f24cadf9cf.micr
+                                                                                                   osoftaik.azure.net/t
+                                                                                                   emplates/Aik/scep   
+                                                                                                   failed:             
+                                                                                                                       
+                                                                                                   PkiStatus(11): SCEP 
+7/27/2026 8:23:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {6FA05A
+                                                                                                   24-B1DF-4155-909E-7B
+                                                                                                   424F2D2BB5} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:07 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {740FE9
+                                                                                                   37-01F7-4482-AA62-C8
+                                                                                                   3F0AD3D6D0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:05 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:05 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:05 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:05 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {297FDB
+                                                                                                   DE-595D-4083-82B1-76
+                                                                                                   8BEE65F6C9} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:00 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {6FA05A
+                                                                                                   24-B1DF-4155-909E-7B
+                                                                                                   424F2D2BB5} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:23:00 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {740FE9
+                                                                                                   37-01F7-4482-AA62-C8
+                                                                                                   3F0AD3D6D0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:22:59 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:22:59 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:22:58 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {3E11DF
+                                                                                                   0F-42EB-4747-9A35-80
+                                                                                                   2D98B5BCF0} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 8:22:58 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {297FDB
+                                                                                                   DE-595D-4083-82B1-76
+                                                                                                   8BEE65F6C9} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+7/27/2026 7:58:55 AM    36 Volsnap                                                Error            The shadow copies   
+                                                                                                   of volume C: were   
+                                                                                                   aborted because the 
+                                                                                                   shadow copy storage 
+                                                                                                   could not grow due  
+                                                                                                   to a user imposed   
+                                                                                                   limit.              
+7/27/2026 7:58:09 AM  1000 Application Error                                      Error            Faulting            
+                                                                                                   application name:   
+                                                                                                   WinStore.App.exe,   
+                                                                                                   version: 0.0.0.0,   
+                                                                                                   time stamp:         
+                                                                                                   0x6a5ea275          
+                                                                                                   Faulting module     
+                                                                                                   name: gameplatformse
+                                                                                                   rvices.dll_unloaded,
+                                                                                                    version:           
+                                                                                                   10.0.26100.8071,    
+                                                                                                   time stamp          
+7/27/2026 7:56:58 AM  1000 Application Error                                      Error            Faulting            
+                                                                                                   application name:   
+                                                                                                   explorer.exe,       
+                                                                                                   version:            
+                                                                                                   10.0.26100.8875,    
+                                                                                                   time stamp:         
+                                                                                                   0xd8f4380d          
+                                                                                                   Faulting module     
+                                                                                                   name: unknown,      
+                                                                                                   version: 0.0.0.0,   
+                                                                                                   time stamp:         
+                                                                                                   0x00000000          
+                                                                                                   Exception code:     
+7/27/2026 5:58:00 AM  1012 Microsoft-Windows-DNS-Client                           Error            There was an error  
+                                                                                                   while attempting to 
+                                                                                                   read the local      
+                                                                                                   hosts file.         
+7/27/2026 5:57:55 AM    87 Microsoft-Windows-CertificateServicesClient-CertEnroll Error            SCEP Certificate    
+                                                                                                   enrollment for      
+                                                                                                   Local system via htt
+                                                                                                   ps://STM-KeyId-662d8
+                                                                                                   f1cecdff147a8b6f0ea2
+                                                                                                   96af7f24cadf9cf.micr
+                                                                                                   osoftaik.azure.net/t
+                                                                                                   emplates/Aik/scep   
+                                                                                                   failed:             
+                                                                                                                       
+                                                                                                   SubmitDone          
+                                                                                                   Submit(R            
+7/27/2026 5:57:55 AM 10001 Microsoft-Windows-DistributedCOM                       Error            Unable to start a   
+                                                                                                   DCOM Server: {71CB10
+                                                                                                   C0-671E-48E3-B995-20
+                                                                                                   7940397123} as Unava
+                                                                                                   ilable/Unavailable. 
+                                                                                                   The error:          
+                                                                                                   "2147942405"        
+                                                                                                   Happened while      
+                                                                                                   starting this       
+                                                                                                   command:            
+                                                                                                   "C:\Program Files   
+
+
+==== Display / Graphics / Kernel-Power / BugCheck ====
+
+TimeCreated             Id ProviderName                     Msg                                                        
+-----------             -- ------------                     ---                                                        
+7/27/2026 9:08:56 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Activation permission for the COM Server application 
+                                                            with CLSID                                                 
+                                                            {2593F8B9-4EAF-457C-B68A-50F6B8EA6B54}                     
+                                                             and APPID                                                 
+                                                            {15C20B67-12E7-4BB6-92BB-7AFF07997402                      
+7/27/2026 9:03:16 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Activation permission for the COM Server application 
+                                                            with CLSID                                                 
+                                                            {00000000-0000-0000-0000-000000000000}                     
+                                                             and APPID                                                 
+                                                            {15C20B67-12E7-4BB6-92BB-7AFF07997402                      
+7/27/2026 8:24:58 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Launch permission for the COM Server application     
+                                                            with CLSID                                                 
+                                                            Windows.SecurityCenter.WscDataProtection                   
+                                                             and APPID                                                 
+                                                            Unavailable                                                
+                                                             to the user NT AUTHORITY\                                 
+7/27/2026 8:24:58 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Launch permission for the COM Server application     
+                                                            with CLSID                                                 
+                                                            Windows.SecurityCenter.WscBrokerManager                    
+                                                             and APPID                                                 
+                                                            Unavailable                                                
+                                                             to the user NT AUTHORITY\S                                
+7/27/2026 8:24:58 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Launch permission for the COM Server application     
+                                                            with CLSID                                                 
+                                                            Windows.SecurityCenter.SecurityAppBroker                   
+                                                             and APPID                                                 
+                                                            Unavailable                                                
+                                                             to the user NT AUTHORITY\                                 
+7/27/2026 8:22:56 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Activation permission for the COM Server application 
+                                                            with CLSID                                                 
+                                                            {00000000-0000-0000-0000-000000000000}                     
+                                                             and APPID                                                 
+                                                            {4839DDB7-58C2-48F5-8283-E1D1807D0D7D                      
+7/27/2026 8:22:56 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Activation permission for the COM Server application 
+                                                            with CLSID                                                 
+                                                            {00000000-0000-0000-0000-000000000000}                     
+                                                             and APPID                                                 
+                                                            {4839DDB7-58C2-48F5-8283-E1D1807D0D7D                      
+7/27/2026 8:22:52 AM 10016 Microsoft-Windows-DistributedCOM The application-specific permission settings do not grant  
+                                                            Local Activation permission for the COM Server application 
+                                                            with CLSID                                                 
+                                                            {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}                     
+                                                             and APPID                                                 
+                                                            {2ED83BAA-B2FD-43B1-99BF-E6149C622692                      
+7/27/2026 8:22:51 AM    14 Microsoft-Windows-Wininit        Credential Guard configuration:                            
+                                                                                                                       
+                                                            Registry Configuration: 0x0                                
+                                                            Test Configuration: 0                                      
+                                                            Auto Enablement: 0                                         
+7/27/2026 8:22:46 AM   521 Microsoft-Windows-Kernel-Power   Active battery count change.                               
+7/27/2026 8:22:46 AM   521 Microsoft-Windows-Kernel-Power   Active battery count change.                               
+
+

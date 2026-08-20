@@ -1,0 +1,15 @@
+---
+pid: 36180
+cwd: "C:\\Users\\justi"
+command: "# Top-level sizes only (no full C scan)\n$base = 'C:\\Users\\justi'\nGet-ChildItem $base -Force -Directory -ErrorAction SilentlyContinue | ForEach-Object {\n  $sum = (Get-ChildItem $_.FullName -Recurse -File -Force -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum\n  if ($sum -gt 200MB) {\n    [PSCustomObject]@{ GB = [math]::Round($sum/1GB,2); Name = $_.Name }\n  }\n} | Sort-Object GB -Descending | Format-Table -AutoSize\n\n# Known caches\n$caches = @(\n  \"$env:LOCALAPPDATA\\Temp\",\n  \"$env:LOCALAPPDATA\\npm-cache\",\n  \"$env:LOCALAPPDATA\\pip\\Cache\",\n  \"$env:LOCALAPPDATA\\Microsoft\\Windows\\INetCache\",\n  \"$env:LOCALAPPDATA\\Microsoft\\Windows\\DeliveryOptimization\",\n  \"$env:LOCALAPPDATA\\Google\\Chrome\\User Data\\Default\\Cache\",\n  \"$env:LOCALAPPDATA\\Microsoft\\Edge\\User Data\\Default\\Cache\",\n  \"C:\\Windows\\SoftwareDistribution\\Download\",\n  \"C:\\hiberfil.sys\",\n  \"C:\\pagefile.sys\",\n  \"C:\\swapfile.sys\"\n)\nforeach ($c in $caches) {\n  if (Test-Path $c) {\n    if ((Get-Item $c -Force).PSIsContainer) {\n      $s = (Get-ChildItem $c -Recurse -File -Force -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum\n      \"{0:N2} GB  {1}\" -f ($s/1GB), $c\n    } else {\n      \"{0:N2} GB  {1}\" -f ((Get-Item $c -Force).Length/1GB), $c\n    }\n  }\n}"
+title: "Measure remaining large profile folders and caches"
+status: failed   
+started_at: 2026-08-20T00:32:54.601Z
+running_for_ms: 45374    
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 45374
+ended_at: 2026-08-20T00:33:39.975Z
+---

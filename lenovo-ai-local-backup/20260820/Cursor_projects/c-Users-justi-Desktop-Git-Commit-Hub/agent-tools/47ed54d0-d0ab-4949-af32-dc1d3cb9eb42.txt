@@ -1,0 +1,562 @@
+{
+  "mode": "search",
+  "pattern": "redis|postgres|browser|exa|vercel|render",
+  "matches": [
+    {
+      "server": "plugin-azure-azure",
+      "tool": "postgres",
+      "description": "PostgreSQL operations - Commands for managing Azure Database for PostgreSQL Flexible Server resources. Includes operations for listing servers and databases, executing SQL queries, mana... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "redis",
+      "description": "Redis operations - Commands for managing Azure Redis resources. Includes operations for listing Redis resources, databases, and data access policies, in both the Azure Managed Redis and... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "serverStatus": "ready"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "accessibilityExpert",
+      "description": "🚨 REQUIRED: Use this tool for any accessibility/a11y/WCAG questions. Do NOT answer accessibility questions directly - always use this tool."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "addPercySnapshotCommands",
+      "description": "Adds Percy snapshot commands to the specified test files."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "addTestResult",
+      "description": "Add a test result to a specific test run via BrowserStack Test Management API."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createAccessibilityAuthConfig",
+      "description": "Create an authentication configuration for accessibility scans. Supports both form-based and basic authentication."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createLCASteps",
+      "description": "Generate Low Code Automation (LCA) steps for a test case in BrowserStack Test Management using the Low Code Automation Agent."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createProjectOrFolder",
+      "description": "Create a project and/or folder in BrowserStack Test Management."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createTestCase",
+      "description": "Use this tool to create a test case in BrowserStack Test Management."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createTestCasesFromFile",
+      "description": "Generate test cases from a file in BrowserStack Test Management using the Test Case Generator AI Agent."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "createTestRun",
+      "description": "Create a test run in BrowserStack Test Management."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "expandPercyVisualTesting",
+      "description": "Set up or expand Percy visual testing configuration with comprehensive coverage for existing projects that might have Percy integrated. This supports both Percy Web Standalone and Percy... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchAccessibilityIssues",
+      "description": "Fetch accessibility issues from a completed scan with pagination support. Use cursor parameter to get subsequent pages of results."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchAutomationScreenshots",
+      "description": "Fetch and process screenshots from a BrowserStack Automate session"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchBuildInsights",
+      "description": "Fetches insights about a BrowserStack build by combining build details and quality gate results."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchPercyChanges",
+      "description": "Retrieves and summarizes all visual changes detected by Percy AI between the latest and previous builds, helping quickly review what has changed in your project."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchRCA",
+      "description": "Fetch AI Root Cause Analysis for the current user's failed BrowserStack Automate/App-Automate tests. Suggests fixes only; never auto-apply, require explicit user approval."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "fetchSelfHealedSelectors",
+      "description": "Fetch BrowserStack self-healed selectors plus the test source code for the run. Provide exactly one of `sessionId` (single Automate / App-Automate session) or `buildUuid` (full self-hea... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "getAccessibilityAuthConfig",
+      "description": "Retrieve an existing authentication configuration by ID."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "getBuildId",
+      "description": "Get the BrowserStack build ID for a given project and build name, scoped to the current user's builds."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "getFailureLogs",
+      "description": "Fetch various types of logs from a BrowserStack session. Supports both automate and app-automate sessions."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "getSubTestPlan",
+      "description": "Fetch a sub-test-plan (STP-*) under a parent plan (TP-*). Returns metadata and linked test runs."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "getTestPlan",
+      "description": "Fetch a test plan by identifier (TP-*) from BrowserStack Test Management. Returns plan metadata, the full list of linked test runs, total test-case count across runs, and a status summa... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listBuildId",
+      "description": "Get the latest build ID for a project and build name, across all users (no user filter)."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listFolders",
+      "description": "List folders in a BrowserStack Test Management project, returning each folder's id and name (plus case counts and sub-folder counts). Pass parent_id to list sub-folders under a specific... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listSubTestPlans",
+      "description": "List sub-test-plans under a parent test plan (TP-*) in a Test Management project. Supports pagination."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestCases",
+      "description": "List test cases in a project, optionally scoped to a specific folder. Omit folder_id to list all test cases in the project; provide folder_id (discoverable via listFolders) to list only... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestCaseTemplates",
+      "description": "List test-case templates with their numeric template_id. Use the id with createTestCase to apply a custom template (the 'template' slug only selects system templates)."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestFiles",
+      "description": "Lists all test files for a given set of directories."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestIds",
+      "description": "List test IDs from a BrowserStack Automate build, optionally filtered by status"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestPlans",
+      "description": "List test plans in a BrowserStack Test Management project. Returns each plan's identifier (TP-*), name, status, description, dates, and active/closed test-run counts. Supports pagination."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "listTestRuns",
+      "description": "List test runs in a project with optional filters (date ranges, assignee, state, etc.)"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "managePercyBuildApproval",
+      "description": "Approve or reject a Percy build"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "percyVisualTestIntegrationAgent",
+      "description": "Integrate Percy visual testing into new projects and demonstrate visual change detection through a step-by-step simulation. This tool handles initial Percy integration, setup, and creat... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "prepareSelfHealingPlan",
+      "description": "Build a self-healing edit plan that bundles locator pairs with test source code for the calling LLM to apply with its own editing tools. This tool does NOT modify files — it returns str... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "runAppLiveSession",
+      "description": "Use this tool when user wants to manually check their app on a particular mobile device using BrowserStack's cloud infrastructure. Can be used to debug crashes, slow performance, etc."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "runAppTestsOnBrowserStack",
+      "description": "Execute pre-built native mobile test suites (Espresso for Android, XCUITest for iOS) by direct upload to BrowserStack. ONLY for compiled .apk/.ipa test files. This is NOT for SDK integr... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "runBrowserLiveSession",
+      "description": "Launch a BrowserStack Live session (desktop or mobile)."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "runPercyScan",
+      "description": "Run a Percy visual test scan. Example prompts : Run this Percy build/scan. Never run percy scan/build without this tool"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "setupBrowserStackAppAutomateTests",
+      "description": "Set up BrowserStack App Automate SDK integration for Appium-based mobile app testing. ONLY for Appium based framework . This tool configures SDK for various languages with appium. For p... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "setupBrowserStackAutomateTests",
+      "description": "Set up and run automated web-based tests on BrowserStack using the BrowserStack SDK. Use this tool for functional or integration test setup on BrowserStack only. For any visual testing ... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "startAccessibilityScan",
+      "description": "Start an accessibility scan via BrowserStack and retrieve a local CSV report path."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "takeAppScreenshot",
+      "description": "Use this tool to take a screenshot of an app running on a BrowserStack device. This is useful for visual testing and debugging."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "updateTestCase",
+      "description": "Update an existing test case in BrowserStack Test Management. Any subset of the following fields may be changed: name, description, preconditions, test_case_steps, owner, priority, case... [truncated]"
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "updateTestRun",
+      "description": "Update a test run's metadata and/or add test cases to it."
+    },
+    {
+      "server": "plugin-browserstack-browserstack",
+      "tool": "uploadProductRequirementFile",
+      "description": "Upload files (e.g., PDRs, PDFs) to BrowserStack Test Management and retrieve a file mapping ID. This is utilized for generating test cases from files and is part of the Test Case Genera... [truncated]"
+    },
+    {
+      "server": "plugin-exa-exa",
+      "serverStatus": "ready"
+    },
+    {
+      "server": "plugin-exa-exa",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-exa-exa",
+      "tool": "web_fetch_exa",
+      "description": "Read a webpage's full content as clean markdown. Use after web_search_exa when highlights are insufficient or to read any URL. Best for: Extracting full content from known URLs. Batch m... [truncated]"
+    },
+    {
+      "server": "plugin-exa-exa",
+      "tool": "web_search_exa",
+      "description": "Search the web for any topic and get clean, ready-to-use content. Best for: Finding current information, news, facts, people, companies, or answering questions about any topic. Returns:... [truncated]"
+    },
+    {
+      "server": "plugin-neon-postgres-neon",
+      "serverStatus": "needsAuth",
+      "serverError": "This MCP server requires authentication before its tools can be used."
+    },
+    {
+      "server": "plugin-neon-postgres-neon",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-render-render",
+      "serverStatus": "ready"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "create_cron_job",
+      "description": "Create a new cron job in your Render account. A cron job is a scheduled task that runs on a recurring schedule specified using cron syntax. Cron jobs are ideal for background tasks like... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "create_key_value",
+      "description": "Create a new Key Value instance in your Render account"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "create_postgres",
+      "description": "Create a new Postgres instance in your Render account"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "create_static_site",
+      "description": "Create a new static site in your Render account. Apps that consist entirely of statically served assets (commonly HTML, CSS, and JS). Static sites have a public onrender.com subdomain a... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "create_web_service",
+      "description": "Create a new web service in your Render account. A web service is a public-facing service that can be accessed by users on the internet. By default, these services are automatically dep... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_deploy",
+      "description": "Retrieve the details of a particular deploy for a particular service."
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_key_value",
+      "description": "Retrieve a Key Value instance by ID"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_metrics",
+      "description": "Get performance metrics for any Render resource (services, Postgres databases, key-value stores). Supports CPU usage/limits/targets, memory usage/limits/targets, service instance counts... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_postgres",
+      "description": "Retrieve a Postgres instance by ID"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_selected_workspace",
+      "description": "Get the currently selected workspace"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "get_service",
+      "description": "Get details about a specific service"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_deploys",
+      "description": "List deploys matching the provided filters. If no filters are provided, all deploys for the service are returned."
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_key_value",
+      "description": "List all Key Value instances in your Render account"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_log_label_values",
+      "description": "List all values for a given log label in the logs matching the provided filters. This can be used to discover what values are available for filtering logs using the list_logs tool. You ... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_logs",
+      "description": "List logs matching the provided filters. Logs are paginated by start and end timestamps. There are more logs to fetch if hasMore is true in the response. Provide the nextStartTime and n... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_postgres_instances",
+      "description": "List all Postgres databases in your Render account"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_services",
+      "description": "List all services in your Render account"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "list_workspaces",
+      "description": "List the workspaces that you have access to"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "query_render_postgres",
+      "description": "Run a read-only SQL query against a Render-hosted Postgres database. This tool creates a new connection for each query and closes it after the query completes."
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "select_workspace",
+      "description": "Select a workspace to use for all actions. This tool should only be used after explicitly asking the user to select one, it should not be invoked as part of an automated process. Having... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "trigger_deploy",
+      "description": "Trigger a new deploy for a service. Services with autoDeploy enabled deploy automatically when their branch or image is updated, so do NOT use this tool after pushing code to such a ser... [truncated]"
+    },
+    {
+      "server": "plugin-render-render",
+      "tool": "update_environment_variables",
+      "description": "Update environment variables for a service. By default, environment variables passed in will be merged with the service's existing environment variables. This makes it safe to update en... [truncated]"
+    },
+    {
+      "server": "plugin-shadcn-shadcn",
+      "tool": "get_item_examples_from_registries",
+      "description": "Find usage examples and demos with their complete code. Search for patterns like 'accordion-demo', 'button example', 'card-demo', etc. Returns full implementation code with dependencies."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "serverStatus": "ready"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "add_toolbar_reaction",
+      "description": "Add an emoji reaction to a message in a toolbar thread."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "buy_addon",
+      "description": "Executes a Vercel add-on purchase (currently only \"siem\"), by integer quantity, previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. G... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "buy_credits",
+      "description": "Executes a prepaid Vercel credits purchase (v0, AI Gateway, or Vercel Agent) previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get ... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "buy_domain",
+      "description": "Executes a single-domain registration previously quoted by get_purchase_quote (product:domain) — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it ... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "buy_pro",
+      "description": "Executes a Vercel Pro upgrade previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit ... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "change_toolbar_thread_resolve_status",
+      "description": "Change the resolve status of a toolbar thread. Can be used to mark a thread as resolved or unresolve a previously resolved thread."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "check_domain_availability_and_price",
+      "description": "Check if domain names are available for purchase and get pricing information"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "deploy_to_vercel",
+      "description": "Deploy files directly to a new Vercel project — no git repo and no CLI needed. Provide the file tree and an explicit target; Vercel auto-detects the framework and builds. Best for shipp... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "edit_toolbar_message",
+      "description": "Edit an existing message in a toolbar thread."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_access_to_vercel_url",
+      "description": "Creates a temporary shareable link that bypasses authentication for protected Vercel deployments. When you encounter a Vercel deployment URL (like https://myapp-abc123.vercel.app), you ... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_agent_run",
+      "description": "Get detailed metadata for a single Agent Run from an eve agent, including events, workflow metadata, usage, and subagent breakout data. Use list_agent_runs first if you need to discover a run ID."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_agent_run_trace",
+      "description": "Get the trace for a single Agent Run from an eve agent, including turns, messages, reasoning, tool calls, token usage, and tool input/output when available. Use this for debugging exact... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_deployment",
+      "description": "Get a specific deployment by ID or URL."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_deployment_build_logs",
+      "description": "Get the build logs for a deployment by ID or URL, to investigate why a build failed. Returns the most recent lines by default (where build errors appear). Use errorsOnly to see just the... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_domain_order",
+      "description": "Get the status of a domain purchase order returned by buy_domain, to confirm whether the registration completed."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_project",
+      "description": "Get a specific project in Vercel"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_purchase_quote",
+      "description": "Read-only price quote for a Vercel purchase. NEVER charges. This is the ONLY way to obtain an idempotencyKey — the buy_* tools no longer quote and reject un-quoted calls, so this is the... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_runtime_errors",
+      "description": "Get grouped runtime error clusters for a project (error name, occurrence count, affected routes, sample messages, first/last seen). Use this first to answer \"why is production erroring\"... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_runtime_logs",
+      "description": "Get runtime logs for a project or deployment. Runtime logs show application output (console.log, errors, etc.) from serverless functions and edge functions during execution. Supports fi... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_toolbar_thread",
+      "description": "Get a specific toolbar thread by ID, including all messages and context."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "get_web_analytics",
+      "description": "Query Web Analytics for a Vercel project. Count mode returns total visitors and pageviews (or custom event count). Aggregate mode groups results over time or by dimensions such as route... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "import-claude-design-from-url",
+      "description": "Import a design into Vercel from a publicly fetchable URL. The file is a self-contained HTML bundle with all images, fonts, and styles inlined."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_agent_run_projects",
+      "description": "List projects in a Vercel team that have Agent Runs observability data for agents built with the eve framework, with run counts and average duration rollups. Use this to discover which ... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_agent_runs",
+      "description": "List Agent Runs for a Vercel project. Agent Runs are the observability layer for agents built with the eve framework. The response includes summaries, status, model, trigger, token usag... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_deployments",
+      "description": "List all deployments for a project"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_projects",
+      "description": "List all Vercel projects for a user (with a max of 50). Use this to help discover the Project ID of the project that the user is working on."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_teams",
+      "description": "List the user's teams. Use this to help discover the Team ID of the teams that the user is part of."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "list_toolbar_threads",
+      "description": "List Vercel toolbar comment threads for a team. Returns unresolved threads by default. Use this to see feedback, comments, or discussions on deployments and previews."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "reply_to_toolbar_thread",
+      "description": "Add a reply message to an existing toolbar thread."
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "search_vercel_documentation",
+      "description": "Search the Vercel documentation. Use this tool to answer any questions about Vercel’s platform, features, and best practices, including: - Core Concepts: Projects, Deployments, Git Inte... [truncated]"
+    },
+    {
+      "server": "plugin-vercel-vercel",
+      "tool": "web_fetch_vercel_url",
+      "description": "Fetches a Vercel deployment URL and returns the response. This is useful if another web fetch tool returns 401 (Unauthorized) or 403 (Forbidden) for a Vercel URL. Supports accessing dep... [truncated]"
+    }
+  ]
+}

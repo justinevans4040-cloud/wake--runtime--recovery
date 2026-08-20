@@ -1,0 +1,25 @@
+---
+pid: 54468
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "Get-Volume -DriveLetter D | Format-List DriveLetter,FileSystemLabel,OperationalStatus; Write-Output '---EXPLORER---'; $shell = New-Object -ComObject Shell.Application; @($shell.Windows()) | ForEach-Object { [PSCustomObject]@{ Loc=$_.LocationURL; Name=$_.LocationName; HWND=$_.HWND } } | Format-List; Write-Output '---HANDLE---'; Get-Command handle,handle64 -ErrorAction SilentlyContinue | Format-Table Name,Source; if (Test-Path 'C:\\Sysinternals\\handle64.exe') { 'sysint' }; Get-ChildItem 'C:\\Users\\justi\\Tools','C:\\Windows','C:\\Users\\justi\\PC_TOOLS' -Filter 'handle*.exe' -Recurse -ErrorAction SilentlyContinue | Select-Object -First 5 FullName"
+title: "Find D: lock: Explorer windows and handle.exe"
+status: succeeded
+started_at: 2026-08-17T13:49:52.760Z
+running_for_ms: 36720    
+---
+
+
+DriveLetter       : D
+FileSystemLabel   : Justins vault
+OperationalStatus : OK
+
+
+
+---EXPLORER---
+---HANDLE---
+
+---
+exit_code: 0
+elapsed_ms: 36720
+ended_at: 2026-08-17T13:50:29.480Z
+---

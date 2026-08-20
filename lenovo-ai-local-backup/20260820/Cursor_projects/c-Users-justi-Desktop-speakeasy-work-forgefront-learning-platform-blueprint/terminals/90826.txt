@@ -1,0 +1,65 @@
+---
+pid: 63576
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "Copy-Item -Force \"examples/ai-ml/src/pages/HomePage.tsx\" \"templates/subject-app/src/pages/HomePage.tsx\"; Copy-Item -Force \"examples/ai-ml/src/state.tsx\" \"templates/subject-app/src/state.tsx\"; Copy-Item -Force \"examples/ai-ml/src/styles.css\" \"templates/subject-app/src/styles.css\"; New-Item -ItemType Directory -Force -Path \"templates/subject-app/src/content\" | Out-Null; Copy-Item -Force \"examples/ai-ml/src/content/landings.ts\" \"templates/subject-app/src/content/landings.ts\"; npx playwright test tests/e2e/smoke.spec.ts -g \"sidebar honesty|lesson opens as a chapter|onboarding → Spanish\" --reporter=line 2>&1 | Select-Object -Last 50"
+title: "Sync template and run focused smoke e2e"
+status: failed   
+started_at: 2026-08-12T14:33:25.675Z
+running_for_ms: 52393    
+---
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-38330-nch-URI-→-progress-persists-chromium\error-context.md
+
+
+
+
+(node:65168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2/3] [chromium] › tests\e2e\smoke.spec.ts:30:7 › ForgeFront subject-app learning loop › lesson opens as a chapter: prose leads, figure stays compact
+[3/3] [chromium] › tests\e2e\smoke.spec.ts:70:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF
+  2) [chromium] › tests\e2e\smoke.spec.ts:70:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF 
+
+    Error: expect(locator).toBeInViewport() failed
+
+    Locator:  getByTestId('ff-home-featured')
+    Expected: in viewport
+    Received: viewport ratio 0
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeInViewport" with timeout 10000ms
+      - waiting for getByTestId('ff-home-featured')
+        22 × locator resolved to <section data-testid="ff-home-featured" class="home-featured featured-cinema">…</section>
+           - unexpected value "viewport ratio 0"
+
+
+      107 |     const scrollY = await page.evaluate(() => window.scrollY);
+      108 |     expect(scrollY).toBeLessThan(80);
+    > 109 |     await expect(page.getByTestId("ff-home-featured")).toBeInViewport();
+          |                                                        ^
+      110 |     const thumbs = page.locator("[data-testid=ff-module-lessons] [data-testid^=ff-track-]");
+      111 |     await expect(thumbs).toHaveCount(3);
+      112 |     const kinds = await thumbs.evaluateAll((els) =>
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:109:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-cd791-odules-live-Labs-focuses-TF-chromium\error-context.md
+
+
+  2 failed
+    [chromium] › tests\e2e\smoke.spec.ts:17:7 › ForgeFront subject-app learning loop › onboarding → Spanish → lesson → check → TF launch URI → progress persists 
+    [chromium] › tests\e2e\smoke.spec.ts:70:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF 
+  1 passed (37.1s)
+
+---
+exit_code: 1
+elapsed_ms: 52383
+ended_at: 2026-08-12T14:34:18.058Z
+---

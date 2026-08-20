@@ -1,0 +1,33 @@
+{
+  "name": "find_related_docs",
+  "description": "Finds Elastic documentation pages related to a given topic. Use when exploring what documentation exists around a subject, building context for writing, or discovering related content the user should be aware of.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "description": "Topic or search terms to find related documents for",
+        "type": "string"
+      },
+      "limit": {
+        "description": "Maximum number of related documents to return (default: 10)",
+        "type": "integer",
+        "default": 10
+      },
+      "productFilter": {
+        "description": "Filter by product ID (e.g., 'elasticsearch', 'kibana')",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      }
+    },
+    "required": [
+      "topic"
+    ]
+  },
+  "plugin": "elastic",
+  "marketplace": "cursor-public",
+  "pluginId": "4331",
+  "marketplaceId": "34"
+}

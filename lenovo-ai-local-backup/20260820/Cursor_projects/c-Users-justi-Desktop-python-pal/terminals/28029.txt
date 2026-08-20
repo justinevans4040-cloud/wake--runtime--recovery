@@ -1,0 +1,29 @@
+---
+pid: 19612
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "gh api repos/justinevans4040-cloud/wakecodex/commits/gh-pages --jq \"{sha:.sha[0:7],msg:.commit.message,date:.commit.author.date}\"; curl.exe -sI \"https://justinevans4040-cloud.github.io/wakecodex/forgefront-systems/products.html\" | Select-Object -First 5; Start-Sleep -Seconds 45; curl.exe -sI \"https://justinevans4040-cloud.github.io/wakecodex/forgefront-systems/terminal-forge.html\" | Select-Object -First 8"
+title: "Wait for GitHub Pages rebuild"
+status: failed   
+started_at: 2026-08-06T11:02:43.495Z
+running_for_ms: 48814    
+---
+{"date":"2026-08-06T11:01:55Z","msg":"Add Terminal Forge product landing to ForgeFront catalog.\n\nShip a dedicated product page, catalog card, and deep-link from the products modal so the app footer can point at a live landing instead of the company root.","sha":"ae32c6f"}
+HTTP/1.1 200 OK
+Connection: keep-alive
+Content-Length: 42625
+Server: GitHub.com
+Content-Type: text/html; charset=utf-8
+HTTP/1.1 404 Not Found
+Connection: keep-alive
+Content-Length: 9379
+Server: GitHub.com
+Content-Type: text/html; charset=utf-8
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "6a712320-24a3"
+
+---
+exit_code: 4294967295
+elapsed_ms: 48814
+ended_at: 2026-08-06T11:03:32.309Z
+---

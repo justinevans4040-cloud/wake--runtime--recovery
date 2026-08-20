@@ -1,0 +1,62 @@
+{
+  "name": "get_file_permissions",
+  "description": "Call this tool to list the permissions of a Drive File.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "fileId": {
+        "description": "Required. The ID of the file to get permissions for.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "fileId"
+    ],
+    "description": "Request to get file permissions."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "permissions": {
+        "description": "The list of permissions.",
+        "items": {
+          "$ref": "#/$defs/Permission"
+        },
+        "type": "array"
+      }
+    },
+    "$defs": {
+      "Permission": {
+        "description": "A permission for a file.",
+        "properties": {
+          "displayName": {
+            "description": "Output only. The \"pretty\" name of the value of the permission. The following is a list of examples for each type of permission: * `user` - User's full name, as defined for their Google Account, such as \"Dana A.\" * `group` - Name of the Google Group, such as \"The Company Administrators.\" * `domain` - String domain name, such as \"cymbalgroup.com.\" * `anyone` - No `displayName` is present.",
+            "type": "string"
+          },
+          "emailAddress": {
+            "description": "The email address of the user or group to which this permission refers.",
+            "type": "string"
+          },
+          "role": {
+            "description": "The role of the grantee for the file. The possible roles include: * `owner` * `organizer` * `fileOrganizer` * `writer` * `commenter` * `reader`",
+            "type": "string"
+          },
+          "type": {
+            "description": "The type of the grantee. Supported values include: * `user` * `group` * `domain` * `anyone`",
+            "type": "string"
+          },
+          "view": {
+            "description": "Specifies the view to which this permission applies, if any. Supported values include: * `published` * `metadata`",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Response to get file permissions."
+  },
+  "plugin": "google-drive",
+  "marketplace": "cursor-public",
+  "pluginId": "45893413",
+  "marketplaceId": "34"
+}

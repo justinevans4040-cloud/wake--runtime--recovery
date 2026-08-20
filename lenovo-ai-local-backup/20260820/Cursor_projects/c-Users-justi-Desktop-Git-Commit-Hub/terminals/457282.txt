@@ -1,0 +1,23 @@
+---
+pid: 25308
+cwd: "C:\\Users\\justi\\Desktop\\athere-mesh"
+command: "# find body file locally\n$candidates = @(\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan\\docs\\current\\HACKERNOON_BUILD_POST_BODY.md',\n  'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\docs\\current\\HACKERNOON_BUILD_POST_BODY.md'\n)\nGet-ChildItem -Path 'C:\\Users\\justi' -Recurse -Filter 'HACKERNOON_BUILD_POST_BODY.md' -ErrorAction SilentlyContinue 2>$null | Select-Object -First 10 FullName\n# also try github clone paths\nGet-ChildItem -Path 'C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Documents','C:\\Users\\justi\\WORKSPACE' -Recurse -Filter 'HACKERNOON_BUILD_POST_BODY.md' -ErrorAction SilentlyContinue | Select-Object FullName\n"
+title: "Locate HACKERNOON build post body file"
+status: succeeded
+started_at: 2026-07-27T22:22:04.985Z
+running_for_ms: 38656    
+---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-609fa953-e446-4429-8837-730931e4ddfb.ps1:97 char:1
++ Get-ChildItem -Path 'C:\Users\justi' -Recurse -Filter 'HACKERNOON_BUI ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+
+---
+exit_code: 0
+elapsed_ms: 38656
+ended_at: 2026-07-27T22:22:43.641Z
+---

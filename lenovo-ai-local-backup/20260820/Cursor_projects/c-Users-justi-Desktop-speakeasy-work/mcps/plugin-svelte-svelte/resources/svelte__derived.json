@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/$derived.md",
+  "name": "svelte/$derived",
+  "description": "always, any svelte project, computed values, reactive calculations, derived data, transforming state, dependent values"
+}

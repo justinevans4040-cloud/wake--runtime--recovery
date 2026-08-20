@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "powershell -NoProfile -Command \"$p='C:\\Users\\justi\\Desktop\\_tig-FINAL-SUMMARY.txt'; for($i=0;$i -lt 60;$i++){ if(Test-Path $p){ $t=Get-Content $p -Raw; if($t -match 'END_ALL'){ Write-Output $t; Write-Output 'NOTIFY_DONE'; exit 0 } }; Start-Sleep -Seconds 2 }; Write-Output 'NOTIFY_TIMEOUT'; if(Test-Path 'C:\\Users\\justi\\Desktop\\_tig-download-log.txt'){ Get-Content 'C:\\Users\\justi\\Desktop\\_tig-download-log.txt' -Raw }; Get-Content 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\92346.txt' -Raw; Write-Output 'NOTIFY_DONE'\""
+title: "Poll until summary or timeout"
+status: failed   
+started_at: 2026-08-16T11:58:42.535Z
+running_for_ms: 15       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 15
+ended_at: 2026-08-16T11:58:42.550Z
+---

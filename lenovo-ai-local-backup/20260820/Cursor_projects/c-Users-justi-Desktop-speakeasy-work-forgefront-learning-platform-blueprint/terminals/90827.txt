@@ -1,0 +1,50 @@
+---
+pid: 67328
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "Copy-Item -Force \"examples/ai-ml/src/pages/HomePage.tsx\" \"templates/subject-app/src/pages/HomePage.tsx\"; Copy-Item -Force \"examples/ai-ml/src/styles.css\" \"templates/subject-app/src/styles.css\"; npx playwright test tests/e2e/smoke.spec.ts -g \"sidebar honesty|lesson opens as a chapter|onboarding → Spanish\" --reporter=line 2>&1 | Select-Object -Last 35"
+title: "Re-run focused smoke after landing layout fix"
+status: failed   
+started_at: 2026-08-12T14:35:18.296Z
+running_for_ms: 30643    
+---
+           - unexpected value "Quiz listo"
+
+
+       at helpers.ts:95
+
+      93 |   await page.getByTestId(TestIds.navProgress).click();
+      94 |   await expect(page.getByTestId(TestIds.progress)).toBeVisible();
+    > 95 |   await expect(page.getByTestId(TestIds.progressState)).toContainText(/Comprobado|Checked/);
+         |                                                         ^
+      96 |   await expect(page.getByTestId("ff-progress-reflection")).toContainText("E2E foundation");
+      97 |
+      98 |   await page.reload();
+        at assertProgressPersisted (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\helpers.ts:95:57)
+        at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\tests\e2e\smoke.spec.ts:25:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-38330-nch-URI-→-progress-persists-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\smoke-ForgeFront-subject-a-38330-nch-URI-→-progress-persists-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\smoke-ForgeFront-subject-a-38330-nch-URI-→-progress-persists-chromium\error-context.md
+
+
+
+
+(node:49144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2/3] [chromium] › tests\e2e\smoke.spec.ts:30:7 › ForgeFront subject-app learning loop › lesson opens as a chapter: prose leads, figure stays compact
+[3/3] [chromium] › tests\e2e\smoke.spec.ts:70:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF
+  1 failed
+    [chromium] › tests\e2e\smoke.spec.ts:17:7 › ForgeFront subject-app learning loop › onboarding → Spanish → lesson → check → TF launch URI → progress persists 
+  2 passed (23.3s)
+
+---
+exit_code: 1
+elapsed_ms: 30643
+ended_at: 2026-08-12T14:35:48.939Z
+---

@@ -1,0 +1,44 @@
+---
+pid: 87816
+cwd: "C:\\Users\\justi\\Antigravity.github.8.1.2026\\wakecodex"
+command: "python -m http.server 8765"
+title: "Serve rebuilt local ForgeFront site"
+status: running  
+started_at: 2026-08-17T17:40:27.042Z
+running_for_ms: 2834214  
+---
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:47] "GET /forgefront-systems/ HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:48] "GET /forgefront-systems/ HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:49] code 404, message File not found
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:49] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:56] "GET /forgefront-systems/apex-suite.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_transmute.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /forgefront-systems/css/hollow-force.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /forgefront-systems/css/site-nav.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_wavecraft.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_hookforge.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_reelmaster.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_vaultsync.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /forgefront-systems/js/site-nav.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_viralityiq.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_visionlab.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /assets/apex/apex_autopilot.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:40:57] "GET /forgefront-systems/js/hollow-force.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:01] "GET /forgefront-systems/learning-suite.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:01] "GET /assets/forgefront-globe-flare.jpg HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:01] "GET /assets/forgefront-winged-emblem.jpg HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:30] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:30] "GET /assets/wake-omega-sales-hero.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:32] "GET /forgefront-systems/titan.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:32] "GET /assets/titan-sovereign-infrastructure.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:36] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:36] "GET /assets/terminal-forge-omega-hero.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:36] "GET /assets/terminal-forge-emblem.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:44] "GET /forgefront-systems/products.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:41:44] "GET /assets/product-terminal-forge.svg HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:43:08] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:43:08] "GET /assets/forgefront-home-forge-hero.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:43:08] "GET /assets/forgefront-winged-emblem.png?v=2 HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:43:57] "GET /forgefront-systems/ HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:46:09] "GET /forgefront-systems/index.html?v=crew-index HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:51:42] "GET /forgefront-systems/python-pal.html HTTP/1.1" 200 -

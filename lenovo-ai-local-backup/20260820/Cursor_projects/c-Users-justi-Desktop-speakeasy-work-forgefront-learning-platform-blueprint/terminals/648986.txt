@@ -1,0 +1,38 @@
+---
+pid: 42492
+cwd: "C:\\Users\\justi\\Desktop"
+command: "Select-String -Path 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\*','D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_20260816.txt','D:\\LENOVO_C_OFFLOAD\\C_TO_D_20260816-005924\\*','C:\\Users\\justi\\Desktop\\*.txt','C:\\Users\\justi\\Documents\\*.txt' -Pattern 'Finished.*scoop|Finished scoop|exit=' -ErrorAction SilentlyContinue | Select-Object -First 40; Get-Content 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\WATCH_ME.txt' -ErrorAction SilentlyContinue; Get-ChildItem 'C:\\Users\\justi\\scoop' -Force -ErrorAction SilentlyContinue | Select-Object -First 20 Name,Mode,Length"
+status: succeeded
+started_at: 2026-08-16T10:17:42.148Z
+running_for_ms: 59408    
+---
+
+D:\LENOVO_C_OFFLOAD\FROM_C\LIVE_MOVE.ps1:18:  Write-Host "Finished $name  exit=$LASTEXITCODE" -ForegroundColor Green
+D:\LENOVO_C_OFFLOAD\OFFLOAD_SITREP_20260816.txt:25:LIVE_MOVE.ps1 would print Finished scoop exit=$LASTEXITCODE when 
+that step completes; move still in progress.
+C -> D move destination
+Opened: 2026-08-16 01:17:15
+
+Watch this folder fill up:
+  D:\LENOVO_C_OFFLOAD\FROM_C\Desktop
+  D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive
+  D:\LENOVO_C_OFFLOAD\FROM_C\scoop
+  D:\LENOVO_C_OFFLOAD\FROM_C\Downloads
+  D:\LENOVO_C_OFFLOAD\FROM_C\toms-internet-guide
+
+C free GB: 10.41
+D free GB: 36.87
+
+Robocopy running:
+"C:\WINDOWS\system32\Robocopy.exe" C:\Users\justi\Desktop D:\LENOVO_C_OFFLOAD\FROM_C\Desktop /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ
+
+Name   : apps
+Mode   : d-----
+Length : 
+
+
+---
+exit_code: 0
+elapsed_ms: 59408
+ended_at: 2026-08-16T10:18:41.556Z
+---

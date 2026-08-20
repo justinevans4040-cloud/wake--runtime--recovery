@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "Start-Sleep -Seconds 8; Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618084.txt\" -Raw; if (Test-Path \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\_agent_clone_log.txt\") { Write-Host \"--- LOG ---\"; Get-Content \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\_agent_clone_log.txt\" -Raw }"
+title: "Wait and read clone command output"
+status: failed   
+started_at: 2026-07-29T01:10:48.419Z
+running_for_ms: 16       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 15
+ended_at: 2026-07-29T01:10:48.435Z
+---

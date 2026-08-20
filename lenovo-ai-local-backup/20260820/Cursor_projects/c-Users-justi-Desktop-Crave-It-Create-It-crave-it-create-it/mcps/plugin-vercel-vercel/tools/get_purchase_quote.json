@@ -1,0 +1,75 @@
+{
+  "name": "get_purchase_quote",
+  "description": "Read-only price quote for a Vercel purchase. NEVER charges. This is the ONLY way to obtain an idempotencyKey — the buy_* tools no longer quote and reject un-quoted calls, so this is the REQUIRED first step before any buy_* tool. It returns the cost (when Vercel exposes one) and an idempotencyKey to pass to the matching buy tool (buy_credits, buy_domain, buy_addon, buy_pro) with confirm:true within 5 minutes to execute the charge. Present the quote to the user for explicit approval (use a structured question tool such as AskUserQuestion when available) before confirming. Products with no API price (add-ons, Pro) return a priceNote and billing URL instead of a number. Every quote includes a disclosures object the assistant must relay to the user before approval: the payment method (default card on file), that taxes/fees may apply on top of the base price, the item terms, and a link to the full terms.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "product": {
+        "type": "string",
+        "enum": [
+          "credits",
+          "domain",
+          "addon",
+          "pro"
+        ],
+        "description": "Which purchase to quote."
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      },
+      "creditType": {
+        "description": "Required for product:credits — which credit balance to top up.",
+        "type": "string",
+        "enum": [
+          "v0",
+          "gateway",
+          "agent"
+        ]
+      },
+      "amount": {
+        "description": "Required for product:credits — amount in whole US dollars (1–1000).",
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 1000
+      },
+      "domain": {
+        "description": "Required for product:domain — the domain to register, e.g. \"example.com\".",
+        "type": "string",
+        "minLength": 1
+      },
+      "years": {
+        "description": "For product:domain — registration term in years (defaults to the TLD minimum).",
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 10
+      },
+      "autoRenew": {
+        "description": "For product:domain — whether to auto-renew at term end. Defaults to true. Cosmetic in the quote; not part of the signed idempotencyKey.",
+        "type": "boolean"
+      },
+      "productAlias": {
+        "description": "Required for product:addon — the add-on to quote. Only \"siem\" is available today.",
+        "type": "string",
+        "enum": [
+          "siem"
+        ]
+      },
+      "quantity": {
+        "description": "Required for product:addon — number of units.",
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 9007199254740991
+      }
+    },
+    "required": [
+      "product",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

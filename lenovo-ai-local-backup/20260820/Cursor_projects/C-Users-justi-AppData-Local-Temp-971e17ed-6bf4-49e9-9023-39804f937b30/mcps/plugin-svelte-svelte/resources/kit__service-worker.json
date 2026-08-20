@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$service-worker.md",
+  "name": "kit/$service-worker",
+  "description": "offline support, pwa, service workers, caching strategies, progressive web apps, offline-first apps"
+}

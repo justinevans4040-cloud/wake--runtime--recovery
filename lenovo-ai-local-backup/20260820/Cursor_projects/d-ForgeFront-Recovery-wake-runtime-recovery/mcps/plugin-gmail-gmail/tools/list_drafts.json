@@ -1,0 +1,134 @@
+{
+  "name": "list_drafts",
+  "description": "Lists draft emails from the authenticated user's Gmail account.\n\nThis tool can filter drafts based on a query string and supports pagination. It returns a list of drafts, including their IDs and subjects (unless `view` is set to `DRAFT_VIEW_METADATA_ONLY`). `page_token` can be used to paginate the results. To retrieve subsequent pages of results, use the `page_token` returned in the previous response.\n\nThe `view` parameter controls which fields are populated in the response. By default (or with `DRAFT_VIEW_FULL`), it returns full content. Use `DRAFT_VIEW_METADATA_ONLY` to exclude sensitive content like subject and body. \n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "pageSize": {
+        "description": "Optional. The maximum number of drafts to return. If unspecified, defaults to 20. The maximum allowed value is 50.",
+        "format": "int32",
+        "type": "integer"
+      },
+      "pageToken": {
+        "description": "Optional. A token received from a previous list_drafts call to retrieve the next page of results. Leave empty to fetch the first page. This is primarily used for pagination to continue fetching results from where the previous `ListDraft` call left off, especially when the number of drafts matching the query exceeds the page_size limit.",
+        "type": "string"
+      },
+      "query": {
+        "description": "Examples: - `subject:OneMCP Update` - `from:gduser1@workspacesamples.dev` - `to:gduser2@workspacesamples.dev AND newer_than:7d` - `project proposal has:attachment` - `is:unread` A space or a dash (`-`) will separate a number while a dot (`.`) will be a decimal. For example, `01.2047-100` is considered two numbers: `01.2047` and `100`. Note: If we want to ensure all drafts for the query are returned, we can paginate the results by making repeated calls to the tool until the response contains an empty list of drafts.",
+        "type": "string"
+      },
+      "view": {
+        "description": "Optional. Controls the fields populated for drafts in the draft list. Defaults to returning metadata only (`id`, `thread_id`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`). Set to `DRAFT_VIEW_FULL` to include `subject` and `plaintext_body` content.",
+        "enum": [
+          "DRAFT_VIEW_UNSPECIFIED",
+          "DRAFT_VIEW_METADATA_ONLY",
+          "DRAFT_VIEW_FULL"
+        ],
+        "type": "string",
+        "x-google-enum-descriptions": [
+          "Unspecified view. Defaults to DRAFT_VIEW_METADATA_ONLY.",
+          "Returns metadata only (`id`, `thread_id`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`); omits `subject` and `plaintext_body` content.",
+          "Returns full draft content, including `subject` and `plaintext_body` in addition to draft metadata."
+        ]
+      }
+    },
+    "description": "Request message for ListDrafts RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "drafts": {
+        "description": "List of drafts.",
+        "items": {
+          "$ref": "#/$defs/Draft"
+        },
+        "type": "array"
+      },
+      "nextPageToken": {
+        "description": "A token that can be used in a subsequent call to retrieve the next page of drafts. If the number of drafts matching the query exceeds the page_size limit, the response will contain a `next_page_token`. To retrieve the next page of results, pass this token in the `page_token` field of the next `ListDraftsRequest`.",
+        "type": "string"
+      }
+    },
+    "$defs": {
+      "Draft": {
+        "description": "Details of a draft.",
+        "properties": {
+          "bccRecipients": {
+            "description": "List of 'Bcc' recipient email addresses extracted from headers.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "ccRecipients": {
+            "description": "List of 'Cc' recipient email addresses extracted from headers.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "date": {
+            "description": "Date of the draft in ISO 8601 format (YYYY-MM-DD).",
+            "type": "string"
+          },
+          "htmlBody": {
+            "description": "The HTML body content of the draft, if available.",
+            "type": "string"
+          },
+          "id": {
+            "description": "The unique identifier of the draft resource.",
+            "type": "string"
+          },
+          "labelIds": {
+            "description": "The ids of the labels attached to the draft message.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "messageId": {
+            "description": "The ID of the message associated with this draft.",
+            "type": "string"
+          },
+          "plaintextBody": {
+            "description": "Plain text body content, if available.",
+            "type": "string"
+          },
+          "raw": {
+            "description": "The raw MIME message content, only populated if MessageFormat was RAW.",
+            "type": "string"
+          },
+          "sender": {
+            "description": "Sender email address.",
+            "type": "string"
+          },
+          "snippet": {
+            "description": "Snippet of the message body.",
+            "type": "string"
+          },
+          "subject": {
+            "description": "The subject line of the draft message.",
+            "type": "string"
+          },
+          "threadId": {
+            "description": "The ID of the thread this draft belongs to.",
+            "type": "string"
+          },
+          "toRecipients": {
+            "description": "List of 'To' recipient email addresses extracted from headers.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Response message for ListDrafts RPC."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

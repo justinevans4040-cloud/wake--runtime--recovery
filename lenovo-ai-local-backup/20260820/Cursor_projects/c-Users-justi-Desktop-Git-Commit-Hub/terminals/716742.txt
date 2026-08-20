@@ -1,0 +1,15 @@
+---
+pid: 2632
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\gdrive_offload_watch.ps1\" *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_WATCH_CONSOLE_20260727.txt\""
+title: "Start tight 20s GDrive watch harness"
+status: failed   
+started_at: 2026-07-27T13:43:05.547Z
+running_for_ms: 1767890  
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 1767890
+ended_at: 2026-07-27T14:12:33.437Z
+---

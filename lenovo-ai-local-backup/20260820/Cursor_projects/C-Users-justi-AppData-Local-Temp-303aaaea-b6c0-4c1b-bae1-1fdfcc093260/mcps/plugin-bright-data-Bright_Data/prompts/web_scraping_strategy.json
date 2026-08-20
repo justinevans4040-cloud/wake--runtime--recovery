@@ -1,0 +1,4 @@
+{
+  "name": "web_scraping_strategy",
+  "description": "Decision tree for picking the right Bright Data tool. Invoke at the start of any scraping session to learn the correct tool selection order (dataset tools -> Web Unlocker -> Browser API)."
+}

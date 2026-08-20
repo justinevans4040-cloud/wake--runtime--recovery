@@ -1,0 +1,19 @@
+---
+pid: 85128
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgefront-site-from-github"
+command: "python -m http.server 8765"
+title: "Serve GitHub ForgeFront site locally"
+status: failed   
+started_at: 2026-08-17T17:37:54.681Z
+running_for_ms: 142998   
+---
+::ffff:127.0.0.1 - - [17/Aug/2026 10:38:23] "GET /forgefront-systems/ HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:38:24] "GET /forgefront-systems/ HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [17/Aug/2026 10:38:25] code 404, message File not found
+::ffff:127.0.0.1 - - [17/Aug/2026 10:38:25] "GET /favicon.ico HTTP/1.1" 404 -
+
+---
+exit_code: 4294967295
+elapsed_ms: 142998
+ended_at: 2026-08-17T17:40:17.679Z
+---

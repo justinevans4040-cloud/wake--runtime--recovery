@@ -1,0 +1,15 @@
+---
+pid: 11168
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\gdrive_wipe_watchdog.ps1\" *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\WATCHDOG_C_CONSOLE.txt\""
+title: "Start fixed file-based wipe watchdog"
+status: failed   
+started_at: 2026-07-27T14:57:05.087Z
+running_for_ms: 121767   
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 121757
+ended_at: 2026-07-27T14:59:06.844Z
+---

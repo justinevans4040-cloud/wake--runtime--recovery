@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"ping -n 8 127.0.0.1 >nul & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\348534.txt\""
+title: "Wait 8s then read dump 534"
+status: failed   
+started_at: 2026-08-16T11:17:00.960Z
+running_for_ms: 12       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 12
+ended_at: 2026-08-16T11:17:00.972Z
+---

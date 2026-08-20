@@ -1,0 +1,34 @@
+---
+pid: 26944
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"; $env:ODIN_TEST_MODE='1'; python -c @\"\nimport sys\nsys.path.insert(0,'odin_lineforge')\nimport ODIN_LINEFORGE_CORE as c\ndesk = c.build_operator_raven_desk('mlb', 12)\nprint('counts', desk['counts'])\nfor a in desk['alerts']:\n  m=a.get('math') or {}\n  print(a['alert_type'], '|', a.get('headline'), '|', \n    ('asked', m.get('asked_stake'), 'allowed', m.get('allowed_stake')) if a['alert_type']=='RISK_BLOCKED' else ('px', m.get('open_price'), '->', m.get('latest_price'), 'd', m.get('price_delta')),\n    '| edge', m.get('edge_pct'))\n\"@\nGet-CimInstance Win32_Process -Filter \"Name='python.exe'\" | Where-Object { $_.CommandLine -match 'ODIN_LINEFORGE.py' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force; Write-Host stopped $_.ProcessId }\nStart-Sleep 2\ncd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"; powershell -NoProfile -ExecutionPolicy Bypass -File \".\\START_ODIN_DESKTOP.ps1\"\nWrite-Host relaunched\n"
+started_at: 2026-07-25T03:10:00.286Z
+running_for_ms: 30465    
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+counts {'risk': 6, 'moves': 6, 'shown': 12}
+RISK_BLOCKED | Risk cut · Los Angeles Angels | ('asked', 6.71, 'allowed', 0.0) | edge 3.3852765420633038
+RISK_BLOCKED | Risk cut · Seattle Mariners | ('asked', 7.94, 'allowed', 0.0) | edge 3.772624607329844
+RISK_BLOCKED | Risk cut · Cincinnati Reds | ('asked', 13.71, 'allowed', 0.0) | edge 4.941299999999998
+RISK_BLOCKED | Risk cut · New York Mets | ('asked', 31.06, 'allowed', 0.0) | edge 8.98087654206331
+RISK_BLOCKED | Risk cut · Colorado Rockies | ('asked', 6.75, 'allowed', 0.0) | edge 3.2584162184733536
+RISK_BLOCKED | Risk cut · Minnesota Twins | ('asked', 50.0, 'allowed', 0.0) | edge 13.813477261321538
+PRICE_MOVED | Price move · Los Angeles Angels | ('px', 134, '->', 105, 'd', -29.0) | edge 3.3852765420633038
+PRICE_MOVED | Price move · San Francisco Giants | ('px', -162, '->', -126, 'd', 36.0) | edge None
+PRICE_MOVED | Price move · Over | ('px', -102, '->', 102, 'd', 204.0) | edge None
+PRICE_MOVED | Price move · St. Louis Cardinals | ('px', -421, '->', 163, 'd', 584.0) | edge None
+PRICE_MOVED | Price move · Seattle Mariners | ('px', -107, '->', 148, 'd', 255.0) | edge 3.772624607329844
+PRICE_MOVED | Price move · Texas Rangers | ('px', -121, '->', -195, 'd', -74.0) | edge None
+relaunched
+
+---
+exit_code: 0
+elapsed_ms: 32249
+ended_at: 2026-07-25T03:10:32.535Z
+---

@@ -1,0 +1,16 @@
+---
+pid: 49940
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "rclone size onedrive: ; Write-Output '---sample---'; rclone lsjson onedrive: --max-depth 2 | python -c \"import sys,json; d=json.load(sys.stdin); print('entries',len(d));\nprint('\\n'.join(sorted({x.get('Path','') for x in d if x.get('IsDir')})[:40]))\""
+title: "Measure OneDrive cloud size and top folders"
+status: failed   
+started_at: 2026-08-17T14:19:41.812Z
+running_for_ms: 184291   
+---
+2026/08/17 07:19:44 ERROR : Personal Vault: error listing: couldn't list files: invalidRequest: invalidResourceId: ObjectHandle is Invalid
+
+---
+exit_code: 4294967295
+elapsed_ms: 184291
+ended_at: 2026-08-17T14:22:46.103Z
+---

@@ -1,0 +1,1315 @@
+{
+  "mode": "server",
+  "server": "plugin-vercel-vercel",
+  "serverStatus": "ready",
+  "tools": [
+    {
+      "tool": "add_toolbar_reaction",
+      "description": "Add an emoji reaction to a message in a toolbar thread.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "threadId": {
+            "type": "string",
+            "description": "The thread ID containing the message"
+          },
+          "messageId": {
+            "type": "string",
+            "description": "The message ID to react to"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "emoji": {
+            "type": "string",
+            "description": "The emoji to add as a reaction (e.g. 👍)"
+          }
+        },
+        "required": [
+          "threadId",
+          "messageId",
+          "teamId",
+          "emoji"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "buy_addon",
+      "description": "Executes a Vercel add-on purchase (currently only \"siem\"), by integer quantity, previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, and the same parameters. The team must be on the Flex plan. No price quote exists for add-ons; the charge is non-refundable.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "productAlias": {
+            "type": "string",
+            "enum": [
+              "siem"
+            ],
+            "description": "The add-on to purchase. Only \"siem\" is available today."
+          },
+          "quantity": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "description": "Number of units to purchase."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Set true to execute the charge; requires the idempotencyKey from get_purchase_quote."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "description": "The idempotencyKey returned by get_purchase_quote."
+          }
+        },
+        "required": [
+          "productAlias",
+          "quantity",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "buy_credits",
+      "description": "Executes a prepaid Vercel credits purchase (v0, AI Gateway, or Vercel Agent) previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, and the same parameters. When the user has not named an amount, offer quick-picks — $10, $25, $50, or $100 — or let them enter any custom amount ($1–$1000); do not just quote the range. Some credit types require a plan: Vercel Agent credits require the team to be on Vercel Pro (use buy_pro first), and v0 credits require a paid v0 plan (set up at v0.dev); AI Gateway credits have no plan prerequisite. If the required plan is missing the purchase is rejected (nothing is charged) with guidance. The charge is immediate and non-refundable.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "creditType": {
+            "type": "string",
+            "enum": [
+              "v0",
+              "gateway",
+              "agent"
+            ],
+            "description": "Which credit balance to top up: v0, gateway (AI Gateway), or agent (Vercel Agent)."
+          },
+          "amount": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 1000,
+            "description": "Amount to purchase, in whole US dollars (1–1000)."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Set true to execute the charge; requires the idempotencyKey from get_purchase_quote."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "description": "The idempotencyKey returned by get_purchase_quote."
+          }
+        },
+        "required": [
+          "creditType",
+          "amount",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "buy_domain",
+      "description": "Executes a single-domain registration previously quoted by get_purchase_quote (product:domain) — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, the expectedPrice and years from the quote, and the full registrant contact to execute the non-refundable purchase. Vercel stores no reusable registrant profile, so contact details must be supplied each time.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The domain to register, e.g. \"example.com\"."
+          },
+          "years": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 10,
+            "description": "Registration term in years. Required on confirm — must match the term shown in the quote."
+          },
+          "autoRenew": {
+            "type": "boolean",
+            "description": "Whether to auto-renew at the end of the term. Defaults to true."
+          },
+          "expectedPrice": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Required on confirm: the purchasePrice (USD) from the quote. The server rejects the order if it no longer matches the live price."
+          },
+          "contact": {
+            "type": "object",
+            "properties": {
+              "firstName": {
+                "type": "string",
+                "minLength": 1
+              },
+              "lastName": {
+                "type": "string",
+                "minLength": 1
+              },
+              "email": {
+                "type": "string",
+                "format": "email"
+              },
+              "phone": {
+                "type": "string",
+                "pattern": "^\\+\\d{10,15}$"
+              },
+              "address1": {
+                "type": "string",
+                "minLength": 1
+              },
+              "city": {
+                "type": "string",
+                "minLength": 1
+              },
+              "state": {
+                "type": "string",
+                "minLength": 1
+              },
+              "zip": {
+                "type": "string",
+                "minLength": 1
+              },
+              "country": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 2,
+                "description": "Two-letter ISO country code, e.g. US"
+              },
+              "companyName": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "firstName",
+              "lastName",
+              "email",
+              "phone",
+              "address1",
+              "city",
+              "state",
+              "zip",
+              "country"
+            ],
+            "additionalProperties": false,
+            "description": "Registrant (WHOIS) contact. Not needed for the quote; REQUIRED on confirm. All fields must be provided."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Set true to execute the purchase; requires the idempotencyKey from get_purchase_quote."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "description": "The idempotencyKey returned by get_purchase_quote."
+          }
+        },
+        "required": [
+          "domain",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "buy_pro",
+      "description": "Executes a Vercel Pro upgrade previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, and the same parameters. This starts RECURRING Pro billing immediately at the standard Pro price.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Set true to execute the upgrade; requires the idempotencyKey from get_purchase_quote."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "description": "The idempotencyKey returned by get_purchase_quote."
+          }
+        },
+        "required": [
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "change_toolbar_thread_resolve_status",
+      "description": "Change the resolve status of a toolbar thread. Can be used to mark a thread as resolved or unresolve a previously resolved thread.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "threadId": {
+            "type": "string",
+            "description": "The thread ID to update"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "resolved": {
+            "type": "boolean",
+            "description": "Set to true to resolve the thread, false to unresolve it"
+          }
+        },
+        "required": [
+          "threadId",
+          "teamId",
+          "resolved"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "check_domain_availability_and_price",
+      "description": "Check if domain names are available for purchase and get pricing information",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "names": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "maxItems": 10,
+            "description": "Array of domain names to check availability for (e.g., [\"example.com\", \"test.org\"])"
+          }
+        },
+        "required": [
+          "names"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "deploy_to_vercel",
+      "description": "Deploy files directly to a new Vercel project — no git repo and no CLI needed. Provide the file tree and an explicit target; Vercel auto-detects the framework and builds. Best for shipping an app you just generated.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string",
+            "enum": [
+              "preview",
+              "production"
+            ],
+            "description": "Required. \"preview\" for a shareable non-production URL, or \"production\" to go live."
+          },
+          "name": {
+            "type": "string",
+            "description": "Project name. Vercel creates the project if it does not already exist."
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "file": {
+                  "type": "string",
+                  "description": "Root-relative POSIX path, e.g. \"app/page.tsx\"."
+                },
+                "data": {
+                  "type": "string",
+                  "description": "File contents: plain text, or base64 when encoding is \"base64\"."
+                },
+                "encoding": {
+                  "type": "string",
+                  "enum": [
+                    "utf-8",
+                    "base64"
+                  ],
+                  "description": "Content encoding. Defaults to \"utf-8\"; use \"base64\" for binary files."
+                }
+              },
+              "required": [
+                "file",
+                "data"
+              ],
+              "additionalProperties": false
+            },
+            "description": "The file tree to deploy. Source files only — Vercel installs deps and builds."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectSettings": {
+            "type": "object",
+            "properties": {
+              "framework": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "buildCommand": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "installCommand": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "outputDirectory": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rootDirectory": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "description": "Optional build settings. Omit to let Vercel auto-detect the framework."
+          }
+        },
+        "required": [
+          "target",
+          "name",
+          "files"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "edit_toolbar_message",
+      "description": "Edit an existing message in a toolbar thread.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "threadId": {
+            "type": "string",
+            "description": "The thread ID containing the message"
+          },
+          "messageId": {
+            "type": "string",
+            "description": "The message ID to edit"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "markdown": {
+            "type": "string",
+            "description": "The updated message content in markdown format"
+          }
+        },
+        "required": [
+          "threadId",
+          "messageId",
+          "teamId",
+          "markdown"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_access_to_vercel_url",
+      "description": "Creates a temporary shareable link that bypasses authentication for protected Vercel deployments. When you encounter a Vercel deployment URL (like https://myapp-abc123.vercel.app), you might receive a 403 (Forbidden) error when trying to access it. This tool generates a special URL with a '_vercel_share' parameter that allows temporary access without requiring login credentials. The shareable URL will expire in 23 hours. When you use the returned URL, that URL will redirect and set an auth cookie. If your fetch implementation does not support cookies, use the 'web_fetch_vercel_url' tool instead.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The full URL of the Vercel deployment (e.g. \"https://myapp.vercel.app\")."
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_agent_run",
+      "description": "Get detailed metadata for a single Agent Run from an eve agent, including events, workflow metadata, usage, and subagent breakout data. Use list_agent_runs first if you need to discover a run ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+          },
+          "runId": {
+            "type": "string",
+            "description": "The Agent Run ID to inspect."
+          },
+          "environment": {
+            "type": "string",
+            "description": "Agent run environment, usually \"production\" or \"preview\". Defaults to \"production\"."
+          },
+          "period": {
+            "type": "string",
+            "enum": [
+              "5m",
+              "15m",
+              "1h",
+              "6h",
+              "12h",
+              "1d",
+              "3d",
+              "7d",
+              "14d",
+              "30d",
+              "90d"
+            ],
+            "description": "Preset time range. Ignored when both from and to are provided. Defaults to the dashboard endpoint default."
+          },
+          "from": {
+            "type": "string",
+            "description": "Start time as ISO 8601, Unix seconds, Unix milliseconds, or a relative duration like \"12h\". Must be used with to."
+          },
+          "to": {
+            "type": "string",
+            "description": "End time as ISO 8601, Unix seconds, Unix milliseconds, a relative duration like \"1h\", or \"now\". Must be used with from."
+          }
+        },
+        "required": [
+          "teamId",
+          "projectId",
+          "runId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_agent_run_trace",
+      "description": "Get the trace for a single Agent Run from an eve agent, including turns, messages, reasoning, tool calls, token usage, and tool input/output when available. Use this for debugging exact agent behavior in production.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+          },
+          "runId": {
+            "type": "string",
+            "description": "The Agent Run ID to inspect."
+          },
+          "environment": {
+            "type": "string",
+            "description": "Agent run environment, usually \"production\" or \"preview\". Defaults to \"production\"."
+          },
+          "period": {
+            "type": "string",
+            "enum": [
+              "5m",
+              "15m",
+              "1h",
+              "6h",
+              "12h",
+              "1d",
+              "3d",
+              "7d",
+              "14d",
+              "30d",
+              "90d"
+            ],
+            "description": "Preset time range. Ignored when both from and to are provided. Defaults to the dashboard endpoint default."
+          },
+          "from": {
+            "type": "string",
+            "description": "Start time as ISO 8601, Unix seconds, Unix milliseconds, or a relative duration like \"12h\". Must be used with to."
+          },
+          "to": {
+            "type": "string",
+            "description": "End time as ISO 8601, Unix seconds, Unix milliseconds, a relative duration like \"1h\", or \"now\". Must be used with from."
+          },
+          "maxFieldLength": {
+            "type": "number",
+            "description": "Maximum length for individual string fields in the returned trace. Defaults to 8000; use 0 to disable truncation."
+          }
+        },
+        "required": [
+          "teamId",
+          "projectId",
+          "runId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_deployment",
+      "description": "Get a specific deployment by ID or URL.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "idOrUrl": {
+            "type": "string",
+            "description": "The unique identifier or hostname of the deployment."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "idOrUrl",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_deployment_build_logs",
+      "description": "Get the build logs for a deployment by ID or URL, to investigate why a build failed. Returns the most recent lines by default (where build errors appear). Use errorsOnly to see just the failing lines. Omit since and until for latest logs; use since to narrow the window and omit until when the end should be the current time.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "idOrUrl": {
+            "type": "string",
+            "description": "The unique identifier or hostname of the deployment."
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "tail",
+              "head"
+            ],
+            "default": "tail",
+            "description": "Which end of the build log to return. \"tail\" (default) returns the most recent lines, where build errors appear. \"head\" returns the earliest lines."
+          },
+          "errorsOnly": {
+            "type": "boolean",
+            "default": false,
+            "description": "Return only error, stderr, exit, and fatal events."
+          },
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of log lines to return. Defaults is 100.",
+            "default": 100
+          },
+          "since": {
+            "type": "string",
+            "description": "Start of the window as an ISO date or relative lookback from now (e.g. \"1h\", \"30m\")."
+          },
+          "until": {
+            "type": "string",
+            "description": "Optional end of the window as an ISO date, relative lookback, or \"now\". Omit this when the end should be the current time."
+          },
+          "buildId": {
+            "type": "string",
+            "description": "Filter to a specific build ID (bld_...) for multi-build deployments."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "idOrUrl",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_domain_order",
+      "description": "Get the status of a domain purchase order returned by buy_domain, to confirm whether the registration completed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "orderId": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The orderId returned by buy_domain."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "orderId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_project",
+      "description": "Get a specific project in Vercel",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "projectId",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_purchase_quote",
+      "description": "Read-only price quote for a Vercel purchase. NEVER charges. This is the ONLY way to obtain an idempotencyKey — the buy_* tools no longer quote and reject un-quoted calls, so this is the REQUIRED first step before any buy_* tool. It returns the cost (when Vercel exposes one) and an idempotencyKey to pass to the matching buy tool (buy_credits, buy_domain, buy_addon, buy_pro) with confirm:true within 5 minutes to execute the charge. Present the quote to the user for explicit approval (use a structured question tool such as AskUserQuestion when available) before confirming. Products with no API price (add-ons, Pro) return a priceNote and billing URL instead of a number.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product": {
+            "type": "string",
+            "enum": [
+              "credits",
+              "domain",
+              "addon",
+              "pro"
+            ],
+            "description": "Which purchase to quote."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "creditType": {
+            "type": "string",
+            "enum": [
+              "v0",
+              "gateway",
+              "agent"
+            ],
+            "description": "Required for product:credits — which credit balance to top up."
+          },
+          "amount": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 1000,
+            "description": "Required for product:credits — amount in whole US dollars (1–1000)."
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Required for product:domain — the domain to register, e.g. \"example.com\"."
+          },
+          "years": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 10,
+            "description": "For product:domain — registration term in years (defaults to the TLD minimum)."
+          },
+          "autoRenew": {
+            "type": "boolean",
+            "description": "For product:domain — whether to auto-renew at term end. Defaults to true. Cosmetic in the quote; not part of the signed idempotencyKey."
+          },
+          "productAlias": {
+            "type": "string",
+            "enum": [
+              "siem"
+            ],
+            "description": "Required for product:addon — the add-on to quote. Only \"siem\" is available today."
+          },
+          "quantity": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "description": "Required for product:addon — number of units."
+          }
+        },
+        "required": [
+          "product",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_runtime_errors",
+      "description": "Get grouped runtime error clusters for a project (error name, occurrence count, affected routes, sample messages, first/last seen). Use this first to answer \"why is production erroring\" — it reads a pre-aggregated table and does not time out. For recent windows, pass since like \"24h\" or \"7d\" and omit until; until is only needed for historical end times. Max 7-day range.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get runtime errors for."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "since": {
+            "type": "string",
+            "description": "Start of the window as an ISO date or relative lookback from now (e.g. \"1h\", \"24h\", \"7d\"). Defaults to 24h ago; max lookback is 7d."
+          },
+          "until": {
+            "type": "string",
+            "description": "Optional end of the window as an ISO date, relative lookback, or \"now\". Omit this when the end should be the current time."
+          },
+          "routes": {
+            "type": "string",
+            "description": "Comma-separated route paths to filter by (e.g. \"/api/checkout\")."
+          }
+        },
+        "required": [
+          "projectId",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_runtime_logs",
+      "description": "Get runtime logs for a project or deployment. Runtime logs show application output (console.log, errors, etc.) from serverless functions and edge functions during execution. Supports filtering by environment, log level, status code, source, time range, and full-text search. For recent windows, pass since like \"30m\" or \"24h\" and omit until; until is only needed for historical end times. For wide time ranges, scope to a deploymentId for speed, or use group_by to get counts instead of individual lines. To investigate production errors specifically, prefer get_runtime_errors.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get runtime logs for."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "deploymentId": {
+            "type": "string",
+            "description": "Filter logs to a specific deployment ID or URL."
+          },
+          "environment": {
+            "type": "string",
+            "enum": [
+              "production",
+              "preview"
+            ],
+            "description": "Filter by environment: \"production\" or \"preview\"."
+          },
+          "level": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "error",
+                "warning",
+                "info",
+                "fatal"
+              ]
+            },
+            "description": "Filter by log level(s). Can specify multiple levels."
+          },
+          "statusCode": {
+            "type": "string",
+            "description": "Filter by HTTP status code (e.g., \"500\", \"4xx\")."
+          },
+          "source": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "serverless",
+                "edge-function",
+                "edge-middleware",
+                "static"
+              ]
+            },
+            "description": "Filter by source type(s). Can specify multiple sources."
+          },
+          "since": {
+            "type": "string",
+            "description": "Start of the window as an ISO date or relative lookback from now (e.g., \"1h\", \"30m\", \"7d\"). Defaults to 24 hours ago."
+          },
+          "until": {
+            "type": "string",
+            "description": "Optional end of the window as an ISO date, relative lookback, or \"now\". Omit this when the end should be the current time."
+          },
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of log entries to return. Defaults to 50, max 100."
+          },
+          "query": {
+            "type": "string",
+            "description": "Full-text search query to filter logs."
+          },
+          "requestId": {
+            "type": "string",
+            "description": "Filter by specific request ID."
+          },
+          "group_by": {
+            "type": "string",
+            "enum": [
+              "statusCode",
+              "requestPath",
+              "route",
+              "level",
+              "source",
+              "deploymentId",
+              "branch"
+            ],
+            "description": "Return counts grouped by this attribute instead of individual log lines. Use for \"how many errors\", \"status code breakdown\", \"top paths\". Fast even over wide time ranges."
+          }
+        },
+        "required": [
+          "projectId",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_toolbar_thread",
+      "description": "Get a specific toolbar thread by ID, including all messages and context.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "threadId": {
+            "type": "string",
+            "description": "The thread ID to retrieve"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "threadId",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "get_web_analytics",
+      "description": "Query Web Analytics for a Vercel project. Count mode returns total visitors and pageviews (or custom event count). Aggregate mode groups results over time or by dimensions such as route, requestPath, country, referrerHostname, deviceType, browserName, eventName, flags/<name>, or eventData/<property>. Web Analytics must be enabled for the project.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+          },
+          "dataset": {
+            "type": "string",
+            "enum": [
+              "visits",
+              "events"
+            ],
+            "description": "Data to query: visits for automatically tracked pageviews, or events for custom events sent with track(). Defaults to visits."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "count",
+              "aggregate"
+            ],
+            "description": "Count returns one total. Aggregate returns rows grouped by one or two by dimensions and requires since, until, and by. Defaults to count."
+          },
+          "since": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Start or end of the date range as a date string, ISO 8601 timestamp, or Unix timestamp in milliseconds. Since and until must be provided together."
+          },
+          "until": {
+            "$ref": "#/properties/since"
+          },
+          "by": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "description": "One or two dimensions for aggregate mode. Time dimensions: hour, day, week, month, year. Other common dimensions: country, deviceType, environment, requestPath, referrerHostname, osName, browserName, route, UTM fields, eventName, flags/<name>, and eventData/<property>."
+          },
+          "filter": {
+            "type": "string",
+            "description": "OData filter expression, for example requestPath eq '/pricing' and country eq 'US', eventName eq 'signup', or eventData/plan eq 'pro'."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Maximum distinct results in aggregate mode. Remaining values are grouped into Others. Defaults to 10."
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "import-claude-design-from-url",
+      "description": "Import a design into Vercel from a publicly fetchable URL. The file is a self-contained HTML bundle with all images, fonts, and styles inlined.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Public HTTPS URL to the design file. Valid for ~1 hour. Fetched server-side."
+          },
+          "title": {
+            "type": "string",
+            "description": "Suggested title for the imported design."
+          },
+          "claude_design_project_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Stable Claude Design project identifier. Reuse it to update the same imported Vercel project."
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "list_agent_run_projects",
+      "description": "List projects in a Vercel team that have Agent Runs observability data for agents built with the eve framework, with run counts and average duration rollups. Use this to discover which projects have eve agent activity before drilling into a project.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "environment": {
+            "type": "string",
+            "description": "Agent run environment, usually \"production\" or \"preview\". Defaults to \"production\"."
+          },
+          "period": {
+            "type": "string",
+            "enum": [
+              "5m",
+              "15m",
+              "1h",
+              "6h",
+              "12h",
+              "1d",
+              "3d",
+              "7d",
+              "14d",
+              "30d",
+              "90d"
+            ],
+            "description": "Preset time range. Ignored when both from and to are provided. Defaults to the dashboard endpoint default."
+          },
+          "from": {
+            "type": "string",
+            "description": "Start time as ISO 8601, Unix seconds, Unix milliseconds, or a relative duration like \"12h\". Must be used with to."
+          },
+          "to": {
+            "type": "string",
+            "description": "End time as ISO 8601, Unix seconds, Unix milliseconds, a relative duration like \"1h\", or \"now\". Must be used with from."
+          }
+        },
+        "required": [
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "list_agent_runs",
+      "description": "List Agent Runs for a Vercel project. Agent Runs are the observability layer for agents built with the eve framework. The response includes summaries, status, model, trigger, token usage, time series, and pagination metadata. Use this to find recent or matching production eve agent runs before fetching detail or trace data.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+          },
+          "environment": {
+            "type": "string",
+            "description": "Agent run environment, usually \"production\" or \"preview\". Defaults to \"production\"."
+          },
+          "period": {
+            "type": "string",
+            "enum": [
+              "5m",
+              "15m",
+              "1h",
+              "6h",
+              "12h",
+              "1d",
+              "3d",
+              "7d",
+              "14d",
+              "30d",
+              "90d"
+            ],
+            "description": "Preset time range. Ignored when both from and to are provided. Defaults to the dashboard endpoint default."
+          },
+          "from": {
+            "type": "string",
+            "description": "Start time as ISO 8601, Unix seconds, Unix milliseconds, or a relative duration like \"12h\". Must be used with to."
+          },
+          "to": {
+            "type": "string",
+            "description": "End time as ISO 8601, Unix seconds, Unix milliseconds, a relative duration like \"1h\", or \"now\". Must be used with from."
+          },
+          "page": {
+            "type": "number",
+            "description": "1-based page number. Defaults to 1."
+          },
+          "pageSize": {
+            "type": "number",
+            "description": "Number of runs per page. The dashboard endpoint caps this at 100."
+          },
+          "search": {
+            "type": "string",
+            "description": "Server-side title search for Agent Runs."
+          }
+        },
+        "required": [
+          "teamId",
+          "projectId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "list_deployments",
+      "description": "List all deployments for a project",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "The project ID to list deployments for."
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to list deployments for."
+          },
+          "since": {
+            "type": "number",
+            "description": "Get deployments created after this timestamp."
+          },
+          "until": {
+            "type": "number",
+            "description": "Get deployments created before this timestamp."
+          }
+        },
+        "required": [
+          "projectId",
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "list_projects",
+      "description": "List all Vercel projects for a user (with a max of 50). Use this to help discover the Project ID of the project that the user is working on.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          }
+        },
+        "required": [
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "list_teams",
+      "description": "List the user's teams. Use this to help discover the Team ID of the teams that the user is part of.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "tool": "list_toolbar_threads",
+      "description": "List Vercel toolbar comment threads for a team. Returns unresolved threads by default. Use this to see feedback, comments, or discussions on deployments and previews.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "projectId": {
+            "type": "string",
+            "description": "Filter by project ID"
+          },
+          "branch": {
+            "type": "string",
+            "description": "Filter by branch name"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "resolved",
+              "unresolved"
+            ],
+            "description": "Filter by status. Defaults to unresolved."
+          },
+          "page": {
+            "type": "string",
+            "description": "Filter by page path (e.g. /docs) or glob (e.g. /docs*)"
+          },
+          "search": {
+            "type": "string",
+            "description": "Search text in comments"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of results to return. Defaults to 20."
+          },
+          "offset": {
+            "type": "number",
+            "description": "Pagination offset"
+          }
+        },
+        "required": [
+          "teamId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "tool": "reply_to_toolbar_thread",
+      "description": "Add a reply message to an existing toolbar thread.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "threadId": {
+            "type": "string",
+            "description": "The thread ID to reply to"
+          },
+          "teamId": {
+            "type": "string",
+            "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+          },
+          "markdown": {
+            "type": "string",
+            "description": "The message content in markdown format"
+          }
+        },
+        "required": [
+          "threadId",
+          "teamId",
+          "markdown"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "search_vercel_documentation",
+      "description": "Search the Vercel documentation. Use this tool to answer any questions about Vercel’s platform, features, and best practices, including: - Core Concepts: Projects, Deployments, Git Integration, Preview Deployments, Environments - Frontend & Frameworks: Next.js, SvelteKit, Nuxt, Astro, Remix, frameworks configuration and optimization - APIs: REST API, Vercel SDK, Build Output API - Compute: Fluid Compute, Functions, Routing Middleware, Cron Jobs, OG Image Generation, Sandbox, Data Cache - AI: Vercel AI SDK, AI Gateway, MCP, v0 - Performance & Delivery: Edge Network, Caching, CDN, Image Optimization, Headers, Redirects, Rewrites - Pricing: Plans, Spend Management, Billing - Security: Audit Logs, Firewall, Bot Management, BotID, OIDC, RBAC, Secure Compute, 2FA - Storage: Blog, Edge Config",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "Topic to focus the documentation search on (e.g., 'routing', 'data-fetching')."
+          },
+          "tokens": {
+            "type": "number",
+            "description": "Maximum number of tokens to include in the result. Default is 2500.",
+            "default": 2500
+          }
+        },
+        "required": [
+          "topic"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tool": "web_fetch_vercel_url",
+      "description": "Fetches a Vercel deployment URL and returns the response. This is useful if another web fetch tool returns 401 (Unauthorized) or 403 (Forbidden) for a Vercel URL. Supports accessing deployments protected with Vercel Authentication which the user of this MCP server has access to.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The full URL of the Vercel deployment including the path (e.g. \"https://myapp.vercel.app/my-page\")."
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    }
+  ]
+}

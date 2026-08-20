@@ -1,0 +1,60 @@
+---
+pid: 17884
+cwd: "C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-android-build2\\android"
+command: "$apk = \"C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-android-build2\\android\\app\\build\\outputs\\apk\\release\\app-release.apk\"\n$dest = \"C:\\Users\\justi\\Desktop\\RackRunner-UPTODOWN\"\n$aapt = (Get-ChildItem \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\\build-tools\" -Directory | Sort-Object Name -Descending | Select-Object -First 1).FullName + \"\\aapt.exe\"\n$apksigner = (Get-ChildItem \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\\build-tools\" -Directory | Sort-Object Name -Descending | Select-Object -First 1).FullName + \"\\apksigner.bat\"\n\nWrite-Host \"=== BADGING ===\"\n& $aapt dump badging $apk 2>&1 | Select-String \"package:|sdkVersion|targetSdk|application-label:|application-icon-640|uses-permission\"\n\nWrite-Host \"=== SIGNATURE ===\"\n& $apksigner verify --print-certs $apk 2>&1\n\n# Force clean package to guarantee icon assets from current res\n$env:JAVA_HOME = (Get-ChildItem \"C:\\Program Files\\Microsoft\\jdk-21*\" -Directory | Sort-Object Name -Descending | Select-Object -First 1).FullName\n$env:Path = \"$env:JAVA_HOME\\bin;\" + $env:Path\n$env:ANDROID_HOME = \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\"\nSet-Location \"C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-android-build2\\android\"\ncmd /c \"gradlew.bat clean :app:assembleRelease --rerun-tasks --no-daemon > %TEMP%\\rackrunner-gradle3.txt 2>&1\"\nWrite-Host \"rebuild exit=$LASTEXITCODE\"\nGet-Content \"$env:TEMP\\rackrunner-gradle3.txt\" -Tail 15\nGet-Item $apk | Format-List Length, LastWriteTime\n& $aapt dump badging $apk 2>&1 | Select-String \"package:|application-label:|application-icon-640\"\n"
+title: "Verify APK then force full rebuild"
+status: succeeded
+started_at: 2026-08-07T17:27:47.716Z
+running_for_ms: 40391    
+---
+=== BADGING ===
+
+package: name='com.forgefrontsystems.rackrunner' versionCode='2' versionName='1.0.1' platformBuildVersionName='16' 
+platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='com.forgefrontsystems.rackrunner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'RackRunner'
+application-icon-640:'res/o-.png'
+=== SIGNATURE ===
+Signer #1 certificate DN: CN=Justin, OU=ForgeFront, O=WakeCodex, L=City, ST=State, C=US
+Signer #1 certificate SHA-256 digest: 648510b017198774ae0bcdccc88ce6dd4fb9f2759101369cba5b9f597f731c18
+Signer #1 certificate SHA-1 digest: 51efeabac12289d513c97a7aaf2d1e03ef03033e
+Signer #1 certificate MD5 digest: 513e9156877756e02a3d1e8cd2e5e6e3
+rebuild exit=0
+> Task :app:lintVitalRelease
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+[Incubating] Problems report is available at: file:///C:/Users/justi/AppData/Local/Temp/rackrunner-android-build2/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 36s
+120 actionable tasks: 120 executed
+
+
+
+
+Length        : 6541576
+LastWriteTime : 8/7/2026 10:28:24 AM
+
+
+
+
+package: name='com.forgefrontsystems.rackrunner' versionCode='2' versionName='1.0.1' platformBuildVersionName='16' 
+platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+application-label:'RackRunner'
+application-icon-640:'res/o-.png'
+
+---
+exit_code: 0
+elapsed_ms: 40390
+ended_at: 2026-08-07T17:28:28.106Z
+---

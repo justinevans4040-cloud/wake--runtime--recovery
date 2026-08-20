@@ -1,0 +1,41 @@
+{
+  "name": "deploy_serverless_app_help",
+  "description": "Provides instructions on how to deploy a serverless application to AWS Lambda.\n\n        Deploying a Lambda application requires generating IaC templates, building the code, packaging\n        the code, selecting a deployment tool, and executing the deployment commands. This tool walks through\n        each step and links to tools in this MCP server. For deploying web applications specifically, use the deploy_webapp_tool.\n\n        Returns:\n            Dict[str, Any]: A dictionary containing the deployment help information.\n        ",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "application_type": {
+        "description": "Type of application to deploy",
+        "enum": [
+          "event_driven",
+          "backend",
+          "fullstack"
+        ],
+        "title": "Application Type",
+        "type": "string"
+      }
+    },
+    "required": [
+      "application_type"
+    ],
+    "title": "deploy_serverless_app_help_toolArguments"
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "result": {
+        "additionalProperties": true,
+        "title": "Result",
+        "type": "object"
+      }
+    },
+    "required": [
+      "result"
+    ],
+    "title": "deploy_serverless_app_help_toolOutput"
+  },
+  "plugin": "aws-serverless",
+  "marketplace": "cursor-public",
+  "pluginId": "3317",
+  "marketplaceId": "34"
+}

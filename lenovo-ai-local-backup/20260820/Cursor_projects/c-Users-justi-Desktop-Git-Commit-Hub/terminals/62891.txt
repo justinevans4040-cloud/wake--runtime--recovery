@@ -1,0 +1,93 @@
+---
+pid: 23760
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\npython -c \"import ODIN_LINEFORGE_CORE as c; print('target', c._mlb_target_date())\"\npython scripts\\odin_diy_price_identity_check.py 2>&1 | Select-Object -Last 8\nWrite-Host \"C11=$LASTEXITCODE\"\npython scripts\\odin_compile_once.py 2>&1 | Select-Object -Last 8\nWrite-Host \"C9=$LASTEXITCODE\"\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\hostile_completion_audit.ps1 2>&1 | Select-Object -Last 14\nWrite-Host \"C1=$LASTEXITCODE\"\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\odin_elite_product_audit.ps1 2>&1 | Select-Object -Last 14\nWrite-Host \"C2=$LASTEXITCODE\"\npython -m unittest test_odin_trust_gates.py test_odin_raven_price_change.py -v 2>&1 | Select-Object -Last 20\nWrite-Host \"C13C14=$LASTEXITCODE\"\n"
+started_at: 2026-07-25T02:16:43.216Z
+running_for_ms: 75125    
+---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'ODIN_LINEFORGE_CORE'
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"wrote": "C:\\Users\\justi\\Desktop\\ODIN_LINEFORGE_WAR_ROOM\\exports\\ODIN_DIY_PRICE_IDENTITY_LATEST.json", "status": "PASS", "checked": 62, "fail_count": 0, "slate_date": "2026-07-25"}
+C11=0
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"step": "fetch_espn_public_odds", "ok": true, "summary": {"status": "AVAILABLE", "record_count": 60, "error": null}}
+{"ok": true, "status": "MLB_PARLAY_PICKS_READY", "pick_count": 8, "ready": true, "keys": ["blockers", "board_status", "candidate_legs", "created_at", "export_path", "grade_backfill", "odin_compile", "ok", "pick_count", "picks", "pipeline_reason_codes", "pipeline_status", "price_note", "raven_feed_used", "ready", "status", "ticket_count", "tickets", "used_existing_open_cards"]}
+C9=0
+ODIN HOSTILE AUDIT: PASS
+========================================
+[PASS] no_orphan_compile - no odin_compile/odin_self_repair orphans
+[PASS] proof_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_DAILY_PICKS_PROOF_LATEST.json
+[PASS] proof_fresh - finished_at=2026-07-25T02:17:49+00:00 age_min=0.0 honest_empty=False
+[PASS] proof_steps - steps=[raven_watch,raven_odin_feed,odins_eye_board,forge_picks] missing=[]
+[PASS] picks_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_MLB_PARLAY_PICKS_LATEST.json
+[PASS] ready_true_with_zero_picks - ready=True pick_count=8
+[PASS] open_cards_query - open_cards=10
+[PASS] picks_compile_stamp - odin_compile present
+[PASS] ready_vs_open_cards - open_cards=10 or honest no-edge
+[PASS] free_odds_only - sources=ESPN Public Scoreboard|espn_pickcenter
+[PASS] audit_wall_clock - elapsed_s=0.4
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_HOSTILE_AUDIT_LATEST.json
+C1=0
+ODIN ELITE AUDIT: ELITE_LIVE exit=0
+[PASS] skill_hashes - ok
+[PASS] no_orphan_compile - ok
+[PASS] active_pregame_count_present - active_pregame_count=15
+[PASS] ready_lie - ready=True pick_count=8 status=MLB_PARLAY_PICKS_READY
+[PASS] open_cards_query - open_cards=10
+[PASS] free_odds_only - ok
+[PASS] paid_odds_flag - paid_odds_provider_enabled=0
+[PASS] research_hard_gate_absent - hits=0
+[PASS] caesars_product_path_absent - hits=0
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_ELITE_PRODUCT_AUDIT_LATEST.json
+C2=0
+python : test_active_pregame_count_on_fuel (test_odin_trust_gates.TrustGatesTests.test_active_pregame_count_on_fuel) 
+... ok
+At C:\Users\justi\AppData\Local\Temp\ps-script-fa2a596b-6b22-41f9-8cdf-dc3330e7fa96.ps1:104 char:1
++ python -m unittest test_odin_trust_gates.py test_odin_raven_price_cha ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_active_pre...on_fuel) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_next_no_research_hard_block_when_live_fuel 
+(test_odin_trust_gates.TrustGatesTests.test_next_no_research_hard_block_when_live_fuel) ... ok
+test_no_caesars_in_picker_combined_path 
+(test_odin_trust_gates.TrustGatesTests.test_no_caesars_in_picker_combined_path) ... ok
+test_run_no_research_hard_block_when_live_fuel 
+(test_odin_trust_gates.TrustGatesTests.test_run_no_research_hard_block_when_live_fuel) ... ok
+test_stamp_overwrites_stale_ready (test_odin_trust_gates.TrustGatesTests.test_stamp_overwrites_stale_ready) ... ok
+test_zero_picks_ready_false_payload_shape 
+(test_odin_trust_gates.TrustGatesTests.test_zero_picks_ready_false_payload_shape) ... ok
+test_raven_applies_american_price_and_rescores 
+(test_odin_raven_price_change.RavenPriceTests.test_raven_applies_american_price_and_rescores) ... ok
+test_raven_null_price_falls_back_to_odds_snapshots 
+(test_odin_raven_price_change.RavenPriceTests.test_raven_null_price_falls_back_to_odds_snapshots) ... ok
+----------------------------------------------------------------------
+Ran 8 tests in 0.695s
+OK
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+C13C14=0
+
+---
+exit_code: 0
+elapsed_ms: 75305
+ended_at: 2026-07-25T02:17:58.521Z
+---

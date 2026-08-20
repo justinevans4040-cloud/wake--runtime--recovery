@@ -1,0 +1,31 @@
+---
+pid: 23144
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "cd \"C:\\Users\\justi\\Desktop\\terminal-forge\"; Get-NetTCPConnection -LocalPort 4174,5174 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }; Get-Process -Name \"node\",\"electron\" -ErrorAction SilentlyContinue | Where-Object { $_.Path -like \"*terminal-forge*\" -or $_.MainWindowTitle -like \"*Terminal Forge*\" } | Stop-Process -Force -ErrorAction SilentlyContinue; npm run build 2>&1 | Select-Object -Last 15; node -e \"const fs=require('fs'); const f=fs.readdirSync('dist/assets').find(x=>x.endsWith('.js')); const j=fs.readFileSync('dist/assets/'+f,'utf8'); console.log('bundle',f); console.log('Capstone',j.includes('Capstone Projects')); console.log('97 check', (j.match(/track:1[0-8]/g)||[]).length); console.log('Python Through',j.includes('Python Through the Terminal'));\"; npm run preview -- --host 127.0.0.1 --port 4174 --strictPort"
+title: "Kill old servers, rebuild dist, start fresh preview"
+status: running  
+started_at: 2026-08-06T13:44:47.488Z
+running_for_ms: 1086619  
+---
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 57 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:   0.38 kB
+dist/assets/index-v60hyNDs.css   16.34 kB │ gzip:   3.94 kB
+dist/assets/index-CPvgGEss.js   430.60 kB │ gzip: 132.99 kB
+✓ built in 826ms
+bundle index-CPvgGEss.js
+Capstone true
+97 check 45
+Python Through true
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4174 --strictPort
+
+  ➜  Local:   http://127.0.0.1:4174/

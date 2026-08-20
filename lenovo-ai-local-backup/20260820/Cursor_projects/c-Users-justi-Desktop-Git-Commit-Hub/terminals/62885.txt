@@ -1,0 +1,28 @@
+---
+pid: 7680
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\n# Bump compile repair budget temporarily via env if supported; else call repair with 120s\npython -c @\"\nimport os, json, sys\nsys.path.insert(0,'odin_lineforge')\nos.environ['ODIN_TEST_MODE']='1'\nimport ODIN_LINEFORGE_CORE as c\nprint('repair 120s...')\nr = c.odin_self_repair_quant('mlb', timeout_seconds=120.0)\nprint(json.dumps({k:r.get(k) for k in ('ok','timeout','pick_cards','actions','error')}, default=str)[:800])\nfuel = c._live_forge_fuel_state('mlb')\nprint('fuel open', fuel.get('open_cards'), 'odds', fuel.get('odds_rows'))\nbuilt = c.build_mlb_parlay_picker(slate_date='', max_tickets=9, include_props=False, leg_counts=list(range(2,10)))\nprint('cands', built.get('candidate_legs'), 'tickets', len(built.get('tickets') or []), 'status', built.get('status'))\nres = c.run_mlb_parlay_picks(fast=True)\nprint('picks', res.get('pick_count'), 'ready', res.get('ready'), 'status', res.get('status'), 'blockers', res.get('blockers'))\n# also stamp via compile\ncomp = c.odin_compile_daily_picks('mlb', fast=True)\nprint('compile', comp.get('status'), comp.get('pick_count'), comp.get('ready'))\n\"@\n"
+started_at: 2026-07-25T02:01:49.253Z
+running_for_ms: 130226   
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+repair 120s...
+[2026-07-24 19:01:51] [WARNING] ODIN REPAIR · MLB Quant self-heal start · slate=2026-07-24 · budget=120s · killable
+[2026-07-24 19:02:31] [WARNING] ODIN REPAIR · MLB Quant still blocked · invalid raven alert shape
+{"ok": false, "timeout": false, "pick_cards": 0, "actions": ["killable_mlb_quant_research_fast"], "error": null}
+fuel open 1 odds 252
+cands 1 tickets 0 status MLB_PARLAY_PICKER_EMPTY
+picks 0 ready False status MLB_PARLAY_PICKS_EMPTY blockers ['NO_TICKETS_AFTER_GATES', 'PIPELINE_EXCEPTION:invalid raven alert shape']
+compile MLB_PARLAY_PICKS_EMPTY 0 False
+
+---
+exit_code: 0
+elapsed_ms: 133255
+ended_at: 2026-07-25T02:04:02.508Z
+---

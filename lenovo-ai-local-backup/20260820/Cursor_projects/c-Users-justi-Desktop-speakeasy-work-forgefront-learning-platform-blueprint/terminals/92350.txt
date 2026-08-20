@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd.exe /c \"timeout /t 30 /nobreak >nul & echo WAITED> C:\\Users\\justi\\Desktop\\_tig-waited.txt\""
+title: "Wait 30 seconds then mark ready"
+status: failed   
+started_at: 2026-08-16T12:00:45.819Z
+running_for_ms: 13       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 13
+ended_at: 2026-08-16T12:00:45.832Z
+---

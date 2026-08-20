@@ -1,0 +1,5 @@
+{
+  "uri": "ui://svelte/playground-link",
+  "name": "playground-link-ui",
+  "description": "UI resource for the Svelte Playground widget"
+}

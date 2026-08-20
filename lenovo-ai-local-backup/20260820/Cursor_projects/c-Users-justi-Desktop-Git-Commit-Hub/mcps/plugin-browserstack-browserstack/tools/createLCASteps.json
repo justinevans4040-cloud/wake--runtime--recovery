@@ -1,0 +1,110 @@
+{
+  "name": "createLCASteps",
+  "description": "Generate Low Code Automation (LCA) steps for a test case in BrowserStack Test Management using the Low Code Automation Agent.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "ID of the project (Starts with 'PR-')"
+      },
+      "test_case_identifier": {
+        "type": "string",
+        "description": "Identifier of the test case (e.g., 'TC-12345')"
+      },
+      "base_url": {
+        "type": "string",
+        "description": "Base URL for the test (e.g., 'google.com')"
+      },
+      "credentials": {
+        "description": "Optional credentials for authentication. Extract from the test case details if provided in it. This is required for the test cases which require authentication.",
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "description": "Username for authentication"
+          },
+          "password": {
+            "type": "string",
+            "description": "Password for authentication"
+          }
+        },
+        "required": [
+          "username",
+          "password"
+        ]
+      },
+      "local_enabled": {
+        "default": false,
+        "description": "Whether local testing is enabled",
+        "type": "boolean"
+      },
+      "test_name": {
+        "type": "string",
+        "description": "Name of the test"
+      },
+      "test_case_details": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the test case"
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of the test case"
+          },
+          "preconditions": {
+            "type": "string",
+            "description": "Preconditions for the test case"
+          },
+          "test_case_steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "type": "string",
+                  "description": "Test step description"
+                },
+                "result": {
+                  "type": "string",
+                  "description": "Expected result"
+                }
+              },
+              "required": [
+                "step",
+                "result"
+              ]
+            },
+            "description": "Array of test case steps with expected results"
+          }
+        },
+        "required": [
+          "name",
+          "description",
+          "preconditions",
+          "test_case_steps"
+        ],
+        "description": "Test case details including steps"
+      },
+      "wait_for_completion": {
+        "default": true,
+        "description": "Whether to wait for LCA build completion (default: true)",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "project_identifier",
+      "test_case_identifier",
+      "base_url",
+      "test_name",
+      "test_case_details"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

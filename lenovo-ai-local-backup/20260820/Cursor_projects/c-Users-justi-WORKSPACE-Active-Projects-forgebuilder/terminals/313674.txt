@@ -1,0 +1,69 @@
+---
+pid: 37920
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "$repos = @(\n  'clerk-netlify-template',\n  'the-sixth-gate',\n  'wake-engine.github.8.1.2026',\n  'wake-engine',\n  'wakecodex-agent'\n)\nforeach ($r in $repos) {\n  Write-Output \"DELETE $r\"\n  gh repo delete \"justinevans4040-cloud/$r\" --yes 2>&1\n  Write-Output \"exit=$LASTEXITCODE\"\n}"
+title: "Delete five leftover GitHub repositories"
+status: failed   
+started_at: 2026-08-17T10:46:42.149Z
+running_for_ms: 50176    
+---
+DELETE clerk-netlify-template
+gh : Delete "https://api.github.com/repos/justinevans4040-cloud/clerk-netlify-template": dial tcp 140.82.113.5:443: 
+connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or 
+established connection failed because connected host has failed to respond.
+At C:\Users\justi\AppData\Local\Temp\ps-script-926bee9c-a5aa-4582-8dba-f7fd657cb93f.ps1:99 char:3
++   gh repo delete "justinevans4040-cloud/$r" --yes 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Delete "https:/...led to respond.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+exit=1
+DELETE the-sixth-gate
+gh : HTTP 403: Must have admin rights to Repository. 
+(https://api.github.com/repos/justinevans4040-cloud/the-sixth-gate)
+At C:\Users\justi\AppData\Local\Temp\ps-script-926bee9c-a5aa-4582-8dba-f7fd657cb93f.ps1:99 char:3
++   gh repo delete "justinevans4040-cloud/$r" --yes 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (HTTP 403: Must ...the-sixth-gate):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This API operation needs the "delete_repo" scope. To request it, run:  gh auth refresh -h github.com -s delete_repo
+exit=1
+DELETE wake-engine.github.8.1.2026
+gh : HTTP 403: Must have admin rights to Repository. 
+(https://api.github.com/repos/justinevans4040-cloud/wake-engine.github.8.1.2026)
+At C:\Users\justi\AppData\Local\Temp\ps-script-926bee9c-a5aa-4582-8dba-f7fd657cb93f.ps1:99 char:3
++   gh repo delete "justinevans4040-cloud/$r" --yes 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (HTTP 403: Must ...ithub.8.1.2026):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This API operation needs the "delete_repo" scope. To request it, run:  gh auth refresh -h github.com -s delete_repo
+exit=1
+DELETE wake-engine
+gh : HTTP 403: Must have admin rights to Repository. (https://api.github.com/repos/justinevans4040-cloud/wake-engine)
+At C:\Users\justi\AppData\Local\Temp\ps-script-926bee9c-a5aa-4582-8dba-f7fd657cb93f.ps1:99 char:3
++   gh repo delete "justinevans4040-cloud/$r" --yes 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (HTTP 403: Must ...ud/wake-engine):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This API operation needs the "delete_repo" scope. To request it, run:  gh auth refresh -h github.com -s delete_repo
+exit=1
+DELETE wakecodex-agent
+gh : Delete "https://api.github.com/repos/justinevans4040-cloud/wakecodex-agent": dial tcp 140.82.113.5:443: 
+connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or 
+established connection failed because connected host has failed to respond.
+At C:\Users\justi\AppData\Local\Temp\ps-script-926bee9c-a5aa-4582-8dba-f7fd657cb93f.ps1:99 char:3
++   gh repo delete "justinevans4040-cloud/$r" --yes 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Delete "https:/...led to respond.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+exit=1
+
+---
+exit_code: 1
+elapsed_ms: 50175
+ended_at: 2026-08-17T10:47:32.324Z
+---

@@ -1,0 +1,26 @@
+---
+pid: 8088
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$ErrorActionPreference = 'Continue'\n$harvestRoot = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST'\n$indexDir = Join-Path $harvestRoot '00_INDEX'\n$stageDir = Join-Path $harvestRoot '01_STAGED_COPIES'\n$manifest = Join-Path $indexDir 'COPY_MANIFEST_LOCAL_20260727.csv'\n$hitsPath = Join-Path $indexDir 'CONTENT_PROBE_HITS_20260727.json'\n\n$hits = Get-Content -LiteralPath $hitsPath -Raw | ConvertFrom-Json\n# Prefer content hits; still take name_binary + name_strongpath\n$toCopy = @($hits) | Where-Object {\n  $_.Path -notlike '*\\ATHERE_MESH_CONSOLIDATION\\*' -and\n  $_.Path -notmatch '\\\\\\.git\\\\'\n} | Sort-Object Path -Unique\n\nWrite-Host \"TO_COPY=$($toCopy.Count)\"\n$copied = 0; $skipped = 0; $failed = 0\n$rows = New-Object System.Collections.Generic.List[object]\n\nforeach ($h in $toCopy) {\n  $src = $h.Path\n  if (-not (Test-Path -LiteralPath $src)) { $skipped++; continue }\n\n  # Preserve relative-ish structure under root tag\n  $rootTag = switch -Regex ($src) {\n    '(?i)^C:\\\\Users\\\\justi\\\\Desktop\\\\' { 'Desktop'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\Documents\\\\Codex' { 'Documents_Codex'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\Documents\\\\' { 'Documents'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\Downloads\\\\' { 'Downloads'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\WORKSPACE\\\\' { 'WORKSPACE'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\Wake_Repository\\\\' { 'Wake_Repository'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\Agent-Upgrades\\\\' { 'Agent-Upgrades'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\.codex\\\\' { 'codex'; break }\n    '(?i)^C:\\\\Users\\\\justi\\\\OneDrive' { 'OneDrive'; break }\n    '(?i)^D:\\\\WAKE_ENTERPRISE' { 'D_WAKE_ENTERPRISE'; break }\n    '(?i)^D:\\\\WAKE\\\\' { 'D_WAKE'; break }\n    '(?i)^D:\\\\LENOVO_C_OFFLOAD' { 'D_LENOVO_C_OFFLOAD'; break }\n    '(?i)^D:\\\\C_DRIVE_OFFLOAD' { 'D_C_DRIVE_OFFLOAD'; break }\n    default { 'OTHER' }\n  }\n\n  $leaf = Split-Path $src -Leaf\n  $parent = Split-Path $src -Parent\n  # hash path for uniqueness while keeping readable leaf\n  $hash = [BitConverter]::ToString([System.Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($src))).Replace('-','').Substring(0,12)\n  $destDir = Join-Path $stageDir \"$rootTag\\$hash\"\n  New-Item -ItemType Directory -Force -Path $destDir | Out-Null\n  $dest = Join-Path $destDir $leaf\n  $meta = Join-Path $destDir '_PROVENANCE.txt'\n\n  try {\n    Copy-Item -LiteralPath $src -Destination $dest -Force\n    @\"\nprovenance_label: mirror\nsource_channel: local_content_probe\nreason: $($h.Reason)\nsource_path: $src\nsource_root: $($h.Root)\nsize_bytes: $($h.Size)\nsnippet: $($h.Snippet)\ncopied_utc: $([DateTime]::UtcNow.ToString('o'))\n\"@ | Set-Content -LiteralPath $meta -Encoding UTF8\n    $copied++\n    $rows.Add([pscustomobject]@{ Status='copied'; Reason=$h.Reason; Source=$src; Dest=$dest; Size=$h.Size }) | Out-Null\n  } catch {\n    $failed++\n    $rows.Add([pscustomobject]@{ Status='failed'; Reason=$h.Reason; Source=$src; Dest=$dest; Size=$h.Size; Error=$_.Exception.Message }) | Out-Null\n  }\n\n  if (($copied % 50) -eq 0 -and $copied -gt 0) { Write-Host \"copied=$copied failed=$failed\" }\n}\n\n$rows | Export-Csv -LiteralPath $manifest -NoTypeInformation -Encoding UTF8\nWrite-Host \"COPY_DONE copied=$copied skipped=$skipped failed=$failed manifest=$manifest\"\n"
+title: "Copy content-probe hits into harvest staging"
+status: succeeded
+started_at: 2026-07-27T16:38:54.805Z
+running_for_ms: 19476    
+---
+TO_COPY=454
+copied=50 failed=0
+copied=100 failed=0
+copied=150 failed=0
+copied=200 failed=0
+copied=250 failed=0
+copied=300 failed=0
+copied=350 failed=0
+copied=400 failed=0
+copied=450 failed=0
+COPY_DONE copied=454 skipped=0 failed=0 manifest=C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\00_INDEX\COPY_MANIFEST_LOCAL_20260727.csv
+
+---
+exit_code: 0
+elapsed_ms: 19475
+ended_at: 2026-07-27T16:39:14.280Z
+---

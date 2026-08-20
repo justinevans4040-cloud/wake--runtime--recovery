@@ -1,0 +1,86 @@
+{
+  "name": "prepareSelfHealingPlan",
+  "description": "Build a self-healing edit plan that bundles locator pairs with test source code for the calling LLM to apply with its own editing tools. This tool does NOT modify files — it returns structured context so the LLM can edit only the relevant call sites (avoids blind find/replace across shared ids/classes). `sessions` accepts the canonical shape `[{sessionId, locators: [{original, healed, thought?}]}]`, a single session object, an envelope `{sessions: [...]}`, the raw report `{healing_logs: [...]}` (with `healed_selectors` aliasing `locators`), and snake_case keys (`session_id`, `original_locator`, `healed_locator`, `healing_thought`).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "sessions": {
+        "description": "Sessions to plan edits for. See tool description for accepted shapes.",
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "sessionId": {
+              "type": "string",
+              "description": "BrowserStack session ID."
+            },
+            "sessionName": {
+              "type": "string"
+            },
+            "locators": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "original": {
+                    "type": "object",
+                    "properties": {
+                      "strategy": {
+                        "type": "string",
+                        "description": "Locator strategy, e.g. 'css selector', 'xpath'."
+                      },
+                      "value": {
+                        "type": "string",
+                        "description": "The locator string itself."
+                      }
+                    },
+                    "required": [
+                      "strategy",
+                      "value"
+                    ]
+                  },
+                  "healed": {
+                    "type": "object",
+                    "properties": {
+                      "strategy": {
+                        "type": "string",
+                        "description": "Locator strategy, e.g. 'css selector', 'xpath'."
+                      },
+                      "value": {
+                        "type": "string",
+                        "description": "The locator string itself."
+                      }
+                    },
+                    "required": [
+                      "strategy",
+                      "value"
+                    ]
+                  },
+                  "thought": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "original",
+                  "healed"
+                ]
+              },
+              "description": "Healed locator pairs for this session."
+            }
+          },
+          "required": [
+            "sessionId",
+            "locators"
+          ]
+        }
+      }
+    },
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

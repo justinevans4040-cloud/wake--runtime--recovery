@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "Write-Output '===666605 HEAD==='; Get-Content 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\666605.txt' -TotalCount 15; Write-Output '===666609 HEAD==='; Get-Content 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\666609.txt' -TotalCount 20; Write-Output '===SITREP==='; Get-Content 'D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_20260816.txt' -Raw -ErrorAction SilentlyContinue; Write-Output '===END==='"
+title: "Immediate dump of sitrep evidence"
+status: failed   
+started_at: 2026-08-16T10:24:51.599Z
+running_for_ms: 19       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 18
+ended_at: 2026-08-16T10:24:51.617Z
+---

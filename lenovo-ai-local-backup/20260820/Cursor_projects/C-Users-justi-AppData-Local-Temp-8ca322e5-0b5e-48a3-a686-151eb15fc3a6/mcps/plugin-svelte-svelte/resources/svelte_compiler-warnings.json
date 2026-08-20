@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/compiler-warnings.md",
+  "name": "svelte/compiler-warnings",
+  "description": "accessibility, a11y compliance, wcag standards, screen readers, keyboard navigation, aria attributes, semantic html, interactive elements"
+}

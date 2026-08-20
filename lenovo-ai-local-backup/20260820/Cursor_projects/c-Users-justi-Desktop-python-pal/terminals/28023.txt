@@ -1,0 +1,20 @@
+---
+pid: 528
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "# restart preview on 4174\nGet-NetTCPConnection -LocalPort 4174 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }\ncd \"C:\\Users\\justi\\Desktop\\terminal-forge\"; npm run preview\n"
+title: "Restart preview server with new build"
+status: failed   
+started_at: 2026-08-06T08:04:15.900Z
+running_for_ms: 2216029  
+---
+
+> terminal-forge@1.0.0 preview
+> vite preview
+
+  ➜  Local:   http://127.0.0.1:4174/
+
+---
+exit_code: 4294967295
+elapsed_ms: 2216026
+ended_at: 2026-08-06T08:41:11.926Z
+---

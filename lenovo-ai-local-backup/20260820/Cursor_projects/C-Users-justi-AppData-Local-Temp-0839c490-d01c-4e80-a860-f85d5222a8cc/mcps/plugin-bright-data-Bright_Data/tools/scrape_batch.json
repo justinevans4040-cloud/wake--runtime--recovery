@@ -1,0 +1,28 @@
+{
+  "name": "scrape_batch",
+  "description": "Scrape multiple webpages URLs with advanced options for content extraction and get back the results in MarkDown language. This tool can unlock any webpage even if it uses bot detection or CAPTCHA.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "urls": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "format": "uri"
+        },
+        "minItems": 1,
+        "maxItems": 5,
+        "description": "Array of URLs to scrape (max 5)"
+      }
+    },
+    "required": [
+      "urls"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "bright-data",
+  "marketplace": "cursor-public",
+  "pluginId": "4793",
+  "marketplaceId": "34"
+}

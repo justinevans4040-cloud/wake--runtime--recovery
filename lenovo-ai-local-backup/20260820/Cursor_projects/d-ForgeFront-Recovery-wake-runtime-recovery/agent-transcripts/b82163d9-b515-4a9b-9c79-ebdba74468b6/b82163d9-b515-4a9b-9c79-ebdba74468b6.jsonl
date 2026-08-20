@@ -1,0 +1,2 @@
+{"role":"user","message":{"content":[{"type":"text","text":"<timestamp>Wednesday, Aug 19, 2026, 1:45 AM (UTC-7)</timestamp>\n<user_query>\nalign\n</user_query>"}]}}
+{"type":"turn_ended","status":"error","error":"[resource_exhausted] Error"}

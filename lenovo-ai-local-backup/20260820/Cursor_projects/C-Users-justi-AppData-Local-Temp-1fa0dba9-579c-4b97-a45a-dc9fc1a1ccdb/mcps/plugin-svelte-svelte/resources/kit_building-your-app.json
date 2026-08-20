@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/building-your-app.md",
+  "name": "kit/building-your-app",
+  "description": "production builds, deployment preparation, build process optimization, adapter configuration, preview before deployment"
+}

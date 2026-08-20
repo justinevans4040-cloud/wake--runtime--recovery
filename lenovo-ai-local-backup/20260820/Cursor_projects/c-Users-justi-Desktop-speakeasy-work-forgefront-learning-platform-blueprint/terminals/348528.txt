@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"timeout /t 45 /nobreak >nul & echo ====TERM348525==== & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\348525.txt & echo ====TERM348527==== & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\348527.txt & echo ====SCHEMA_BYTES==== & dir D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_MANUS_SCHEMA.txt & echo READBACK_DONE\""
+title: "Wait 45s then dump terminal outputs"
+status: failed   
+started_at: 2026-08-16T11:16:11.004Z
+running_for_ms: 15       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 14
+ended_at: 2026-08-16T11:16:11.018Z
+---

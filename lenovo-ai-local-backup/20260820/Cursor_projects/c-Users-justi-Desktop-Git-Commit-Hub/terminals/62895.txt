@@ -1,0 +1,27 @@
+---
+pid: 17328
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"; python -c \"\nfrom odin_lineforge.odin_ui_bridge import Api\napi = Api()\nfor name in ['odin_eyes_look','run_picks_of_day_update','summarize_research_cycle']:\n    print('core', name, hasattr(api.core, name))\nr1 = api.eyes_look(url='', headed=False)\nprint('eyes_look ok', r1.get('ok'), 'err', str(r1.get('error') or '')[:90])\nr2 = api.update_picks(sport='mlb')\nprint('update_picks', 'error' in r2, 'keys', list(r2.keys())[:10], 'status', r2.get('status'))\nr3 = api.run_research()\nprint('run_research ok', r3.get('ok'), 'forge_ready', r3.get('forge_ready'), 'err', str(r3.get('error') or '')[:60])\nr4 = api.get_raven(limit=10)\nprint('get_raven ok', r4.get('ok'), 'alerts', len(r4.get('alerts') or []), 'open', r4.get('open_count'))\n\""
+started_at: 2026-07-25T03:31:28.763Z
+running_for_ms: 135230   
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+core odin_eyes_look True
+core run_picks_of_day_update True
+core summarize_research_cycle True
+eyes_look ok False err Eyes module missing: No module named 'odin_eyes'
+update_picks False keys ['ok', 'sport', 'game_date', 'odds', 'quant', 'compile', 'pick_count', 'ready', 'status', 'message'] status MLB_PARLAY_PICKS_READY
+[2026-07-24 20:33:45] [INFO] WEATHER: fetching forecast for 'American Family Field'...
+[2026-07-24 20:33:46] [INFO] WEATHER: fetching forecast for 'PNC Park'...
+
+---
+exit_code: 4294967295
+elapsed_ms: 138772
+ended_at: 2026-07-25T03:33:47.535Z
+---

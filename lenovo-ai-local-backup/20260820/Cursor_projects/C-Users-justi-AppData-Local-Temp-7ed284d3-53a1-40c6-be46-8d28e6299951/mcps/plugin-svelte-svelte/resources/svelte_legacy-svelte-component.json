@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-svelte-component.md",
+  "name": "svelte/legacy-svelte-component",
+  "description": "dynamic components, component switching, conditional rendering, legacy mode migration, tabbed interfaces, multi-step forms"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "fetchSelfHealedSelectors",
+  "description": "Fetch BrowserStack self-healed selectors plus the test source code for the run. Provide exactly one of `sessionId` (single Automate / App-Automate session) or `buildUuid` (full self-healing report for a build). Pass the returned locator pairs to `prepareSelfHealingPlan` to plan edits.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "sessionId": {
+        "type": "string",
+        "description": "Session ID. Mutually exclusive with buildUuid."
+      },
+      "sessionType": {
+        "type": "string",
+        "enum": [
+          "automate",
+          "app-automate"
+        ],
+        "description": "Used with sessionId. Defaults to automate."
+      },
+      "buildUuid": {
+        "type": "string",
+        "description": "Build UUID. Fetches the build's self-healing report."
+      }
+    },
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

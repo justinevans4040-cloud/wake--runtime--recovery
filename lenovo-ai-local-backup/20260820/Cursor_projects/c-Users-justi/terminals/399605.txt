@@ -1,0 +1,32 @@
+---
+pid: 35788
+cwd: "C:\\Users\\justi"
+command: "Stop-Process -Id 26460 -Force -EA SilentlyContinue\nGet-Process Robocopy -EA SilentlyContinue | Stop-Process -Force -EA SilentlyContinue\n$dest = 'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW'\nNew-Item -ItemType Directory -Force -Path $dest | Out-Null\n$before = (Get-PSDrive C).Free\n# Big known folders — move off C, keep ForgeFront trees on D not deleted\n$moves = @(\n  'WORKSPACE',\n  'Wake_SystemsRnD',\n  'Antigravity.github.8.1.2026',\n  'wakecodex-raffle-clone-redesign',\n  'WAKEFORGED_AGENT_PICS',\n  'Documents\\repos',\n  'Documents\\antigravity',\n  'Documents\\ODIN Lineforge',\n  'Videos',\n  'OneDrive',\n  '.ollama',\n  'Agent-Upgrades',\n  'TheBritt',\n  'Miss Vale Personnel Vault'\n)\nforeach ($rel in $moves) {\n  $src = Join-Path 'C:\\Users\\justi' $rel\n  if (-not (Test-Path $src)) { continue }\n  $out = Join-Path $dest ($rel -replace '\\\\','__')\n  New-Item -ItemType Directory -Force -Path (Split-Path $out) -EA SilentlyContinue | Out-Null\n  robocopy $src $out /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ | Out-Null\n  Write-Host \"MOVED $rel exit=$LASTEXITCODE\"\n}\n# Desktop leftovers — anything left\nif (Test-Path 'C:\\Users\\justi\\Desktop') {\n  $deskOut = Join-Path $dest 'Desktop_REMAINING'\n  robocopy 'C:\\Users\\justi\\Desktop' $deskOut /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ | Out-Null\n  Write-Host \"MOVED Desktop remainder exit=$LASTEXITCODE\"\n}\n$after = (Get-PSDrive C).Free\n\"C_FREE_BEFORE=$([math]::Round($before/1GB,1)) C_FREE_NOW=$([math]::Round($after/1GB,1)) GAINED=$([math]::Round(($after-$before)/1GB,1)) DEST=$dest\"\nGet-ChildItem $dest -EA SilentlyContinue | Select-Object Name"
+title: "Move big profile folders from C to D vault"
+status: failed   
+started_at: 2026-08-19T23:58:45.007Z
+running_for_ms: 1731374  
+---
+MOVED WORKSPACE exit=1
+MOVED Wake_SystemsRnD exit=1
+MOVED Antigravity.github.8.1.2026 exit=1
+MOVED wakecodex-raffle-clone-redesign exit=1
+MOVED WAKEFORGED_AGENT_PICS exit=1
+MOVED Documents\repos exit=1
+MOVED Documents\antigravity exit=1
+MOVED Documents\ODIN Lineforge exit=0
+MOVED Videos exit=1
+MOVED OneDrive exit=1
+MOVED .ollama exit=1
+MOVED Agent-Upgrades exit=0
+MOVED TheBritt exit=1
+MOVED Miss Vale Personnel Vault exit=1
+MOVED Desktop remainder exit=1
+C_FREE_BEFORE=16.2 C_FREE_NOW=38.5 GAINED=22.3 DEST=D:\LENOVO_C_OFFLOAD\OFF_C_NOW
+
+
+---
+exit_code: 1
+elapsed_ms: 1731374
+ended_at: 2026-08-20T00:27:36.381Z
+---

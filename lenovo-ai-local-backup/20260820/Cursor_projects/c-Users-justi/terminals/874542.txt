@@ -1,0 +1,17 @@
+---
+pid: 40056
+cwd: "C:\\Users\\justi"
+command: "Test-Path 'C:\\Users\\Public\\Documents\\ForgeFront\\LenovoCatalogs\\JUSTI_20260813-054848\\justi_full_catalog.sqlite'\nGet-ChildItem 'C:\\Users\\Public\\Documents\\ForgeFront' -ErrorAction SilentlyContinue | Select-Object Name\n# top C hogs - depth 1 only fast\nGet-ChildItem 'C:\\Users\\justi' -Force -ErrorAction SilentlyContinue | Where-Object { -not ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) } | ForEach-Object {\n  try {\n    $s = (Get-ChildItem $_.FullName -Recurse -File -Force -ErrorAction SilentlyContinue | Measure-Object Length -Sum)\n    if ($s.Sum -gt 100MB) { [PSCustomObject]@{Name=$_.Name; GB=[math]::Round($s.Sum/1GB,2)} }\n  } catch {}\n} | Sort-Object GB -Descending | Select-Object -First 15 | Format-Table -AutoSize"
+title: "Check old catalog and C: space hogs"
+status: failed   
+started_at: 2026-08-19T23:07:45.357Z
+running_for_ms: 36885    
+---
+True
+
+
+---
+exit_code: 4294967295
+elapsed_ms: 36884
+ended_at: 2026-08-19T23:08:22.241Z
+---

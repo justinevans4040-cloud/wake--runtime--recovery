@@ -1,0 +1,35 @@
+{
+  "name": "ads_analyze_a11y",
+  "description": "Analyzes a **string of React/JSX** code for likely accessibility issues (heuristics and/or axe-related paths) and returns hints that often **point to** `ads_suggest_a11y_fixes` or generic axe/WCAG-style context—not every finding maps to a specific ADS component fix.\n\nWHEN TO USE:\nYou have component source as text and want automated checks or heuristics before or during a code review.\n\nLIMITATIONS:\n- Does not replace testing in a real browser with assistive technologies or full keyboard traversal.\n- For rendered UI, `ads_analyze_localhost_a11y` (live URL + axe) is preferable when available—it is **only exposed when this MCP runs locally**, not in the remote MCP deployment.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "code": {
+        "type": "string",
+        "description": "Source code of a React component or JSX snippet to analyze (string content only—no file path)."
+      },
+      "componentName": {
+        "type": "string",
+        "description": "Optional label for the component under review (for summaries and reports)."
+      },
+      "context": {
+        "type": "string",
+        "description": "Optional: how the component is used (e.g. in a form, modal) to improve suggestions."
+      },
+      "includePatternAnalysis": {
+        "type": "boolean",
+        "default": true,
+        "description": "When true (default), runs regex-based heuristics on the code string (e.g. unlabeled buttons, missing alt) in addition to other analysis."
+      }
+    },
+    "required": [
+      "code"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

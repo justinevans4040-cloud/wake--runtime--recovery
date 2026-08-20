@@ -1,0 +1,16 @@
+---
+pid: 24024
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "$tar = 'C:\\Program Files\\Git\\usr\\bin\\tar.exe'\n$env:MSYS_NO_PATHCONV = '1'\nfunction To-MsysPath([string]$p) {\n  $full = (Resolve-Path -LiteralPath $p).Path\n  $full = $full -replace '\\\\','/'\n  if ($full -match '^([A-Za-z]):(.*)$') { return '/' + $Matches[1].ToLower() + $Matches[2] }\n  return $full\n}\nfunction Copy-TreeToIchabod($src, $destRel) {\n  if (!(Test-Path -LiteralPath $src)) { Write-Output \"SKIP_MISSING $src\"; return }\n  $msys = To-MsysPath $src\n  Write-Output \"COPY_START $(Get-Date -Format s) $src -> $destRel msys=$msys\"\n  ssh -o BatchMode=yes ichabodcrane \"mkdir -p '$destRel'\"\n  $ex = @(\n    '--ignore-failed-read',\n    '--exclude=node_modules','--exclude=.next','--exclude=dist','--exclude=release',\n    '--exclude=Code Cache','--exclude=GPUCache','--exclude=Cache','--exclude=desktop.ini'\n  )\n  & $tar @ex -cf - -C $msys . | ssh.exe -o BatchMode=yes ichabodcrane \"tar -xf - -C '$destRel'\"\n  $code = $LASTEXITCODE\n  ssh -o BatchMode=yes ichabodcrane \"echo COUNT=`$(find '$destRel' -type f | wc -l); du -sh '$destRel'\"\n  if ($code -ne 0) { Write-Output \"COPY_FAIL $src exit=$code\" } else { Write-Output \"COPY_OK $(Get-Date -Format s) $src\" }\n}\n$jobs = @(\n  @{s='D:\\LENOVO_C_OFFLOAD'; d='/mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD'},\n  @{s='D:\\WAKE_IP_ALL_OFFLOAD_20260717'; d='/mnt/storage/archive/lenovo/FROM_D/WAKE_IP_ALL_OFFLOAD_20260717'},\n  @{s='D:\\offload-review'; d='/mnt/storage/archive/lenovo/FROM_D/offload-review'},\n  @{s='D:\\ONEDRIVE_OFFLOAD_20260717-110906'; d='/mnt/storage/archive/lenovo/FROM_D/ONEDRIVE_OFFLOAD_20260717-110906'},\n  @{s='C:\\Users\\justi\\WAKE_DOCS'; d='/mnt/storage/archive/lenovo/FROM_C/WAKE_DOCS'}\n)\nforeach ($j in $jobs) { Copy-TreeToIchabod $j.s $j.d }\nWrite-Output 'ALL_RETRY_DONE'"
+title: "Rerun failed Lenovo-to-Dell copy trees"
+status: failed   
+started_at: 2026-08-17T10:37:34.809Z
+running_for_ms: 835954   
+---
+COPY_START 2026-08-17T03:37:35 D:\LENOVO_C_OFFLOAD -> /mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD msys=/d/LENOVO_C_OFFLOAD
+
+---
+exit_code: 4294967295
+elapsed_ms: 835954
+ended_at: 2026-08-17T10:51:30.763Z
+---

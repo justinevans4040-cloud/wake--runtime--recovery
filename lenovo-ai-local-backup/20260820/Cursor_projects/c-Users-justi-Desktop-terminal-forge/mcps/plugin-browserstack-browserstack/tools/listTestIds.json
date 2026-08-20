@@ -1,0 +1,32 @@
+{
+  "name": "listTestIds",
+  "description": "List test IDs from a BrowserStack Automate build, optionally filtered by status",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "buildId": {
+        "type": "string",
+        "description": "The Browserstack Build ID of the test run. If not known, use the getBuildId tool to fetch it using project and build name"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "passed",
+          "failed",
+          "pending",
+          "skipped"
+        ],
+        "description": "Filter tests by status. If not provided, all tests are returned. Example for RCA usecase always use failed status"
+      }
+    },
+    "required": [
+      "buildId",
+      "status"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

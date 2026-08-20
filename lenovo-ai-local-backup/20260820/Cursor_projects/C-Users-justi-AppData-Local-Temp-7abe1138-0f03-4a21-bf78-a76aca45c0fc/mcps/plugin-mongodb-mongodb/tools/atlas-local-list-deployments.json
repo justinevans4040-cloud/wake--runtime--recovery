@@ -1,0 +1,12 @@
+{
+  "name": "atlas-local-list-deployments",
+  "description": "List MongoDB Atlas local deployments",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

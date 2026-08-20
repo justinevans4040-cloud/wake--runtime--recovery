@@ -1,0 +1,55 @@
+---
+pid: 62788
+cwd: "C:\\Users\\justi"
+command: "@('399620','399623','399622') | ForEach-Object { $f=\"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi\\terminals\\$_.txt\"; if (Test-Path $f) { $h=Get-Content $f -TotalCount 12; Write-Output \"=== $_ ===\"; $h } }; $c=(Get-ChildItem 'C:\\Users\\justi\\WORKSPACE' -Recurse -File -EA SilentlyContinue | Measure-Object).Count; $d=(Get-ChildItem 'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW' -Recurse -File -EA SilentlyContinue | Measure-Object).Count; \"C_WORKSPACE=$c OFF_C_NOW_REMAINING=$d\"; Get-Process Robocopy -EA SilentlyContinue | Measure-Object | Select-Object -ExpandProperty Count"
+title: "Check restore job status and file counts"
+status: succeeded
+started_at: 2026-08-20T03:20:13.609Z
+running_for_ms: 30576    
+---
+=== 399620 ===
+---
+pid: 61200
+cwd: "C:\\Users\\justi"
+command: "robocopy \"D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW\\WORKSPACE\" \"C:\\Users\\justi\\WORKSPACE\" /E /MOVE /R:1 /W:1 /MT:8 /XJ /ETA /NP /LOG+:\"C:\\Users\\Public\\Documents\\ForgeFront\\forensics\\RESTORE_WORKSPACE.log\""
+title: "Restore WORKSPACE from D to C (120k files)"
+status: running  
+started_at: 2026-08-20T03:07:11.218Z
+running_for_ms: 781088   
+---
+
+ Log File : C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_WORKSPACE.log
+=== 399623 ===
+---
+pid: 3368
+cwd: "C:\\Users\\justi"
+command: "powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Public\\Documents\\ForgeFront\\forensics\\RESTORE_C_FROM_OFFLOAD_20260819.ps1\""
+title: "Run corrected restore script excluding WORKSPACE"
+status: running  
+started_at: 2026-08-20T03:07:53.200Z
+running_for_ms: 741071   
+---
+2026-08-19T20:07:53.8699787-07:00  ======== RESTORE START ========
+2026-08-19T20:07:53.9299123-07:00  RESTORE D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.android -> C:\Users\justi\.android
+
+=== 399622 ===
+---
+pid: 54416
+cwd: "C:\\Users\\justi"
+command: "powershell -NoProfile -ExecutionPolicy Bypass -Command \"\n$Log='C:\\Users\\Public\\Documents\\ForgeFront\\forensics\\RESTORE_C_FROM_OFFLOAD_20260819.log'\n$ProfileRoot='C:\\Users\\justi'\n$Off='D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW'\nfunction Log([string]`$m){ Add-Content `$Log \\\"`$(Get-Date -Format o)  `$m\\\"; Write-Host `$m }\nfunction Restore([string]`$Src,[string]`$Dest){\n  if(-not (Test-Path -LiteralPath `$Src)){ Log \\\"SKIP `$Src\\\"; return }\n  `$p=Split-Path `$Dest -Parent; if(`$p -and -not (Test-Path `$p)){ New-Item -ItemType Directory -Force -Path `$p | Out-Null }\n  if(-not (Test-Path -LiteralPath `$Dest)){ New-Item -ItemType Directory -Force -Path `$Dest | Out-Null }\n  Log \\\"RESTORE `$Src -> `$Dest\\\"\n  robocopy `$Src `$Dest /E /MOVE /R:1 /W:1 /MT:8 /XJ /NP | Out-Null\n  Log \\\"  exit=`$LASTEXITCODE\\\"\n}\nLog '======== RESTORE PASS 2 (fixed) ========'\nGet-ChildItem -LiteralPath `$Off -Force | Where-Object { `$_.Name -ne 'WORKSPACE' } | ForEach-Object {\n  `$item=`$_\n  `$name=`$item.Name\n  if(`$name -match '^Documents__(.+)$'){ Restore `$item.FullName (Join-Path `$ProfileRoot \\\"Documents\\`$(`$Matches[1])\\\") }\n  elseif(`$name -eq 'Desktop_REMAINING'){ Restore `$item.FullName (Join-Path `$ProfileRoot 'Desktop') }\n  else { Restore `$item.FullName (Join-Path `$ProfileRoot `$name) }\n}\n$NotWake='D:\\LENOVO_C_OFFLOAD\\NOT_WAKE_FORGEFRONT'\nif(Test-Path `$NotWake){ Get-ChildItem `$NotWake -Force | ForEach-Object { Restore `$_.FullName (Join-Path `$ProfileRoot `$_.Name) } }\n$DUsers='D:\\Users\\justi'\nif(Test-Path `$DUsers){ Get-ChildItem `$DUsers -Force | ForEach-Object {\n  if(`$_.Name -eq 'Documents'){ Get-ChildItem `$_.FullName -Force -EA SilentlyContinue | ForEach-Object { Restore `$_.FullName (Join-Path `$ProfileRoot \\\"Documents\\`$(`$_.Name)\\\") } }\n  else { Restore `$_.FullName (Join-Path `$ProfileRoot `$_.Name) }\n}}\nLog '======== RESTORE PASS 2 END ========'\n\""
+title: "Run fixed restore for all folders except WORKSPACE"
+status: succeeded
+started_at: 2026-08-20T03:07:45.743Z
+running_for_ms: 2957     
+---
+$Matches[1] : The term '$Matches[1]' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At C:\Users\justi\AppData\Local\Temp\ps-script-a7b40825-d57d-4f10-916a-960374dccf51.ps1:115 char:106
+C_WORKSPACE=14749 OFF_C_NOW_REMAINING=323426
+4
+
+---
+exit_code: 0
+elapsed_ms: 30575
+ended_at: 2026-08-20T03:20:44.184Z
+---

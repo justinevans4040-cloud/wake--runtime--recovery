@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/$effect.md",
+  "name": "svelte/$effect",
+  "description": "canvas drawing, third-party library integration, dom manipulation, side effects, intervals, timers, network requests, analytics tracking"
+}

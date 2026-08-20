@@ -1,0 +1,21 @@
+---
+pid: 22152
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "cmd /c \"dir /s /b `\"D:\\offload-review\\Odin v6\\Codex\\ODIN_v6_build\\STILL_NEEDED`\" 2>nul\" | Select-Object -First 40\ncmd /c \"dir /s /b `\"D:\\offload-review\\Odin v6\\Codex\\ODIN_v6_build\\qa_reports`\" 2>nul\" | Select-Object -First 20\n# Any zip of source inside Odin trees\ncmd /c \"dir /s /b `\"D:\\offload-review\\*LineForge*.zip`\" 2>nul\"\ncmd /c \"dir /s /b `\"D:\\offload-review\\*odin*source*`\" 2>nul\"\ncmd /c \"dir /s /b `\"C:\\Users\\justi\\Desktop\\Odin v6\\*CORE*.py`\" 2>nul\"\n# AppData Local Cursor / Code backups\nGet-ChildItem \"$env:APPDATA\\Cursor\" -Recurse -Filter 'ODIN_LINEFORGE_CORE.py' -ErrorAction SilentlyContinue | Select-Object -First 10 FullName,Length,LastWriteTime\nGet-ChildItem \"$env:LOCALAPPDATA\\Cursor\" -Recurse -Filter 'ODIN_LINEFORGE_CORE.py' -ErrorAction SilentlyContinue | Select-Object -First 10 FullName,Length,LastWriteTime\nGet-ChildItem \"$env:LOCALAPPDATA\\Temp\" -Recurse -Filter 'ODIN_LINEFORGE_CORE.py' -ErrorAction SilentlyContinue | Select-Object -First 10 FullName,Length,LastWriteTime\n"
+started_at: 2026-07-25T01:42:22.156Z
+running_for_ms: 200404   
+---
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\STILL_NEEDED\README.md
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\qa_reports\ODIN_MLB_PROFIT_PROOF_DATA_QUALITY_20260704.md
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\qa_reports\mlb_prebet_rule_search_compact.json
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\qa_reports\installer
+D:\offload-review\Desktop\AetherMesh-repo\07_forge_front_odin\ODIN_LINEFORGE_CORE_SOURCE.py
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\ODIN_SOURCE_OF_TRUTH_HANDOFF.md
+C:\Users\justi\Desktop\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py
+C:\Users\justi\Desktop\Odin v6\Codex\ODIN_v6_build\tools\score_mlb_live_board.py
+
+---
+exit_code: 0
+elapsed_ms: 200715
+ended_at: 2026-07-25T01:45:42.871Z
+---

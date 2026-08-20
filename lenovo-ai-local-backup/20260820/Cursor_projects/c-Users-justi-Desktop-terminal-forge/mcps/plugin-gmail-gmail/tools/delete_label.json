@@ -1,0 +1,26 @@
+{
+  "name": "delete_label",
+  "description": "Deletes a label in the authenticated user's Gmail account.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "labelId": {
+        "description": "Required. The ID of the label to delete.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "labelId"
+    ],
+    "description": "Request message for DeleteLabel RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {},
+    "description": "A generic empty message that you can re-use to avoid defining duplicated empty messages in your APIs. A typical example is to use it as the request or the response type of an API method. For instance: service Foo { rpc Bar(google.protobuf.Empty) returns (google.protobuf.Empty); }"
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

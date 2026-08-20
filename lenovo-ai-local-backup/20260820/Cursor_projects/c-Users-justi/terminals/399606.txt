@@ -1,0 +1,19 @@
+---
+pid: 34608
+cwd: "C:\\Users\\justi"
+command: "$patterns = @('20260819_172752','2026-08-19_172752','JPEG_20260819','172752.jpg','172752.JPEG','172752.jpeg')\n$search = @(\n  'C:\\Users\\justi\\Downloads',\n  'C:\\Users\\justi\\Desktop',\n  'C:\\Users\\justi\\Pictures',\n  'C:\\Users\\justi\\Documents',\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW\\Desktop_REMAINING',\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW',\n  'C:\\Users\\Public\\Downloads',\n  'C:\\Users\\justi\\AppData\\Local\\Tailscale',\n  'C:\\ProgramData\\Tailscale'\n)\nforeach ($dir in $search) {\n  if (-not (Test-Path $dir)) { continue }\n  Get-ChildItem $dir -Recurse -Include *.jpg,*.jpeg,*.JPG,*.JPEG,*.png -ErrorAction SilentlyContinue |\n    Where-Object { $_.Name -match '172752|20260819_17|JPEG_202' } |\n    Select-Object FullName, Length, LastWriteTime\n}\nWrite-Host '--- recent jpgs Downloads ---'\nGet-ChildItem 'C:\\Users\\justi\\Downloads' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 20 Name, LastWriteTime, Length\nWrite-Host '--- recent jpgs Desktop ---'\nGet-ChildItem 'C:\\Users\\justi\\Desktop' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 20 Name, LastWriteTime, Length\nWrite-Host '--- tailscale dirs ---'\nGet-ChildItem 'C:\\Users\\justi\\AppData\\Local\\Tailscale','C:\\ProgramData\\Tailscale' -ErrorAction SilentlyContinue | Select-Object FullName"
+title: "Search Downloads/Desktop/D for Taildrop JPEG"
+status: succeeded
+started_at: 2026-08-20T00:30:03.756Z
+running_for_ms: 152492   
+---
+--- recent jpgs Downloads ---
+--- recent jpgs Desktop ---
+--- tailscale dirs ---
+
+
+---
+exit_code: 0
+elapsed_ms: 152492
+ended_at: 2026-08-20T00:32:36.248Z
+---

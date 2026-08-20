@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-reactive-assignments.md",
+  "name": "svelte/legacy-reactive-assignments",
+  "description": "legacy mode, migration from svelte 4, reactive statements, computed values, derived state, side effects"
+}

@@ -1,0 +1,26 @@
+---
+pid: 130712
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "Copy-Item -Force \"examples\\ai-ml\\src\\styles.css\" \"templates\\subject-app\\src\\styles.css\"\n$shot = @'\nimport { chromium } from \"@playwright/test\";\nimport fs from \"node:fs\";\nconst browser = await chromium.launch();\nconst page = await browser.newPage({ viewport: { width: 1440, height: 920 } });\nawait page.goto(\"http://127.0.0.1:5173/\");\nawait page.evaluate(async () => {\n  localStorage.clear();\n  await new Promise((r) => { const req = indexedDB.deleteDatabase(\"forgefront-learner\"); req.onsuccess = () => r(null); req.onerror = () => r(null); req.onblocked = () => r(null); });\n});\nawait page.reload();\nawait page.getByTestId(\"ff-locale-en\").click();\nawait page.getByTestId(\"ff-onboarding-cta\").click();\nawait page.getByTestId(\"ff-open-lesson\").click();\nawait page.waitForSelector(\".scene-photo\");\nawait page.waitForFunction(() => {\n  const img = document.querySelector(\".scene-photo\");\n  return img && img.complete && img.naturalWidth > 0;\n});\nconst box = await page.locator(\".scene-frame\").boundingBox();\nconst nw = await page.locator(\".scene-photo\").evaluate((el) => ({ w: el.naturalWidth, h: el.naturalHeight, cw: el.clientWidth, ch: el.clientHeight }));\nawait page.locator(\".scene-frame\").screenshot({ path: \"examples/ai-ml/.hostile-lesson-frame.png\" });\nawait page.screenshot({ path: \"examples/ai-ml/.hostile-lesson.png\", fullPage: true });\nconsole.log(JSON.stringify({ box, nw, frameBytes: fs.statSync(\"examples/ai-ml/.hostile-lesson-frame.png\").size }, null, 2));\nawait browser.close();\n'@\n$shot | Set-Content -Encoding utf8 examples/ai-ml/scripts/_shot.mjs\nnode examples/ai-ml/scripts/_shot.mjs\nRemove-Item examples/ai-ml/scripts/_shot.mjs\n"
+title: "Fix-verify lesson art fill with frame crop"
+status: failed   
+started_at: 2026-08-12T03:39:08.550Z
+running_for_ms: 37054    
+---
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 30000ms exceeded.
+    at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\scripts\_shot.mjs:15:12 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.14.1
+
+---
+exit_code: 1
+elapsed_ms: 37053
+ended_at: 2026-08-12T03:39:45.603Z
+---

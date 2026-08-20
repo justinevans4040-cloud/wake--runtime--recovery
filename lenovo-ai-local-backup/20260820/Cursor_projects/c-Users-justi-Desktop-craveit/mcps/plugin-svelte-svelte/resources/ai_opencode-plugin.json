@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://ai/opencode-plugin.md",
+  "name": "ai/opencode-plugin",
+  "description": "use title and path to estimate use case"
+}

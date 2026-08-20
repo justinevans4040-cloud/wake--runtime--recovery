@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/@sveltejs-kit-vite.md",
+  "name": "kit/@sveltejs-kit-vite",
+  "description": "project setup, vite configuration, initial sveltekit setup, build tooling"
+}

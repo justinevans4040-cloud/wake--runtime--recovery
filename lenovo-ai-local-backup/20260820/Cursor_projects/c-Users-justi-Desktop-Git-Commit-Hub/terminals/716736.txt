@@ -1,0 +1,54 @@
+---
+pid: 20588
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "function QuickGB($p) {\n  if (-not (Test-Path -LiteralPath $p)) { return $null }\n  $item = Get-Item -LiteralPath $p -Force -EA SilentlyContinue\n  if (-not $item.PSIsContainer) { return [math]::Round($item.Length/1GB,3) }\n  $sum = 0L\n  try {\n    foreach ($f in [System.IO.Directory]::EnumerateFiles($p, '*', [System.IO.SearchOption]::AllDirectories)) {\n      try { $sum += (New-Object System.IO.FileInfo $f).Length } catch {}\n    }\n  } catch {}\n  return [math]::Round($sum/1GB,2)\n}\n$dirs = @(\n  'assets','athere-mesh','Crave-It-Create-It','Data Reports - JSON TXT Logs','Documents - PDFs Notes Reports',\n  'Git-Commit-Hub','Images - PNG Icons Designs','Miss Vale Personnel Vault','New folder','New folder (2)',\n  'Odin LineForge','Odin v6','ODIN_LINEFORGE_WAR_ROOM','Programs - Apps Shortcuts Installers Scripts',\n  'rack-runner-spectator-host','Screenshots','The Britt','ViralForge-Local','WAKE Task Pattern',\n  'WAKE_IP_ALL_OFFLOAD_20260717','WAKE_Registry'\n)\n$results = foreach ($d in $dirs) {\n  $p = Join-Path 'C:\\Users\\justi\\Desktop' $d\n  [PSCustomObject]@{ Name=$d; GB=(QuickGB $p) }\n}\n$results | Sort-Object GB -Descending | Format-Table -AutoSize\nWrite-Host '=== WORKSPACE sizes ==='\nforeach ($d in @('athere-mesh','athere-titan','odin_lineforge','ODIN_War_Room','ODIN_War_Room.zip')) {\n  $p = Join-Path 'C:\\Users\\justi\\WORKSPACE\\Internal_Systems' $d\n  \"$d => $(QuickGB $p) GB\"\n}\nWrite-Host '=== AppData Local big suspects ==='\nforeach ($d in @('Temp','npm-cache','pnpm-store','pip','Docker','Packages','Ollama','Programs','Microsoft\\Edge','Google\\Chrome\\User Data','Cursor')) {\n  $p = Join-Path 'C:\\Users\\justi\\AppData\\Local' $d\n  if (Test-Path $p) { \"$d => $(QuickGB $p) GB\" }\n}\n"
+title: "Size Desktop and AppData candidates"
+status: failed   
+started_at: 2026-07-27T13:12:24.711Z
+running_for_ms: 198564   
+---
+
+Name                                           GB
+----                                           --
+Odin v6                                      1.65
+ODIN_LINEFORGE_WAR_ROOM                       0.5
+Git-Commit-Hub                               0.42
+WAKE_IP_ALL_OFFLOAD_20260717                 0.38
+Programs - Apps Shortcuts Installers Scripts 0.13
+Miss Vale Personnel Vault                    0.05
+New folder                                   0.05
+Documents - PDFs Notes Reports               0.04
+WAKE_Registry                                0.03
+assets                                       0.01
+Odin LineForge                               0.01
+Images - PNG Icons Designs                   0.01
+WAKE Task Pattern                               0
+ViralForge-Local                                0
+athere-mesh                                     0
+Crave-It-Create-It                              0
+The Britt                                       0
+Data Reports - JSON TXT Logs                    0
+New folder (2)                                  0
+Screenshots                                     0
+rack-runner-spectator-host                      0
+
+
+=== WORKSPACE sizes ===
+athere-mesh => 0 GB
+athere-titan => 2.02 GB
+odin_lineforge => 0 GB
+ODIN_War_Room => 0 GB
+ODIN_War_Room.zip => 0 GB
+=== AppData Local big suspects ===
+Temp => 0.09 GB
+npm-cache => 2.79 GB
+pip => 1.17 GB
+Docker => 0 GB
+Packages => 12.06 GB
+Ollama => 1.41 GB
+
+---
+exit_code: 4294967295
+elapsed_ms: 198564
+ended_at: 2026-07-27T13:15:43.275Z
+---

@@ -1,0 +1,74 @@
+---
+pid: 12240
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$ErrorActionPreference = 'Continue'\n$gDest = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\01_STAGED_COPIES\\gdrive_retry'\n$index = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\00_INDEX'\nNew-Item -ItemType Directory -Force -Path $gDest | Out-Null\n\n# Discover real folder names on gdrive\nWrite-Host '=== Top-level gdrive dirs matching ==='\nrclone lsf \"gdrive:\" --dirs-only 2>$null | Where-Object { $_ -match '(?i)vale|athere|python|miss|forge|houston|titan|wake|mesh' }\n\nWrite-Host '=== Search by filename only ==='\n$names = @(\n  'miss_vale_client.py.docx',\n  'miss_vale_daemon.py.docx',\n  'athere mesh.docx',\n  'miss_vale_prime_and_agents.zip',\n  'Copy of athere mesh.docx'\n)\n$found = @()\nforeach ($n in $names) {\n  Write-Host \"find $n\"\n  $hits = rclone lsf \"gdrive:\" --recursive --files-only --include $n 2>$null\n  $hits | ForEach-Object { Write-Host \"  $_\"; $found += $_ }\n}\n$found = $found | Sort-Object -Unique\n$found | Set-Content (Join-Path $index 'GDRIVE_RETRY_FOUND_20260727.txt')\n\n$ok=0;$fail=0\nforeach ($rel in $found) {\n  # skip if already have identical leaf in gdrive stage\n  $leaf = Split-Path $rel -Leaf\n  $already = Get-ChildItem 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\01_STAGED_COPIES\\gdrive' -Recurse -Filter $leaf -EA SilentlyContinue | Select-Object -First 1\n  if ($already) { Write-Host \"SKIP have $leaf\"; continue }\n  $dest = Join-Path $gDest ($rel -replace '[<>:\"|?*]','/')\n  # flatten weird chars\n  $safe = ($rel -replace '[^\\w\\.\\- /\\\\]', '_')\n  $dest = Join-Path $gDest $safe\n  New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null\n  Write-Host \"COPY $rel\"\n  rclone copyto \"gdrive:$rel\" $dest --retries 4 2>&1 | Select-Object -Last 3\n  if (Test-Path -LiteralPath $dest) { $ok++; \"source: gdrive:$rel\" | Set-Content ($dest + '.provenance.txt') } else { $fail++ }\n}\nWrite-Host \"RETRY_DONE ok=$ok fail=$fail\"\n\n# Also copy whole matching top-level folders if small enough\n$dirs = rclone lsf \"gdrive:\" --dirs-only 2>$null | Where-Object { $_ -match '(?i)miss\\s*vale|athere|ALL PYTHON|VALE VEIL|Miss Vale Daemon' }\nWrite-Host 'MATCHING DIRS:'\n$dirs\nforeach ($d in $dirs) {\n  $dname = $d.TrimEnd('/')\n  $destDir = Join-Path $gDest ('FOLDERS\\' + ($dname -replace '[^\\w\\.\\- ]','_'))\n  Write-Host \"SYNC FOLDER $dname\"\n  rclone copy \"gdrive:$dname\" $destDir --retries 3 --max-depth 3 2>&1 | Select-Object -Last 5\n}\nWrite-Host 'FOLDER_SYNC_DONE'\n"
+title: "Retry gdrive fails via filename discovery + folder sync"
+status: succeeded
+started_at: 2026-07-27T16:44:57.636Z
+running_for_ms: 283007   
+---
+=== Top-level gdrive dirs matching ===
+ALL PYTHON FILES — CONSOLIDATED 2026-07-21/
+MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/
+Miss Vale Daemon/
+Python Files/
+=== Search by filename only ===
+find miss_vale_client.py.docx
+  Miss Vale Daemon/miss_vale_client.py.docx
+find miss_vale_daemon.py.docx
+  Miss Vale Daemon/miss_vale_daemon.py.docx
+find athere mesh.docx
+  athere mesh.docx
+find miss_vale_prime_and_agents.zip
+  miss_vale_prime_and_agents.zip
+  MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/miss_vale_prime_and_agents.zip
+find Copy of athere mesh.docx
+  MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of athere mesh.docx
+SKIP have athere mesh.docx
+SKIP have miss_vale_client.py.docx
+SKIP have miss_vale_daemon.py.docx
+COPY MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of athere mesh.docx
+2026/07/27 09:49:11 ERROR : Google drive root 'MISS VALE ΓÇö VALE VEIL VAL VIEL ΓÇö CONSOLIDATED 2026-07-21/Copy 
+of athere mesh.docx': error reading source root directory: directory not found
+2026/07/27 09:49:11 ERROR : Attempt 4/4 failed with 1 errors and: directory not found
+2026/07/27 09:49:11 NOTICE: Failed to copyto: directory not found
+SKIP have miss_vale_prime_and_agents.zip
+SKIP have miss_vale_prime_and_agents.zip
+RETRY_DONE ok=0 fail=1
+MATCHING DIRS:
+ALL PYTHON FILES — CONSOLIDATED 2026-07-21/
+MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/
+Miss Vale Daemon/
+SYNC FOLDER ALL PYTHON FILES — CONSOLIDATED 2026-07-21
+2026/07/27 09:49:33 ERROR : Google drive root 'ALL PYTHON FILES ΓÇö CONSOLIDATED 2026-07-21': error reading source 
+root directory: directory not found
+2026/07/27 09:49:33 ERROR : Attempt 2/3 failed with 1 errors and: directory not found
+2026/07/27 09:49:33 ERROR : Google drive root 'ALL PYTHON FILES ΓÇö CONSOLIDATED 2026-07-21': error reading source 
+root directory: directory not found
+2026/07/27 09:49:33 ERROR : Attempt 3/3 failed with 1 errors and: directory not found
+2026/07/27 09:49:33 NOTICE: Failed to copy: directory not found
+SYNC FOLDER MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21
+2026/07/27 09:49:34 ERROR : Google drive root 'MISS VALE ΓÇö VALE VEIL VAL VIEL ΓÇö CONSOLIDATED 2026-07-21': 
+error reading source root directory: directory not found
+2026/07/27 09:49:34 ERROR : Attempt 2/3 failed with 1 errors and: directory not found
+2026/07/27 09:49:34 ERROR : Google drive root 'MISS VALE ΓÇö VALE VEIL VAL VIEL ΓÇö CONSOLIDATED 2026-07-21': 
+error reading source root directory: directory not found
+2026/07/27 09:49:34 ERROR : Attempt 3/3 failed with 1 errors and: directory not found
+2026/07/27 09:49:34 NOTICE: Failed to copy: directory not found
+SYNC FOLDER Miss Vale Daemon
+rclone : 2026/07/27 09:49:34 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is being 
+retired and will stop working during 2026. Create your own client_id to avoid interruption: 
+https://rclone.org/drive/#making-your-own-client-id
+At C:\Users\justi\AppData\Local\Temp\ps-script-4161ba73-2a48-48f0-81ed-d9ec3840fb17.ps1:146 char:3
++   rclone copy "gdrive:$dname" $destDir --retries 3 --max-depth 3 2>&1 ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/07/27 09:4...r-own-client-id:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FOLDER_SYNC_DONE
+
+---
+exit_code: 0
+elapsed_ms: 283007
+ended_at: 2026-07-27T16:49:40.643Z
+---

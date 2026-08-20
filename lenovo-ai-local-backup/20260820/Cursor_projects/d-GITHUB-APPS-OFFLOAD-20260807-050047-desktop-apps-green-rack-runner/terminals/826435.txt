@@ -1,0 +1,28 @@
+---
+pid: 21808
+cwd: "C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-android-build2\\android"
+command: "$ErrorActionPreference = \"Stop\"\n$env:JAVA_HOME = (Get-ChildItem \"C:\\Program Files\\Microsoft\\jdk-21*\" -Directory | Sort-Object Name -Descending | Select-Object -First 1).FullName\n$env:Path = \"$env:JAVA_HOME\\bin;\" + $env:Path\n$env:ANDROID_HOME = \"C:\\Users\\justi\\AppData\\Local\\Android\\Sdk\"\n$env:ANDROID_SDK_ROOT = $env:ANDROID_HOME\n$build = \"C:\\Users\\justi\\AppData\\Local\\Temp\\rackrunner-android-build2\"\n$dest = \"C:\\Users\\justi\\Desktop\\RackRunner-UPTODOWN\"\n\nSet-Location $build\nnpx cap sync android\nSet-Location \"$build\\android\"\n.\\gradlew.bat clean assembleRelease --no-daemon 2>&1 | Tee-Object -FilePath \"$env:TEMP\\rackrunner-gradle-out.txt\" | Select-Object -Last 40\n"
+title: "Cap sync and clean assembleRelease APK"
+status: failed   
+started_at: 2026-08-07T17:26:21.323Z
+running_for_ms: 40537    
+---
+√ Copying web assets from dist to android\app\src\main\assets\public in 14.06ms
+√ Creating capacitor.config.json in android\app\src\main\assets in 1.01ms
+√ copy android in 23.42ms
+√ Updating Android plugins in 295.00μs
+√ update android in 206.67ms
+[info] Sync finished in 0.239s
+.\gradlew.bat : Note: Some input files use unchecked or unsafe operations.
+At C:\Users\justi\AppData\Local\Temp\ps-script-4420645c-cc70-43a4-8d33-e8c288c160e9.ps1:99 char:1
++ .\gradlew.bat clean assembleRelease --no-daemon 2>&1 | Tee-Object -Fi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Note: Some inpu...afe operations.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+---
+exit_code: 1
+elapsed_ms: 40537
+ended_at: 2026-08-07T17:27:01.860Z
+---

@@ -1,0 +1,53 @@
+---
+pid: 59672
+cwd: "C:\\Users\\justi"
+command: "# Targeted search — no full D walk\n$hits = @()\n$roots = @(\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW\\Desktop_REMAINING',\n  'D:\\LENOVO_C_OFFLOAD\\NOT_WAKE_FORGEFRONT',\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW',\n  'D:\\Users'\n)\nforeach ($r in $roots) {\n  if (-not (Test-Path $r)) { continue }\n  Get-ChildItem $r -Recurse -Directory -EA SilentlyContinue -Depth 4 | Where-Object {\n    $_.Name -match 'ChatGPT|OpenAI|com\\.openai'\n  } | ForEach-Object { $hits += $_.FullName }\n  Get-ChildItem $r -Recurse -Filter 'ChatGPT.exe' -File -EA SilentlyContinue -Depth 6 | ForEach-Object { $hits += $_.FullName }\n}\n$hits | Select-Object -Unique\n# Check if Programs\\ChatGPT ever moved under NOT_WAKE AppData pattern\ncmd /c \"dir /s /ad D:\\LENOVO_C_OFFLOAD\\NOT_WAKE_FORGEFRONT 2>nul\" | findstr /i \"ChatGPT Programs OpenAI\" | Select-Object -First 15"
+title: "Search D offload for ChatGPT data and exe"
+status: failed   
+started_at: 2026-08-20T02:57:23.592Z
+running_for_ms: 93816    
+---
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.codex\plugins\cache\openai-bundled
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.codex\plugins\cache\openai-curated-remote
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.codex\plugins\cache\openai-primary-runtime
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.codex\plugins\cache\openai-curated-remote\openai-templates
+D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.codex\skills\.system\openai-docs
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\bundled-marketplaces\openai-bundled
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-ads-conversions
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-bundled
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-curated
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-curated-remote
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-primary-runtime
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-curated\openai-developers
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-curated-remote\openai-templates
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\skills\.system\openai-docs
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\CrossDevice\Justin's S24+\storage\Pictures\ChatGPT
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\OneDrive\Documents\ChatGPT
+D:\Users\justi\Documents\Codex\2026-07-30\referenced-chatgpt-conversation-this-is-untrusted
+D:\Users\justi\Documents\Codex\2026-08-10\referenced-chatgpt-conversation-this-is-an
+D:\Users\justi\Documents\Codex\2026-08-12\referenced-chatgpt-conversation-this-is-an
+08/19/2026  07:22 PM    <DIR>          openai-primary-runtime
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\.agents
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\.agents\plugins
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\.codex-plugin
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\assets
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\manage
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills\documents
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills\documents\agents
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills\documents\assets
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills\documents\container_tools
+ Directory of D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime\plugins\documents\skills\documents\examples
+
+---
+exit_code: 4294967295
+elapsed_ms: 93816
+ended_at: 2026-08-20T02:58:57.408Z
+---

@@ -1,0 +1,21 @@
+{
+  "name": "fetchPercyChanges",
+  "description": "Retrieves and summarizes all visual changes detected by Percy AI between the latest and previous builds, helping quickly review what has changed in your project.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_name": {
+        "type": "string",
+        "description": "The name of the BrowserStack project. If not found, ask user directly."
+      }
+    },
+    "required": [
+      "project_name"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

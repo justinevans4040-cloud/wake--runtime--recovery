@@ -1,0 +1,32 @@
+---
+pid: 30144
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "Start-Sleep -Seconds 5\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize\nGet-Process Robocopy -EA SilentlyContinue | Select-Object Id,CPU\nGet-ChildItem 'D:\\LENOVO_C_OFFLOAD\\C_TO_D_*' -Directory -EA SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1 | ForEach-Object {\n  $_.FullName\n  if (Test-Path (Join-Path $_.FullName 'MOVE_LOG.txt')) { Get-Content (Join-Path $_.FullName 'MOVE_LOG.txt') }\n  # rough dest growth\n  cmd /c \"dir /s /-c `\"$($_.FullName)`\" 2>nul\" | Select-Object -Last 4\n}"
+title: "Poll C→D move progress and free space"
+status: succeeded
+started_at: 2026-08-16T07:59:58.469Z
+running_for_ms: 712460   
+---
+
+Name FreeGB
+---- ------
+C         4
+D     37.33
+
+
+
+   Id     CPU
+   --     ---
+21288 0.15625
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924
+START Downloads 2026-08-16T00:59:24.9613620-07:00 C:\Users\justi\Downloads -> D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\Downloads
+
+     Total Files Listed:
+              38 File(s)      879497968 bytes
+              20 Dir(s)     40084307968 bytes free
+
+---
+exit_code: 0
+elapsed_ms: 712460
+ended_at: 2026-08-16T08:11:50.929Z
+---

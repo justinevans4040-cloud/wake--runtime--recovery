@@ -1,0 +1,68 @@
+---
+pid: 22144
+cwd: "C:\\Users\\justi\\Desktop\\python-pal"
+command: "cd \"C:\\Users\\justi\\Desktop\\python-pal\"; python -m playwright install chromium 2>&1; python store-submission\\_build_partner_center_drag_pack.py"
+title: "Install Chromium and build drag-drop pack"
+status: succeeded
+started_at: 2026-08-06T06:40:09.923Z
+running_for_ms: 38490    
+---
+Downloading Chrome for Testing 145.0.7632.6 (playwright chromium v1208) from https://cdn.playwright.dev/chrome-for-testing-public/145.0.7632.6/win64/chrome-win64.zip
+python : (node:9408) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that 
+have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+At C:\Users\justi\AppData\Local\Temp\ps-script-eb992934-7f0a-42a8-94a3-1217e8b42602.ps1:92 char:41
++ ... sktop\python-pal"; python -m playwright install chromium 2>&1; python ...
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:9408) [DE...ulnerabilities.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-deprecation ...` to show where the warning was created)
+|                                                                                |   0% of 172.8 MiB
+|■■■■■■■■                                                                        |  10% of 172.8 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 172.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 172.8 MiB
+Chrome for Testing 145.0.7632.6 (playwright chromium v1208) downloaded to C:\Users\justi\AppData\Local\ms-playwright\chromium-1208
+Downloading Chrome Headless Shell 145.0.7632.6 (playwright chromium-headless-shell v1208) from https://cdn.playwright.dev/chrome-for-testing-public/145.0.7632.6/win64/chrome-headless-shell-win64.zip
+(node:23464) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have 
+security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+|                                                                                |   0% of 108.8 MiB
+|■■■■■■■■                                                                        |  10% of 108.8 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 108.8 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 108.8 MiB
+Chrome Headless Shell 145.0.7632.6 (playwright chromium-headless-shell v1208) downloaded to C:\Users\justi\AppData\Local\ms-playwright\chromium_headless_shell-1208
+logos regenerated
+screenshots captured
+staged C:\Users\justi\Desktop\Python-Pal-DRAG-INTO-PARTNER-CENTER
+
+=== EVIDENCE ===
+1-SCREENSHOTS-Desktop-1920x1080\01-home-1920x1080.png -> 1920x1080 RGB 255655 bytes
+1-SCREENSHOTS-Desktop-1920x1080\02-lesson-1920x1080.png -> 1920x1080 RGB 184754 bytes
+1-SCREENSHOTS-Desktop-1920x1080\03-playground-1920x1080.png -> 1920x1080 RGB 94367 bytes
+1-SCREENSHOTS-Desktop-1920x1080\04-tutor-1920x1080.png -> 1920x1080 RGB 101778 bytes
+2-STORE-LOGOS\01-app-tile-EXACT-300x300.png -> 300x300 RGB 153484 bytes
+2-STORE-LOGOS\02-box-art-1x1-PREFERRED-2160x2160.png -> 2160x2160 RGB 3739084 bytes
+2-STORE-LOGOS\03-poster-2x3-PREFERRED-1440x2160.png -> 1440x2160 RGB 1464809 bytes
+2-STORE-LOGOS\OPTIONAL-box-art-1080x1080.png -> 1080x1080 RGB 1360042 bytes
+2-STORE-LOGOS\OPTIONAL-poster-720x1080.png -> 720x1080 RGB 479631 bytes
+DONE
+
+---
+exit_code: 0
+elapsed_ms: 38490
+ended_at: 2026-08-06T06:40:48.413Z
+---

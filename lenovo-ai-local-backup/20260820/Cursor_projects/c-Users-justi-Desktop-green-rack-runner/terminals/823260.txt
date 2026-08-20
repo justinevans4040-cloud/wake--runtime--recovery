@@ -1,0 +1,21 @@
+---
+pid: 18496
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Write-Host \"=== BEFORE free C ===\"; \"{0:N2} GB\" -f ((Get-Volume C).SizeRemaining/1GB)\nWrite-Host \"Clearing Temp (safe)...\"; Get-ChildItem \"C:\\Users\\justi\\AppData\\Local\\Temp\" -Force -EA SilentlyContinue | Remove-Item -Recurse -Force -EA SilentlyContinue\nWrite-Host \"Clearing npm-cache (regenerable)...\"; if (Test-Path \"C:\\Users\\justi\\AppData\\Local\\npm-cache\") { Remove-Item \"C:\\Users\\justi\\AppData\\Local\\npm-cache\\*\" -Recurse -Force -EA SilentlyContinue }\nWrite-Host \"=== AFTER free C ===\"; \"{0:N2} GB\" -f ((Get-Volume C).SizeRemaining/1GB)\n"
+title: "Clear Temp and npm-cache for breathing room"
+status: succeeded
+started_at: 2026-08-07T12:00:47.307Z
+running_for_ms: 100021   
+---
+=== BEFORE free C ===
+6.50 GB
+Clearing Temp (safe)...
+Clearing npm-cache (regenerable)...
+=== AFTER free C ===
+16.95 GB
+
+---
+exit_code: 0
+elapsed_ms: 100021
+ended_at: 2026-08-07T12:02:27.328Z
+---

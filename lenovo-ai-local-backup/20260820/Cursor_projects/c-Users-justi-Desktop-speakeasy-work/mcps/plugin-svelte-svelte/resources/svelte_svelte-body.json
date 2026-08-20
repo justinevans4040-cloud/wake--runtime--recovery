@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-body.md",
+  "name": "svelte/svelte-body",
+  "description": "mouse tracking, hover effects, cursor interactions, global body events, drag and drop, custom cursors, interactive backgrounds, body-level actions"
+}

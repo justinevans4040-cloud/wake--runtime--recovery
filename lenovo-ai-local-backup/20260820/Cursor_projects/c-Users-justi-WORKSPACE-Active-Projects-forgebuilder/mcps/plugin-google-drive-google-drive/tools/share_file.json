@@ -1,0 +1,57 @@
+{
+  "name": "share_file",
+  "description": "Call this tool to share a Google Drive file with a user or group.\n\nIf the user or group already has permission to the file, this tool will update their permission level to match the role in this request, if the new role is higher than their current role.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "emailAddress": {
+        "description": "Required. The email address of the user or group to share with.",
+        "type": "string"
+      },
+      "fileId": {
+        "description": "Required. The ID of the file to share.",
+        "type": "string"
+      },
+      "role": {
+        "description": "Required. The role to grant. Supported roles (in descending order of access level): * `writer` * `commenter` * `reader`",
+        "type": "string"
+      }
+    },
+    "required": [
+      "fileId",
+      "emailAddress",
+      "role"
+    ],
+    "description": "Request to share a file."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "displayName": {
+        "description": "Output only. The \"pretty\" name of the value of the permission. The following is a list of examples for each type of permission: * `user` - User's full name, as defined for their Google Account, such as \"Dana A.\" * `group` - Name of the Google Group, such as \"The Company Administrators.\" * `domain` - String domain name, such as \"cymbalgroup.com.\" * `anyone` - No `displayName` is present.",
+        "type": "string"
+      },
+      "emailAddress": {
+        "description": "The email address of the user or group to which this permission refers.",
+        "type": "string"
+      },
+      "role": {
+        "description": "The role of the grantee for the file. The possible roles include: * `owner` * `organizer` * `fileOrganizer` * `writer` * `commenter` * `reader`",
+        "type": "string"
+      },
+      "type": {
+        "description": "The type of the grantee. Supported values include: * `user` * `group` * `domain` * `anyone`",
+        "type": "string"
+      },
+      "view": {
+        "description": "Specifies the view to which this permission applies, if any. Supported values include: * `published` * `metadata`",
+        "type": "string"
+      }
+    },
+    "description": "A permission for a file."
+  },
+  "plugin": "google-drive",
+  "marketplace": "cursor-public",
+  "pluginId": "45893413",
+  "marketplaceId": "34"
+}

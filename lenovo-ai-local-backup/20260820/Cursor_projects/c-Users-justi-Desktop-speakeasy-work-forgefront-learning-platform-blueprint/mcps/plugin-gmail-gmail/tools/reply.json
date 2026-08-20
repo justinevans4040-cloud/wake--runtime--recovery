@@ -1,0 +1,136 @@
+{
+  "name": "reply",
+  "description": "Replies to a specific email message in the authenticated user's Gmail account. Supports replying to only the sender or to all recipients (reply-all) via the `replyAll` parameter.\n\nRequires the `messageId` of the message to reply to. If `htmlBody` is not provided, then `body` is required. If `body` is not provided, then `htmlBody` is required. To reply to an existing thread, retrieve the thread via `get_thread` first to find the `messageId` of the latest message in that thread.\n\nReturns a Message object with only the `id` field populated.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "body": {
+        "description": "Optional. The main body content of the reply in plain text. If `html_body` is also provided, this field is treated as the plain-text alternative. If `html_body` is not provided, then `body` is required.",
+        "type": "string"
+      },
+      "htmlBody": {
+        "description": "Optional. The HTML content of the reply. If provided, this will be used as the rich-text version of the email. If `body` is not provided, then `html_body` is required.",
+        "type": "string"
+      },
+      "messageId": {
+        "description": "Required. The unique identifier of the message to reply to. If you want to reply to an existing thread, first retrieve the thread via `get_thread` to find the `message_id` of the last message in the thread. Pass that `message_id` here to ensure proper threading.",
+        "type": "string"
+      },
+      "replyAll": {
+        "description": "Optional. Whether to reply to all recipients. Defaults to false.",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "messageId"
+    ],
+    "description": "Request message for Reply RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "attachmentIds": {
+        "description": "Output only. The attachment ids, only populated if MessageFormat was FULL_CONTENT or PLAIN_TEXT.",
+        "items": {
+          "type": "string"
+        },
+        "readOnly": true,
+        "type": "array"
+      },
+      "attachments": {
+        "description": "Output only. The attachments, only populated if MessageFormat was FULL_CONTENT.",
+        "items": {
+          "$ref": "#/$defs/AttachmentMetadata"
+        },
+        "readOnly": true,
+        "type": "array"
+      },
+      "bccRecipients": {
+        "description": "BCC recipient email addresses.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "ccRecipients": {
+        "description": "CC recipient email addresses.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "date": {
+        "description": "Date of the message in ISO 8601 format (YYYY-MM-DD).",
+        "type": "string"
+      },
+      "htmlBody": {
+        "description": "The HTML content of the email, only populated if MessageFormat was FULL_CONTENT.",
+        "type": "string"
+      },
+      "id": {
+        "description": "The unique identifier of the message.",
+        "type": "string"
+      },
+      "labelIds": {
+        "description": "The ids of the labels attached to the message. Includes ids of user labels and standard system labels limited to `INBOX`, `SPAM`, `TRASH`, `UNREAD`, `STARRED`, `IMPORTANT`, `SENT`, `DRAFT`, `CHAT`.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "plaintextBody": {
+        "description": "Full body content, only populated if MessageFormat was FULL_CONTENT or PLAIN_TEXT.",
+        "type": "string"
+      },
+      "raw": {
+        "description": "The raw MIME message content, only populated if MessageFormat was RAW.",
+        "type": "string"
+      },
+      "sender": {
+        "description": "Sender email address.",
+        "type": "string"
+      },
+      "snippet": {
+        "description": "Snippet of the message body.",
+        "type": "string"
+      },
+      "subject": {
+        "description": "The message subject extracted from headers:",
+        "type": "string"
+      },
+      "toRecipients": {
+        "description": "To recipient email addresses.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "$defs": {
+      "AttachmentMetadata": {
+        "description": "Represents an attachment associated with a message.",
+        "properties": {
+          "filename": {
+            "description": "The filename of the attachment.",
+            "type": "string"
+          },
+          "id": {
+            "description": "Output only. The ID of the attachment.",
+            "readOnly": true,
+            "type": "string"
+          },
+          "mimeType": {
+            "description": "The MIME type of the attachment.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Message within a thread."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

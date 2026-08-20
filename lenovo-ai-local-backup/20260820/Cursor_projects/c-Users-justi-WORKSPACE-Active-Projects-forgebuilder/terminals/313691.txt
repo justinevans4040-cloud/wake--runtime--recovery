@@ -1,0 +1,15 @@
+---
+pid: 53576
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "rclone hashsum QuickXorHash \"onedrive:Documents\" --output-file \"$env:TEMP\\lenovo-dup-count\\od-documents.qxh\"; Write-Output \"od_docs=$((Get-Content \"$env:TEMP\\lenovo-dup-count\\od-documents.qxh\" | Measure-Object).Count)\"; rclone hashsum QuickXorHash \"onedrive:Desktop\" --exclude \"WAKE_IP_DUMP/**\" --output-file \"$env:TEMP\\lenovo-dup-count\\od-desktop-rest.qxh\"; Write-Output \"od_desk=$((Get-Content \"$env:TEMP\\lenovo-dup-count\\od-desktop-rest.qxh\" | Measure-Object).Count)\""
+title: "Hash OneDrive Documents and rest of Desktop"
+status: failed   
+started_at: 2026-08-17T14:41:10.134Z
+running_for_ms: 1318716  
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 1318716
+ended_at: 2026-08-17T15:03:08.850Z
+---

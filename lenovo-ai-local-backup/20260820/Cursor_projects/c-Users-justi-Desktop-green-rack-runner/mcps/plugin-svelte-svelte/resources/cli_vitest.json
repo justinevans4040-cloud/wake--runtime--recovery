@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/vitest.md",
+  "name": "cli/vitest",
+  "description": "testing, unit tests, component testing, test setup, quality assurance, ci/cd pipelines, test-driven development"
+}

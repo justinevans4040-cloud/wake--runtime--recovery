@@ -1,0 +1,60 @@
+---
+pid: 24768
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Find KEEP roots + biggest non-keep candidates\nWrite-Host '=== SPACE ==='\nGet-PSDrive C | Select-Object @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}},@{N='UsedGB';E={[math]::Round($_.Used/1GB,2)}}\nWrite-Host '=== SEARCH KEEP NAMES ==='\n$patterns = '*athere*','*aether*','*titan*','*houston*','*vale*','*agent*'\n$roots = @('C:\\Users\\justi\\Desktop','C:\\Users\\justi\\WORKSPACE','C:\\Users\\justi\\Documents','C:\\Users\\justi')\nforeach ($r in $roots) {\n  if (-not (Test-Path $r)) { continue }\n  Get-ChildItem $r -Directory -Force -EA SilentlyContinue | Where-Object {\n    $_.Name -match '(?i)athere|aether|titan|houston|vale|wake.?registry|miss.?vale|agent'\n  } | ForEach-Object { \"DIR  $($_.FullName)\" }\n}\n# quick hits\n@(\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-mesh',\n  'C:\\Users\\justi\\Desktop\\athere-mesh',\n  'C:\\Users\\justi\\Desktop\\Git-Commit-Hub',\n  'C:\\Users\\justi\\Desktop\\Miss Vale Personnel Vault',\n  'C:\\Users\\justi\\Desktop\\WAKE_Registry',\n  'C:\\Users\\justi\\.ollama'\n) | ForEach-Object { \"KEEP_CAND exists=$(Test-Path $_) $_\" }\n\nWrite-Host '=== TOP LOCAL APPDATA (GB via robocopy) ==='\n$kids = Get-ChildItem 'C:\\Users\\justi\\AppData\\Local' -Directory -Force -EA SilentlyContinue\n$rows = @()\nforeach ($k in $kids) {\n  $stats = & robocopy $k.FullName $k.FullName /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n  $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n  $parts = if ($byteLine) { ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' } } else { @() }\n  if ($parts.Count -ge 1) {\n    $gb = [math]::Round([int64]$parts[0]/1GB,2)\n    if ($gb -ge 0.4) { $rows += [PSCustomObject]@{Name=$k.Name; GB=$gb} }\n  }\n}\n$rows | Sort-Object GB -Descending | Select-Object -First 20 | Format-Table -AutoSize\n"
+title: "Map KEEP paths and large AppData move candidates"
+status: succeeded
+started_at: 2026-07-27T14:21:33.381Z
+running_for_ms: 83231    
+---
+=== SPACE ===
+
+=== SEARCH KEEP NAMES ===
+=== TOP LOCAL APPDATA (GB via robocopy) ===
+FreeGB UsedGB
+------ ------
+ 29.39 208.05
+DIR  C:\Users\justi\Desktop\athere-mesh
+DIR  C:\Users\justi\Desktop\Miss Vale Personnel Vault
+DIR  C:\Users\justi\Desktop\WAKE_Registry
+DIR  C:\Users\justi\Agent-Upgrades
+KEEP_CAND exists=True C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan
+KEEP_CAND exists=True C:\Users\justi\WORKSPACE\Internal_Systems\athere-mesh
+KEEP_CAND exists=True C:\Users\justi\Desktop\athere-mesh
+KEEP_CAND exists=True C:\Users\justi\Desktop\Git-Commit-Hub
+KEEP_CAND exists=True C:\Users\justi\Desktop\Miss Vale Personnel Vault
+KEEP_CAND exists=True C:\Users\justi\Desktop\WAKE_Registry
+KEEP_CAND exists=True C:\Users\justi\.ollama
+
+
+
+Name                           GB
+----                           --
+uv                          18.74
+Packages                    12.07
+Programs                    10.39
+Google                       7.01
+Microsoft                    4.98
+npm-cache                    2.79
+CapCut                       2.33
+Android                      2.29
+Ollama                       1.41
+ms-playwright                 1.3
+pip                          1.17
+Discord                       1.1
+OpenAI                        1.1
+GitHubDesktop                0.99
+PowerToys                    0.95
+moises-live-windows-updater  0.86
+Bytedance                    0.73
+pnpm                         0.53
+aws                          0.51
+VoicemodV3                   0.49
+
+
+
+---
+exit_code: 0
+elapsed_ms: 83230
+ended_at: 2026-07-27T14:22:56.611Z
+---

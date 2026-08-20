@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/@sveltejs-kit-node.md",
+  "name": "kit/@sveltejs-kit-node",
+  "description": "node.js adapter, custom server setup, http integration, streaming files, node deployment, server-side rendering with node"
+}

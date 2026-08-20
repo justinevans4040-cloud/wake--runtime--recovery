@@ -1,0 +1,70 @@
+---
+pid: 60616
+cwd: "C:\\Users\\justi"
+command: "# ChatGPT paths only\n$chatPaths = @(\n  \"$env:LOCALAPPDATA\\OpenAI\",\n  \"$env:APPDATA\\OpenAI\",\n  \"$env:LOCALAPPDATA\\Programs\\ChatGPT\",\n  \"$env:LOCALAPPDATA\\Packages\\OpenAI.ChatGPT*\",\n  'C:\\Users\\justi\\AppData\\Local\\OpenAI',\n  'C:\\Users\\justi\\AppData\\Roaming\\ChatGPT',\n  'C:\\Users\\justi\\AppData\\Roaming\\OpenAI'\n)\nforeach ($p in $chatPaths) {\n  if ($p -like '*`*') { Get-ChildItem (Split-Path $p) -Filter (Split-Path $p -Leaf) -EA SilentlyContinue | ForEach-Object { $_.FullName } }\n  elseif (Test-Path $p) {\n    $f = Get-ChildItem $p -Recurse -File -EA SilentlyContinue\n    \"EXISTS $($f.Count) files $([math]::Round(($f|Measure-Object Length -Sum).Sum/1MB,0))MB  $p\"\n  } else { \"MISSING $p\" }\n}\nGet-Process ChatGPT -EA SilentlyContinue | Select Name,Id\nGet-ChildItem 'D:\\LENOVO_C_OFFLOAD' -Recurse -Directory -EA SilentlyContinue | Where-Object { $_.Name -match 'OpenAI|ChatGPT' } | Select FullName"
+title: "Find all ChatGPT data paths on C and D"
+status: succeeded
+started_at: 2026-08-20T02:51:42.158Z
+running_for_ms: 498895   
+---
+EXISTS 3646 files 1064MB  C:\Users\justi\AppData\Local\OpenAI
+MISSING C:\Users\justi\AppData\Roaming\OpenAI
+MISSING C:\Users\justi\AppData\Local\Programs\ChatGPT
+EXISTS 3646 files 1064MB  C:\Users\justi\AppData\Local\OpenAI
+MISSING C:\Users\justi\AppData\Roaming\ChatGPT
+MISSING C:\Users\justi\AppData\Roaming\OpenAI
+
+Name       Id
+----       --
+ChatGPT 16428
+ChatGPT 39152
+ChatGPT 47100
+ChatGPT 54424
+ChatGPT 54452
+ChatGPT 56168
+ChatGPT 57416
+ChatGPT 58976
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+             
+
+---
+exit_code: 0
+elapsed_ms: 498894
+ended_at: 2026-08-20T03:00:01.052Z
+---

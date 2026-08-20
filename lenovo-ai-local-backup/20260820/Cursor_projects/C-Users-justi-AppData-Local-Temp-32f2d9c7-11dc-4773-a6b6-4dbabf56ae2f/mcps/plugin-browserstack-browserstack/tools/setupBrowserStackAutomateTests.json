@@ -1,0 +1,109 @@
+{
+  "name": "setupBrowserStackAutomateTests",
+  "description": "Set up and run automated web-based tests on BrowserStack using the BrowserStack SDK. Use this tool for functional or integration test setup on BrowserStack only. For any visual testing or Percy integration, use the dedicated Percy setup tool. Example prompts: run this test on browserstack; set up this project for browserstack.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "projectName": {
+        "type": "string",
+        "description": "A single name for your project to organize all your tests."
+      },
+      "detectedLanguage": {
+        "type": "string",
+        "enum": [
+          "nodejs",
+          "python",
+          "java",
+          "csharp",
+          "ruby"
+        ]
+      },
+      "detectedBrowserAutomationFramework": {
+        "type": "string",
+        "enum": [
+          "playwright",
+          "selenium",
+          "cypress",
+          "webdriverio"
+        ]
+      },
+      "detectedTestingFramework": {
+        "type": "string",
+        "enum": [
+          "jest",
+          "codeceptjs",
+          "playwright",
+          "pytest",
+          "robot",
+          "behave",
+          "cucumber",
+          "nightwatch",
+          "mocha",
+          "junit4",
+          "junit5",
+          "testng",
+          "cypress",
+          "nunit",
+          "mstest",
+          "xunit",
+          "specflow",
+          "reqnroll",
+          "rspec",
+          "serenity"
+        ]
+      },
+      "devices": {
+        "default": [],
+        "description": "Device objects array. Use the object format directly - no transformation needed. Add only when user explicitly requests devices. Examples: [{ platform: 'windows', osVersion: '11', browser: 'chrome', browserVersion: 'latest' }] or [{ platform: 'android', deviceName: 'Samsung Galaxy S24', osVersion: '14', browser: 'chrome' }].",
+        "maxItems": 3,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "platform": {
+              "type": "string",
+              "enum": [
+                "windows",
+                "macos",
+                "android",
+                "ios"
+              ],
+              "description": "Platform name, e.g. 'windows', 'macos', 'android', 'ios'"
+            },
+            "deviceName": {
+              "description": "Device name for mobile platforms, e.g. 'iPhone 15', 'Samsung Galaxy S24'",
+              "type": "string"
+            },
+            "osVersion": {
+              "type": "string",
+              "description": "OS version, e.g. '11', 'Sequoia', '14', '17', 'latest'"
+            },
+            "browser": {
+              "description": "Browser name, e.g. 'chrome', 'safari', 'edge', 'firefox'",
+              "type": "string"
+            },
+            "browserVersion": {
+              "description": "Browser version for desktop platforms only (windows, macos), e.g. '132', 'latest', 'oldest'. Not used for mobile devices (android, ios).",
+              "type": "string"
+            }
+          },
+          "required": [
+            "platform",
+            "osVersion"
+          ]
+        }
+      }
+    },
+    "required": [
+      "projectName",
+      "detectedLanguage",
+      "detectedBrowserAutomationFramework",
+      "detectedTestingFramework"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

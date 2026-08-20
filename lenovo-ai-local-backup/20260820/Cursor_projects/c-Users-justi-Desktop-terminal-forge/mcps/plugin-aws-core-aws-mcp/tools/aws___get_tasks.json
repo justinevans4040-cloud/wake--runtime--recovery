@@ -1,0 +1,46 @@
+{
+  "name": "aws___get_tasks",
+  "description": "Poll status of long-running tasks. Use after a tool call returns task_id with status \"working\". Up to 3 IDs per call. Tasks expire after 5 min. Pass poll_iteration (start at 1, increment each call) and follow the recommended_wait_seconds in the response before polling again.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "task_ids": {
+        "description": "One or more task IDs (up to 3) from previous tool invocations.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "poll_iteration": {
+        "anyOf": [
+          {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Poll attempt number (1-based, increment each call). Used to suggest wait time before next poll."
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "task_ids"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "additionalProperties": true
+  },
+  "plugin": "aws-core",
+  "marketplace": "cursor-public",
+  "pluginId": "26098678",
+  "marketplaceId": "34"
+}

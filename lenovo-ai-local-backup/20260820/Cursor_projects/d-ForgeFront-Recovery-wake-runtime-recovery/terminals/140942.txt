@@ -1,0 +1,43 @@
+---
+pid: 24312
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "Start-Sleep 20\n\"C=$([math]::Round((Get-PSDrive C).Free/1GB,2))GB free  D=$([math]::Round((Get-PSDrive D).Free/1GB,2))GB free\"\nGet-CimInstance Win32_Process -Filter \"Name='Robocopy.exe'\" -EA SilentlyContinue | ForEach-Object { $_.CommandLine }\n# count dest desktop roughly\nif (Test-Path 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\Desktop') { (Get-ChildItem 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\Desktop' -EA SilentlyContinue | Measure-Object).Count }\nGet-Content 'C:\\Users\\justi\\.cursor\\projects\\d-ForgeFront-Recovery-wake-runtime-recovery\\terminals\\140941.txt' -Tail 25"
+title: "Check move progress after 20s"
+status: succeeded
+started_at: 2026-08-16T08:12:53.305Z
+running_for_ms: 105204   
+---
+C=10.11GB free  D=37.12GB free
+"C:\WINDOWS\system32\Robocopy.exe" C:\Users\justi\Desktop D:\LENOVO_C_OFFLOAD\FROM_C\Desktop /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ
+37
+status: running  
+started_at: 2026-08-16T08:12:18.295Z
+running_for_ms: 127483   
+---
+MOVING Desktop...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, August 16, 2026 1:13:13 AM
+   Source : C:\Users\justi\Desktop\
+     Dest = D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /XJ /MT:8 /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+2026/08/16 01:13:33 ERROR 2 (0x00000002) Copying File C:\Users\justi\Desktop\OneDrive_1_6-29-2026.zip
+The system cannot find the file specified.
+
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+---
+exit_code: 0
+elapsed_ms: 105204
+ended_at: 2026-08-16T08:14:38.509Z
+---

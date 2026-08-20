@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://ai/codex-plugin.md",
+  "name": "ai/codex-plugin",
+  "description": "use title and path to estimate use case"
+}

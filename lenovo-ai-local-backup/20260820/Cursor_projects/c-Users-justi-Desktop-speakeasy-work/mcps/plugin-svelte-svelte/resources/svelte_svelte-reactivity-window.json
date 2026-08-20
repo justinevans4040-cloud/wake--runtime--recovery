@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-reactivity-window.md",
+  "name": "svelte/svelte-reactivity-window",
+  "description": "responsive design, viewport tracking, scroll effects, window resize handling, online/offline detection, zoom level tracking"
+}

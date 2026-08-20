@@ -1,0 +1,49 @@
+---
+pid: 55264
+cwd: "C:\\Users\\justi"
+command: "$dest='D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW'\n$before=(Get-PSDrive C).Free\nWrite-Host \"START C=$([math]::Round($before/1GB,1))\"\n# Anything still on C that is cold (exists + not junction)\n$moves=@('scoop','Music','Contacts','Favorites','Links','Searches','Saved Games','Tools','rack-runner-spectator-host','IntelGraphicsProfiles','00_HOME_INDEX','10_PROJECT_BIBLE_AND_LORE','.chocolatey','.aws','.claude','.codex','.gemini','.hzdb','.metavr','.pybaseball','.the_britt','.wake-data','.vscode','.vscode-shared','.antigravity','.antigravity-ide','.forgefront','.config','.copilot','.local','.ms-ad','.redhat','.sbx-denybin')\nforeach($rel in $moves){\n  $src=\"C:\\Users\\justi\\$rel\"\n  if(-not (Test-Path -LiteralPath $src)){ continue }\n  $item=Get-Item -LiteralPath $src -Force\n  if($item.Attributes -match 'ReparsePoint'){ continue }\n  $out=Join-Path $dest ($rel -replace '[\\\\/]','__')\n  Write-Host \">> $rel\"\n  & robocopy $src $out /E /MOVE /R:0 /W:0 /MT:2 /XJ /NFL /NDL /NP | Out-Null\n  Write-Host \"   exit=$LASTEXITCODE\"\n}\n# WORKSPACE empty shell -> junction\n$cWs='C:\\Users\\justi\\WORKSPACE'; $dWs=\"$dest\\WORKSPACE\"\nif((Test-Path $cWs) -and -not((Get-Item $cWs).Attributes -match 'ReparsePoint')){\n  & robocopy $cWs $dWs /E /MOVE /R:0 /W:0 /MT:2 /XJ /NFL /NDL /NP | Out-Null\n  if(-not (Get-ChildItem $cWs -Force -EA SilentlyContinue)){ Remove-Item $cWs -Force -EA SilentlyContinue; cmd /c \"mklink /J `\"$cWs`\" `\"$dWs`\"\" }\n}\n# Nuke rebuildable caches (not keep trees)\n@(\n  \"$env:LOCALAPPDATA\\Temp\",\n  \"$env:LOCALAPPDATA\\npm-cache\",\n  \"$env:LOCALAPPDATA\\pip\\Cache\",\n  \"$env:LOCALAPPDATA\\Yarn\",\n  \"$env:LOCALAPPDATA\\pnpm-store\",\n  \"$env:LOCALAPPDATA\\NuGet\\v3-cache\",\n  \"$env:LOCALAPPDATA\\D3DSCache\",\n  \"$env:LOCALAPPDATA\\CrashDumps\",\n  \"C:\\Users\\justi\\.cache\"\n) | ForEach-Object {\n  if(Test-Path $_){ Write-Host \"DEL $_\"; Remove-Item $_ -Recurse -Force -EA SilentlyContinue }\n}\nClear-RecycleBin -Force -EA SilentlyContinue\n$after=(Get-PSDrive C).Free\nWrite-Host \"DONE C=$([math]::Round($after/1GB,1)) GAINED=$([math]::Round(($after-$before)/1GB,1))\"\n# also launch elevated hibernate off\nStart-Process powershell -Verb RunAs -ArgumentList '-NoExit','-Command','powercfg -h off; if(Test-Path C:\\hiberfil.sys){Write-Host STILL_THERE}else{Write-Host HIBER_GONE}; Write-Host C_FREE=([math]::Round((Get-PSDrive C).Free/1GB,1)); pause'"
+title: "Move remaining cold folders now; clear caches; UAC hibernate"
+status: failed   
+started_at: 2026-08-20T01:46:36.364Z
+running_for_ms: 969715   
+---
+START C=35.6
+>> scoop
+   exit=0
+>> Music
+   exit=1
+>> Contacts
+   exit=1
+>> Favorites
+   exit=1
+>> Links
+   exit=1
+>> Searches
+   exit=1
+>> Saved Games
+   exit=1
+>> Tools
+   exit=0
+>> rack-runner-spectator-host
+   exit=1
+>> IntelGraphicsProfiles
+   exit=1
+>> 00_HOME_INDEX
+   exit=1
+>> 10_PROJECT_BIBLE_AND_LORE
+   exit=1
+>> .chocolatey
+   exit=1
+>> .aws
+   exit=1
+>> .claude
+   exit=1
+>> .codex
+   exit=1
+>> .gemini
+
+---
+exit_code: 4294967295
+elapsed_ms: 969714
+ended_at: 2026-08-20T02:02:46.078Z
+---

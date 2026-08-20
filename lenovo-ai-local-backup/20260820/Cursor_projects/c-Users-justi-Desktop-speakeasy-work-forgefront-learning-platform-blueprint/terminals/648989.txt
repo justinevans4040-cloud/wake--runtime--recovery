@@ -1,0 +1,16 @@
+---
+pid: 44956
+cwd: "C:\\Users\\justi\\Desktop"
+command: "robocopy 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop' 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop' /L /E /BYTES /NJH /NJS /NDL /NC /NS /NP /XJ 2>&1 | Select-Object -Last 15; Write-Host EXIT $LASTEXITCODE"
+status: succeeded
+started_at: 2026-08-16T10:21:02.146Z
+running_for_ms: 2126199  
+---
+
+EXIT 0
+
+---
+exit_code: 0
+elapsed_ms: 2126199
+ended_at: 2026-08-16T10:56:28.345Z
+---

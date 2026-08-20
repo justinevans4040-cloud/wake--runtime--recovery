@@ -1,0 +1,528 @@
+Visual Command Center: Managing Deployments with Nosana's Dashboard
+
+Ecosystem
+
+Nosana Docs Technical documentation for using Nosana as a developer or GPU provider
+
+Brand Assets Logos, visuals, and media resources for partners and the community
+
+About Nosana Learn about Nosana’s mission, team, and vision for open GPU compute
+
+Blog Product updates, technical deep dives, and ecosystem news
+
+Support Get help using Nosana, troubleshoot issues
+
+$NOS Token Learn how the Nosana network is powered and coordinated
+
+Staking Participate in securing and supporting the Nosana network
+
+Community
+
+Faces of Nosana Meet the team building Nosana
+
+Case studies See how teams use Nosana’s GPU cloud to run real-world workloads
+
+Community Calls Join live sessions with product updates, demos, and open discussions
+
+Events Discover upcoming Nosana events, meetups, and conference appearances
+
+Testimonials See what people say about Nosana
+
+### Latest Blog
+
+### May on Nosana: Builders, GPU Demand, Community Momentum, and What’s Next
+
+May was a strong month for the Nosana ecosystem. May 29, 2026
+
+November 20, 2025
+
+# Visual Command Center: Managing Deployments with Nosana's Dashboard
+
+This is Part 2 of our technical series on the Nosana Deployment Manager. In Part 1, we explored the powerful SDK and API. Today, we’re diving into the visual interface that brings it all together.
+
+## From Code to Canvas
+
+In our first post, we showed you how to manage deployments programmatically with our SDK. But not every workflow should require writing code. Whether you’re debugging a deployment, monitoring resource usage, or simply want to visualize your distributed infrastructure, having a powerful dashboard is essential.
+
+That’s why we’ve built a comprehensive web interface for the Deployment Manager—one that doesn’t sacrifice power for simplicity. Our dashboard gives you complete control over your deployments while maintaining the intuitive experience you expect from modern developer tools.
+
+## The Dashboard at a Glance
+
+When you first visit deploy.nosana.com, you’re greeted with a clean, organized view of your deployment ecosystem. The interface is designed around three core workflows:
+
+1. Creating deployments with a guided wizard
+2. Monitoring deployments in real-time
+3. API Key management
+
+Let’s explore each of these in depth.
+
+## Creating Deployments: The Wizard Experience
+
+### Step-by-Step Configuration
+
+Our deployment creation wizard guides you through each step with contextual help and intelligent defaults.
+
+The wizard starts by asking you the fundamental questions:
+
+- Which Template you want to deploy? (Choose from our Official and Community Templates)
+- What market do you want to deploy to? (Browse available GPU markets with pricing)
+- How many replicas do you need? (Scale your deployment across multiple nodes)
+- Which deployment strategy fits your use case? (SIMPLE, SIMPLE-EXTEND, SCHEDULED, or INFINITE)
+
+#### Template: Choose your Template
+
+Do you want to run GPT-OSS, Gemma3, or Jupyter?
+
+Choose one from our easy to deploy templates:
+
+---
+
+#### SIMPLE: Perfect for one-off batch jobs
+
+The most simple way to get started with Nosana. This deployment strategy is handy for Jobs that you will only run once. There is no ability to change any of the job parameters after it has been posted to the Nosana.
+
+The following job parameters can be set:
+
+- Replica Count: Number of parallel jobs
+- Container Timeout: Maximum runtime of the job, before auto-shutdown
+
+#### SIMPLE-EXTEND: When you need flexibility to scale after deployment
+
+For jobs that you want the ability to extend the Replica Count and Container Timeout, the Simple Extend strategy is perfect. This is the recommended strategy for testing Nosana Jobs.
+
+#### SCHEDULED: For recurring tasks and cron-like workloads
+
+The Scheduled strategy brings the killer feature of having eternal jobs. By combining the right Container Timeout parameter and the right cron schedule, you can create an always available service. Also by setting up multiple Replicas, you can make sure that the service is fault tolerant, thus always available.
+
+Learn more about how to use cron
+
+We recommend the following settings for an always available service / endpoint. These settings will allow you to set up an endpoint, that is always available. With the schedule set at:`0 * * * *`, it will create two new jobs every hour. With the Replica Count set at`2`, if one of the jobs fail, the other can be the fallback. And with the Container Timeout set at one hour, the job will finish after an hour, so that the new jobs can take over.
+
+The editor provides real-time feedback on your configuration:
+
+- Validation errors are highlighted immediately
+- Estimated resource requirements are calculated automatically
+- You can preview how your job will execute before deploying
+
+## Real-Time Deployment Dashboard
+
+### Live Status Monitoring
+
+The deployment dashboard is your mission control center. Each deployment is represented as a card with key information at a glance:
+
+- Current state (DRAFT, STARTING, RUNNING, STOPPING, STOPPED, ACHIEVED)
+- Active replicas
+- Time remaining (for finite deployments)
+- Quick actions (Stop, Update)
+- Event log tracking every action and state change
+- Job Activity tracking, see the current running jobs
+- Resource metrics (if available from nodes)
+
+After deploying your job, you can take a look at the overview page. Here we can see the parameters set of the job, such as the deployment strategy, Replica Count. More importantly, you will find the endpoint that you can use to query your service. In the example above we can see that we are running GPT-OSS on port`11434`, and it is available at`https://.node.k8s.prod.nos.ci`. Load balancing happens automatically over the multiple replicas that are running.
+
+In the logs tab you can see the logs for the system, pulling down the Docker containers, and we can see the Docker logs as well of the running service.
+
+### Interactive Management
+
+The dashboard isn’t just for viewing—it’s for managing. Every action you can perform via the SDK is available with a single click:
+
+```
+// SDK approach (still available!)
+await deployment.updateReplicas(5);
+await deployment.vault.topup({ SOL: 1 });
+await deployment.stop();
+```
+
+Or simply use the UI:
+
+- Adjust replica count
+- Stop/start deployments
+- Stop/start the containers
+
+## API
+
+So now you can also manage your deployments using the Nosana API.
+
+On the account page, you can create an API key to programmatically interact with your deployments.
+
+Now you can start, stop, retrieve your deployments via the API.
+
+```
+curl -s \
+  -H "Authorization: Bearer $NOSANA_API_KEY" \
+  https://dashboard.k8s.prd.nos.ci/api/deployments | jq .
+
+```
+
+Check out the API reference to learn all the methods and endpoints available, or visit Nosana Docs to learn more.
+
+## The Power of Visual + Programmatic
+
+One of our design principles was ensuring the dashboard and SDK work seamlessly together. You’re never locked into one approach:
+
+### Hybrid Workflows
+
+Create via UI, manage via API:
+
+```
+curl -s \
+  -H "Authorization: Bearer $NOSANA_API_KEY" \
+  https://dashboard.k8s.prd.nos.ci/api/deployments | jq .
+```
+
+Create via SDK, monitor via UI:
+
+```
+// Create a deployment programmatically
+const deployment = await client.deployments.create({
+  name: "Batch Processing Job",
+  market: "CA5pMpqkYFKtme7K31pNB1s62X2SdhEv1nN9RdxKCpuQ",
+  replicas: 10,
+  timeout: 3600,
+  strategy: "SIMPLE",
+  ipfs_definition_hash: ipfsHash,
+});
+
+console.log(`View at: https://dashboard.nosana.com/deployments/${deployment.state.id}`);
+```
+
+The dashboard automatically refreshes to show deployments created via the SDK or API, and all actions taken in the UI are reflected in the SDK state immediately.
+
+## Performance at Scale
+
+We’ve optimized the dashboard to handle production workloads:
+
+- WebSocket updates for real-time state changes (no polling required)
+- Responsive design that works on tablets and mobile devices
+
+Even with hundreds of active deployments, the dashboard remains snappy and responsive.
+
+## Try It Today
+
+The Deployment Manager dashboard is live and ready for you to explore.
+
+Get started now:
+
+1. Visit dashboard.nosana.com
+2. Sign in with your Google Account
+3. Navigate to the Deployments section
+4. Click “Create Deployment” to launch the wizard
+
+No installation required, no configuration needed. If you already have deployments running via the SDK, they’ll appear automatically.
+
+## Bringing It All Together
+
+The Nosana Deployment Manager is unique because it doesn’t force you to choose between power and usability. Whether you’re:
+
+- A DevOps engineer automating deployments with scripts
+- A developer debugging a single failing replica
+- A product manager monitoring infrastructure costs
+- A data scientist running one-off experiments
+
+…the dashboard has you covered. Combined with the SDK we explored in Part 1, you have complete flexibility to work the way you want.
+
+---
+
+## What’s Next?
+
+In Part 3 of this series, we’ll dive deep into advanced use cases and production patterns. We’ll explore:
+
+- Building self-healing, always-on services with INFINITE deployments
+- Cost optimization strategies and monitoring best practices
+- Production deployment patterns for high-availability applications
+- Multi-market deployment strategies for geographic distribution
+
+---
+
+Want to access to exclusive builder perks, early challenges, and Nosana credits? Subscribe to our newsletter and never miss an update.
+
+👉 Join the Nosana Builders Newsletter
+
+Be the first to know about:
+
+- 🧠 Upcoming Builders Challenges
+- 💸 New reward opportunities
+- ⚙ Product updates and feature drops
+- 🎁 Early-bird credits and partner perks
+
+Join the Nosana builder community today — and build the future of decentralized AI.
+
+---
+
+## Useful Links
+
+- Try the Dashboard
+- Read Part 1: Introducing the Deployment Manager
+- Install the SDK:`npm install @nosana/sdk`
+- Deployment Manager SDK Docs
+- Join the Discord
+- Follow us on X
+- Nosana on GitHub
+
+### Stay Updated with Nosana
+
+Get the latest insights on AI infrastructure, GPU launches, and network innovations — all in one place
+
+Subscribe to Newsletter
+
+### Confirm Subscription
+
+I agree to receive your newsletters and accept the data privacy statement.
+
+You may unsubscribe at any time using the link in our newsletter.
+
+Cancel Confirm
+
+## Catch Up on Nosana's Recent Blogs
+
+Run your AI jobs across a decentralized GPU grid. No lock-ins, no downtime, no inflated cloud bills just pure compute power, when you need it.
+
+### May on Nosana: Builders, GPU Demand, Community Momentum, and What’s Next
+
+May 29, 2026 | May was a strong month for the Nosana ecosystem.
+
+### What to Build for the HackerNoon x Nosana Decentralized AI Hackathon
+
+May 27, 2026 | AI is no longer just about prompts.
+
+### GPU Rental for AI Agents: What Infrastructure Do Autonomous Workloads Actually Need?
+
+May 13, 2026 | AI agents need flexible, on-demand GPU compute. Here's what autonomous workloads actually require from GPU rental and how Nosana fits into the modern AI infrastructure stack.
+
+### Cloud GPU Providers Compared: Which GPU Cloud Should You Choose for AI Workloads?
+
+May 6, 2026 | Compare traditional cloud GPU providers with distributed GPU networks for AI inference, AI training, GPU rental pricing, and flexible GPU compute.
+
+### Nosana Monthly — April Edition
+
+April 30, 2026 | Builders, New Models, Product Updates, Partnerships & Community Growth
+
+### Fourth Builders’ Challenge Recap: What Builders Created on Nosana
+
+April 28, 2026 | The fourth Nosana Builders’ Challenge showed what happens when developers are given open infrastructure, real incentives, and the freedom to experiment.
+
+### Nosana × Zero Query: Powering Autonomous Trading Agents
+
+April 7, 2026 | A new primitive: trading without human execution.
+
+### Nosana Monthly — March Edition
+
+April 1, 2026 | From launching the new Nosana experience and Deploy page, to privacy-first AI with Arcium, expanding AI access for African languages, and Builders Challenge #4 with ElizaOS — March brought major product upgrades and growing ecosystem momentum.
+
+### Nosana x ElizaOS Agent Challenge
+
+March 25, 2026 | Build personal AI agents with ElizaOS and deploy them on Nosana's decentralized GPU network. Compete for $3,000 USDC in prizes!
+
+### The New Nosana Experience Is Live
+
+March 13, 2026 | Today marks a major step forward for Nosana.
+
+### Empowering African Languages with AI: How Christex and Geneline-X Use Nosana to Build Inclusive Voice Models
+
+March 5, 2026 | Artificial intelligence is reshaping education, communication, and economic opportunity, but only for the languages and communities it supports.
+
+### Nosana Grants Program Welcomes AiMo Network
+
+March 3, 2026 | Nosana is pleased to welcome AiMo Network as an official Nosana Grantee through the Nosana Grants Program.
+
+### Nosana Monthly - February Edition
+
+March 2, 2026 | From launching the Nosana Learning Hub, to expanding real GPU supply through OpenGPU, rolling out infinite restart strategies by default, and partnering with Sallar and Alio, the Nosana GPU Marketplace is scaling across infrastructure, tooling, and ecosystem integrations.
+
+### Nosana 🤝 OpenGPU: Expanding Access to AI Compute
+
+February 5, 2026 | The infrastructure behind artificial intelligence is changing rapidly. As demand for GPU power continues to rise, so does the need for more open, efficient, and accessible computing solutions.
+
+### 🚀 January on Nosana: Milestones, Momentum & What’s Next
+
+January 30, 2026 | January was one of those months where you pause for a second, look at the numbers, the people, the product and realize just how much ground has been covered.
+
+### December Recap: Closing the Year in Motion
+
+December 30, 2025 | December didn’t just close the year, it validated the network! Real GPU workloads, builders shipping in production, and milestones that matter!
+
+### Introducing @nosana/kit, the comprehensive 2.0 toolchain for Nosana
+
+December 23, 2025 | Comprehensive toolchain for managing jobs, markets, runs, and protocol operations on the Nosana compute network.
+
+### Nosana 2025: From Testnets to Real-World Compute
+
+December 23, 2025 | In 2025, Nosana reached a point of maturity where experimentation gave way to production and decentralized compute shifted from an emerging idea into dependable infrastructure.
+
+### The Heart of Nosana: Nosvember 2025 Recap
+
+December 18, 2025 | As the dust settles on another unforgettable Nosvember, it’s clear once again: the Nosana community is the heart of everything we do.
+
+### The Nosana Grants Program: Fueling the Next Wave of AI Builders, Vibers, and Dreamers
+
+December 10, 2025 | Access $5K-$50K in funding, compute credits, and decentralized GPU infrastructure to build the next generation of AI products.
+
+### Agent 102 Recap: MCP, Mastra, and the Next Wave of AI Builders
+
+December 4, 2025 | Agent 102 our third Builders’ Challenge, pushed the bar higher and our builders cleared it with style.
+
+### Nosana Monthly - November Edition
+
+December 1, 2025 | A month of community, builders, and next-gen AI.
+
+### Nosana’s Spare GPU Capacity Is Now Powering Scientific Research
+
+November 12, 2025 | Nosana’s spare GPU power now fuels Folding@Home, advancing global biomedical research and showcasing the real-world impact of decentralized compute.
+
+### Nosana Monthly - October Edition
+
+November 10, 2025 | This month has marked a major step in Nosana’s journey. We’ve expanded into new regions, launched new tooling, partnered with leading ecosystems, and brought hundreds of builders into the decentralized AI future.
+
+### From Proposal to Vote: How NNP-0001 Will Be Decided
+
+November 5, 2025 | This post explains timeline, eligibility, and the voting procedure so every holder knows how to participate.
+
+### Nosvember Games: A month of celebration for the Nosana Community!
+
+November 3, 2025 | With November ahead, we’re bringing back Nosvember — a full month dedicated to the Nosana community.
+
+### From Yield to Growth: Aligning NOS Rewards with Real Usage!
+
+October 22, 2025 | The first Nosana Network Proposal NNP-001 Tokenomics is live. The proposal has a simple goal to make NOS rewards work harder by funding what grows the network.
+
+### Elevating the Deployment Experience: Introducing Nosana's New Deployment Manager
+
+October 16, 2025 | This is the first article in our technical series exploring how we're revolutionizing deployments on the Nosana network.
+
+### Builders Challenge - Agents 102
+
+October 10, 2025 | Build intelligent AI agents with Mastra and deploy them on Nosana's decentralized network. Compete for $3,000 USDC in prizes!
+
+### Nosana Expands Across Asia: Powering the Future of AI Infrastructure
+
+October 1, 2025 | Asia: the fastest-growing hub for AI and Web3
+
+### How We're Helping AI Startups Cut Costs by 67% With Open-Source Models
+
+August 7, 2025 | Nosana helps AI startups dramatically reduce operational costs by replacing expensive proprietary AI models with optimized open-source alternatives.
+
+### Agent 101 Recap: How Builders Took on the Nosana Challenge
+
+July 18, 2025 | Agent 101 was our second Builders’ Challenge, a call to action for devs to build smart, scalable AI agents that run on Nosana’s decentralized GPU network. And the community more than delivered.
+
+### Builders Challenge - Agents 101
+
+June 25, 2025 | Second edition of the Nosana Builders's Challenge, build and deploy Agents — and compete for over 3,000 USDC in prizes
+
+### Builders Challenge - Create a Nosana Template
+
+March 31, 2025 | This is your chance to showcase your skills, gain visibility, learn new tools — and compete for over 3,000 USDC in prizes**
+
+### Introducing Swapping and Priority Fees
+
+February 11, 2025 | Introducing Nosana's newest features, in-Dashboard token swapping and dynamic priority fees.
+
+### Nosana's GPU Marketplace is Open to the Public
+
+January 14, 2025 | Today marks a major milestone for Nosana as we officially open our GPU Marketplace to the public.
+
+### 2024 at Nosana: A Year In Review
+
+December 27, 2024 | With the Mainnet launch just weeks away, it feels like the right time to reflect on the milestones that have defined 2024.
+
+### Road to Mainnet: Nosana's Next Chapter
+
+December 23, 2024 | The Nosana Test Grid is now production-ready, paving the way for the upcoming launch of the Nosana Mainnet.
+
+### Test Grid Phase 3: final steps to mainnet
+
+September 30, 2024 | Today Nosana’s Test Grid has successfully transitioned to its third and final phase. This is an exciting time, as the final core components for Nosana’s Main Grid will be rolled out and tested.
+
+### LLM Benchmarking: Cost Efficient Performance
+
+September 13, 2024 | Explore Nosana's latest benchmarking insights, revealing a compelling comparison between consumer-grade and enterprise GPUs in cost-efficient LLM inference performance.
+
+### Nosana Team is Heading to Singapore for Solana Breakpoint and Token2049
+
+September 11, 2024 | The Nosana team is heading to Singapore for Solana Breakpoint and Token2049 to connect with builders and innovators in the DePIN and AI sectors.
+
+### LLM Benchmarking on the Nosana grid
+
+August 5, 2024 | In this article, we will go over the required fundamentals to understand how benchmarking works, and then show how we can use the results of the benchmarks to create fair markets.
+
+### Nosana Staking Program Update
+
+May 21, 2024 | To ensure the network's continued success and long-term potential, we're implementing a key update to our staking program.
+
+### Nosana at Solana Hacker House Dubai 2024
+
+April 9, 2024 | Our core team is heading to Solana Hacker House Dubai edition to connect with builders and innovators in the DePIN and AI sector.
+
+### Test Grid Phase 2 Update
+
+April 3, 2024 | An update on our plans for Test Grid Phase 2
+
+### How AI Inference Drives Business Applications in 2024
+
+March 8, 2024 | AI inference bridges the gap between complex AI models and their practical use cases.
+
+### Testing the First GPU Grid for AI Inference
+
+February 5, 2024 | Nosana has successfully tested the first decentralized GPU grid developed and customized for AI inference workloads.
+
+### Exploring the Distinctions Between GPUs and CPUs
+
+January 30, 2024 | Initially devised for graphics rendering in gaming and animation, GPUs now find applications well beyond their initial scope.
+
+### An In-depth Exploration of AI Inference: From Concept to Real-world Applications
+
+January 24, 2024 | In this third chapter of the Nosana Edu series, we'll break down how AI inference works, explore its fundamental concepts, and discuss how it's impacting businesses and industries.
+
+### Nosana's Strategic APY Adjustment for Balanced Growth and Stability
+
+January 12, 2024 | Aligning Long-term Success with Sustainable Rewards
+
+### Deep Learning Unveiled: Navigating Training, Inference, and the GPU Shortage Dilemma
+
+January 11, 2024 | Right now this field is facing a big problem: there aren't enough GPUs
+
+### Nosana 2023: Pioneering AI and GPU Computing
+
+January 2, 2024 | With the demand for AI inference showing no signs of slowing, our commitment in 2023 centered on scaling up new capacity and expanding our offerings
+
+### Deep Learning Demystified
+
+December 28, 2023 | A Comprehensive Guide to GPU-Accelerated Data Science
+
+### Navigating a Sustainable Future in Tech: The Nosana Initiative
+
+December 15, 2023 | Addressing the GPU Shortage with a Sustainable Lens
+
+### Test Grid Phase 1: Accelerating the AI and GPU Computing Revolution
+
+December 1, 2023 | The launch of our Test Grid represents a significant moment in AI and GPU-compute technology
+
+### Unlock the Earning Potential of Your GPU: How to Monetize Your Hardware with Nosana
+
+November 28, 2023 | If you have an underutilized GPU gathering dust, it's time to turn it into a source of revenue
+
+### Nosana Launches Incentivized Public Test Grid with 3 Million $NOS
+
+November 17, 2023 | A multi-phase program that will further power the AI revolution.
+
+### Nosana's $NOS Rewards Farm on Raydium!
+
+November 15, 2023 | Are you ready to expand your $NOS stack? Let's get started!
+
+### BreakPoint 2023: Bridging the Global GPU Shortage
+
+November 9, 2023 | We're building the world's largest decentralized compute grid by directly connecting GPUs and AI users
+
+### Nosana's New Direction: AI Inference
+
+October 13, 2023 | GPU-compute grid for AI inference
+
+No blogs found.
+
+Back
+
+Next
+
+### You're subscribed!
+
+Thank you for signing up. You'll start receiving the latest updates from Nosana shortly.

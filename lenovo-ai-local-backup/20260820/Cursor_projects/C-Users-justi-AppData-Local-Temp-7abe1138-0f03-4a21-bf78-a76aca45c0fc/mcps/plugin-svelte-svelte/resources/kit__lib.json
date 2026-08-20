@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$lib.md",
+  "name": "kit/$lib",
+  "description": "project setup, component organization, importing shared components, reusable ui elements, code structure"
+}

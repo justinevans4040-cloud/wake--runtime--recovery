@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$env-dynamic-private.md",
+  "name": "kit/$env-dynamic-private",
+  "description": "api keys, secrets management, server-side config, environment variables, backend logic, deployment-specific settings, private data handling"
+}

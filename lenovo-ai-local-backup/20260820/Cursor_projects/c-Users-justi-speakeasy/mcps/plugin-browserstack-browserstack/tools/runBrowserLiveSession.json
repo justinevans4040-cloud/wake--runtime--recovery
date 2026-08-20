@@ -1,0 +1,68 @@
+{
+  "name": "runBrowserLiveSession",
+  "description": "Launch a BrowserStack Live session (desktop or mobile).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "platformType": {
+        "type": "string",
+        "enum": [
+          "desktop",
+          "mobile"
+        ],
+        "description": "Must be 'desktop' or 'mobile'"
+      },
+      "desiredURL": {
+        "type": "string",
+        "format": "uri",
+        "description": "The URL to test"
+      },
+      "desiredOS": {
+        "type": "string",
+        "enum": [
+          "Windows",
+          "OS X",
+          "android",
+          "ios",
+          "winphone"
+        ],
+        "description": "Desktop OS ('Windows' or 'OS X') or mobile OS ('android','ios','winphone')"
+      },
+      "desiredOSVersion": {
+        "type": "string",
+        "description": "The OS version must be specified as a version number (e.g., '10', '14.0') or as a keyword such as 'latest' or 'oldest'. Normalize variations like 'newest' or 'most recent' to 'latest', and terms like 'earliest' or 'first' to 'oldest'. For macOS, version names (e.g., 'Sequoia') must be used instead of numeric versions."
+      },
+      "desiredBrowser": {
+        "type": "string",
+        "enum": [
+          "chrome",
+          "firefox",
+          "safari",
+          "edge",
+          "ie"
+        ],
+        "description": "Browser for desktop (Chrome, IE, Firefox, Safari, Edge)"
+      },
+      "desiredBrowserVersion": {
+        "description": "Browser version for desktop (e.g. '133.2', 'latest'). If the user says 'latest', 'newest', or similar, normalize it to 'latest'. Likewise, convert terms like 'earliest' or 'oldest' to 'oldest'.",
+        "type": "string"
+      },
+      "desiredDevice": {
+        "description": "Device name for mobile",
+        "type": "string"
+      }
+    },
+    "required": [
+      "platformType",
+      "desiredURL",
+      "desiredOS",
+      "desiredOSVersion",
+      "desiredBrowser"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

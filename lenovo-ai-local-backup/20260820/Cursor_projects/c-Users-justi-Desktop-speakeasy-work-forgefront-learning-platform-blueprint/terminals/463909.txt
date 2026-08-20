@@ -1,0 +1,111 @@
+---
+pid: 130224
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "cd \"C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder\"; npm run build; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run generate -w @forgefront/schema; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; node examples/ai-ml/scripts/cert-course/compile.mjs; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm test; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run forge -- validate examples/ai-ml; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run smoketest"
+title: "Build, compile, unit, validate, e2e credential"
+status: succeeded
+started_at: 2026-08-12T02:36:04.738Z
+running_for_ms: 30381    
+---
+
+> forgebuilder@0.1.0 build
+> npm run build -w @forgefront/schema && npm run build -w @forgefront/design-tokens && npm run build -w @forgefront/localization && npm run build -w @forgefront/learner-state && npm run build -w @forgefront/terminal-forge-sdk && npm run build -w @forgefront/store-packaging && npm run build -w @forgefront/lesson-engine && npm run build -w @forgefront/ui-components && npm run build -w @forgefront/test-utils && npm run build -w @forgefront/cli
+
+
+> @forgefront/schema@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/design-tokens@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/localization@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/learner-state@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/terminal-forge-sdk@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/store-packaging@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/lesson-engine@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/ui-components@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/test-utils@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/cli@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @forgefront/schema@0.1.0 generate
+> tsx scripts/generate-json-schema.ts
+
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\app-manifest.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\curriculum-module.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\lesson-manifest.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\assessment-manifest.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\simulation-manifest.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\terminal-lab-manifest.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\localization-bundle.schema.json
+wrote C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\packages\schema\json-schema\course-credential.schema.json
+Compiled AI/ML certification course → C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\content
+TF inbound labs: 21
+
+> forgebuilder@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 C:/Users/justi/Desktop/_speakeasy-work/forgebuilder
+
+ ✓ packages/localization/src/index.test.ts (2 tests) 6ms
+ ✓ packages/schema/src/index.test.ts (7 tests) 9ms
+ ✓ packages/lesson-engine/src/index.test.ts (11 tests) 15ms
+ ✓ packages/store-packaging/src/index.test.ts (4 tests) 4ms
+ ✓ packages/terminal-forge-sdk/src/index.test.ts (4 tests) 18ms
+ ✓ packages/learner-state/src/index.test.ts (4 tests) 11ms
+
+ Test Files  6 passed (6)
+      Tests  32 passed (32)
+   Start at  19:36:23
+   Duration  722ms (transform 275ms, setup 0ms, collect 703ms, tests 62ms, environment 1ms, prepare 1.14s)
+
+
+> forgebuilder@0.1.0 forge
+> node apps/cli/dist/bin.js validate examples/ai-ml
+
+Validated ai-ml @ C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml
+Packaging canRelease=false
+Blockers: partnerCenterIdentity, finalStoreIcons, privacyPolicyUrl, ageRatingsQuestionnaire, packageIdentityNameMustNotContainPlaceholder
+(Expected) Store release blocked until placeholders resolved.
+
+> forgebuilder@0.1.0 smoketest
+> playwright test
+
+
+Running 5 tests using 1 worker
+(node:129312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+·····
+  5 passed (7.2s)
+::notice title=🎭 Playwright Run Summary::  5 passed (7.2s)
+
+---
+exit_code: 0
+elapsed_ms: 30380
+ended_at: 2026-08-12T02:36:35.118Z
+---

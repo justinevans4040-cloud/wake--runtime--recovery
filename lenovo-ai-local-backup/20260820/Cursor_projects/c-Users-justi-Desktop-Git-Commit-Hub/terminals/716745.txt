@@ -1,0 +1,27 @@
+---
+pid: 20836
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "Write-Host '=== everywhere under user for NexusAI / ViralForge (dirs) ==='\ncmd /c 'dir /s /b /ad \"C:\\Users\\justi\\*NexusAI*\" 2>nul'\ncmd /c 'dir /s /b /ad \"C:\\Users\\justi\\*ViralForge*\" 2>nul'\ncmd /c 'dir /s /b /ad \"D:\\*NexusAI*\" 2>nul'\ncmd /c 'dir /s /b /ad \"D:\\*ViralForge*\" 2>nul'\nWrite-Host '=== shortcuts pointing to it ==='\nGet-ChildItem 'C:\\Users\\justi\\Desktop' -Filter '*.lnk' -Force | ForEach-Object {\n  $sh = New-Object -ComObject WScript.Shell\n  try {\n    $t = $sh.CreateShortcut($_.FullName).TargetPath\n    if ($t -match 'Viral|Nexus') { \"$($_.Name) -> $t\" }\n  } catch {}\n}\nWrite-Host '=== Previous Desktop names from offload ==='\nSelect-String -Path 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_ZIP_OFFLOAD_LOG_20260727.txt','C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_LOG_20260727.txt' -Pattern 'Viral|Nexus' -EA SilentlyContinue\n"
+title: "Deep search user profile and D for ViralForge"
+status: failed   
+started_at: 2026-07-27T14:11:07.584Z
+running_for_ms: 256767   
+---
+=== everywhere under user for NexusAI / ViralForge (dirs) ===
+C:\Users\justi\AppData\Local\ViralForge
+C:\Users\justi\Desktop\ViralForge-Local
+D:\offload-review\Desktop\NexusAI-Local
+=== shortcuts pointing to it ===
+=== Previous Desktop names from offload ===
+
+C&C COMS\GDRIVE_ZIP_OFFLOAD_LOG_20260727.txt:98:2026-07-27 07:04:57 LEFTOVER: ViralForge-Local=-1
+C&C COMS\GDRIVE_OFFLOAD_LOG_20260727.txt:8:STARTED C:\Users\justi\Desktop\ViralForge-Local -> 
+gdrive:LENOVO_C_OFFLOAD/03_PROJECTS/ViralForge-Local
+C&C COMS\GDRIVE_OFFLOAD_LOG_20260727.txt:35:ViralForge LinkType=Junction Target=C:\Users\justi\Desktop\NexusAI-Local
+C&C COMS\GDRIVE_OFFLOAD_LOG_20260727.txt:36:ViralForge SKIP broken junction
+
+---
+exit_code: 1
+elapsed_ms: 256767
+ended_at: 2026-07-27T14:15:24.351Z
+---

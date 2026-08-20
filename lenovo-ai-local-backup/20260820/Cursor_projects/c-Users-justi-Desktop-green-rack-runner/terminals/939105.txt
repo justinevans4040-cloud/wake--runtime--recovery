@@ -1,0 +1,32 @@
+---
+pid: 18772
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner\\app"
+command: "npm run dist:appx"
+title: "Build Green Rack Runner APPX package"
+status: succeeded
+started_at: 2026-08-06T17:39:57.279Z
+running_for_ms: 38056    
+---
+
+> green-rack-runner@1.0.0 dist:appx
+> electron-builder --win appx
+
+  • electron-builder  version=25.1.8 os=10.0.26200
+  • loaded configuration  file=package.json ("build" field)
+  • executing @electron/rebuild  electronVersion=33.4.11 arch=x64 buildFromSource=false appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=win32 arch=x64 electron=33.4.11 appOutDir=release\win-unpacked
+  • updating asar integrity executable resource  executablePath=release\win-unpacked\Green Rack Runner.exe
+  • signing with signtool.exe  path=release\win-unpacked\Green Rack Runner.exe
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+  • building        target=AppX arch=x64 file=release\Green Rack Runner 1.0.0.appx
+  • AppX is not signed  reason=Windows Store only build
+  • signing with signtool.exe  path=release\Green Rack Runner 1.0.0.appx
+  • no signing info identified, signing is skipped  signHook=false cscInfo=null
+
+---
+exit_code: 0
+elapsed_ms: 38055
+ended_at: 2026-08-06T17:40:35.334Z
+---

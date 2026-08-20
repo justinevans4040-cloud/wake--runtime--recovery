@@ -1,0 +1,22 @@
+---
+pid: 65104
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "foreach ($f in @('Apps','Attachments','Desktop','Documents','Imports','Microsoft Copilot Chat Files','Microsoft Edge Drop Files','Music','Pictures','Scans','Videos')) { Write-Output \"==== $f\"; rclone size \"onedrive:$f\" }"
+title: "Size each OneDrive cloud folder except Personal Vault"
+status: failed   
+started_at: 2026-08-17T14:22:52.082Z
+running_for_ms: 356954   
+---
+==== Apps
+Total objects: 1
+Total size: 136 B (136 Byte)
+==== Attachments
+Total objects: 1
+Total size: 6.852 KiB (7016 Byte)
+==== Desktop
+
+---
+exit_code: 4294967295
+elapsed_ms: 356954
+ended_at: 2026-08-17T14:28:49.036Z
+---

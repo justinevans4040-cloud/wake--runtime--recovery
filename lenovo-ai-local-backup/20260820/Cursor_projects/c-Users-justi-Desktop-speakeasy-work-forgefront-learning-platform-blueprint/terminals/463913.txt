@@ -1,0 +1,28 @@
+---
+pid: 136912
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "npx tsc -b --pretty false; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Remove-Item Env:CI -ErrorAction SilentlyContinue; npx playwright test tests/e2e/smoke.spec.ts"
+title: "Typecheck and run e2e smoke tests"
+status: succeeded
+started_at: 2026-08-12T03:35:24.919Z
+running_for_ms: 33600    
+---
+
+Running 6 tests using 1 worker
+
+(node:136064) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\e2e\smoke.spec.ts:16:7 › ForgeFront subject-app learning loop › onboarding → Spanish → lesson → check → TF launch URI → progress persists (3.3s)
+  ok 2 [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › lesson picture has a plain caption; gold terms still explain on hover (1.4s)
+  ok 3 [chromium] › tests\e2e\smoke.spec.ts:41:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson (1.3s)
+  ok 4 [chromium] › tests\e2e\smoke.spec.ts:46:7 › ForgeFront subject-app learning loop › settings can switch language after onboarding (1.2s)
+  ok 5 [chromium] › tests\e2e\smoke.spec.ts:56:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF (2.7s)
+  ok 6 [chromium] › tests\e2e\smoke.spec.ts:98:7 › ForgeFront subject-app learning loop › capstone pass mints a local completion credential, not a school diploma (5.3s)
+
+  6 passed (17.3s)
+
+---
+exit_code: 0
+elapsed_ms: 33600
+ended_at: 2026-08-12T03:35:58.519Z
+---

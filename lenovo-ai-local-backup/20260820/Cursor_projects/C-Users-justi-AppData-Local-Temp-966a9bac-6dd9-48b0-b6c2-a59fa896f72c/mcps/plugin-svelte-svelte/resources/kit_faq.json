@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/faq.md",
+  "name": "kit/faq",
+  "description": "troubleshooting package imports, library compatibility issues, client-side code execution, external api integration, middleware setup, database configuration, view transitions, yarn configuration"
+}

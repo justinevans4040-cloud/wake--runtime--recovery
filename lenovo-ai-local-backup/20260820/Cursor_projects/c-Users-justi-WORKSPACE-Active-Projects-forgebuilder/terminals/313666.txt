@@ -1,0 +1,33 @@
+---
+pid: 31228
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "ssh -o BatchMode=yes ichabodcrane \"echo '=== /mnt/storage ==='; ls -la /mnt/storage; echo '=== storage home ==='; du -sh /mnt/storage/* 2>/dev/null | sort -h | tail -30; echo '=== existing lenovo trees ==='; find /mnt/storage -maxdepth 3 -type d \\( -iname '*lenovo*' -o -iname '*offload*' -o -iname '*archive*' \\) 2>/dev/null | head -40\""
+title: "Map /mnt/storage contents on Ubuntu"
+status: succeeded
+started_at: 2026-08-17T09:17:42.638Z
+running_for_ms: 64243    
+---
+=== /mnt/storage ===
+total 24
+drwxr-xr-x  6 the_founder the_founder 4096 Aug  7 17:57 .
+drwxr-xr-x  3 root        root        4096 Jul 17 12:53 ..
+drwxrwxr-x  5 the_founder the_founder 4096 Jul 17 13:05 WAKE
+drwxr-xr-x  4 the_founder the_founder 4096 Jul 17 13:05 WAKE_OFFLOAD
+drwxr-xr-x 16 the_founder the_founder 4096 Aug  7 17:57 forgefront-vault
+drwxrwxr-x  7 the_founder the_founder 4096 Aug  7 06:25 lenovo-apps
+=== storage home ===
+842M	/mnt/storage/WAKE_OFFLOAD
+6.2G	/mnt/storage/lenovo-apps
+16G	/mnt/storage/WAKE
+32G	/mnt/storage/forgefront-vault
+=== existing lenovo trees ===
+/mnt/storage/WAKE_OFFLOAD
+/mnt/storage/WAKE_OFFLOAD/IP_OFFLOAD
+/mnt/storage/lenovo-apps
+/mnt/storage/WAKE/VAULT/ARCHIVES
+
+---
+exit_code: 0
+elapsed_ms: 64243
+ended_at: 2026-08-17T09:18:46.881Z
+---

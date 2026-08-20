@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/glossary.md",
+  "name": "kit/glossary",
+  "description": "rendering strategies, performance optimization, deployment configuration, seo requirements, static sites, spas, server-side rendering, prerendering, edge deployment, pwa development"
+}

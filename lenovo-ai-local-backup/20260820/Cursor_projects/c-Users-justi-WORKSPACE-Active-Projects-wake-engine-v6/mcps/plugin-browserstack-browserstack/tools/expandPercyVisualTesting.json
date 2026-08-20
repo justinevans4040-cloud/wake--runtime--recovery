@@ -1,0 +1,91 @@
+{
+  "name": "expandPercyVisualTesting",
+  "description": "Set up or expand Percy visual testing configuration with comprehensive coverage for existing projects that might have Percy integrated. This supports both Percy Web Standalone and Percy Automate. Example prompts: Expand percy coverage for this project {project_name}",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "projectName": {
+        "type": "string",
+        "description": "A unique name for your Percy project."
+      },
+      "detectedLanguage": {
+        "type": "string",
+        "enum": [
+          "nodejs",
+          "python",
+          "java",
+          "csharp",
+          "ruby"
+        ]
+      },
+      "detectedBrowserAutomationFramework": {
+        "type": "string",
+        "enum": [
+          "playwright",
+          "selenium",
+          "cypress",
+          "webdriverio"
+        ]
+      },
+      "detectedTestingFramework": {
+        "type": "string",
+        "enum": [
+          "jest",
+          "codeceptjs",
+          "playwright",
+          "pytest",
+          "robot",
+          "behave",
+          "cucumber",
+          "nightwatch",
+          "mocha",
+          "junit4",
+          "junit5",
+          "testng",
+          "cypress",
+          "nunit",
+          "mstest",
+          "xunit",
+          "specflow",
+          "reqnroll",
+          "rspec",
+          "serenity"
+        ]
+      },
+      "integrationType": {
+        "type": "string",
+        "enum": [
+          "web",
+          "automate"
+        ],
+        "description": "Specify the Percy integration type: web (Percy Web) or automate (Percy Automate). If not provided, always prompt the user with: 'Please specify the Percy integration type.' Do not proceed without an explicit selection. Never use a default."
+      },
+      "folderPaths": {
+        "description": "An array of absolute folder paths containing UI test files. If not provided, analyze codebase for UI test folders by scanning for test patterns which contain UI test cases as per framework. Return empty array if none found.",
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "filePaths": {
+        "description": "An array of absolute file paths to specific UI test files. Use this when you want to target specific test files rather than entire folders. If not provided, will use folderPaths instead.",
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "projectName",
+      "detectedLanguage",
+      "detectedBrowserAutomationFramework",
+      "detectedTestingFramework",
+      "integrationType"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

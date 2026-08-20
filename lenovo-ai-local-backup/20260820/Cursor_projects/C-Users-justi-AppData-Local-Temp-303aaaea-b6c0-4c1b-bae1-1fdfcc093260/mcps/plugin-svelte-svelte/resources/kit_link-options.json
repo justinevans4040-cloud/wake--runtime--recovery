@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/link-options.md",
+  "name": "kit/link-options",
+  "description": "routing, navigation, multi-page apps, performance optimization, link preloading, forms with get method, search functionality, focus management, scroll behavior"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "buy_addon",
+  "description": "Executes a Vercel add-on purchase (currently only \"siem\"), by integer quantity, previously quoted by get_purchase_quote — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, and the same parameters. The team must be on the Flex plan. No price quote exists for add-ons; the charge is non-refundable. The quote returns required disclosures the assistant must relay before approval: the payment method (default card on file), that taxes/fees may apply on top of the price, the item terms (Flex plan required, billed on the next invoice), and a full-terms link.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "productAlias": {
+        "type": "string",
+        "enum": [
+          "siem"
+        ],
+        "description": "The add-on to purchase. Only \"siem\" is available today."
+      },
+      "quantity": {
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 9007199254740991,
+        "description": "Number of units to purchase."
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      },
+      "confirm": {
+        "description": "Set true to execute the charge; requires the idempotencyKey from get_purchase_quote.",
+        "type": "boolean"
+      },
+      "idempotencyKey": {
+        "description": "The idempotencyKey returned by get_purchase_quote.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "productAlias",
+      "quantity",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

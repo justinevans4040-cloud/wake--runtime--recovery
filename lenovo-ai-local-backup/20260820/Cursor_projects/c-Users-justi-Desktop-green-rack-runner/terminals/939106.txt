@@ -1,0 +1,37 @@
+---
+pid: 3560
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Get-Process -Name 'Green Rack Runner','electron' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue\nStart-Sleep 2\nStart-Process -FilePath 'C:\\Users\\justi\\Desktop\\green-rack-runner\\app\\node_modules\\electron\\dist\\electron.exe' -ArgumentList '.','--demo' -WorkingDirectory 'C:\\Users\\justi\\Desktop\\green-rack-runner\\app'\nStart-Sleep 5\npython \"C:\\Users\\justi\\Desktop\\green-rack-runner\\store-submission\\_verify_mm_scroll.py\""
+title: "Relaunch app; verify scroll stays after A Win"
+status: failed   
+started_at: 2026-08-06T20:29:50.178Z
+running_for_ms: 42855    
+---
+Traceback (most recent call last):
+  File "C:\Users\justi\Desktop\green-rack-runner\store-submission\_verify_mm_scroll.py", line 13, in <module>
+    page.wait_for_selector("#mmScroll")
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#mmScroll") to be visible
+
+
+---
+exit_code: 1
+elapsed_ms: 42854
+ended_at: 2026-08-06T20:30:33.032Z
+---

@@ -1,0 +1,35 @@
+---
+pid: 30568
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "Get-Process Robocopy -EA SilentlyContinue | Stop-Process -Force\nGet-Process -Id 20040,30144,31044 -EA SilentlyContinue | Stop-Process -Force\nStart-Sleep 1\n$dest = 'D:\\LENOVO_C_OFFLOAD\\FROM_C'\nNew-Item -ItemType Directory -Force -Path \"$dest\\Desktop\",\"$dest\\GoogleDrive\",\"$dest\\scoop\",\"$dest\\Downloads\",\"$dest\\toms-internet-guide\",\"$dest\\WORKSPACE\" | Out-Null\n# Biggest first — Desktop ~9.5GB\nWrite-Host \"MOVING Desktop...\"\nrobocopy \"C:\\Users\\justi\\Desktop\" \"$dest\\Desktop\" /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ\nWrite-Host \"Desktop exit=$LASTEXITCODE Cfree=$([math]::Round((Get-PSDrive C).Free/1GB,2))\"\nWrite-Host \"MOVING GoogleDrive...\"\nrobocopy \"C:\\Users\\justi\\GoogleDrive\" \"$dest\\GoogleDrive\" /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ\nWrite-Host \"GoogleDrive exit=$LASTEXITCODE Cfree=$([math]::Round((Get-PSDrive C).Free/1GB,2))\"\nWrite-Host \"MOVING scoop...\"\nrobocopy \"C:\\Users\\justi\\scoop\" \"$dest\\scoop\" /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ\nWrite-Host \"scoop exit=$LASTEXITCODE Cfree=$([math]::Round((Get-PSDrive C).Free/1GB,2))\"\nWrite-Host \"MOVING Downloads...\"\nrobocopy \"C:\\Users\\justi\\Downloads\" \"$dest\\Downloads\" /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ\nWrite-Host \"Downloads exit=$LASTEXITCODE Cfree=$([math]::Round((Get-PSDrive C).Free/1GB,2))\"\nWrite-Host \"MOVING toms-internet-guide...\"\nrobocopy \"C:\\Users\\justi\\toms-internet-guide\" \"$dest\\toms-internet-guide\" /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ\nWrite-Host \"toms exit=$LASTEXITCODE Cfree=$([math]::Round((Get-PSDrive C).Free/1GB,2))\"\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize\nWrite-Host \"ALL_MOVED to $dest\""
+title: "Kill stuck jobs; MOVE big C folders to D"
+status: failed   
+started_at: 2026-08-16T08:12:18.295Z
+running_for_ms: 389016   
+---
+MOVING Desktop...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, August 16, 2026 1:13:13 AM
+   Source : C:\Users\justi\Desktop\
+     Dest = D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /XJ /MT:8 /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+2026/08/16 01:13:33 ERROR 2 (0x00000002) Copying File C:\Users\justi\Desktop\OneDrive_1_6-29-2026.zip
+The system cannot find the file specified.
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+---
+exit_code: 4294967295
+elapsed_ms: 389016
+ended_at: 2026-08-16T08:18:47.311Z
+---

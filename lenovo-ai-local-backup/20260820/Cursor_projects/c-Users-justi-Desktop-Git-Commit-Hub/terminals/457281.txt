@@ -1,0 +1,12 @@
+---
+pid: 12300
+cwd: "C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan"
+command: "$env:REDIS_URL='redis://100.83.225.17:6379'; $env:REDIS_EMBEDDED='0'; $env:PORT='5050'; corepack pnpm --filter @athere/api-server exec tsx src/index.ts"
+title: "Start Titan API wired to S24 Redis"
+status: running  
+started_at: 2026-07-27T20:34:54.211Z
+running_for_ms: 43928739 
+---
+[athere-titan] api+ui on http://127.0.0.1:5050 fabric=tcp durable=C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan\workspace\durable policy=deny-by-default
+[ioredis] Unhandled error event: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)

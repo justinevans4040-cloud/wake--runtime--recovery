@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"ping -n 120 127.0.0.1 >nul & echo POLL532 & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\348532.txt & echo POLL532_END\""
+title: "Wait 2min then type job 532 log"
+status: failed   
+started_at: 2026-08-16T11:16:49.237Z
+running_for_ms: 24       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 24
+ended_at: 2026-08-16T11:16:49.261Z
+---

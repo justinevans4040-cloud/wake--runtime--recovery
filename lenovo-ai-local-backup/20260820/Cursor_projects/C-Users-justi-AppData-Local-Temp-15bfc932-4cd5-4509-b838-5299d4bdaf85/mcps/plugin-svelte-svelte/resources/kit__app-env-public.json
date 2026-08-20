@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-env-public.md",
+  "name": "kit/$app-env-public",
+  "description": "use title and path to estimate use case"
+}

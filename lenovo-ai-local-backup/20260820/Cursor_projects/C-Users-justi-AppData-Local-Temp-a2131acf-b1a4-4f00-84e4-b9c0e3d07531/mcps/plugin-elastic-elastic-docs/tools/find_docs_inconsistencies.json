@@ -1,0 +1,28 @@
+{
+  "name": "find_docs_inconsistencies",
+  "description": "Finds potential inconsistencies across Elastic documentation pages covering the same topic. Use when auditing docs quality, verifying that instructions don't contradict each other, or checking for overlapping content within a product area.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "description": "Topic or concept to check for inconsistencies",
+        "type": "string"
+      },
+      "focusArea": {
+        "description": "Specific area to focus on (e.g., 'installation', 'configuration')",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      }
+    },
+    "required": [
+      "topic"
+    ]
+  },
+  "plugin": "elastic",
+  "marketplace": "cursor-public",
+  "pluginId": "4331",
+  "marketplaceId": "34"
+}

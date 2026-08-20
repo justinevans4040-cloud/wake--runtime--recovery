@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/$inspect.md",
+  "name": "svelte/$inspect",
+  "description": "debugging, development, tracking state changes, reactive state monitoring, troubleshooting reactivity issues"
+}

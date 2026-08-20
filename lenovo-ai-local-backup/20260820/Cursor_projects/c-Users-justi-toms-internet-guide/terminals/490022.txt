@@ -1,0 +1,17 @@
+---
+pid: 19948
+cwd: "C:\\Users\\justi\\toms-internet-guide\\windows"
+command: "Copy-Item \"C:\\Users\\justi\\toms-internet-guide\\windows\\dist\\src\\app.js\" \"C:\\Users\\justi\\toms-internet-guide\\source\\src\\app.js\" -Force; Copy-Item \"C:\\Users\\justi\\toms-internet-guide\\windows\\dist\\src\\styles.css\" \"C:\\Users\\justi\\toms-internet-guide\\source\\src\\styles.css\" -Force; cd \"C:\\Users\\justi\\toms-internet-guide\\windows\\dist\"; python -m http.server 8765"
+title: "Sync and start local static server"
+status: failed   
+started_at: 2026-08-06T04:38:17.848Z
+running_for_ms: 19464    
+---
+::ffff:127.0.0.1 - - [05/Aug/2026 21:38:23] "GET /src/tomTalk.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [05/Aug/2026 21:38:23] "GET /src/app.js HTTP/1.1" 200 -
+
+---
+exit_code: 4294967295
+elapsed_ms: 19464
+ended_at: 2026-08-06T04:38:37.312Z
+---

@@ -1,0 +1,458 @@
+warning: in the working copy of '.github/workflows/e2e-smoke.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'apps/cli/src/main.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/quality-gates.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/assets/icons/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/app.manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/i18n/en.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/i18n/es.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/sample-lesson-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/e2e/smoke.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/electron-builder.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/electron/main.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/electron/preload.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/App.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/main.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/HomePage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/LessonPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/OnboardingPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/ProgressPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/state.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/vite-env.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/assets/icons/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/content/app.manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/content/i18n/en.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/content/i18n/es.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/e2e/smoke.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/electron-builder.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/electron/main.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/electron/preload.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/main.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/pages/HomePage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/pages/LessonPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/pages/ProgressPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/state.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/vite-env.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/design-tokens/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/design-tokens/src/tokens.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/learner-state/src/index.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/learner-state/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/lesson-engine/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/lesson-engine/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/app-manifest.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/assessment-manifest.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/curriculum-module.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/lesson-manifest.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/simulation-manifest.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/scripts/generate-json-schema.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/src/index.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/store-packaging/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/store-packaging/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/src/index.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/src/index.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/test-utils/src/testIds.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/ui-components/src/index.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/assets/icons/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/content/app.manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/content/i18n/en.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/content/i18n/es.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/e2e/smoke.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/electron-builder.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/electron/main.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/electron/preload.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/App.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/main.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/HomePage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/LessonPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/OnboardingPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/ProgressPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/state.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/vite-env.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/e2e/helpers.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/e2e/smoke.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/store-submission.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/cert-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/data-features-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-07-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/ethics-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-07-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/eval-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/evaluation-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/foundations-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/foundations-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/foundations-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/foundations-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/foundations-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-07-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/mlops-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/model-training-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/neural-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/sample-lesson-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-02-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-03-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-04-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-05-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-06-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/train-exam-01-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/assessments/types-of-ml-check.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/cert-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/data-features-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/ethics-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/eval-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/evaluation-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/foundations-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/foundations-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/foundations-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/foundations-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/foundations-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/mlops-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/model-training-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/neural-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/train-exam-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/lessons/types-of-ml.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/data-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/data-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/data-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/data-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/data-features-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/ethics-07-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/eval-07-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/evaluation-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/foundations-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/foundations-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/foundations-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/foundations-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/mlops-07-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/model-training-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/neural-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/sample-lesson-01-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/train-02-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/train-03-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/train-04-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/train-05-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/train-06-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/simulations/types-of-ml-sim.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/data-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/data-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/data-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/data-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/data-features-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/ethics-07-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/eval-07-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/evaluation-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/foundations-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/foundations-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/foundations-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/foundations-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/mlops-07-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/model-training-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/neural-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/sample-lesson-01-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/train-02-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/train-03-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/train-04-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/train-05-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/train-06-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/terminal-labs/types-of-ml-tf.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-07.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-02.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-03.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-04.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-05.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-06.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/content/tf-scenarios/tf-ai-ml-types-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/certification.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/compile.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/data.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/depth-bodies.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/ethics.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/evaluation.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/extra-lessons.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/extra-ops.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/foundations.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/lib.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/mlops.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/neural.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/thicken-worked.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/cert-course/training.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/scripts/compress-art.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/components/SuiteNotepad.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/content/landings.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/contentCatalog.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/CredentialPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/pages/TermsPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/suiteNotepad.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/tfLaunch.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/visual/GlossedText.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/visual/LessonFigure.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/visual/SceneAtmosphere.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/visual/TrackArt.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/ai-ml/src/visual/glossary.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/assets/art/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/assets/icons/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/assets/icons/placeholder-icon.ico.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/app.manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/assessments/sample-check-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/i18n/en.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/i18n/es.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/lessons/ethics-stub.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/lessons/sample-lesson-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/lessons/sql-intro.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/lessons/types-of-ml.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/simulations/sample-sim-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/terminal-labs/sample-tf-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/content/tf-scenarios/tf-data-analytics-01.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/e2e/smoke.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/electron-builder.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/electron/main.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/electron/preload.cjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/playwright.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/App.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/contentCatalog.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/i18n.parity.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/main.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/pages/HomePage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/pages/LessonPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/pages/OnboardingPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/pages/ProgressPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/pages/SettingsPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/state.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/tfLaunch.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/src/vite-env.d.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/data-analytics/vite.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/content/lessons/types-of-ml.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/contentCatalog.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'examples/smoke-app/src/tfLaunch.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/lesson-engine/src/index.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/schema/json-schema/course-credential.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/store-packaging/src/index.test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/fixtures/lab-evidence.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/fixtures/launch-token.claims.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/json-schema/lab-evidence.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'packages/terminal-forge-sdk/json-schema/lab-launch-token-claims.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/generate-app-ico.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/tf-evidence-roundtrip.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/content/lessons/types-of-ml.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/components/SuiteNotepad.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/content/landings.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/contentCatalog.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/CredentialPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/pages/TermsPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/suiteNotepad.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/tfLaunch.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/visual/GlossedText.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/visual/LessonFigure.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/visual/SceneAtmosphere.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/visual/TrackArt.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'templates/subject-app/src/visual/glossary.ts', LF will be replaced by CRLF the next time Git touches it
+
+Lines Words Characters Property
+----- ----- ---------- --------
+  465                          
+M  .github/workflows/e2e-smoke.yml
+M  apps/cli/src/main.ts
+M  docs/quality-gates.md
+A  docs/store-submission.md
+M  examples/ai-ml/assets/icons/README.md
+A  examples/ai-ml/assets/icons/app.ico
+M  examples/ai-ml/content/app.manifest.json
+A  examples/ai-ml/content/assessments/cert-exam-01-check.json
+A  examples/ai-ml/content/assessments/data-02-check.json
+A  examples/ai-ml/content/assessments/data-03-check.json
+A  examples/ai-ml/content/assessments/data-04-check.json
+A  examples/ai-ml/content/assessments/data-05-check.json
+A  examples/ai-ml/content/assessments/data-exam-01-check.json
+A  examples/ai-ml/content/assessments/data-features-01-check.json
+A  examples/ai-ml/content/assessments/ethics-01-check.json
+A  examples/ai-ml/content/assessments/ethics-02-check.json
+A  examples/ai-ml/content/assessments/ethics-03-check.json
+A  examples/ai-ml/content/assessments/ethics-04-check.json
+A  examples/ai-ml/content/assessments/ethics-05-check.json
+A  examples/ai-ml/content/assessments/ethics-06-check.json
+A  examples/ai-ml/content/assessments/ethics-07-check.json
+A  examples/ai-ml/content/assessments/ethics-exam-01-check.json
+A  examples/ai-ml/content/assessments/eval-02-check.json
+A  examples/ai-ml/content/assessments/eval-03-check.json
+A  examples/ai-ml/content/assessments/eval-04-check.json
+A  examples/ai-ml/content/assessments/eval-05-check.json
+A  examples/ai-ml/content/assessments/eval-06-check.json
+A  examples/ai-ml/content/assessments/eval-07-check.json
+A  examples/ai-ml/content/assessments/eval-exam-01-check.json
+A  examples/ai-ml/content/assessments/evaluation-01-check.json
+M  templates/subject-app/src/vite-env.d.ts
+M  tests/e2e/helpers.ts
+M  tests/e2e/smoke.spec.ts
+?? examples/ai-ml/.hostile-chapter-intro.png
+?? examples/ai-ml/.hostile-course-map-top.png
+?? examples/ai-ml/.hostile-embers.png
+?? examples/ai-ml/.hostile-home.png
+?? examples/ai-ml/.hostile-lesson-frame.png
+?? examples/ai-ml/.hostile-lesson.png
+?? examples/ai-ml/.hostile-mental-model-prose.png
+?? examples/ai-ml/.hostile-neural-unique.png
+?? examples/ai-ml/.hostile-no-dup-featured.png
+?? examples/ai-ml/.hostile-sim.png
+?? examples/ai-ml/.hostile-terms.png
+?? examples/ai-ml/.show-home-mlops.png
+?? examples/ai-ml/.show-home.png
+?? examples/ai-ml/.show-lesson-model.png
+?? examples/ai-ml/.show-lesson-theory.png
+?? examples/ai-ml/tmp-notepad-proof.png
+?? tmp/

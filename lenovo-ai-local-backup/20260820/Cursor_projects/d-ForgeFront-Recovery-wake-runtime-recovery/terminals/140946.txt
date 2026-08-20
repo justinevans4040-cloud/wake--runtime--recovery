@@ -1,0 +1,16 @@
+---
+pid: 17296
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "# Kill silent background movers\nGet-Process Robocopy -EA SilentlyContinue | Stop-Process -Force\nGet-Process -Id 30568,31312,24312,29744,30036 -EA SilentlyContinue | Stop-Process -Force\n\n$script = @'\n$Host.UI.RawUI.WindowTitle = \"C -> D MOVE (LIVE) - watch this window\"\n$dest = \"D:\\LENOVO_C_OFFLOAD\\FROM_C\"\nNew-Item -ItemType Directory -Force -Path $dest | Out-Null\nfunction Show-Free {\n  $c = [math]::Round((Get-PSDrive C).Free/1GB, 2)\n  $d = [math]::Round((Get-PSDrive D).Free/1GB, 2)\n  Write-Host (\"`n>>> C free: {0} GB | D free: {1} GB | {2}\" -f $c, $d, (Get-Date -Format \"HH:mm:ss\")) -ForegroundColor Cyan\n}\nfunction Move-Visible($src, $name) {\n  $out = Join-Path $dest $name\n  if (-not (Test-Path $src)) { Write-Host \"SKIP missing $src\" -ForegroundColor Yellow; return }\n  New-Item -ItemType Directory -Force -Path $out | Out-Null\n  Write-Host \"`n========== MOVING $name ==========\" -ForegroundColor Green\n  Write-Host \"$src  -->  $out\"\n  Show-Free\n  # Visible: list files, show progress %, no silent flags\n  robocopy $src $out /E /MOVE /R:0 /W:0 /MT:4 /XJ /BYTES /ETA\n  Write-Host \"Finished $name  exit=$LASTEXITCODE\" -ForegroundColor Green\n  Show-Free\n}\nMove-Visible \"C:\\Users\\justi\\Desktop\" \"Desktop\"\nMove-Visible \"C:\\Users\\justi\\GoogleDrive\" \"GoogleDrive\"\nMove-Visible \"C:\\Users\\justi\\scoop\" \"scoop\"\nMove-Visible \"C:\\Users\\justi\\Downloads\" \"Downloads\"\nMove-Visible \"C:\\Users\\justi\\Videos\" \"Videos\"\nMove-Visible \"C:\\Users\\justi\\toms-internet-guide\" \"toms-internet-guide\"\nWrite-Host \"`nALL DONE. Files are on D:\\LENOVO_C_OFFLOAD\\FROM_C\" -ForegroundColor Green\nShow-Free\nWrite-Host \"Press Enter to close\"\nRead-Host\n'@\n\n$path = 'D:\\LENOVO_C_OFFLOAD\\FROM_C\\LIVE_MOVE.ps1'\nNew-Item -ItemType Directory -Force -Path 'D:\\LENOVO_C_OFFLOAD\\FROM_C' | Out-Null\nSet-Content -Path $path -Value $script -Encoding UTF8\n\n# Visible PowerShell window — YOU watch this\nStart-Process -FilePath \"powershell.exe\" -ArgumentList @(\n  '-NoExit','-ExecutionPolicy','Bypass','-File', $path\n) -WorkingDirectory 'D:\\LENOVO_C_OFFLOAD\\FROM_C'\n\nexplorer.exe 'D:\\LENOVO_C_OFFLOAD\\FROM_C'\nWrite-Host \"LIVE window launched: $path\""
+title: "Launch visible live C→D move PowerShell window"
+status: succeeded
+started_at: 2026-08-16T08:18:46.332Z
+running_for_ms: 5734     
+---
+LIVE window launched: D:\LENOVO_C_OFFLOAD\FROM_C\LIVE_MOVE.ps1
+
+---
+exit_code: 0
+elapsed_ms: 5733
+ended_at: 2026-08-16T08:18:52.065Z
+---

@@ -1,0 +1,22 @@
+{
+  "name": "insights",
+  "description": "Fetch health insights for a Convex deployment over the last 72 hours.\n\nReturns OCC (Optimistic Concurrency Control) conflicts and resource limit issues\nthat may indicate performance problems or failing functions.\n\n**OCC insights** (occRetried, occFailedPermanently):\n  Mutations that conflict on the same document. To fix: restructure mutations to\n  touch fewer shared documents, split hot documents, or reduce transaction scope.\n\n**Resource limit insights** (bytesReadLimit, documentsReadLimit, bytesReadThreshold, documentsReadThreshold):\n  Functions reading too much data. To fix: add indexes to avoid full table scans,\n  use pagination, or filter data more precisely in queries.\n\nSeverity levels:\n  - \"error\": Function executions are failing (permanent OCC failures or hard limits hit)\n  - \"warning\": Function executions succeed but are at risk (retried OCCs or approaching limits)\n\nUse the logs tool with status \"failure\" to see individual error messages and stack traces.\n\nOnly available for Convex cloud deployments when logged in as a user.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "deploymentSelector": {
+        "type": "string",
+        "description": "Deployment selector (from the status tool) to fetch insights for."
+      }
+    },
+    "required": [
+      "deploymentSelector"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "convex",
+  "marketplace": "cursor-public",
+  "pluginId": "233",
+  "marketplaceId": "34"
+}

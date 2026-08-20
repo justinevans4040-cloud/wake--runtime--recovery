@@ -1,0 +1,12 @@
+{
+  "name": "list-ui-kit-components",
+  "description": "Lists every Forge UI Kit component available in DynamicRenderer with a one-line description and docs URL. Call this first if you are unsure which component to use, then call get-ui-kit-component-reference for prop details on the components you choose.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

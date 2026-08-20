@@ -1,0 +1,43 @@
+---
+pid: 4508
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "Write-Host '=== C SPACE ==='\nGet-PSDrive C | Select-Object @{N='UsedGB';E={[math]::Round($_.Used/1GB,2)}},@{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} | Format-Table -AutoSize\nWrite-Host '=== GDRIVE LENOVO_C_OFFLOAD SIZE ==='\nrclone size gdrive:LENOVO_C_OFFLOAD 2>$null\nWrite-Host '=== PER CATEGORY ==='\nforeach ($c in @('01_ODIN_LINEFORGE','02_WAKE_IP_AND_REGISTRY','03_PROJECTS','04_MEDIA_DOCUMENTS_REPORTS','05_INSTALLERS_AND_TOOLS','06_DESKTOP_MISC')) {\n  $s = rclone size \"gdrive:LENOVO_C_OFFLOAD/$c\" 2>$null | Out-String\n  \"$c :: $($s.Trim() -replace '\\s+',' ')\"\n}\nWrite-Host '=== BIG STUFF STILL ON C (earlier suspects) ==='\n$targets = @(\n  'C:\\Users\\justi\\AppData\\Local\\Packages',\n  'C:\\Users\\justi\\AppData\\Local\\Programs',\n  'C:\\Users\\justi\\AppData\\Roaming\\Cursor',\n  'C:\\Users\\justi\\AppData\\Local\\Google',\n  'C:\\Users\\justi\\AppData\\Local\\Microsoft',\n  'C:\\Users\\justi\\.codex',\n  'C:\\Users\\justi\\.ollama',\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\Users\\justi\\Desktop\\Git-Commit-Hub',\n  'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan'\n)\nforeach ($t in $targets) {\n  if (-not (Test-Path $t)) { \"$t MISSING\"; continue }\n  $stats = & robocopy $t $t /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n  $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n  $parts = if ($byteLine) { ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' } } else { @() }\n  $gb = if ($parts.Count -ge 1) { [math]::Round([int64]$parts[0]/1GB,2) } else { '?' }\n  \"{0,6} GB  {1}\" -f $gb, $t\n}\n"
+title: "Measure Drive upload size vs remaining C bloat"
+status: succeeded
+started_at: 2026-07-27T14:16:38.191Z
+running_for_ms: 34960    
+---
+=== C SPACE ===
+
+UsedGB FreeGB
+------ ------
+208.05  29.39
+
+
+=== GDRIVE LENOVO_C_OFFLOAD SIZE ===
+Total objects: 2.148k (2148)
+Total size: 1.342 GiB (1440697843 Byte)
+=== PER CATEGORY ===
+01_ODIN_LINEFORGE :: Total objects: 1.323k (1323) Total size: 469.190 MiB (491981134 Byte)
+02_WAKE_IP_AND_REGISTRY :: Total objects: 712 Total size: 387.641 MiB (406471543 Byte)
+03_PROJECTS :: Total objects: 73 Total size: 872.320 KiB (893256 Byte)
+04_MEDIA_DOCUMENTS_REPORTS :: Total objects: 28 Total size: 134.894 MiB (141446292 Byte)
+05_INSTALLERS_AND_TOOLS :: Total objects: 7 Total size: 328.764 MiB (344733775 Byte)
+06_DESKTOP_MISC :: Total objects: 3 Total size: 52.615 MiB (55170465 Byte)
+=== BIG STUFF STILL ON C (earlier suspects) ===
+ 12.07 GB  C:\Users\justi\AppData\Local\Packages
+ 10.39 GB  C:\Users\justi\AppData\Local\Programs
+  8.97 GB  C:\Users\justi\AppData\Roaming\Cursor
+  7.01 GB  C:\Users\justi\AppData\Local\Google
+  4.98 GB  C:\Users\justi\AppData\Local\Microsoft
+   2.4 GB  C:\Users\justi\.codex
+  1.88 GB  C:\Users\justi\.ollama
+  0.78 GB  C:\Users\justi\WORKSPACE
+  0.42 GB  C:\Users\justi\Desktop\Git-Commit-Hub
+  0.41 GB  C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan
+
+---
+exit_code: 0
+elapsed_ms: 34959
+ended_at: 2026-07-27T14:17:13.150Z
+---

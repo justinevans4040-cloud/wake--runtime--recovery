@@ -1,0 +1,17 @@
+---
+pid: 12332
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "powershell -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\WORKSPACE\\Active_Projects\\FORGEFRONT_RESCUE.ps1\""
+title: "Run one-click project snapshot script"
+status: succeeded
+started_at: 2026-08-17T08:59:23.423Z
+running_for_ms: 260719   
+---
+SNAPSHOT_READY=D:\ForgeFront_Recovery\SNAPSHOT_20260817-015924
+INDEX_FILE=D:\ForgeFront_Recovery\SNAPSHOT_20260817-015924\PROJECT_INDEX.txt
+
+---
+exit_code: 0
+elapsed_ms: 260718
+ended_at: 2026-08-17T09:03:44.141Z
+---

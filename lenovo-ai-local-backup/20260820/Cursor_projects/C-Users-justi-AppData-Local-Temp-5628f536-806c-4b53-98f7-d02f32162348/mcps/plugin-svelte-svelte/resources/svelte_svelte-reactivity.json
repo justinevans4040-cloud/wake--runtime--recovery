@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-reactivity.md",
+  "name": "svelte/svelte-reactivity",
+  "description": "reactive data structures, state management with maps/sets, game boards, selection tracking, url manipulation, query params, real-time clocks, media queries, responsive design"
+}

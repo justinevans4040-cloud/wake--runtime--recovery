@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-document.md",
+  "name": "svelte/svelte-document",
+  "description": "document events, visibility tracking, fullscreen detection, pointer lock, focus management, document-level interactions"
+}

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-boundary.md",
+  "name": "svelte/svelte-boundary",
+  "description": "error handling, async data loading, loading states, error recovery, flaky components, error reporting, resilient ui"
+}

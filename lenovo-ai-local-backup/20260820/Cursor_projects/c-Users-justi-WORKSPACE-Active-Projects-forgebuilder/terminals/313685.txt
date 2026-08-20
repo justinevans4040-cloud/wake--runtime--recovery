@@ -1,0 +1,27 @@
+---
+pid: 14372
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "Test-Path 'C:\\Users\\justi\\OneDrive'; Get-PSDrive | Where-Object { $_.Name -match 'One|O:' }; cmd /c \"dir /a C:\\Users\\justi\\OneDrive\"; cmd /c \"dir /s /a C:\\Users\\justi | findstr /i onedrive\""
+title: "Locate OneDrive folder on Lenovo"
+status: failed   
+started_at: 2026-08-17T14:18:13.542Z
+running_for_ms: 42198    
+---
+True
+ Volume in drive C has no label.
+ Volume Serial Number is 50BC-A4BF
+
+ Directory of C:\Users\justi\OneDrive
+
+07/28/2026  04:07 PM    <DIR>          .
+08/17/2026  01:05 AM    <DIR>          ..
+08/10/2026  06:16 PM    <DIR>          Documents
+08/16/2026  09:57 AM    <DIR>          Pictures
+               0 File(s)              0 bytes
+               4 Dir(s)  11,172,327,424 bytes free
+
+---
+exit_code: 4294967295
+elapsed_ms: 42198
+ended_at: 2026-08-17T14:18:55.740Z
+---

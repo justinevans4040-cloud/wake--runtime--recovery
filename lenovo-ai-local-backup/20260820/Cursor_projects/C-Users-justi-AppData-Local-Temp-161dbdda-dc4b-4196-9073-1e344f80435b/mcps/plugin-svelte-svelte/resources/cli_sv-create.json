@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/sv-create.md",
+  "name": "cli/sv-create",
+  "description": "project setup, starting new sveltekit app, initializing project, creating from playground, choosing project template"
+}

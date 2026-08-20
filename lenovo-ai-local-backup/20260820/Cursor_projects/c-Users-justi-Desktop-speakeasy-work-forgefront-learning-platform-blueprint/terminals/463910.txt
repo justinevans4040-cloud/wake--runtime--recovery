@@ -1,0 +1,862 @@
+---
+pid: 129948
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "npm run dev -w ai-ml-app"
+title: "Start AI/ML Vite dev server"
+status: failed   
+started_at: 2026-08-12T02:51:59.613Z
+running_for_ms: 535973   
+---
+
+> ai-ml-app@0.1.0 dev
+> vite
+
+
+  VITE v6.4.3  ready in 613 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+7:56:22 PM [vite] (client) hmr update /@fs/C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/packages/design-tokens/src/tokens.css
+7:57:07 PM [vite] (client) hmr update /src/styles.css
+7:57:21 PM [vite] (client) hmr update /src/pages/HomePage.tsx
+7:57:22 PM [vite] (client) hmr update /src/pages/OnboardingPage.tsx
+7:57:35 PM [vite] (client) hmr update /src/pages/HomePage.tsx
+7:57:37 PM [vite] (client) hmr update /src/pages/HomePage.tsx
+7:57:41 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:43 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:43 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:43 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:49 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:49 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:49 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:52 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:52 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:52 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:54 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:54 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:54 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (386:4)
+
+  384 |         </div>
+  385 |       ) : null}
+> 386 |     </Panel>
+      |     ^
+  387 |   );
+  388 | }
+  389 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:386:4
+  384|          </div>
+  385|        ) : null}
+  386|      </Panel>
+     |      ^
+  387|    );
+  388|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:55 PM [vite] (client) hmr update /src/pages/ProgressPage.tsx
+7:57:58 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:57:58 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (387:4)
+
+  385 |         </div>
+  386 |       ) : null}
+> 387 |     </Panel>
+      |     ^
+  388 |   );
+  389 | }
+  390 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:387:4
+  385|          </div>
+  386|        ) : null}
+  387|      </Panel>
+     |      ^
+  388|    );
+  389|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:57:58 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (387:4)
+
+  385 |         </div>
+  386 |       ) : null}
+> 387 |     </Panel>
+      |     ^
+  388 |   );
+  389 | }
+  390 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:387:4
+  385|          </div>
+  386|        ) : null}
+  387|      </Panel>
+     |      ^
+  388|    );
+  389|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:58:01 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:58:01 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (381:4)
+
+  379 |         </div>
+  380 |       ) : null}
+> 381 |     </Panel>
+      |     ^
+  382 |   );
+  383 | }
+  384 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:381:4
+  379|          </div>
+  380|        ) : null}
+  381|      </Panel>
+     |      ^
+  382|    );
+  383|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:58:01 PM [vite] Internal server error: C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\src\pages\LessonPage.tsx: Expected corresponding JSX closing tag for <div>. (381:4)
+
+  379 |         </div>
+  380 |       ) : null}
+> 381 |     </Panel>
+      |     ^
+  382 |   );
+  383 | }
+  384 |
+  Plugin: vite:react-babel
+  File: C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:381:4
+  379|          </div>
+  380|        ) : null}
+  381|      </Panel>
+     |      ^
+  382|    );
+  383|  }
+      at constructor (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4743:16)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12776:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13345:61)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13338:10)
+      at TypeScriptParserMixin.parseBlock (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13326:10)
+      at TypeScriptParserMixin.parseFunctionBody (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12129:24)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12115:10)
+      at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:9193:18)
+      at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13474:12
+      at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:12432:14)
+      at TypeScriptParserMixin.parseFunction (C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\node_modules\@babel\parser\lib\index.js:13473:10)
+7:58:03 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+7:59:45 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+7:59:45 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:59:45 PM [vite] (client) hmr update /src/pages/HomePage.tsx, /src/pages/OnboardingPage.tsx, /src/pages/LessonPage.tsx
+7:59:48 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+7:59:48 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:59:48 PM [vite] (client) hmr update /src/pages/HomePage.tsx, /src/pages/OnboardingPage.tsx, /src/pages/LessonPage.tsx
+7:59:56 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+7:59:56 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+7:59:56 PM [vite] (client) hmr update /src/pages/HomePage.tsx, /src/pages/OnboardingPage.tsx, /src/pages/LessonPage.tsx
+8:00:00 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+8:00:00 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+8:00:00 PM [vite] (client) hmr update /src/pages/HomePage.tsx, /src/pages/OnboardingPage.tsx, /src/pages/LessonPage.tsx
+8:00:00 PM [vite] (client) hmr update /src/pages/HomePage.tsx
+8:00:00 PM [vite] (client) hmr update /src/styles.css
+8:00:01 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx
+8:00:06 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx
+8:00:11 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+8:00:11 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+8:00:11 PM [vite] (client) hmr update /src/pages/HomePage.tsx, /src/pages/OnboardingPage.tsx, /src/pages/LessonPage.tsx, /src/pages/CredentialPage.tsx
+8:00:21 PM [vite] (client) hmr update /@fs/C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/packages/ui-components/dist/index.js
+
+---
+exit_code: 4294967295
+elapsed_ms: 535973
+ended_at: 2026-08-12T03:00:55.586Z
+---

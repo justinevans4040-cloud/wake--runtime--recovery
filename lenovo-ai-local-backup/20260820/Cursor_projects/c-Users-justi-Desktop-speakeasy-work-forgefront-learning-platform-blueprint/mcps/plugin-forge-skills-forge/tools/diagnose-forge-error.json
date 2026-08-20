@@ -1,0 +1,42 @@
+{
+  "name": "diagnose-forge-error",
+  "description": "Diagnose an HTTP error from an Atlassian REST call by matching apiEndpoint (and optional HTTP method) to the Atlassian OpenAPI spec. Returns the documented response description for the status code, OAuth2 scopes on the operation, and a short interpretation. Use when debugging 401/403/404/etc. from Forge or REST clients.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "errorCode": {
+        "type": "integer",
+        "description": "HTTP status code returned by the API (e.g., 401, 403, 404)"
+      },
+      "errorMessage": {
+        "type": "string",
+        "maxLength": 2000,
+        "description": "Optional error message or body snippet from the failed response"
+      },
+      "apiEndpoint": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500,
+        "pattern": "^\\/",
+        "description": "The REST path that failed (e.g., /rest/agile/1.0/board)"
+      },
+      "method": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 10,
+        "pattern": "^[A-Z]+$",
+        "description": "HTTP method used; omit to assume GET"
+      }
+    },
+    "required": [
+      "errorCode",
+      "apiEndpoint"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

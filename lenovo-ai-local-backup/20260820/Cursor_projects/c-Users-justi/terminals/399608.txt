@@ -1,0 +1,40 @@
+---
+pid: 44020
+cwd: "C:\\Users\\justi"
+command: "Stop-Process -Id 36180 -Force -ErrorAction SilentlyContinue\n# Hibernate off = instant C: win if hiberfil exists\ncmd /c \"dir /a C:\\hiberfil.sys C:\\pagefile.sys C:\\swapfile.sys 2>nul\"\npowercfg -h off\ncmd /c \"dir /a C:\\hiberfil.sys 2>nul\"\n\n# Fast sizes: known remaining KEEP + suspects (no whole-profile walk)\n$paths = @(\n  'C:\\Users\\justi\\AppData\\Local',\n  'C:\\Users\\justi\\AppData\\Roaming',\n  'C:\\Users\\justi\\.cursor',\n  'C:\\Users\\justi\\.gradle',\n  'C:\\Users\\justi\\.android',\n  'C:\\Users\\justi\\WAKE_DOCS',\n  'C:\\Users\\justi\\Wake_Repository',\n  'C:\\Users\\justi\\Git-Commit-Hub',\n  'C:\\Users\\justi\\athere-mesh',\n  'C:\\Users\\justi\\speakeasy',\n  'C:\\Users\\justi\\scoop',\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\Windows\\SoftwareDistribution\\Download',\n  'C:\\Users\\justi\\AppData\\Local\\Temp',\n  'C:\\Users\\justi\\AppData\\Local\\npm-cache',\n  'C:\\Users\\justi\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Cache',\n  'C:\\Users\\justi\\AppData\\Local\\Docker',\n  'C:\\Users\\justi\\AppData\\Local\\Packages'\n)\nforeach ($p in $paths) {\n  if (Test-Path $p) {\n    $o = cmd /c \"dir /s /-c `\"$p`\" 2>nul\" | Select-Object -Last 2\n    Write-Host \"=== $p ===\"; $o\n  }\n}"
+title: "Disable hibernate; size known remaining folders"
+status: failed   
+started_at: 2026-08-20T00:33:39.528Z
+running_for_ms: 106010   
+---
+ Volume in drive C has no label.
+ Volume Serial Number is 50BC-A4BF
+
+ Directory of C:\
+
+06/17/2026  01:31 PM     6,754,107,392 hiberfil.sys
+
+ Directory of C:\
+
+08/19/2026  04:11 PM    10,855,010,304 pagefile.sys
+
+ Directory of C:\
+
+08/19/2026  01:21 PM        16,777,216 swapfile.sys
+               3 File(s) 17,625,894,912 bytes
+               0 Dir(s)  41,387,237,376 bytes free
+This command requires administrator privileges and must be executed from an elevated command prompt.
+ Volume in drive C has no label.
+ Volume Serial Number is 50BC-A4BF
+
+ Directory of C:\
+
+06/17/2026  01:31 PM     6,754,107,392 hiberfil.sys
+               1 File(s)  6,754,107,392 bytes
+               0 Dir(s)  41,387,233,280 bytes free
+
+---
+exit_code: 4294967295
+elapsed_ms: 106009
+ended_at: 2026-08-20T00:35:25.537Z
+---

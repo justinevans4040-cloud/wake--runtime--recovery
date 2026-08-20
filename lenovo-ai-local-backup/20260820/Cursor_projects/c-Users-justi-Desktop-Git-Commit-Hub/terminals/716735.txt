@@ -1,0 +1,75 @@
+---
+pid: 7464
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$paths = @(\n  'C:\\Users\\justi\\Desktop',\n  'C:\\Users\\justi\\Documents',\n  'C:\\Users\\justi\\Downloads',\n  'C:\\Users\\justi\\Videos',\n  'C:\\Users\\justi\\Pictures',\n  'C:\\Users\\justi\\Music',\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\Users\\justi\\AppData\\Local',\n  'C:\\Users\\justi\\OneDrive',\n  'C:\\Users\\justi\\.cursor',\n  'C:\\Users\\justi\\.codex'\n)\nforeach ($p in $paths) {\n  if (Test-Path $p) {\n    $size = (Get-ChildItem $p -Force -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum -ErrorAction SilentlyContinue).Sum\n    # for dirs, recurse top-level only sizes\n    $top = Get-ChildItem $p -Force -ErrorAction SilentlyContinue | ForEach-Object {\n      if ($_.PSIsContainer) {\n        $s = 0L\n        try { $s = (robocopy $_.FullName NULL /L /S /NJH /NJS /NDL /NC /NS /NP /BYTES 2>$null | Select-String -Pattern 'Bytes :' -SimpleMatch) } catch {}\n      }\n    }\n  }\n}\n# Faster: powershell measure top-level Desktop + WORKSPACE + Downloads\nfunction DirSizeGB($path) {\n  if (-not (Test-Path $path)) { return $null }\n  $bytes = 0L\n  Get-ChildItem $path -Recurse -Force -File -ErrorAction SilentlyContinue | ForEach-Object { $bytes += $_.Length }\n  [math]::Round($bytes/1GB, 2)\n}\nWrite-Host '=== DESKTOP TOP (approx via robocopy) ==='\nGet-ChildItem 'C:\\Users\\justi\\Desktop' -Force -ErrorAction SilentlyContinue | ForEach-Object {\n  if ($_.PSIsContainer) {\n    $out = & robocopy $_.FullName 'C:\\Windows\\Temp\\__empty_size_probe__' /L /S /NJH /NJS /NDL /NC /BYTES /NP /XJ /R:0 /W:0 2>&1 | Out-String\n    # robocopy summary line: Bytes : ...\n    $m = [regex]::Match(($out -join \"`n\"), 'Bytes\\s*:\\s*([\\d,]+)')\n    if (-not $m.Success) {\n      # alternate parse from last lines\n      $lines = (& robocopy $_.FullName NULL /L /S /NJH /NDL /NC /NS /NP /BYTES /XJ /R:0 /W:0 2>&1)\n      $byteLine = $lines | Where-Object { $_ -match '^\\s+Bytes\\s*:' } | Select-Object -Last 1\n      $gb = if ($byteLine -match '([\\d]+)\\s*$') { [math]::Round([int64]$Matches[1]/1GB,2) } else { '?' }\n    } else { $gb = [math]::Round([int64]($m.Groups[1].Value -replace ',','' )/1GB,2) }\n    [PSCustomObject]@{ Path=$_.Name; GB=$gb }\n  } else {\n    [PSCustomObject]@{ Path=$_.Name; GB=[math]::Round($_.Length/1GB,3) }\n  }\n} | Sort-Object { if ($_.GB -is [double]) { $_.GB } else { 0 } } -Descending | Format-Table -AutoSize"
+title: "Size Desktop folders via robocopy"
+status: failed   
+started_at: 2026-07-27T13:10:47.831Z
+running_for_ms: 608303   
+---
+=== DESKTOP TOP (approx via robocopy) ===
+
+Path                                              GB
+----                                              --
+CursorUserSetup-x64-3.13.10.exe                0.186
+The_Architect_s_Renaissance.pdf                0.022
+The_Architect_Renaissance.pdf                   0.02
+Athere_Titan_Sovereign_OS.pdf                  0.016
+Sovereign_Intelligence_Engineering.pdf         0.014
+The_Mythic_Axis.pdf                            0.013
+odin_lineforge_app _design.png                 0.002
+industrial_agentic_future.png                  0.001
+ChatGPT Image Jul 19, 2026, 12_23_18 PM.png    0.001
+Rack Runner BAR FOCUS.lnk                          0
+Office 6 Enterprise.lnk                            0
+desktop.ini                                        0
+WAKE Engine V6.lnk                                 0
+GitHub Copilot.lnk                                 0
+Green Rack Runner.lnk                              0
+GitHub.lnk                                         0
+Rack Runner Player Alerts.lnk                      0
+UserBenchmarkInstaller (1).exe                     0
+UserBenchmark.lnk                                  0
+UserBenchmarkInstaller (2).exe                     0
+UserBenchmarkInstaller.exe                         0
+UserBenchmarkInstaller (3).exe                     0
+Unified_Ram.txt                                    0
+START_TITAN.cmd                                    0
+Rack Runner TV.lnk                                 0
+START_TITAN_S24_WAKE.cmd                           0
+ubuntu_cluster_design.md                           0
+Tom's Tech Coach.lnk                               0
+Decentralize AI Hackathon by HackerNoon.lnk        0
+New folder                                         0
+Miss Vale Personnel Vault                          0
+Images - PNG Icons Designs                         0
+ODIN_LINEFORGE_WAR_ROOM                            0
+Odin v6                                            0
+New folder (2)                                     0
+Crave-It-Create-It                                 0
+athere-mesh                                        0
+assets                                             0
+Git-Commit-Hub                                     0
+Documents - PDFs Notes Reports                     0
+Data Reports - JSON TXT Logs                       0
+Programs - Apps Shortcuts Installers Scripts       0
+Athere Mesh Cursor - Hub Bound.lnk                 0
+Athere Mesh Codex - Hub Bound.lnk                  0
+WAKE_Registry                                      0
+Crave-It-Create-It-Cursor-V1-Build-Package.zip     0
+Crave It, I Create It.lnk                          0
+Athere Titan.lnk                                   0
+The Britt                                          0
+Screenshots                                        0
+rack-runner-spectator-host                         0
+WAKE_IP_ALL_OFFLOAD_20260717                       0
+WAKE Task Pattern                                  0
+ViralForge-Local                                   ?
+
+
+
+---
+exit_code: 1
+elapsed_ms: 608303
+ended_at: 2026-07-27T13:20:56.134Z
+---

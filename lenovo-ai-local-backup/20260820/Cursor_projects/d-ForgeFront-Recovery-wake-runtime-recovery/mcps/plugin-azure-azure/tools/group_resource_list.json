@@ -1,0 +1,29 @@
+{
+  "name": "group_resource_list",
+  "description": "List all resources in a resource group. This command retrieves all resources available\r\nin the specified resource group within the given subscription. Results include resource\r\nnames, IDs, types, and locations. The command returns a JSON object with a `resources`\r\narray containing these entries.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "resource-group": {
+        "type": "string",
+        "description": "The Azure resource group name."
+      },
+      "subscription": {
+        "type": "string",
+        "description": "The Azure subscription GUID identifier or display name. If not specified, the Azure CLI profile default subscription or AZURE_SUBSCRIPTION_ID environment variable will be used."
+      },
+      "tenant": {
+        "type": "string",
+        "description": "The Microsoft Entra ID tenant GUID identifier or display name."
+      }
+    },
+    "required": [
+      "resource-group"
+    ],
+    "additionalProperties": false
+  },
+  "plugin": "azure",
+  "marketplace": "cursor-public",
+  "pluginId": "6392",
+  "marketplaceId": "34"
+}

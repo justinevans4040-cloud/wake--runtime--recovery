@@ -1,0 +1,12 @@
+{
+  "name": "listTestFiles",
+  "description": "Lists all test files for a given set of directories.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

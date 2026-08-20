@@ -1,0 +1,29 @@
+---
+pid: 26772
+cwd: "C:\\Users\\justi"
+command: "# Broader source hunt - everything modified around Jul 24 when PWA was installed\n$since = Get-Date '2026-07-23'\n$paths = @(\"$env:USERPROFILE\\Desktop\",\"$env:USERPROFILE\\Documents\",\"$env:USERPROFILE\\Downloads\",\"$env:USERPROFILE\\AppData\\Local\\Temp\",\"C:\\Users\\justi\")\n# Look for vite.config / index.html mentioning crave near that date\nGet-ChildItem $env:USERPROFILE -Filter \"vite.config.*\" -Recurse -Depth 6 -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt (Get-Date '2026-07-01') } | Select-Object FullName, LastWriteTime\nWrite-Host \"====\"\nGet-ChildItem $env:USERPROFILE -Filter \"index.html\" -Recurse -Depth 5 -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt (Get-Date '2026-07-20') -and $_.FullName -notmatch 'node_modules|AppData\\\\Local\\\\Google|AppData\\\\Local\\\\Microsoft|AppData\\\\Roaming' } | ForEach-Object {\n  $t = Get-Content $_.FullName -Raw -ErrorAction SilentlyContinue\n  if ($t -match 'Crave|tamale|street corn|mobile kitchen|#trucks') { $_.FullName; 'MATCH' }\n  elseif ($_.LastWriteTime -gt (Get-Date '2026-07-23')) { \"$($_.FullName) | $($_.LastWriteTime)\" }\n} | Select-Object -First 40\n"
+started_at: 2026-07-25T03:43:43.198Z
+running_for_ms: 250385   
+---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-3a3f9eb5-46f8-451a-b2ec-d98f489e25bd.ps1:94 char:1
++ Get-ChildItem $env:USERPROFILE -Filter "vite.config.*" -Recurse -Dept ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+====
+C:\Users\justi\CrossDevice\Justin's S24+\storage\Recycle bin - Connected device\index.html | 07/23/2026 02:59:59
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-3a3f9eb5-46f8-451a-b2ec-d98f489e25bd.ps1:96 char:1
++ Get-ChildItem $env:USERPROFILE -Filter "index.html" -Recurse -Depth 5 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+---
+exit_code: 0
+elapsed_ms: 251533
+ended_at: 2026-07-25T03:47:54.731Z
+---

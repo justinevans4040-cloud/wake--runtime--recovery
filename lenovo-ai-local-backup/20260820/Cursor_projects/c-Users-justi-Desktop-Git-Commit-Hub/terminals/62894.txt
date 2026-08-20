@@ -1,0 +1,64 @@
+---
+pid: 26660
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"; python -c \"\nfrom odin_lineforge.ODIN_LINEFORGE_CORE import run_mlb_parlay_picks, next_mlb_parlay_picks\nr = run_mlb_parlay_picks(fast=True)\nprint('run', r.get('status'), 'picks', r.get('pick_count'), 'stamp', bool(r.get('odin_compile')), 'writer', (r.get('odin_compile') or {}).get('writer') or (r.get('odin_compile') or {}).get('preserved_through') or (r.get('odin_compile') or {}).get('attached_from'))\nn = next_mlb_parlay_picks(leg_count=3, another=True)\nprint('next', n.get('status'), 'picks', n.get('pick_count'), 'stamp', bool(n.get('odin_compile')))\n\"; powershell -NoProfile -ExecutionPolicy Bypass -File \".\\scripts\\hostile_completion_audit.ps1\"; powershell -NoProfile -ExecutionPolicy Bypass -File \".\\scripts\\odin_elite_product_audit.ps1\"; python \".\\scripts\\odin_diy_price_identity_check.py\"; python \".\\scripts\\odin_ask_odin_harness.py\""
+started_at: 2026-07-25T03:29:52.516Z
+running_for_ms: 60118    
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+run MLB_PARLAY_PICKS_READY picks 8 stamp True writer run_mlb_parlay_picks
+next MLB_PARLAY_PICKS_READY picks 1 stamp True
+========================================
+ODIN HOSTILE AUDIT: PASS
+========================================
+[PASS] no_orphan_compile - no odin_compile/odin_self_repair orphans
+[PASS] proof_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_DAILY_PICKS_PROOF_LATEST.json
+[PASS] proof_fresh - finished_at=2026-07-25T03:11:44+00:00 age_min=18.9 honest_empty=False
+[PASS] proof_steps - steps=[raven_watch,raven_odin_feed,odins_eye_board,forge_picks] missing=[]
+[PASS] picks_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_MLB_PARLAY_PICKS_LATEST.json
+[PASS] ready_true_with_zero_picks - ready=True pick_count=1
+[PASS] open_cards_query - open_cards=9
+[PASS] picks_compile_stamp - odin_compile present
+[PASS] ready_vs_open_cards - open_cards=9 or honest no-edge
+[PASS] free_odds_only - sources=ESPN Public Scoreboard|espn_pickcenter
+[PASS] audit_wall_clock - elapsed_s=0.5
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_HOSTILE_AUDIT_LATEST.json
+ODIN ELITE AUDIT: ELITE_LIVE exit=0
+[PASS] skill_hashes - ok
+[PASS] no_orphan_compile - ok
+[PASS] active_pregame_count_present - active_pregame_count=15
+[PASS] ready_lie - ready=True pick_count=1 status=MLB_PARLAY_PICKS_READY
+[PASS] open_cards_query - open_cards=9
+[PASS] free_odds_only - ok
+[PASS] paid_odds_flag - paid_odds_provider_enabled=0
+[PASS] research_hard_gate_absent - hits=0
+[PASS] caesars_product_path_absent - hits=0
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_ELITE_PRODUCT_AUDIT_LATEST.json
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"wrote": "C:\\Users\\justi\\Desktop\\ODIN_LINEFORGE_WAR_ROOM\\exports\\ODIN_DIY_PRICE_IDENTITY_LATEST.json", "status": "PASS", "checked": 62, "fail_count": 0, "slate_date": "2026-07-25"}
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"fails": [], "a1_head": "BOARD_3 \u2014 29.4% to cash\n  1. Boston Red Sox (-120) \u2014 75.4%\n  2. Minnesota Twins (-168) \u2014 73.8%\n  3. New York Mets (+135) \u2014 49.7%\nODIN: BOARD_3: 29.4% to cash. Clean ML stack. Edges hold across the slip. Higher cash % shape \u2014 one of the clea", "a2_head": "I will not invent book ticket prices, parlays, legs, teams, or lines. Use Forge Tickets / compiled picks priced on free PickCenter/SX board truth only."}
+
+---
+exit_code: 0
+elapsed_ms: 64115
+ended_at: 2026-07-25T03:30:56.631Z
+---

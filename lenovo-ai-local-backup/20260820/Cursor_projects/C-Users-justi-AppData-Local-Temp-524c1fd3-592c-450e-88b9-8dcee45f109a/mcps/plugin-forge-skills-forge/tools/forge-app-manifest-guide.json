@@ -1,0 +1,12 @@
+{
+  "name": "forge-app-manifest-guide",
+  "description": "Guide about properly configuring a Forge app manifest.yaml file. Agents MUST read this before making changes to the manifest.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

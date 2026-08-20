@@ -1,0 +1,73 @@
+{
+  "name": "list-connections",
+  "description": "List the active MongoDB connections and their connectionIds. Use this to find a connectionId established earlier.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "connections": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "connectionId": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "source": {
+              "type": "string",
+              "enum": [
+                "explicit",
+                "preconfigured"
+              ]
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "connected",
+                "connecting",
+                "disconnected",
+                "errored"
+              ]
+            },
+            "description": {
+              "type": "string"
+            },
+            "lastError": {
+              "type": "string"
+            },
+            "createdAt": {
+              "type": "string"
+            },
+            "lastUsedAt": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "connectionId",
+            "name",
+            "source",
+            "description",
+            "createdAt",
+            "lastUsedAt"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "connections"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

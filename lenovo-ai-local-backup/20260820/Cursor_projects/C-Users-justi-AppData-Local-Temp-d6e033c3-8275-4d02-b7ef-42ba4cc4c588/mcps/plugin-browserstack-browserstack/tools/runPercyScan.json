@@ -1,0 +1,34 @@
+{
+  "name": "runPercyScan",
+  "description": "Run a Percy visual test scan. Example prompts : Run this Percy build/scan. Never run percy scan/build without this tool",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "projectName": {
+        "type": "string",
+        "description": "The name of the project to run Percy on."
+      },
+      "percyRunCommand": {
+        "description": "The test command to run with Percy. Optional — the LLM should try to infer it first from project context.",
+        "type": "string"
+      },
+      "integrationType": {
+        "type": "string",
+        "enum": [
+          "web",
+          "automate"
+        ],
+        "description": "Specifies whether to integrate with Percy Web or Percy Automate. If not explicitly provided, prompt the user to select the desired integration type."
+      }
+    },
+    "required": [
+      "projectName",
+      "integrationType"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

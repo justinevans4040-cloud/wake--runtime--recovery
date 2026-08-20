@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/await.md",
+  "name": "svelte/await",
+  "description": "async data fetching, api calls, loading states, promises, error handling, lazy loading components, dynamic imports"
+}

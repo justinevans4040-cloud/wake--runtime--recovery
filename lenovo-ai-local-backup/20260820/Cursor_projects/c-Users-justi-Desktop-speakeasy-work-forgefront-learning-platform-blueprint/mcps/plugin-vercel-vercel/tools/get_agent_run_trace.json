@@ -1,0 +1,64 @@
+{
+  "name": "get_agent_run_trace",
+  "description": "Get the trace for a single Agent Run from an eve agent, including turns, messages, reasoning, tool calls, token usage, and tool input/output when available. Use this for debugging exact agent behavior in production.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      },
+      "projectId": {
+        "type": "string",
+        "description": "The project ID to get the deployment events for. Alternatively the project slug can be used.\nProject IDs start with \"prj_\".\nIf you do not know the project ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the projectId\n- Use the `list_projects` tool"
+      },
+      "runId": {
+        "type": "string",
+        "description": "The Agent Run ID to inspect."
+      },
+      "environment": {
+        "description": "Agent run environment, usually \"production\" or \"preview\". Defaults to \"production\".",
+        "type": "string"
+      },
+      "period": {
+        "description": "Preset time range. Ignored when both from and to are provided. Defaults to the dashboard endpoint default.",
+        "type": "string",
+        "enum": [
+          "5m",
+          "15m",
+          "1h",
+          "6h",
+          "12h",
+          "1d",
+          "3d",
+          "7d",
+          "14d",
+          "30d",
+          "90d"
+        ]
+      },
+      "from": {
+        "description": "Start time as ISO 8601, Unix seconds, Unix milliseconds, or a relative duration like \"12h\". Must be used with to.",
+        "type": "string"
+      },
+      "to": {
+        "description": "End time as ISO 8601, Unix seconds, Unix milliseconds, a relative duration like \"1h\", or \"now\". Must be used with from.",
+        "type": "string"
+      },
+      "maxFieldLength": {
+        "description": "Maximum length for individual string fields in the returned trace. Defaults to 8000; use 0 to disable truncation.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "teamId",
+      "projectId",
+      "runId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,15 @@
+---
+pid: 50928
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "Stop-Process -Id 46260 -Force -ErrorAction SilentlyContinue\nGet-CimInstance Win32_Process | Where-Object { $_.CommandLine -and $_.CommandLine -match 'OneDrive_1_6-29-2026' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }\nStart-Sleep -Seconds 1\nFormat-Volume -DriveLetter F -FileSystem NTFS -NewFileSystemLabel 'Justins vault' -Full -Force -Confirm:$false\ncmd /c \"dir F:\\ /a\""
+title: "Kill F: locks and format F: NTFS wipe all"
+status: failed   
+started_at: 2026-08-17T12:21:18.053Z
+running_for_ms: 45881    
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 45881
+ended_at: 2026-08-17T12:22:03.934Z
+---

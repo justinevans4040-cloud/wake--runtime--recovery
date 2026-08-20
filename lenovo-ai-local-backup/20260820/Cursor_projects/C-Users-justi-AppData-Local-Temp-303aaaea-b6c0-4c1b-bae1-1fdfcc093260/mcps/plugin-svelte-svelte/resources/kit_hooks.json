@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/hooks.md",
+  "name": "kit/hooks",
+  "description": "authentication, logging, error tracking, request interception, api proxying, custom routing, internationalization, database initialization, middleware logic, session management"
+}

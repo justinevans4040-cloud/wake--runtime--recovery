@@ -1,0 +1,29 @@
+---
+pid: 50284
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "$shot = @'\nimport { chromium } from \"@playwright/test\";\nimport fs from \"node:fs\";\n\nconst browser = await chromium.launch();\nconst page = await browser.newPage({ viewport: { width: 1440, height: 920 } });\nawait page.goto(\"http://127.0.0.1:5173/\");\nawait page.evaluate(async () => {\n  localStorage.clear();\n  await new Promise((r) => {\n    const req = indexedDB.deleteDatabase(\"forgefront-learner\");\n    req.onsuccess = () => r(null);\n    req.onerror = () => r(null);\n    req.onblocked = () => r(null);\n  });\n});\nawait page.reload();\nconst en = page.getByTestId(\"ff-locale-en\");\nif (await en.count()) await en.click();\nconst cta = page.getByTestId(\"ff-onboarding-cta\");\nif (await cta.count()) await cta.click();\nawait page.getByTestId(\"ff-nav-neural-networks\").click();\nawait page.waitForSelector('[data-testid^=\"ff-track-\"]');\nconst kinds = await page.locator('[data-testid^=\"ff-track-\"]').evaluateAll((els) =>\n  els.map((el) => el.getAttribute(\"data-testid\")),\n);\nconst imgs = await page.locator('[data-testid^=\"ff-track-\"] img, .track-art img').evaluateAll((els) =>\n  els.map((el) => el.getAttribute(\"src\")),\n);\nconst body = await page.locator(\"body\").innerText();\nconst banned = /not a school|no una escuela/i.test(body);\nawait page.screenshot({ path: \"examples/ai-ml/.hostile-neural-unique.png\", fullPage: true });\nconst terms = page.getByTestId(\"ff-nav-terms\");\nconst hasTerms = (await terms.count()) > 0;\nif (hasTerms) {\n  await terms.click();\n  await page.waitForSelector('[data-testid=\"ff-terms\"]');\n  await page.screenshot({ path: \"examples/ai-ml/.hostile-terms.png\", fullPage: true });\n}\nconsole.log(JSON.stringify({ kinds, uniqueKinds: [...new Set(kinds)], imgs, uniqueImgs: [...new Set(imgs.filter(Boolean))], banned, hasTerms, shot: fs.statSync(\"examples/ai-ml/.hostile-neural-unique.png\").size }, null, 2));\nawait browser.close();\n'@\n$shot | Set-Content -Encoding utf8 examples/ai-ml/scripts/_shot-neural.mjs\nnode examples/ai-ml/scripts/_shot-neural.mjs\nRemove-Item examples/ai-ml/scripts/_shot-neural.mjs\n"
+title: "Screenshot neural module unique track art"
+status: failed   
+started_at: 2026-08-12T12:03:10.951Z
+running_for_ms: 35362    
+---
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByTestId('ff-nav-neural-networks')
+
+    at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\scripts\_shot-neural.mjs:21:50 {
+  log: [ "  - waiting for getByTestId('ff-nav-neural-networks')" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.14.1
+
+---
+exit_code: 1
+elapsed_ms: 35362
+ended_at: 2026-08-12T12:03:46.313Z
+---

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://ai/subagent.md",
+  "name": "ai/subagent",
+  "description": "use title and path to estimate use case"
+}

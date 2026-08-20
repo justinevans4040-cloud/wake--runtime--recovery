@@ -1,0 +1,4 @@
+{
+  "name": "diagnose_scraping_approach",
+  "description": "Run a two-step diagnostic to discover the correct Bright Data product for a new website. Tries Web Unlocker first, then Browser API, then reports which succeeded."
+}

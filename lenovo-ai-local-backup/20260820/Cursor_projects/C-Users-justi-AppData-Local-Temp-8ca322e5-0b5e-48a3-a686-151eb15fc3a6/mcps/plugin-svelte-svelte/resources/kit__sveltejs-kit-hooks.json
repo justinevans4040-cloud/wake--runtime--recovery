@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/@sveltejs-kit-hooks.md",
+  "name": "kit/@sveltejs-kit-hooks",
+  "description": "middleware, request processing, authentication chains, logging, multiple hooks, request/response transformation"
+}

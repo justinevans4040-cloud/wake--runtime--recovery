@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/single-page-apps.md",
+  "name": "kit/single-page-apps",
+  "description": "spa mode, single-page apps, client-only rendering, static hosting, mobile app wrappers, no server-side logic, adapter-static setup, fallback pages"
+}

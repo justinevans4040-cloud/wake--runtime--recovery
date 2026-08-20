@@ -1,0 +1,48 @@
+---
+pid: 31312
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "$dest = 'D:\\LENOVO_C_OFFLOAD\\FROM_C'\nNew-Item -ItemType Directory -Force -Path $dest | Out-Null\n# Status file you can refresh\n$status = Join-Path $dest 'WATCH_ME.txt'\n@\"\nC -> D move destination\nOpened: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')\n\nWatch this folder fill up:\n  $dest\\Desktop\n  $dest\\GoogleDrive\n  $dest\\scoop\n  $dest\\Downloads\n  $dest\\toms-internet-guide\n\nC free GB: $([math]::Round((Get-PSDrive C).Free/1GB,2))\nD free GB: $([math]::Round((Get-PSDrive D).Free/1GB,2))\n\nRobocopy running:\n$((Get-CimInstance Win32_Process -Filter \"Name='Robocopy.exe'\" -EA SilentlyContinue | ForEach-Object { $_.CommandLine }) -join \"`n\")\n\"@ | Set-Content $status -Encoding UTF8\n# Open Explorer ON the dest (leave open — you asked to see it)\nexplorer.exe $dest\nexplorer.exe /select,$status\n# Also show free space in a one-shot notepad? skip — explorer is enough\nWrite-Host \"OPENED $dest\"\nGet-PSDrive C,D | Format-Table Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} -AutoSize\nGet-ChildItem $dest -EA SilentlyContinue | Select-Object Name, LastWriteTime\n# peek move script output\nGet-Content 'C:\\Users\\justi\\.cursor\\projects\\d-ForgeFront-Recovery-wake-runtime-recovery\\terminals\\140941.txt' -Tail 15 -EA SilentlyContinue\n"
+title: "Open Explorer on D: move destination"
+status: succeeded
+started_at: 2026-08-16T08:15:22.104Z
+running_for_ms: 151250   
+---
+OPENED D:\LENOVO_C_OFFLOAD\FROM_C
+
+Name FreeGB
+---- ------
+C     10.71
+D     36.85
+
+
+
+Name                LastWriteTime        
+----                -------------        
+Desktop             8/16/2026 12:03:16 AM
+GoogleDrive         8/16/2026 1:12:43 AM 
+scoop               8/16/2026 1:12:55 AM 
+Downloads           8/16/2026 1:13:00 AM 
+toms-internet-guide 8/16/2026 1:13:03 AM 
+WORKSPACE           8/16/2026 1:13:06 AM 
+WATCH_ME.txt        8/16/2026 1:17:32 AM 
+  Started : Sunday, August 16, 2026 1:13:13 AM
+   Source : C:\Users\justi\Desktop\
+     Dest = D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /XJ /MT:8 /R:0 /W:0 
+
+------------------------------------------------------------------------------
+
+2026/08/16 01:13:33 ERROR 2 (0x00000002) Copying File C:\Users\justi\Desktop\OneDrive_1_6-29-2026.zip
+The system cannot find the file specified.
+
+
+ERROR: RETRY LIMIT EXCEEDED.
+
+---
+exit_code: 0
+elapsed_ms: 151250
+ended_at: 2026-08-16T08:17:53.354Z
+---

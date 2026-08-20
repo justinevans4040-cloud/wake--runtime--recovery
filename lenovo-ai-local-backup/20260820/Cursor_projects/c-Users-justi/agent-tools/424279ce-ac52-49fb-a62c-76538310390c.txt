@@ -1,0 +1,997 @@
+## 2 Gen p15T and 2 Gen v15P ThinkPad Guide User
+
+first this Read
+
+the understand and read you that ensure ,supports it product the and documentation this using Before 
+:following 
+Guide Warranty and Safety• 
+Guide Setup• 
+Notices Compliance and Safety Generic• 
+(2022 August (Edition Second 
+2022. Lenovo Copyright© 
+Services General a to pursuant delivered is software or data If :NOTICE RIGHTS RESTRICTED AND LIMITED 
+-05925.F35 
+
+GS .No Contract in forth set restrictions to subject is disclosure or ,reproduction ,use ,contract” GSA “Administration
+
+### Contents
+
+iii . . . . . . . . documentation this About
+
+##### 1 . . . . .computer your Meet 1. Chapter
+
+1 . . . . . . . . . . . . . . . . . . view Front 
+3 . . . . . . . . . . . . . . . . . . view Side 
+4 . . . . . . . . . . . . . . . . . view Bottom 
+4 . . . . . . . . . . . . . . . . . . view Rear 
+5 . . . . . . . . . . . . . . . . Specifications 
+5 . . . . . . . . . . . . .specifications USB 
+
+your with started Get 2. Chapter
+
+7 . . . . . . . . . . . . . . . . .computer 
+7 . . . . . . . . . . desktop your with started Get 
+7 . . . . . . . . . . . . . . . networks Manage 
+7 . . . . . . . . . .networks Fi-Wi to Connect 
+8 . . . . . . . . . . . . . . mode Airplane 
+8 . . . . . . . . . . . computer your with Interact 
+8 . . . . . . . . . . . . . . camera the Use 
+8 . . . . . . . . . shortcuts keyboard the Use 
+9 . . . . . . device pointing TrackPoint the Use 
+10 . . . . . . . . . . . . trackpad the Use 
+selected for (screen touch-multi the Use 
+11 . . . . . . . . . . . . . . . . (models 
+12 . . . . . . . display external an to Connect 
+
+##### 15 . . computer your Explore 3. Chapter
+
+15 . . . . . . . feature Cooling Intelligent the Use 
+15 . . . . . . . . . . . . . plan power the Set 
+15 . . . . . device enabled-Bluetooth a to Connect 
+for (Fedora in drivers proprietary Nvidia Enabling 
+16 . . . . . . . . . . . . . . (models selected 
+16 . . . . . . . . . . . . . . options Purchase 
+computer your Secure 4. Chapter 
+17 . . . . . . . . . . . . information and 
+17 . . . . . . . . . . . . . computer the Lock 
+17 . . (models selected for (reader fingerprint the Use 
+18 . . . . . . . . . . . . . . . passwords Use 
+18 . . . . . . . . . . . . . types Password 
+19 . . . . password a remove and ,change ,Set 
+selected for (function Protection Loss Power Use 
+20 . . . . . . . . . . . . . . . . . . (models 
+
+advanced Configure 5. Chapter
+
+21 . . . . . . . . . . . . . . . . .settings 
+21 . . . . . . . . . . . . . . . . . BIOS UEFI 
+21 . . . . . . . . . . . . BIOS UEFI is What 
+21 . . . . . . . . .menu BIOS UEFI the Enter 
+21 . . . . . interface BIOS UEFI the in Navigate 
+21 . . . . . . . sequence startup the Change 
+22 . . . . . . . .time and date system the Set 
+22 . . . . . . . . . . . . BIOS UEFI Update 
+
+##### 23 . . . . . replacement CRU 6. Chapter
+
+23 . . . . . . . . . . . . . . . . . . list CRU 
+23 . . . . . . . . . . .battery in-built the Disable 
+24 . . . . . . . . . . . . . . . CRU a Replace 
+24 . . . . . . . . . . . assembly cover Base 
+25 . . . (models selected for (card WAN Wireless 
+26 . . . . . . . . . . . . . module Memory 
+27 . . . . . . . . . . . drive state-solid .2M 
+29 . . . . . . . . . . . . . . . Keyboard 
+
+##### 35 . . . . . support and Help 7. Chapter
+
+35 . . . . . . . . . . questions asked Frequently 
+36 . . . . . . . . . . . . . . . messages Error 
+37 . . . . . . . . . . . . . . . . errors Beep 
+38 . . . . . . . . . . . . . resources help-Self 
+39 . . . . . . . . . . . . . . . . Lenovo Call 
+39 . . . . . . . . Lenovo contact you Before 
+40 . . . . . . Center Support Customer Lenovo 
+41 . . . . . . . . . .services additional Purchase 
+
+##### Compliance .A Appendix
+
+43 . . . . . . . . . . . . . . .information and Notices .B Appendix
+
+45 . . . . . . . . . . . . . . .trademarks
+
+i 2022 Lenovo Copyright©
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad ii documentation this About
+
+.product your from different look might documentation this in Illustrations• 
+interface user and ,programs software ,features ,accessories optional some ,model the on Depending• 
+.computer your to applicable be not might instructions 
+://https to go ,documentation latest the get To .notice without change to subject is content Documentation• 
+.com.lenovo.pcsupport 
+
+iii 2022 Lenovo Copyright©
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad iv computer your Meet 1. Chapter
+
+##### view Front
+
+Description Item *shutter privacy Webcam* Camera /* camera Infrared *screen Touch* Microphone stick pointing® TrackPoint button Power
+
+Trackpad reader Fingerprint
+
+Speaker buttons TrackPoint
+
+##### view Side
+
+Description Item connector) 4™ Thunderbolt® (C-USB connector Power connector Audio* reader card Smart
+
+1 Gen connector 3.2 USB reader card SD connector Ethernet 1 Gen connector 3.2 USB on Always
+
+slot lock-Security models selected for*
+
+3 computer your Meet 1. Chapter view Bottom
+
+:CAUTION 
+area bottom its with surface flat and hard a on placed be should it ,operating is computer the When 
+the of temperature the ,conditions operating normal Under .skin bare s’user with contact in not 
+such but 62368-1, IEC in defined as range acceptable an within remain will surface bottom 
+for touched directly if user the to harm or discomfort cause to enough high be still can temperatures 
+with contact direct prolonged avoid users that recommended is it ,such As .time a at minute one over 
+.computer the of bottom the 
+
+##### view Rear
+
+| Item | Description |
+| --- | --- |
+| | hole reset-Emergency hole drainage Keyboard |
+| :CAUTION area bottom its with surface flat and hard a on placed be should it ,operating is computer the When the of temperature the ,conditions operating normal Under .skin bare s’user with contact in not such but 62368-1, IEC in defined as range acceptable an within remain will surface bottom for touched directly if user the to harm or discomfort cause to enough high be still can temperatures with contact direct prolonged avoid users that recommended is it ,such As .time a at minute one over .computer the of bottom the view Rear | |
+| Item | Description |
+| | *tray card-SIM-Nano |
+
+##### Specifications
+
+.product by search and com.lenovo.psref://https to go ,computer your of specifications detailed For module memory line-in dual outline small) 4DDR (4 rate data Double ,slots Two Memory total in GB 64 to up ,each for GB 32 to up ,)SODIMM( total in TB 4 to up ,each for TB 2 to up ,drive state-solid .2M 2280 ,slots Two device Storage Premium Audio Dolby Audio
+
+Display
+
+technology) IPS (Switching Plane-In with display Color• 
+16:9 :ratio Display• 
+pixels 2160 x 3840 or pixels 1080 x 1920 :resolution Display• 
+*technology touch-Multi• 
+
+features Security *authentication Face• reader Fingerprint• *Guard Privacy Glance• *Alert Privacy Glance• *(TPM (Module Platform Trusted• features Wireless
+
+Bluetooth• 
+*(model WAN wireless on (GPS• 
+LAN Wireless• 
+*WAN Wireless• 
+carriers service mobile authorized by provided is service cellular G4 The :Note 
+service a from plan cellular a have must You .regions or countries some in 
+by vary might plan data cellular The .network cellular the to connect to carrier 
+.location 
+
+models selected for* specifications USB
+
+.computer your on available be not might connectors USB some ,model the on Depending :Note
+
+5 computer your Meet 1. Chapter
+
+| name Connector | | Description |
+| --- | --- | --- |
+| | 1 Gen connector 3.2 USB | USB ,keyboard USB a as such ,devices compatible-USB Connect .printer USB or ,device storage USB ,mouse |
+| | connector) 4 Thunderbolt (C-USB | and voltage output the with devices compatible C-USB Charge• :display external an to Connect• computer your expand help to accessories C-USB to Connect• |
+| rate transfer USB on Statement file ,devices peripheral and host the of capability processing the as such factors many on Depending transfer actual the ,environments operating and configuration system to related factors other and ,attributes listed rate data the than slower be will and vary will device this on connectors USB various the using rate .device corresponding each for below | | |
+| device USB | | (s/Gbit (rate Data |
+| 5 1 Gen 3.1 / 1 Gen 3.2 | | |
+| 2 Gen 3.1 / 2 Gen 3.2 | | 10 |
+| 2 × 2 Gen 3.2 | | 20 |
+| 3 Thunderbolt | | 40 |
+| 4 Thunderbolt | | 40 |
+
+| name Connector | Description |
+| --- | --- |
+| | USB ,keyboard USB a as such ,devices compatible-USB Connect .printer USB or ,device storage USB ,mouse |
+| | and voltage output the with devices compatible C-USB Charge• .A 3 and V 5 of current :display external an to Connect• Hz 60 ,pixels 1200 x 1920 to up :VGA to C-USB– Hz 60 ,pixels 3200 x 5120 to up :DP to C-USB– computer your expand help to accessories C-USB to Connect• ://https to go ,accessories C-USB purchase To .functionality .accessories/com.lenovo.www |
+| file ,devices peripheral and host the of capability processing the as such factors many on Depending transfer actual the ,environments operating and configuration system to related factors other and ,attributes listed rate data the than slower be will and vary will device this on connectors USB various the using rate | |
+| device USB | (s/Gbit (rate Data |
+| 5 1 Gen 3.1 / 1 Gen 3.2 | |
+| 2 Gen 3.1 / 2 Gen 3.2 | 10 |
+| 2 × 2 Gen 3.2 | 20 |
+| 3 Thunderbolt | 40 |
+| 4 Thunderbolt | 40 |
+
+rate transfer USB on Statement .device corresponding each for below
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 6 computer your with started Get 2. Chapter desktop your with started Get
+
+app an Launch 
+the in type and left top the on menu Activities the open or) logo Windows the with (key super the Use• 
+.launch to want you application the of name 
+opening after menu the see can you ,system operating Fedora the For (menu" application show "the Click• 
+.launch to want you application the of name the in type and left lower the on) menu Activities 
+settings Launch 
+.Settings on click and right top the on arrow menu system the Select 
+support Get 
+/lts/com.ubuntu.help://https at site documentation Ubuntu the see ,system operating Ubuntu the For• 
+.html.index/help-ubuntu 
+_Fedora/wiki/org.fedoraproject://https at wiki project Fedora the see ,system operating Fedora the For• 
+.Wiki_Project 
+using on Details .use to easy and simple be to designed is and default by installed is desktop Gnome The• 
+/.users/org.gnome.help://https at online or application Help the launching by available are Gnome 
+
+##### networks Manage
+
+.network wireless or wired a through world the to connect you helps computer Your
+
+##### networks Fi-Wi to Connect
+
+.displayed is networks wireless available of list A .right top the on arrow menu system the Click 1.
+
+7 2022 Lenovo Copyright© .needed if ,information required Provide .connection for available network a Select 2.
+
+##### mode Airplane
+
+.disabled are features wireless all ,enabled is mode Airplane the When 
+:mode Airplane the disable or enable To 
+.Settings choose and) right top (down drop menu system the Use 1. 
+.option Fi-Wi the Click 2. 
+.switch mode Airplane the off turn or on Turn 3. 
+
+computer your with Interact .screen the navigate to ways various you provides computer Your
+
+##### camera the Use
+
+on is camera the to next indicator The .application Cheese the using by videos record or pictures Take• 
+.use in is camera the when 
+starts camera the ,conference video and ,chatting video ,photographing support that apps other use you If• 
+.app the from feature required-camera the enable you when automatically 
+gray see you if selected is mode camera regular the sure Make .Linux in limited currently is function IR :Note 
+.lines 
+
+shortcuts keyboard the Use .effectively and easily more work you help keyboard the on keys special The
+
+| | speakers disable / Enable |
+| --- | --- |
+| | volume Decrease |
+| | volume Increase |
+| | microphones disable / Enable |
+| | display Darken |
+| | display Brighten |
+| | displays external Manage |
+| | wireless disable / Enable |
+| | of function standard or key each on icon an as printed function special the Invoke .keys function 12F–1F function standard :on indicator FnLock function special :off indicator FnLock |
+| backlight keyboard Toggle* Spacebar+Fn | |
+| B+Fn | operation Break |
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 8 contents Scroll K+Fn operation Pause P+Fn request system Send S+Fn
+
+| K+Fn | contents Scroll |
+| --- | --- |
+| P+Fn | operation Pause |
+| S+Fn | request system Send |
+| | mode sleep Enter .button power the or Fn press ,computer the up wake To |
+| key arrow Left+Fn | beginning to Go |
+| key arrow Right+Fn | end to Go |
+
++4Fn
+
+models selected for*
+
+##### device pointing TrackPoint the Use
+
+as such ,mouse traditional a of functions the all perform to you enables device pointing TrackPoint The 
+.scrolling and ,clicking ,pointing 
+device pointing TrackPoint the Use 
+stick Pointing 1. 
+direction any in cap nonslip stick-pointing the to pressure apply to finger middle or finger index your Use 
+not does itself stick pointing the but accordingly moves screen the on pointer The .keyboard the to parallel 
+.moves pointer the faster the ,applied pressure the higher The .move 
+button click-Left 2. 
+.item an open or select to Press 
+button click-Right 3. 
+.menu shortcut a display to Press 
+button Middle 4. 
+
+9 computer your with started Get 2. Chapter
+
+or vertical the in stick pointing the to pressure applying while button middle dotted the hold and Press 
+.apps or ,site Web ,document the through scroll can you ,Then .direction horizontal 
+cap nonslip stick-pointing the Replace 
+. a grooves has cap new the that Ensure :Note 
+
+##### trackpad the Use
+
+perform to trackpad the use can You .movement and touch finger to sensitive is surface trackpad entire The trackpad the of surface the on Tap .mouse traditional a of functions scrolling and ,clicking ,pointing the all .action click-right the perform to fingers two with ,action click-left the perform to finger one with gestures touch the Use
+
+Tap 
+an open or select to finger one with trackpad the on anywhere Tap 
+.item 
+tap finger-Two 
+shortcut a display to fingers two with trackpad the on anywhere Tap 
+.menu 
+
+scroll finger-Two or vertical the in them move and trackpad the on fingers two Put the through scroll to you enables action This .direction horizontal .apps or ,site Web ,document
+
+out zoom finger-Two 
+to together closer them move and trackpad the on fingers two Put 
+.out zoom 
+in zoom finger-Two 
+zoom to apart farther them move and trackpad the on fingers two Put 
+.in 
+:Notes 
+.apart slightly fingers your position you that ensure ,fingers more or two using When• 
+.device pointing TrackPoint the from done was action last the if available not are gestures Some• 
+.apps certain using are you when available only are gestures Some• 
+trackpad the wipe gently ,Then .first computer the off turn ,oil with stained is surface trackpad the If• 
+.cleaner computer or water lukewarm with moistened cloth free-lint and soft a with surface 
+
+.device pointing the of information help the see ,gestures more For (models selected for (screen touch-multi the Use
+
+touch simple with screen the navigate can you ,function touch-multi the supports display computer your If 
+.gestures 
+.use you app the on depending available be not might gestures Some :Note 
+once Tap 
+.item or app an Open :menu Start the From• 
+.item or app an Select :desktop the From• 
+and ,Save ,Copy as such action an Perform :app open an In• 
+.app the on depending ,Delete 
+
+quickly twice Tap .desktop the from item or app an Open
+
+11 computer your with started Get 2. Chapter hold and Tap .menu shortcut a Open
+
+Slide .photos and ,pages ,lists as such ,items through Scroll want you location the to item an Drag .object an Move
+
+together closer fingers two Move .out Zoom
+
+apart farther fingers two Move .in Zoom
+
+Tips 
+.screen touch-multi the cleaning before computer the off Turn• 
+the from dust or fingerprints remove to cotton absorbent of piece a or cloth free-lint and ,soft ,dry a Use• 
+.cloth the to solvents apply not Do .screen touch-multi 
+any place or pressure apply not Do .film plastic a with covered panel glass a is screen touch-multi The• 
+.malfunction to it cause or panel touch the damage might which ,screen the on object metallic 
+.screen the on input for objects inanimate or ,fingers gloved ,fingernails use not Do• 
+.discrepancy a avoid to input finger the of accuracy the calibrate Regularly• 
+
+##### display external an to Connect
+
+.workspace your expand or presentations give to monitor a or projector a to computer your Connect
+
+display wired a to Connect 
+.computer your on connector video appropriate an to display external the Connect 1. 
+.outlet electrical an to display external the Connect 2. 
+.display external the on Turn 3. 
+click then and ,desktop the on area blank a click-right ,display external the detect cannot computer your If 
+.settings Display 
+mode display the Set 
+.preference your of mode display a select then and or Press 
+settings display Change 
+.settings Display select and desktop the on area blank a click-Right 1. 
+.configure to want you that display the Select 2. 
+.preference your of settings display Change 3. 
+can you ,example For .display external the and display computer the both for settings the change can You 
+the change can also You .display secondary the is one which and display main the is one which define 
+.orientation and resolution 
+screen the of part only ,display external the than display computer the for resolution higher a set you If :Note 
+.display external the on displayed be can 
+
+13 computer your with started Get 2. Chapter
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 14 computer your Explore 3. Chapter feature Cooling Intelligent the Use
+
+:modes three following the in work to computer your enables feature Cooling Intelligent The 
+speed fan and performance balanced :mode Balanced• 
+speed fan normal and performance better :mode Performance• 
+speed fan higher and performance best the :mode performance-Ultra• 
+:mode preferred the to switch to following the do ,default by mode performance in up starts computer Your 
+.mode balanced to switch to L+Fn Press• 
+.mode performance to switch to M+Fn Press• 
+.mode performance-ultra to switch to H+Fn Press• 
+
+##### plan power the Set
+
+have computers your when effect takes plan power following the ,computers compliant® STAR ENERGY For 
+:duration specified a for idle been 
+(power ac into plugged when (plan power Default 1. Table 
+
+minutes 5 After :display the off Turn• minutes 20 After :sleep to computer the Put•
+
+:saving power and performance between balance best the achieve to plan power the reset To .Settings Power select and box down drop menu system the in symbol battery the on Click 1. .preference your of plan power a customize or Choose 2.
+
+##### device enabled-Bluetooth a to Connect
+
+a ,mouse a ,keyboard a as such ,computer your to devices enabled-Bluetooth of types all connect can You 
+at ,)feet 33 (meters 10 devices the place ,successful is connection the ensure To .speakers or ,smartphone 
+.computer the from ,most 
+.computer the on Bluetooth on Turn 1. 
+.Settings choose and) right top (down drop menu system the Click• 
+.top the at button toggle the with Bluetooth enable and menu Bluetooth the Choose• 
+.list Devices the in shown be will devices discoverable Any 2. 
+.instructions screen-on the follow then and ,device Bluetooth a Select 3. 
+are devices two the if time next the connect automatically will computer and device enabled-Bluetooth Your 
+control remote or transfer data for Bluetooth use can You .on turned Bluetooth with other each of range in 
+.communication and 
+
+##### 15 2022 Lenovo Copyright© (models selected for (Fedora in drivers proprietary Nvidia Enabling
+
+take to you enable will that drivers proprietary Nvidia The .card Nvidia an with come might computer Your 
+.Fedora with default by installed not are functionality graphics new and benefits performance of advantage 
+:drivers proprietary the enable To 
+.utility Software the Launch 1. 
+.Repositories Software choose box selection right top the From 2. 
+.repositories party third Enable 3. 
+Repositories Software the close and Driver Nvidia ➙ Nonfree ➙ Fedora for Fusion RPM Enable 4. 
+.window 
+.cache software the refresh to left top the on arrow curved the on click and tab updates the to Go 5. 
+.again utility Software the launch and machine the Reboot 
+.tab Drivers Hardware the choose and right bottom the on ons-Add Select 6. 
+.Driver Graphics Linux NVIDIA Select 7. 
+.minutes few a take can This .complete to installation the for wait and Install Select 8. 
+.utility settings-nvidia the using running are drivers Nvidia confirm and Reboot 9. 
+
+##### options Purchase
+
+your of capabilities the expand help to upgrades and accessories hardware of number a has Lenovo 
+docking or replicators port ,cards network ,devices storage ,modules memory include Options .computer 
+.more and ,mice ,keyboards ,adapters power ,batteries ,stations 
+.accessories/com.lenovo.www://https to go ,Lenovo at shop To 
+
+#### Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 16 information and computer your Secure 4. Chapter
+
+##### computer the Lock
+
+.lock cable security compatible a through fixtures other or ,table ,desk a to computer your Lock using standards lock® MiniSaver Kensington the to conform that locks cable supports slot The :Note TMbar-T rotating a use that locks cable of types other use to attempt not Do .technology locking™ Cleat and device locking the implementing and ,selecting ,evaluating for responsible are You .mechanism locking or ,quality ,function the about warranties or ,judgments ,comments no makes Lenovo .feature security from available are product your for locks Cable .feature security and device locking the of performance /.com.lenovoquickpick.www://https at Lenovo
+
+##### (models selected for (reader fingerprint the Use
+
+,enrollment After .fingerprints your enroll to it use can you ,reader fingerprint a with comes computer your If 
+.system the to in log to reader fingerprint the on finger your tap can you 
+fingerprints your Enroll 
+screen-on the follow ,Then .Login Fingerprint ➙ Users ➙ Settings click then and menu system the Open 
+.enrollment the finish to instructions 
+is It .automatically password user the with associated are fingerprints the ,enrollment the During 
+.fingers your to injuries any of case in fingerprint one than more enroll you that recommended 
+
+fingerprint your with in Log
+
+reader fingerprint the Maintain :not do ,correctly works reader fingerprint the that ensure To .hard anything with reader the of surface the Scratch• .finger injured or ,wrinkled ,dirty ,wet a with reader the touch or Use•
+
+##### passwords Use
+
+Basic (BIOS) Interface Firmware Extensible Unified (UEFI in passwords of types introduces section This .password a remove and ,change ,set to how and) System Output/Input
+
+##### types Password
+
+NVMe or ,password management system ,password supervisor ,password on-power a set can You 
+to prompted not are you ,However .computer your to access unauthorized prevent to BIOS UEFI in password 
+.mode sleep from resumes computer your when password BIOS UEFI any enter 
+password on-Power 
+Enter .computer the on turn you when screen the on displayed is window a ,password on-power a set you If 
+.computer the use to password correct the 
+password Supervisor 
+UEFI the entering When .BIOS UEFI in stored information system the protects password supervisor The 
+to Enter press can also You .prompted window the in password supervisor correct the enter ,menu BIOS 
+UEFI in options configuration system the of most change cannot you ,However .prompt password the skip 
+.BIOS 
+password supervisor the use can you ,password on-power and password supervisor the both set have you If 
+.password on-power the overrides password supervisor The .on it turn you when computer your access to 
+password management System 
+a like BIOS UEFI in stored information system the protect also can password management system The 
+set be can password management system The .default by authority lower has it but ,password supervisor 
+.menu BIOS UEFI the through 
+password supervisor the as authority same the have to password management system the enable can You 
+through password management system the of authority the customize To .features related security control to 
+:menu BIOS UEFI the 
+21. page on” menu BIOS UEFI the Enter “See .menu BIOS UEFI the Enter 1. 
+
+a if password supervisor correct the enter ,password the enter to prompted are you When :Note supervisor no if password management system correct the enter or ,set been has password supervisor .steps following the in configurations the change cannot you ,Otherwise .set been has password .Control Access Password Management System ➙ Password ➙ Security Select 2. .instructions screen-on the Follow 3. supervisor the ,password management system the and password supervisor the both set have you If management system the both set have you If .password management system the overrides password on-power the overrides password management system the ,password on-power the and password .password passwords NVMe NVMe an When .drive storage the on data the to access unauthorized prevents password NVMe The .drive storage the access to try you time each password correct a type to prompted are you ,set is password Password Single• and files access to password NVMe user the enter must user the ,set is password NVMe Single a When .drive storage the on applications (Admin + User (Password Dual• to administrator the enables It .administrator system a by used and set is password NVMe admin The administrator The .network same the in connected computer any or system a in drive storage any access can computer the of user The .network the in computer each for password NVMe user a assign also can NVMe user the remove can administrator the only but ,desired as password NVMe user the change .password and password NVMe admin the between switch to 1F press ,password NVMe an enter to prompted When .password NVMe user :situations following the in available not is password NVMe The :Notes software management Opal TCG a and drive storage compliant-Opal) TCG (Group Computing Trusted A• .activated is program software management Opal TCG the and ,computer the in installed are program .system operating Windows the with preinstalled computer the in installed is drive storage eDrive An•
+
+##### password a remove and ,change ,Set
+
+.instructions these print ,start you Before 
+.menu BIOS UEFI the enter to 1F press ,displayed is screen logo the When .computer the Restart 1. 
+.keys arrow the using by Password ➙ Security Select 2. 
+a remove or ,change ,set to instructions screen-on the follow ,Then .type password the Select 3. 
+.password 
+,passwords your of any forget you If .place safe a in them store and passwords your all record should You 
+.warranty under covered not are required actions repair potential any 
+password on-power your forget you if do to What 
+:password on-power the remove to following the do ,password on-power your forget you If 
+:it remember and password supervisor a set have you If• 
+1.F press immediately ,displayed is screen logo the When .computer the Restart 1. 
+.menu BIOS UEFI the enter to password supervisor the Type 2. 
+.keys arrow the using by Password On-Power ➙ Password ➙ Security Select 3. 
+
+19 information and computer your Secure 4. Chapter
+
+Enter the leave ,Then .field Password Current Enter the in password supervisor current the Type 4. 
+.twice Enter press and ,blank field Password New 
+.Enter press ,window saved been have Changes the In 5. 
+.menu BIOS UEFI the exit and changes save to 10F Press 6. 
+the have to provider service authorized Lenovo a contact ,password supervisor a set not have you If• 
+.removed password on-power 
+password NVMe your forget you if do to What 
+Dual (passwords NVMe admin and user both or) password Single (password NVMe your forget you If 
+a contact can You .drive storage the from data recover or passwords your reset cannot Lenovo ,)password 
+and parts for charged be will fee A .replaced drive storage the have to provider service authorized Lenovo 
+purchase to Lenovo contact also can you ,)Unit Replaceable Customer (CRU a is drive storage the If .service 
+the and CRU a is drive storage the whether check To .yourself by one old the replace to drive storage new a 
+23. page on” list CRU “see ,procedure replacement relevant 
+password supervisor your forget you if do to What 
+to have You .password the remove to procedure service no is there ,password supervisor your forget you If 
+for charged be will fee A .replaced board system the have to provider service authorized Lenovo a contact 
+.service and parts 
+password management system your forget you if do to What 
+management system the remove to following the do ,password management system your forget you If 
+:password 
+:it remember and password supervisor a set have you If• 
+1.F press immediately ,displayed is screen logo the When .computer the Restart 1. 
+.menu BIOS UEFI the enter to password supervisor the Type 2. 
+.keys arrow the using by Password Management System ➙ Password ➙ Security Select 3. 
+Enter the leave ,Then .field Password Current Enter the in password supervisor current the Type 4. 
+.twice Enter press and ,blank field Password New 
+.Enter press ,window saved been have Changes the In 5. 
+.menu BIOS UEFI the exit and changes save to 10F Press 6. 
+the have to provider service authorized Lenovo a contact ,password supervisor a set not have you If• 
+.removed password management system 
+
+##### (models selected for (function Protection Loss Power Use
+
+state-solid .2M the ,drive state-solid .2M) express Memory Volatile-Non (NVMe an with shipped models For 
+On .damage or loss data avoid to function) Protection Loss Power (PLP unique-Lenovo the features drive 
+by computer your down shut to have might you and responding not is computer your ,occasions rare very 
+key enables function PLP the ,case this In .seconds seven about for button power the holding and pressing 
+any in saved is data all that guarantee no is there ,However .timely saved be to computer your of data 
+:drive state-solid .2M your of type the check To .situation 
+diagnostics Lenovo the enter to 10F press ,displayed is screen logo the When .computer the Restart 1. 
+.window 
+.keys arrow the using STORAGE ➙ INFORMATION SYSTEM select ,tab TOOLS the On 2. 
+.information the check to section Type Device the Locate 3. 
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 20 settings advanced Configure 5. Chapter
+
+##### BIOS UEFI
+
+.BIOS UEFI in perform can you operations the and BIOS UEFI is what introduces section This
+
+##### BIOS UEFI is What
+
+initializes BIOS UEFI .on turned is computer the when runs computer the that program first the is BIOS UEFI a with comes computer Your .programs other and system operating the loads and components hardware the .settings BIOS UEFI change can you which with program setup
+
+##### menu BIOS UEFI the Enter
+
+.menu BIOS UEFI the enter to 1F press ,displayed is screen logo the When .computer the Restart can also You .prompted when password correct the enter ,password supervisor the set have you If :Note the change cannot you ,However .menu BIOS UEFI the enter and prompt password the skip to Enter press .password supervisor the by protected are that configurations system
+
+##### interface BIOS UEFI the in Navigate
+
+the of change Improper .boldface in you for optimized already are configurations default The :Attention 
+.results unexpected cause might configurations 
+:keys following the pressing by interface BIOS UEFI the in navigate can You 
+Help General 1:F• 
+Defaults Setup 9:F• 
+Exit and Save 10:F• 
+order priority boot Change 6:F / 5F• 
+page Scroll / Select :PgDn / PgUp or• ↑↓ 
+focus keyboard Move :• ← → 
+dialog Close / Back :Esc• 
+submenu Open / Select :Enter• 
+
+##### sequence startup the Change
+
+1.F press ,displayed is screen logo the When .computer the Restart 1. .displayed is list order device default The .Enter press ,Then .Boot ➙ Startup Select 2. operating the or devices any from start cannot computer the if displayed is device bootable No :Note .found be cannot system .desired as sequence startup the Set 3. .exit and changes the save to 10F Press 4. :temporarily sequence startup the change To 12.F press ,displayed is screen logo the When .computer the Restart 1. .Enter press and from start to computer the want you that device the Select 2.
+
+##### time and date system the Set
+
+1.F press ,displayed is screen logo the When .computer the Restart 1. 
+.desired as time and date system the set and Time/Date Select 2. 
+.exit and changes save to 10F Press 3. 
+
+##### BIOS UEFI Update
+
+UEFI update to need might you ,component hardware or ,driver device ,program new a install you When 
+.BIOS 
+:methods following the of one by package update BIOS UEFI latest the install and Download 
+.updates firmware for LVFS check to utility software or fwupdmgr the Use• 
+screen-on the follow ,Then .computer your for entry the select and com.lenovo.pcsupport://https to Go• 
+.package update BIOS UEFI latest the install and download to instructions 
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 22 replacement CRU 6. Chapter
+
+The .customer the by replaced or upgraded be can that parts are) CRUs (Units Replaceable Customer 
+:CRUs of types following the contain computers 
+by or themselves customer by easily replaced or installed be can that parts to Refer :CRUs service-Self• 
+.cost additional an at technicians service trained 
+skill greater a with customers by replaced or installed be can that parts to Refer :CRUs service-Optional• 
+of type the under parts the replace or install to service provide also can technicians service Trained .level 
+.machine s’customer the for designated warranty 
+replacement and information CRU .you to CRU the ship will Lenovo ,CRU a installing on intend you If 
+You .request upon time any at Lenovo from available are and product your with shipped are instructions 
+return) 1 (:required is return When .CRU the by replaced is that part defective the return to required be might 
+you) 2 (and; CRU replacement the with included be will container a and ,label shipping prepaid a ,instructions 
+(30) thirty within CRU defective the receive not does Lenovo if CRU replacement the for charged be might 
+Warranty Limited Lenovo the see ,details full For .CRU replacement the of receipt your of days 
+02._llw/warranty/com.lenovo.www://https at documentation 
+
+##### list CRU
+
+.computer your of CRUs of list a is following The 
+CRUs service-Self 
+adapter power ac• 
+cord Power• 
+Keyboard• 
+*tray card-SIM-Nano• 
+CRUs service-Optional 
+assembly cover Base• 
+module Memory• 
+drive state-solid .2M• 
+*card WAN Wireless• 
+models selected for* 
+done be must ,battery rechargeable in-built the including ,above listed not parts any of Replacement :Note 
+more for partnerlocation/com.lenovo.support://https to Go .technician or facility repair authorized-Lenovo a by 
+.information 
+
+##### battery in-built the Disable
+
+.battery in-built the disable you that ensure ,CRU any replacing Before 
+:battery in-built the disable To 
+BIOS UEFI the enter to 1F press immediately ,displayed is screen logo the When .computer your Restart 1. 
+.menu 
+.displayed is submenu Power The .Power ➙ Config Select 2. 
+
+.Enter press and Battery in-Built Disable Select 3. 
+off turns computer the and disabled is battery in-built The .window Confirmation Setup the in Yes Select 4. 
+.cool computer the let to minutes five to three Wait .automatically 
+
+##### CRU a Replace
+
+.CRU a replace to procedure replacement the Follow assembly cover Base
+
+Prerequisite 
+.instructions following the print and Notices Compliance and Safety Generic read ,start you Before 
+,Otherwise .power ac to connected is computer your when assembly cover base the remove not Do :Note 
+.circuits short of risk a be might there 
+:following the do ,access For 
+23. page on” battery in-built the Disable “See .battery in-built the Disable 1. 
+,Then .cables connected all and power ac from computer the disconnect and computer the off Turn 2. 
+.display computer the close 
+.one with comes computer your if tray card-SIM-nano the Remove 3. 
+.computer the over Turn 4. 
+procedure Removal 
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 24 procedure Installation
+
+Troubleshooting 
+power ac the disconnect ,assembly cover base the reinstall you after up start not does computer the If 
+.computer the to it reconnect then and adapter 
+
+##### (models selected for (card WAN Wireless
+
+a only use you that Ensure .modules installable-user with computer the for only is information following The 
+will computer the ,Otherwise .model computer this for tested specifically module wireless authorized-Lenovo 
+.computer the on turn you when sequence beep code-error an generate 
+Prerequisite 
+.instructions following the print and Notices Compliance and Safety Generic read ,start you Before 
+card WAN wireless the ,Otherwise .card WAN wireless the of edge contact the touch not Do :Attention 
+.damaged get might 
+:following the do ,access For 
+23. page on” battery in-built the Disable “See .battery in-built the Disable 1. 
+,Then .cables connected all and power ac from computer the disconnect and computer the off Turn 2. 
+.display computer the close 
+.one with comes computer your if tray card-SIM-nano the Remove 3. 
+.computer the over Turn 4. 
+24. page on” assembly cover Base “See .assembly cover base the Remove 5. 
+
+25 replacement CRU 6. Chapter procedure Removal
+
+procedure Installation .connector G/D the into cable blue the and connector M the into cable orange the Plug
+
+##### module Memory
+
+Prerequisite 
+.instructions following the print and Notices Compliance and Safety Generic read ,start you Before 
+get might module memory the ,Otherwise .module memory the of edge contact the touch not Do :Attention 
+.damaged 
+:following the do ,access For 
+
+23. page on” battery in-built the Disable “See .battery in-built the Disable 1. ,Then .cables connected all and power ac from computer the disconnect and computer the off Turn 2. .display computer the close .one with comes computer your if tray card-SIM-nano the Remove 3. .computer the over Turn 4. 24. page on” assembly cover Base “See .assembly cover base the Remove 5. procedure Removal
+
+procedure Installation .slot any in memory the install can You :Note drive state-solid .2M
+
+Prerequisite .instructions following the print and Notices Compliance and Safety Generic read ,start you Before
+
+.system operating new a install to need might you ,drive state-solid .2M a replace you If :Attention 
+of loss permanent and damage cause might handling Inappropriate .sensitive is drive state-solid .2M The 
+.data 
+:guidelines following the observe ,drive state-solid .2M the handling When 
+for designed not is drive state-solid .2M The .repair or upgrade for only drive state-solid .2M the Replace• 
+.replacement or changes frequent 
+.keep to want you that data the all of copy backup a make ,drive state-solid .2M the replacing Before• 
+.drive state-solid .2M the to pressure apply not Do• 
+state-solid .2M the ,Otherwise .drive state-solid .2M the of board circuit or edge contact the touch not Do• 
+.damaged get might drive 
+drive state-solid .2M the Put .vibration or shocks physical to subject drive state-solid .2M the make not Do• 
+.shocks physical absorb to ,cloth as such ,material soft a on 
+the in slot drive-state-solid.2-M the configure you When .slots drive-state-solid.2-M two has computer Your 
+one only with installed is computer your If .item menu correct the select you that ensure ,menu BIOS UEFI 
+. b slot into installed is drive state-solid .2M the that ensure ,drive state-solid .2M 
+1NVMe : a Slot• 
+0NVMe : b Slot• 
+
+:following the do ,access For 23. page on” battery in-built the Disable “See .battery in-built the Disable 1. ,Then .cables connected all and power ac from computer the disconnect and computer the off Turn 2. .display computer the close .one with comes computer your if tray card-SIM-nano the Remove 3. .computer the over Turn 4. 24. page on” assembly cover Base “See .assembly cover base the Remove 5.
+
+procedure Removal
+
+##### Keyboard
+
+Prerequisite 
+.instructions following the print and Notices Compliance and Safety Generic read ,start you Before 
+:following the do ,access For 
+23. page on” battery in-built the Disable “See .battery in-built the Disable 1. 
+.cables connected all and power ac from computer the disconnect and computer the off Turn 2. 
+procedure Removal 
+following the of some in backward or forward frame keyboard the slide to instructed be might You :Note 
+.frame keyboard the sliding while keys the hold or press not do you that ensure ,case this In .steps 
+.moved be cannot frame keyboard the ,Otherwise 
+.keyboard the secures that screw the Loosen 1. 
+
+.bezel keyboard the from latches the release to shown as direction the in keyboard the Push 2.
+
+. 2 keyboard the over turn then and 1 arrow by shown as upward slightly keyboard the Pivot 3.
+
+.keyboard the remove ,Then .connectors the detach and shown as rest palm the on keyboard the Put 4.
+
+procedure Installation 
+following the of some in backward or forward frame keyboard the slide to instructed be might You :Note 
+.frame keyboard the sliding while keys the hold or press not do you that ensure ,case this In .steps 
+.moved be cannot frame keyboard the ,Otherwise 
+.keyboard the over turn then and ,connectors the Attach 1. 
+
+the (keyboard the of edge top the that Ensure .shown as bezel keyboard the into keyboard the Insert 2. .bezel keyboard the under is) display the to close is that edge
+
+keyboard the under secured are latches the that Ensure .shown as direction the in keyboard the Slide 3. .frame
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 32 .keyboard the secure to screws the Tighten 4.
+
+:BIOS UEFI in language keyboard the Configure 5. .menu BIOS UEFI the Enter .a .language keyboard your select then and ,Layout Keyboard ➙ Mouse/Keyboard ➙ Config Click .b
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 34 support and Help 7. Chapter questions asked Frequently computer my if do I do What .responding stops
+
+| Question | Solution | | |
+| --- | --- | --- | --- |
+| Settings access I do How | .Settings click and) right top (down drop menu system the Open? | | |
+| computer my off turn I do How | .Off Power click then and , click) right top (menu system the From? | | |
+| | restart ,Then .off turns computer the until button power the hold and Press 1. :work not does 1 step If 2. | .computer the clip paper straightened a Insert :hole reset emergency an with models For• :hole reset emergency an without models For• | ,Then .temporarily supply power off cut to hole reset emergency the into .connected power ac with computer the restart battery removable the remove ,battery removable the with models For– and power ac to reconnect ,Then .sources power all disconnect and .computer the restart .sources power all disconnect ,battery in-built the with models For– ,Then .seconds seven about for button power the hold and Press .computer the restart and power ac to reconnect |
+| the on liquid spill I if do I do What | .immediately computer the off turn and adapter power ac the unplug Carefully 1. your If .computer the over turning by liquid the out drain to try not Do 2. your on turning before dry is liquid the all that certain are you until Wait 3. | the computer the through passing from current the stop you quickly more The .circuits short from damage reduce will you likely more :Attention computer your make might on computer the leaving ,immediately computer .unusable be will liquid the ,bottom the on holes drainage keyboard has computer .holes the through out drained .computer | the off turning by work or data some lose might you Although |
+| | the enter to 1F press ,displayed is screen logo the When .computer the Restart .menu BIOS UEFI | | |
+| trackpad my disable I do How | .Touchpad & Mouse ➙ Settings click then and ,menu system the Open 1.? .control Touchpad the off turn ,section Touchpad the In 2. | | |
+| device latest the get I can Where | new when notify should It .updates for check to application Software the Use .(/org.fwupd://https (LVFS on available is firmware | | |
+
+the on liquid spill I if do I do What ?computer
+
+BIOS UEFI the enter I do How ?menu
+
+device latest the get I can Where ?BIOS UEFI and drivers
+
+##### messages Error
+
+shut then ,first message error the record ,table following the in included not is that message a see you If 40. page on” Center Support Customer Lenovo “See .help for Lenovo call and computer the down
+
+Time and Date Check 0271: .settings
+
+error Read/Detection :x/211x210 SSDx/HDDx on
+
+| Message | Solution |
+| --- | --- |
+| error battery-low Critical 0190: | power ac the Connect .low is power battery the because off turned computer The .batteries the charge and computer the to adapter |
+| Invalid - Security System 0191: requested change remote | .again try and operation the Confirm .failed has change configuration system The |
+| Security - Security System 0199: | more password supervisor wrong a enter you when displayed is message This .again try and password supervisor the Confirm .times three than |
+| | set and menu BIOS UEFI the Enter .computer the in set not is time the or date The .time and date the |
+| error Read/Detection :x/211x210 | still problem the If .drive storage the Reinstall .working not is drive storage The .drive storage the replace ,exists |
+| | :Note ,modify ,create cannot programs or system operating the that indicates error This insufficient to due storage variable UEFI system volatile-non the in data delete or .POST after space storage by and BIOS UEFI the by used is storage variable UEFI system volatile-non The system operating the when occurs error This .programs or system operating the needed data All .storage variable the in data of amounts large store programs or configuration platform or ,chipset ,settings setup BIOS UEFI as such ,POST for .storage variable UEFI separate a in stored are ,data A .menu BIOS UEFI the enter to displayed is message error the after 1F Press data all ,”Yes “select you If .storage the up clean to confirmation for asks dialog except deleted be will programs or system operating the by created were that Interface Firmware Extensible Unified the by defined variables global or system operating the but ,kept be will data all ,”No “select you If .Specification .storage the in data delete or ,modify ,create to able be not will programs will personnel service authorized Lenovo ,center service a at happens error this If preceding the using storage variable UEFI system volatile-non the up clean .solution |
+| | ,displayed is message error the After .correctly work not might fan thermal The .performance limited with computer the up start to seconds five within ESC press exists still problem the If .immediately down shut will computer the ,Otherwise .serviced computer your have ,time next up starts you when |
+
+.exceeded count retry password
+
+system volatile-non The :Error nearly is storage variable UEFI .full
+
+startup to ESC Press .error Fan performance limited with
+
+##### errors Beep
+
+black a when smartphone your with errors beep decode to you enables technology SmartBeep Lenovo SmartBeep Lenovo with error beep the decode To .computer your from beeps with occurs screen :technology .Code QR following the scan or smartbeep/com.lenovo.support://https to Go 1.
+
+.smartphone your on it install and app diagnostic proper the Download 2. 
+.computer the near smartphone the place and app diagnostic the Run 3. 
+and error beep the decodes app diagnostic The .again beep the emit to computer your on Fn Press 4. 
+.smartphone the on solutions possible shows 
+Support Customer the by so do to instructed unless yourself product a service to attempt not Do :Note 
+.product your repair to provider service authorized-Lenovo a use Only .documentation product or Center 
+
+37 support and Help 7. Chapter resources help-Self
+
+.problems troubleshoot and computer the about more learn to resources help-self following the Use 
+documentation product Access 
+Guide Warranty and Safety• 
+Guide Setup• 
+Guide User This• 
+Notice Regulatory• 
+site Web support Lenovo the Visit 
+com.lenovo.pcsupport://https 
+software and Drivers• 
+solutions Diagnostic• 
+warranty service and Product• 
+details parts and Product• 
+questions asked frequently and base Knowledge• 
+Warranty Limited Lenovo the Access 
+08/2011. 505-0010-02L version ,)LLW (Warranty Limited Lenovo the of terms the by covered is product This 
+Limited Lenovo the Read .site Web following the from languages of number a in LLW the view can You 
+:at Warranty 
+02_llw/warranty/com.lenovo.www://https 
+Lenovo/opt/ to go ,LLW the access To .computer the on preinstalled is also LLW The 
+office Lenovo local your contact ,computer your from or site Web the from either LLW the view cannot you If 
+.LLW the of version printed a obtain to reseller or 
+distributions Linux Access 
+.Fedora and Ubuntu include distributions Linux popular and ,system operating source-open an is Linux 
+:to go ,system operating Ubuntu the about more learn To 
+com.ubuntu.www://https 
+:to go ,system operating Fedora the about more learn To 
+/org.getfedora://https 
+information support Get 
+or system operating Linux the about information more or ,assistance technical ,service ,help need you If 
+If .application the of provider the or system operating Linux the of provider the contact ,applications other 
+.Lenovo contact ,computer your with shipped components hardware for support and service the need you 
+:to go ,Guide Warranty and Safety and Guide User latest the access To 
+com.lenovo.pcsupport://https 
+
+information source-open Access 
+the under licensed software including ,Lenovo by available publicly made software includes device This 
+.(software source open the (License Public General Lesser the or/and License Public General 
+under licensed software source open such any for code source corresponding the of copy a obtain may You 
+to us requiring license other any or (License Public General Lesser the or/and License Public General the 
+years three of period a for Lenovo from) you to code source corresponding provide to offer written a make 
+This .Lenovo to request written upon ,handling and ,shipping ,media of cost the for except charge without 
+.Device this of receipt in anyone to valid is offer 
+$15 for order money or check a by accompanied below address the to writing in request your send may You 
+:to 
+
+Department Legal Lenovo Requests Code Source / Team Source Open :Attn .Dr Development 8001 27560 NC ,Morrisville of part as Device this on shipped-pre Kernel Linux the of version the and OS the of version the include Please .address return a provide to sure Be .request your without; WARRANTY ANY WITHOUT but ,useful be will it hope in distributed is software source open The for See .PURPOSE PARTICULAR A FOR FITNESS or MERCHANTABILITY of warranty implied the even .information more for License Public General Lesser the or/and License Public General GNU the example the for notices copyright required and acknowledgments ,licenses regarding information additional view To .*/licences/share/usr/ to go ,Device your on shipped software source open
+
+##### Lenovo Call
+
+Support Customer Lenovo call can you ,help need still and yourself problem the correct to tried have you If .Center
+
+Lenovo contact you Before :Lenovo contact you before following the Prepare :details and symptoms problem the Record 1. ?intermittent or continuous it Is? problem the is What• ?code error or message error Any• ?version Which? using you are system operating What• ?problem the of time the at running were applications software Which• ?how ,so If? reproduced be problem the Can• :information system the Record 2. name Product• number serial and type Machine•
+
+39 support and Help 7. Chapter
+
+.computer your of number serial and type machine the find to where shows illustration following The
+
+##### Center Support Customer Lenovo
+
+.help for Center Support Customer Lenovo call can you ,period warranty the During 
+numbers Telephone 
+://https to go ,region or country your for numbers phone Support Lenovo the of list a For 
+.numbers phone latest the for supportphonelist/com.lenovo.pcsupport 
+not is region or country your for number the If .notice without change to subject are numbers Phone :Note 
+.representative marketing Lenovo or reseller Lenovo your contact ,provided 
+period warranty the during available Services 
+a have you if determining with you assist to available are personnel Trained - determination Problem• 
+.problem the fix to necessary is action what deciding and problem hardware 
+,warranty under hardware Lenovo by caused be to determined is problem the If - repair hardware Lenovo• 
+.service of level applicable the provide to available are personnel service trained 
+product a after required are that changes be might there ,Occasionally - management change Engineering• 
+Changes Engineering selected make will ,Lenovo by authorized if ,reseller your or Lenovo .sold been has 
+.available hardware your to apply that) ECs( 
+covered not Services 
+parts nonwarranted or Lenovo by or for manufactured not parts of use or Replacement• 
+sources problem software of Identification• 
+upgrade or installation an of part as BIOS UEFI of Configuration• 
+drivers device to upgrades or ,modifications ,Changes• 
+(NOS (systems operating network of maintenance and Installation• 
+programs of maintenance and Installation• 
+,product hardware Lenovo your to apply that Warranty Limited Lenovo the of conditions and terms the For 
+:to go 
+
+02_llw/warranty/com.lenovo.www://https• warrantylookup/com.lenovo.pcsupport://https• services additional Purchase
+
+://https at Lenovo from services additional purchase can you ,period warranty the after and During 
+.warrantyupgrade/com.lenovo.pcsupport 
+.region or country by vary might name service and availability Service 
+
+41 support and Help 7. Chapter
+
+| .A Appendix com.lenovo.pcsupport://https at Notice Regulatory to refer ,information compliance For .notices_generic/docs/com.lenovo.pcsupport://https at Notices Compliance and | | information Compliance | Safety Generic and |
+| --- | --- | --- | --- |
+| information related-Certification name Product 2 Gen v15P ThinkPad• for (LTE 2 Gen v15P ThinkPad• 2 Gen p15T ThinkPad• for (LTE 2 Gen p15T ThinkPad• only India for 1 .compliance/com.lenovo.www://https at available is product your to related information compliance Further | (only China mainland (only China mainland | ID Compliance C00119TP• 01C00119TP• 11C00119TP• 21C00119TP• 31C00119TP• 41C00119TP• | (s(type Machine AA21 and 9A21 2: Gen v15P ThinkPad• 8A21 and 7A21 2: Gen p15T ThinkPad• |
+
+##### antennas wireless UltraConnect the Locate
+
+communication wireless enable can You .system antenna wireless™ UltraConnect an has computer Your 
+.are you wherever 
+:computer your on locations antenna the shows illustration following The 
+
+*(main (antenna LAN Wireless 1 
+*(main (antenna WAN Wireless 2 
+*(auxiliary (antenna WAN Wireless 3 
+*(auxiliary (antenna LAN Wireless 4 
+
+##### environment Operating
+
+(pressurization without (altitude Maximum 
+(ft 000 10 (m 3048 
+Temperature 
+(F95° to F41° (C35° to C5° :Operating• 
+(F140° to F-4° (C60° to C-20° :packaging shipping original in transportation and Storage• 
+(F109° to F41° (C43° to C5° :packaging without Storage• 
+.(F50° (C10° than lower no be must temperature its ,battery the charge you When :Note 
+humidity Relative 
+(F73° (C23° temperature bulb-wet at 95% to 8% :Operating• 
+(F81° (C27° temperature bulb-wet at 95% to 5% :transportation and Storage• 
+
+Guide User 2 Gen p15T and 2 Gen v15P ThinkPad 44 trademarks and Notices .B Appendix
+
+Notices 
+Consult .countries all in document this in discussed features or ,services ,products the offer not may Lenovo 
+your in available currently services and products the on information for representative Lenovo local your 
+that only that imply or state to intended not is service or ,program ,product Lenovo a to reference Any .area 
+service or ,program ,product equivalent functionally Any .used be may service or ,program ,product Lenovo 
+s'user the is it ,However .instead used be may right property intellectual Lenovo any infringe not does that 
+.service or ,program ,product other any of operation the verify and evaluate to responsibility 
+.document this in described matter subject covering programs patent pending or patents have may Lenovo 
+license send can You .patents these to license any you give not does document this of furnishing The 
+:to ,writing in ,inquiries 
+.Inc ,)States United (Lenovo 
+Drive Development 8001 
+27560 NC ,Morrisville 
+.A.S.U 
+Licensing of Director Lenovo :Attention 
+EXPRESS EITHER ,KIND ANY OF WARRANTY WITHOUT" IS AS "PUBLICATION THIS PROVIDES LENOVO 
+,INFRINGEMENT-NON OF WARRANTIES IMPLIED THE ,TO LIMITED NOT BUT ,INCLUDING ,IMPLIED OR 
+allow not do jurisdictions Some .PURPOSE PARTICULAR A FOR FITNESS OR MERCHANTABILITY 
+to apply not may statement this ,therefore ,transactions certain in warranties implied or express of disclaimer 
+.you 
+editions new in incorporated be will changes these; herein information the to periodically made are Changes 
+the modify or/and improve to right the reserves Lenovo ,service better provide To .publication the of 
+of content the and ,computer your with included manuals the in described programs software and products 
+.notice additional without time any at ,manual the 
+your with included manuals the in described configuration hardware and function and interface software The 
+the For .purchase you that computer the of configuration actual the exactly match not might computer 
+the consult or ,list packing product or) any if (contract related the to refer ,product the of configuration 
+it way any in supply you information the of any distribute or use may Lenovo .sales product the for distributor 
+.you to obligation any incurring without appropriate believes 
+support life other or implantation in use for intended not are document this in described products The 
+this in contained information The .persons to death or injury in result may malfunction where applications 
+document this in Nothing .warranties or specifications product Lenovo change or affect not does document 
+or Lenovo of rights property intellectual the under indemnity or license implied or express an as operate shall 
+is and environments specific in obtained was document this in contained information All .parties third 
+.vary may environments operating other in obtained result The .illustration an as presented 
+without appropriate believes it way any in supply you information the of any distribute or use may Lenovo 
+.you to obligation any incurring 
+in not do and only convenience for provided are sites Web Lenovo-non to publication this in references Any 
+the of part not are sites Web those at materials The .sites Web those of endorsement an as serve manner any 
+.risk own your at is sites Web those of use and ,product Lenovo this for materials 
+
+result the ,Therefore .environment controlled a in determined was herein contained data performance Any 
+made been have may measurements Some .significantly vary may environments operating other in obtained 
+on same the be will measurements these that guarantee no is there and systems level-development on 
+through estimated been have may measurements some ,Furthermore .systems available generally 
+their for data applicable the verify should document this of Users .vary may results Actual .extrapolation 
+.environment specific 
+Linux any including ,license source open any by covered not is and Lenovo by copyrighted is document This 
+document this update may Lenovo .product this with included software accompany may which) s(agreement 
+.notice without time any at 
+:site Web Lenovo the visit or contact ,comments or questions any or information latest the For 
+com.lenovo.support://https 
+Trademarks 
+trademarks are ULTRACONNECT and ,TRACKPOINT ,logo THINKPAD ,THINKPAD ,logo LENOVO ,LENOVO 
+or/and .S.U the in subsidiaries its or Corporation Intel of trademarks are Thunderbolt and ,Intel .Lenovo of 
+is Ubuntu .countries other and .S.U the in Torvalds Linus of trademark registered the is Linux .countries other 
+HDMI terms The .Inc ,Hat Red of trademark registered a is” Fedora “.Ltd Canonical of trademark registered a 
+Licensing HDMI of trademarks registered or trademarks are Interface Multimedia Definition-High HDMI and 
+of property the are trademarks other All .Alliance Fi-Wi of trademarks registered are Miracast and ,Alliance Fi 
+
+Wi ,Fi-Wi .Forum Implementers USB of trademark a is C-USB .countries other and States United the in LLC .Lenovo 2021 © .owners respective their
+

@@ -1,0 +1,30 @@
+{
+  "name": "listSubTestPlans",
+  "description": "List sub-test-plans under a parent test plan (TP-*) in a Test Management project. Supports pagination.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Project identifier (PR-*)."
+      },
+      "parent_test_plan_identifier": {
+        "type": "string",
+        "description": "Parent test plan identifier (TP-*)."
+      },
+      "p": {
+        "description": "Page number.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "project_identifier",
+      "parent_test_plan_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

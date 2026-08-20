@@ -1,0 +1,22 @@
+---
+pid: 27272
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "cd \"C:\\Users\\justi\\Desktop\\terminal-forge\"; git status -sb; git log -1 --oneline; npm run verify:links 2>&1; npm run smoketest 2>&1 | Select-Object -Last 25; Test-Path store-submission\\PRODUCT_PAGE_HANDOFF.md; Select-String -Path package.json -Pattern '\"version\"|dist:appx|smoketest' | ForEach-Object { $_.Line.Trim() }"
+title: "Verify links, smoke, version, git status"
+status: failed   
+started_at: 2026-08-06T11:53:12.476Z
+running_for_ms: 164098   
+---
+## main...origin/main
+cb3bc93 Initial Terminal Forge app: bilingual lessons, Symbol Index, Electron APPX path.
+
+> terminal-forge@1.0.0 verify:links
+> node scripts/verify-term-links.mjs
+
+Term link integrity OK: 24 links → 52 symbols.
+
+---
+exit_code: 4294967295
+elapsed_ms: 164098
+ended_at: 2026-08-06T11:55:56.574Z
+---

@@ -1,0 +1,32 @@
+---
+pid: 43920
+cwd: "C:\\Users\\justi\\Desktop"
+command: "cmd /c \"dir /s /-c D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop\" | Select-Object -Last 5; Write-Host '---'; [System.IO.DriveInfo]::new('C:').AvailableFreeSpace; [System.IO.DriveInfo]::new('D:').AvailableFreeSpace; if (Test-Path 'C:\\Users\\justi\\scoop') { cmd /c \"dir /a C:\\Users\\justi\\scoop\" } else { Write-Host 'C_SCOOP_GONE' }"
+status: succeeded
+started_at: 2026-08-16T10:20:26.839Z
+running_for_ms: 2161490  
+---
+              15 File(s)         818444 bytes
+
+     Total Files Listed:
+           24895 File(s)     1481042464 bytes
+           12794 Dir(s)     18584043520 bytes free
+---
+13804351488
+18583912448
+ Volume in drive C has no label.
+ Volume Serial Number is 50BC-A4BF
+
+ Directory of C:\Users\justi\scoop
+
+08/16/2026  02:57 AM    <DIR>          .
+08/16/2026  03:41 AM    <DIR>          ..
+08/16/2026  03:05 AM    <DIR>          apps
+               0 File(s)              0 bytes
+               3 Dir(s)  13,804,351,488 bytes free
+
+---
+exit_code: 0
+elapsed_ms: 2161490
+ended_at: 2026-08-16T10:56:28.329Z
+---

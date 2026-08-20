@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-events.md",
+  "name": "svelte/svelte-events",
+  "description": "window events, document events, global event listeners, event delegation, programmatic event handling, cleanup functions, media queries"
+}

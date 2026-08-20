@@ -1,0 +1,136 @@
+---
+pid: 4484
+cwd: "C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan"
+command: "corepack pnpm --filter @athere/api-server add @ardrive/turbo-sdk arweave; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Write-Host 'installed'"
+title: "Install Turbo SDK and arweave packages"
+status: succeeded
+started_at: 2026-07-30T20:52:34.440Z
+running_for_ms: 72786    
+---
+(node:5660) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 244, reused 185, downloaded 19, added 0
+Progress: resolved 272, reused 185, downloaded 47, added 0
+Progress: resolved 299, reused 185, downloaded 65, added 0
+Progress: resolved 313, reused 185, downloaded 81, added 0
+Progress: resolved 341, reused 185, downloaded 112, added 0
+Progress: resolved 389, reused 185, downloaded 165, added 0
+Progress: resolved 424, reused 185, downloaded 187, added 0
+Progress: resolved 465, reused 185, downloaded 234, added 0
+Progress: resolved 504, reused 185, downloaded 258, added 0
+Progress: resolved 528, reused 185, downloaded 273, added 0
+Progress: resolved 536, reused 185, downloaded 292, added 0
+Progress: resolved 556, reused 186, downloaded 307, added 0
+Progress: resolved 599, reused 186, downloaded 351, added 0
+Progress: resolved 622, reused 186, downloaded 370, added 0
+Progress: resolved 651, reused 187, downloaded 399, added 0
+Progress: resolved 670, reused 187, downloaded 407, added 0
+Progress: resolved 687, reused 187, downloaded 418, added 0
+Progress: resolved 697, reused 187, downloaded 428, added 0
+Progress: resolved 739, reused 187, downloaded 481, added 0
+ WARN  18 deprecated subdependencies found: @cosmjs/crypto@0.33.1, @metamask/sdk-analytics@0.0.5, @metamask/sdk-communication-layer@0.33.1, @metamask/sdk-install-modal-web@0.32.1, @metamask/sdk@0.33.1, @paulmillr/qr@0.2.1, @safe-global/safe-gateway-typescript-sdk@3.23.1, @walletconnect/ethereum-provider@2.21.1, @walletconnect/sign-client@2.21.0, @walletconnect/sign-client@2.21.1, @walletconnect/universal-provider@2.21.0, @walletconnect/universal-provider@2.21.1, formidable@1.2.6, glob@10.5.0, superagent@6.1.0, tar@6.2.1, uuid@8.3.2, uuid@9.0.1
+.                                        | +538 ++++++++++++++++++++++++++++++++
+Progress: resolved 746, reused 187, downloaded 514, added 0
+Progress: resolved 746, reused 187, downloaded 528, added 10
+Progress: resolved 746, reused 187, downloaded 530, added 43
+Progress: resolved 746, reused 187, downloaded 530, added 70
+Progress: resolved 746, reused 187, downloaded 530, added 85
+Progress: resolved 746, reused 187, downloaded 530, added 121
+Progress: resolved 746, reused 187, downloaded 530, added 161
+Progress: resolved 746, reused 187, downloaded 530, added 196
+Progress: resolved 746, reused 187, downloaded 531, added 204
+Progress: resolved 746, reused 187, downloaded 531, added 225
+Progress: resolved 746, reused 187, downloaded 531, added 255
+Progress: resolved 746, reused 187, downloaded 531, added 296
+Progress: resolved 746, reused 187, downloaded 531, added 311
+Progress: resolved 746, reused 187, downloaded 531, added 319
+Progress: resolved 746, reused 187, downloaded 531, added 324
+Progress: resolved 746, reused 187, downloaded 531, added 365
+Progress: resolved 746, reused 187, downloaded 531, added 372
+Progress: resolved 746, reused 187, downloaded 531, added 381
+Progress: resolved 746, reused 187, downloaded 531, added 411
+Progress: resolved 746, reused 187, downloaded 531, added 463
+Progress: resolved 746, reused 187, downloaded 531, added 490
+Progress: resolved 746, reused 187, downloaded 533, added 525
+Progress: resolved 746, reused 187, downloaded 533, added 534
+Progress: resolved 746, reused 187, downloaded 533, added 535
+Progress: resolved 746, reused 187, downloaded 533, added 536
+Progress: resolved 746, reused 187, downloaded 533, added 537
+Progress: resolved 746, reused 187, downloaded 533, added 538, done
+.../node_modules/bigint-buffer install$ npm run rebuild || echo "Couldn't build bindings. Non-native version used."
+.../node_modules/utf-8-validate install$ node-gyp-build
+.../keccak@3.0.4/node_modules/keccak install$ node-gyp-build || exit 0
+.../node_modules/utf-8-validate install$ node-gyp-build
+.../node_modules/bufferutil install$ node-gyp-build
+.../node_modules/utf-8-validate install: Done
+.../node_modules/utf-8-validate install: Done
+.../node_modules/bufferutil install: Done
+.../keccak@3.0.4/node_modules/keccak install: Done
+.../keccak@3.0.2/node_modules/keccak install$ node-gyp-build || exit 0
+.../node_modules/secp256k1 install$ node-gyp-build || exit 0
+.../node_modules/bigint-buffer install: npm warn Unknown env config "recursive". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+.../keccak@3.0.2/node_modules/keccak install: Done
+.../node_modules/bigint-buffer install: > bigint-buffer@1.1.5 rebuild
+.../node_modules/bigint-buffer install: > node-gyp rebuild
+.../node_modules/secp256k1 install: Done
+.../node_modules/bigint-buffer install: gyp info it worked if it ends with ok
+.../node_modules/bigint-buffer install: gyp info using node-gyp@10.2.0
+.../node_modules/bigint-buffer install: gyp info using node@24.14.1 | win32 | x64
+.../node_modules/bigint-buffer install: (node:6684) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+.../node_modules/bigint-buffer install: (Use `node --trace-deprecation ...` to show where the warning was created)
+.../node_modules/bigint-buffer install: gyp info find Python using Python version 3.12.10 found at "C:\Users\justi\AppData\Local\Programs\Python\Python312\python.exe"
+.../node_modules/bigint-buffer install: gyp ERR! find VS 
+.../node_modules/bigint-buffer install: gyp ERR! find VS msvs_version not set from command line or npm config
+.../node_modules/bigint-buffer install: gyp ERR! find VS VCINSTALLDIR not set, not running in VS Command Prompt
+.../node_modules/bigint-buffer install: gyp ERR! find VS could not use PowerShell to find Visual Studio 2017 or newer, try re-running with '--loglevel silly' for more details.
+.../node_modules/bigint-buffer install: gyp ERR! find VS 
+.../node_modules/bigint-buffer install: gyp ERR! find VS Failure details: undefined
+.../node_modules/bigint-buffer install: gyp ERR! find VS unknown version "undefined" found at "C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools"
+.../node_modules/bigint-buffer install: gyp ERR! find VS could not find a version of Visual Studio 2017 or newer to use
+.../node_modules/bigint-buffer install: gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+.../node_modules/bigint-buffer install: gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+.../node_modules/bigint-buffer install: gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+.../node_modules/bigint-buffer install: gyp ERR! find VS not looking for VS2015 as it is only supported up to Node.js 18
+.../node_modules/bigint-buffer install: gyp ERR! find VS not looking for VS2013 as it is only supported up to Node.js 8
+.../node_modules/bigint-buffer install: gyp ERR! find VS 
+.../node_modules/bigint-buffer install: gyp ERR! find VS **************************************************************
+.../node_modules/bigint-buffer install: gyp ERR! find VS You need to install the latest version of Visual Studio
+.../node_modules/bigint-buffer install: gyp ERR! find VS including the "Desktop development with C++" workload.
+.../node_modules/bigint-buffer install: gyp ERR! find VS For more information consult the documentation at:
+.../node_modules/bigint-buffer install: gyp ERR! find VS https://github.com/nodejs/node-gyp#on-windows
+.../node_modules/bigint-buffer install: gyp ERR! find VS **************************************************************
+.../node_modules/bigint-buffer install: gyp ERR! find VS 
+.../node_modules/bigint-buffer install: gyp ERR! configure error 
+.../node_modules/bigint-buffer install: gyp ERR! stack Error: Could not find any Visual Studio installation to use
+.../node_modules/bigint-buffer install: gyp ERR! stack at VisualStudioFinder.fail (C:\Users\justi\AppData\Local\node\corepack\v1\pnpm\9.15.0\dist\node_modules\node-gyp\lib\find-visualstudio.js:118:11)
+.../node_modules/bigint-buffer install: gyp ERR! stack at VisualStudioFinder.findVisualStudio (C:\Users\justi\AppData\Local\node\corepack\v1\pnpm\9.15.0\dist\node_modules\node-gyp\lib\find-visualstudio.js:74:17)
+.../node_modules/bigint-buffer install: gyp ERR! stack at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+.../node_modules/bigint-buffer install: gyp ERR! stack at async createBuildDir (C:\Users\justi\AppData\Local\node\corepack\v1\pnpm\9.15.0\dist\node_modules\node-gyp\lib\configure.js:112:18)
+.../node_modules/bigint-buffer install: gyp ERR! stack at async run (C:\Users\justi\AppData\Local\node\corepack\v1\pnpm\9.15.0\dist\node_modules\node-gyp\bin\node-gyp.js:81:18)
+.../node_modules/bigint-buffer install: gyp ERR! System Windows_NT 10.0.26200
+.../node_modules/bigint-buffer install: gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "C:\\Users\\justi\\AppData\\Local\\node\\corepack\\v1\\pnpm\\9.15.0\\dist\\node_modules\\node-gyp\\bin\\node-gyp.js" "rebuild"
+.../node_modules/bigint-buffer install: gyp ERR! cwd C:\Users\justi\WORKSPACE\Internal_Systems\athere-titan\node_modules\.pnpm\bigint-buffer@1.1.5\node_modules\bigint-buffer
+.../node_modules/bigint-buffer install: gyp ERR! node -v v24.14.1
+.../node_modules/bigint-buffer install: gyp ERR! node-gyp -v v10.2.0
+.../node_modules/bigint-buffer install: gyp ERR! not ok 
+.../node_modules/bigint-buffer install: "Couldn't build bindings. Non-native version used."
+.../node_modules/bigint-buffer install: Done
+ WARN  Issues with peer dependencies found
+artifacts/api-server
+├─┬ ws 7.5.13
+│ └── ✕ unmet peer utf-8-validate@^5.0.2: found 6.0.6
+└─┬ @ardrive/turbo-sdk 1.42.0
+  └─┬ @dha-team/arbundles 1.0.4
+    └─┬ @ethersproject/providers 5.7.2
+      └─┬ ws 7.4.6
+        └── ✕ unmet peer utf-8-validate@^5.0.2: found 6.0.6
+
+Done in 1m 8.4s
+installed
+
+---
+exit_code: 0
+elapsed_ms: 72786
+ended_at: 2026-07-30T20:53:47.226Z
+---

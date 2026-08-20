@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-types.md",
+  "name": "kit/$app-types",
+  "description": "routing, navigation, type safety, route parameters, dynamic routes, link generation, pathname validation, multi-page apps"
+}

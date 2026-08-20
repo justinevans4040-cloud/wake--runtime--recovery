@@ -1,0 +1,29 @@
+---
+pid: 43212
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "$shot = @'\nimport { chromium } from \"@playwright/test\";\nconst browser = await chromium.launch();\nconst page = await browser.newPage({ viewport: { width: 1440, height: 920 } });\nawait page.goto(\"http://127.0.0.1:5173/\");\nawait page.evaluate(async () => {\n  localStorage.clear();\n  await new Promise((r) => {\n    const req = indexedDB.deleteDatabase(\"forgefront-learner\");\n    req.onsuccess = () => r(null);\n    req.onerror = () => r(null);\n    req.onblocked = () => r(null);\n  });\n});\nawait page.reload();\nconst onboard = page.getByTestId(\"ff-locale-en\");\nif (await onboard.count()) {\n  await onboard.click();\n  await page.getByTestId(\"ff-onboarding-cta\").click();\n}\nawait page.waitForSelector(\"[data-testid=ff-home]\");\nawait page.screenshot({ path: \"examples/ai-ml/.show-home.png\", fullPage: false });\nawait page.getByTestId(\"ff-nav-module-mlops\").click();\nawait page.waitForSelector(\"[data-testid=ff-active-module]\");\nawait page.screenshot({ path: \"examples/ai-ml/.show-home-mlops.png\", fullPage: false });\nawait page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));\nawait page.waitForTimeout(400);\nawait page.screenshot({ path: \"examples/ai-ml/.show-home-mlops-bottom.png\", fullPage: false });\nawait page.evaluate(() => window.scrollTo(0, 0));\nawait page.getByTestId(\"ff-open-lesson\").click();\nawait page.waitForSelector(\"[data-testid=ff-chapter-spread]\");\nawait page.waitForTimeout(800);\nawait page.screenshot({ path: \"examples/ai-ml/.show-lesson-theory.png\", fullPage: false });\nawait page.getByTestId(\"ff-lesson-continue\").click();\nawait page.waitForSelector(\"[data-testid=ff-mental-model-prose]\");\nawait page.screenshot({ path: \"examples/ai-ml/.show-lesson-model.png\", fullPage: false });\nconsole.log(\"ok\");\nawait browser.close();\n'@\n$shot | Set-Content -Encoding utf8 examples/ai-ml/scripts/_show.mjs\nnode examples/ai-ml/scripts/_show.mjs\nRemove-Item examples/ai-ml/scripts/_show.mjs\n"
+title: "Capture current home and lesson screenshots"
+status: failed   
+started_at: 2026-08-12T13:52:04.745Z
+running_for_ms: 37338    
+---
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForSelector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid=ff-home]') to be visible
+
+    at C:\Users\justi\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\scripts\_show.mjs:20:12 {
+  log: [ "  - waiting for locator('[data-testid=ff-home]') to be visible" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.14.1
+
+---
+exit_code: 1
+elapsed_ms: 37338
+ended_at: 2026-08-12T13:52:42.083Z
+---

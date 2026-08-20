@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-legacy.md",
+  "name": "svelte/svelte-legacy",
+  "description": "migration from svelte 4 to svelte 5, upgrading legacy code, event modifiers, class components, imperative component instantiation"
+}

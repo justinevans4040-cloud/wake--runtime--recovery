@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/integrations.md",
+  "name": "kit/integrations",
+  "description": "project setup, css preprocessors, postcss, scss, sass, less, stylus, typescript setup, adding integrations, tailwind, testing, auth, linting, formatting"
+}

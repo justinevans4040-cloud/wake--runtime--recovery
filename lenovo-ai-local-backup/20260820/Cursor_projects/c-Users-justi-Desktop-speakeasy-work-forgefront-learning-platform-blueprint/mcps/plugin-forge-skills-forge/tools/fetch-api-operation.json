@@ -1,0 +1,30 @@
+{
+  "name": "fetch-api-operation",
+  "description": "Fetch the raw OpenAPI spec JSON for an Atlassian REST endpoint — the exact request/response schema, parameters, and security for a route. Pass the `route` (and ideally `method`) from a search-forge-docs result with kind=\"api\". Returns the single operation when method is given, else the whole path item. Use after search-forge-docs when you need the precise schema/enums; for just the required scopes prefer get-api-required-scopes.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "endpoint": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500,
+        "pattern": "^\\/",
+        "description": "The REST path, e.g. /rest/api/3/search/jql (from a search-forge-docs api result `route`)."
+      },
+      "method": {
+        "type": "string",
+        "pattern": "^[A-Za-z]+$",
+        "description": "Optional HTTP method (GET, POST, …). Omit to get the whole path item."
+      }
+    },
+    "required": [
+      "endpoint"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

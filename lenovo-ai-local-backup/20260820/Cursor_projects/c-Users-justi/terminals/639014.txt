@@ -1,0 +1,32 @@
+---
+pid: 15664
+cwd: "C:\\Users\\justi"
+command: "# GitHub has it — pull a local copy you can actually click\n$dst = 'C:\\Users\\Public\\Documents\\ForgeFront\\forensics'\nNew-Item -ItemType Directory -Force -Path $dst | Out-Null\ngh api repos/justinevans4040-cloud/wake--runtime--recovery/contents/tools/forensics --jq '.[] | \"\\(.name)\\t\\(.type)\\t\\(.path)\"'\n# download the two scanner files + readme\nforeach ($f in @('forgefront_dell_forensic_scan.sh','Run-LenovoExistingForensicScanner.ps1','README.md','Invoke-ForgeFrontThreeSliceSearch.ps1')) {\n  gh api \"repos/justinevans4040-cloud/wake--runtime--recovery/contents/tools/forensics/$f\" --jq .content | ForEach-Object {\n    $bytes = [Convert]::FromBase64String(($_ -replace \"`n\",''))\n    [IO.File]::WriteAllBytes((Join-Path $dst $f), $bytes)\n  }\n}\nGet-ChildItem $dst | Format-Table Name, Length, LastWriteTime -AutoSize\n# also local WORKSPACE path reality\nGet-ChildItem 'C:\\Users\\justi\\WORKSPACE' -ErrorAction SilentlyContinue | Select-Object Name\nGet-ChildItem 'C:\\Users\\justi\\WORKSPACE\\architects-renaissance' -ErrorAction SilentlyContinue | Select-Object Name\n# find local copy again\ncmd /c 'dir /s /b C:\\Users\\justi\\WORKSPACE\\*forensic* 2>nul'\ncmd /c 'dir /s /b C:\\Users\\justi\\WORKSPACE\\*dell_forensic* 2>nul'"
+title: "Download forensic scanner from GitHub to Public docs"
+status: succeeded
+started_at: 2026-08-19T12:07:46.208Z
+running_for_ms: 31964    
+---
+failed to parse jq expression (line 1, column 7)
+    .[] | \(.name)\t\(.type)\t\(.path)
+          ^  unexpected token "\\"
+
+Name                                  Length LastWriteTime       
+----                                  ------ -------------       
+forgefront_dell_forensic_scan.sh           0 8/19/2026 5:07:51 AM
+Invoke-ForgeFrontThreeSliceSearch.ps1      0 8/19/2026 5:08:00 AM
+README.md                                  0 8/19/2026 5:07:55 AM
+Run-LenovoExistingForensicScanner.ps1      0 8/19/2026 5:07:53 AM
+
+
+
+C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics
+C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\forgefront_dell_forensic_scan.sh
+C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\Run-LenovoExistingForensicScanner.ps1
+C:\Users\justi\WORKSPACE\Active_Projects\_repo_template_rollout\wake--runtime--recovery\tools\forensics\forgefront_dell_forensic_scan.sh
+
+---
+exit_code: 0
+elapsed_ms: 31964
+ended_at: 2026-08-19T12:08:18.172Z
+---

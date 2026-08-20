@@ -1,0 +1,18 @@
+---
+pid: 3528
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "$dest=\"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"; Write-Host \"=== progress ===\"; Get-ChildItem \"$dest\\desktop-apps\" -EA SilentlyContinue | ForEach-Object { $s=(Get-ChildItem $_.FullName -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum; \"{0,-25} {1,8:N1} MB  files={2}\" -f $_.Name, ($s/1MB), (Get-ChildItem $_.FullName -Recurse -File -EA SilentlyContinue).Count }; Write-Host \"=== robocopy process? ===\"; Get-Process robocopy -EA SilentlyContinue | Format-Table Id,CPU,WorkingSet -AutoSize; Get-Process -Id 6844 -EA SilentlyContinue | Format-Table Id,CPU,StartTime -AutoSize"
+title: "Check robocopy progress on D:"
+status: succeeded
+started_at: 2026-08-07T12:17:56.250Z
+running_for_ms: 92765    
+---
+=== progress ===
+Speakeasy                  1,252.3 MB  files=105
+=== robocopy process? ===
+
+---
+exit_code: 0
+elapsed_ms: 92765
+ended_at: 2026-08-07T12:19:29.015Z
+---

@@ -1,0 +1,96 @@
+---
+pid: 9752
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "# Mirror light source trees to Ubuntu while D store-builds finish\nssh -o BatchMode=yes ichabodcrane \"mkdir -p ~/repos/lenovo-offload-20260807/desktop-apps ~/repos/lenovo-offload-20260807/partner-center-packs\"\n$src = \"D:/GITHUB_APPS_OFFLOAD_20260807-050047/desktop-apps\"\n# Use tar-over-ssh for speed/reliability vs scp many files\nWrite-Host \"Streaming desktop-apps to Ubuntu...\"\n# PowerShell: create tar with bsdtar/tar if available\n$tar = Get-Command tar -EA SilentlyContinue\nif (-not $tar) { Write-Host \"NO TAR\"; exit 1 }\nPush-Location \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"\ntar -cf - desktop-apps | ssh -o BatchMode=yes ichabodcrane \"tar -xf - -C ~/repos/lenovo-offload-20260807\"\n$ec = $LASTEXITCODE\nPop-Location\nWrite-Host \"tar/ssh exit=$ec\"\nssh -o BatchMode=yes ichabodcrane \"du -sh ~/repos/lenovo-offload-20260807/desktop-apps/*; df -h / | tail -1\"\n"
+title: "Stream source trees to Ubuntu via tar/ssh"
+status: succeeded
+started_at: 2026-08-07T12:40:43.402Z
+running_for_ms: 600649   
+---
+Streaming desktop-apps to Ubuntu...
+tar: Malformed extended header: missing newline
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Skipping to next header
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Skipping to next header
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+tar/ssh exit=2
+4.0K	/home/the_founder/repos/lenovo-offload-20260807/desktop-apps/green-rack-runner
+16K	/home/the_founder/repos/lenovo-offload-20260807/desktop-apps/python-pal
+40K	/home/the_founder/repos/lenovo-offload-20260807/desktop-apps/Speakeasy
+4.0K	/home/the_founder/repos/lenovo-offload-20260807/desktop-apps/terminal-forge
+/dev/sda3       115G   38G   72G  35% /
+
+---
+exit_code: 0
+elapsed_ms: 600648
+ended_at: 2026-08-07T12:50:44.050Z
+---

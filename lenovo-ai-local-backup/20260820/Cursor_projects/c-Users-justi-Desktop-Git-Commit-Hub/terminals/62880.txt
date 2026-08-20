@@ -1,0 +1,71 @@
+---
+pid: 19152
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$ErrorActionPreference='Continue'\n$roots = @(\n  'C:\\Users\\justi\\Desktop',\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\Users\\justi\\AppData\\Local',\n  'C:\\Users\\justi\\AppData\\Roaming',\n  'D:\\offload-review',\n  'D:\\WAKE',\n  'D:\\WAKE_ENTERPRISE_FILE_REPOSITORY'\n)\nWrite-Host '=== CORE.py / CORE.pyc / odin_core.enc ==='\nforeach ($r in $roots) {\n  if (-not (Test-Path $r)) { continue }\n  Get-ChildItem $r -Recurse -Force -ErrorAction SilentlyContinue -Include 'ODIN_LINEFORGE_CORE.py','ODIN_LINEFORGE_CORE.pyc','odin_core.enc' |\n    Select-Object FullName, Length, LastWriteTime |\n    Format-Table -AutoSize\n}\nWrite-Host '=== Installed Programs ODIN ==='\n$inst = \"$env:LOCALAPPDATA\\Programs\\ODIN Lineforge\"\nif (Test-Path $inst) { Get-ChildItem $inst -Recurse -Force -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'CORE|odin_core|\\.py$|\\.pyc$|\\.exe$' } | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize } else { 'no install' }\nWrite-Host '=== Local ODIN Lineforge data ==='\n$lad = \"$env:LOCALAPPDATA\\ODIN Lineforge\"\nif (Test-Path $lad) { Get-ChildItem $lad -Force | Select-Object Mode, Name, Length, LastWriteTime | Format-Table -AutoSize } else { 'no local data' }"
+started_at: 2026-07-25T01:46:53.247Z
+running_for_ms: 546149   
+---
+=== CORE.py / CORE.pyc / odin_core.enc ===
+
+FullName                                                                                 Length LastWriteTime        
+--------                                                                                 ------ -------------        
+C:\Users\justi\Desktop\Odin v6\Codex\ODIN_v6_build\odin_lineforge\odin_core.enc          113636 6/19/2026 11:52:10 AM
+C:\Users\justi\Desktop\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py 800813 7/4/2026 10:49:46 AM 
+
+
+
+FullName                                                                             Length LastWriteTime       
+--------                                                                             ------ -------------       
+C:\Users\justi\WORKSPACE\Internal_Systems\ODIN_War_Room\odin_lineforge\odin_core.enc  64332 5/15/2026 1:43:06 PM
+
+
+
+FullName                                                                                Length LastWriteTime        
+--------                                                                                ------ -------------        
+D:\offload-review\Desktop\AetherMesh-repo\06_odin_war_room\odin_lineforge\odin_core.enc  64332 5/15/2026 1:43:06 PM 
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\odin_lineforge\odin_core.enc              113636 6/19/2026 11:52:10 AM
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py     800813 7/4/2026 10:49:46 AM 
+
+
+=== Installed Programs ODIN ===
+
+FullName                                                                                    Length LastWriteTime       
+--------                                                                                    ------ -------------       
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\ODIN_LINEFORGE.exe                   97405440 7/2/2026 2:42:46 PM 
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\qt6core.dll                          10486584 7/2/2026 2:42:46 PM 
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\unins000.exe                          4440322 7/5/2026 9:34:39 AM 
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\numpy\_core                                   7/5/2026 9:35:18 AM 
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\PySide6\QtCore.pyd                    3325752 7/2/2026 2:42:46 PM 
+C:\Users\justi\AppData\Local\Programs\ODIN Lineforge\tzdata\zoneinfo\America\Scoresbysund      984 5/15/2026 1:34:28 PM
+
+
+=== Local ODIN Lineforge data ===
+
+Mode   Name           Length LastWriteTime       
+----   ----           ------ -------------       
+d----- agent                 7/2/2026 12:12:45 PM
+d----- approval_queue        7/2/2026 12:12:45 PM
+d----- bankroll              7/2/2026 12:12:45 PM
+d----- data_archive          7/2/2026 12:12:45 PM
+d----- data_inbox            7/2/2026 12:12:45 PM
+d----- guardrails            7/2/2026 12:12:45 PM
+d----- injury_cache          7/2/2026 12:12:45 PM
+d----- logs                  7/2/2026 12:12:45 PM
+d----- node_status           7/2/2026 12:12:45 PM
+d----- odds_cache            7/2/2026 12:12:45 PM
+d----- performance           7/2/2026 12:12:45 PM
+d----- plans                 7/2/2026 12:12:45 PM
+d----- session_notes         7/2/2026 12:12:45 PM
+d----- sheets_sync           7/2/2026 12:12:45 PM
+d----- sports_data           7/2/2026 12:12:45 PM
+d----- strategy_cards        7/2/2026 12:12:45 PM
+d----- training              7/2/2026 12:12:45 PM
+d----- weather_cache         7/2/2026 12:12:45 PM
+
+
+
+---
+exit_code: 0
+elapsed_ms: 547116
+ended_at: 2026-07-25T01:56:00.363Z
+---

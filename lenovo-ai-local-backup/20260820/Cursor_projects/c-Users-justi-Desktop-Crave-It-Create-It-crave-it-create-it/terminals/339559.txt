@@ -1,0 +1,37 @@
+---
+pid: 2680
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "cd \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it\"; npx vercel whoami 2>&1; npx vercel project ls 2>&1 | Select-Object -First 20"
+started_at: 2026-07-25T05:02:14.508Z
+running_for_ms: 30318    
+---
+npm warn exec The following package was not found and will be installed: vercel@57.0.0
+Vercel CLI 57.0.0 (Node.js 24.14.1)
+> No existing credentials found. Starting login flow...
+> 
+  Visit https://vercel.com/oauth/device?user_code=TGXC-BPCG
+
+Waiting for authentication...
+[2K[1A[2K[G
+  Congratulations! You are now signed in.
+
+  To deploy something, run `vercel`.
+
+  💡 To deploy every commit automatically,
+  connect a Git Repository (vercel.link/git (https://vercel.link/git)).
+justinevans4040-2799
+node.exe : Vercel CLI 57.0.0 (Node.js 24.14.1)
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Vercel CLI 57.0.0 (Node.js 24.14.1):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Fetching projects in justinevans4040-2799s-projects
+> No projects found under justinevans4040-2799s-projects  [455ms]
+
+---
+exit_code: 0
+elapsed_ms: 32676
+ended_at: 2026-07-25T05:02:47.184Z
+---

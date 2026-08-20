@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/snippet.md",
+  "name": "svelte/snippet",
+  "description": "reusable markup, component composition, passing content to components, table rows, list items, conditional rendering, reducing duplication"
+}

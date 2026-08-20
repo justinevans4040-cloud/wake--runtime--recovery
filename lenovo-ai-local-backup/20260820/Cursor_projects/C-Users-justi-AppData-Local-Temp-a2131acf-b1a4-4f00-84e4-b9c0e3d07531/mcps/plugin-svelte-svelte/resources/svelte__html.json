@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/@html.md",
+  "name": "svelte/@html",
+  "description": "rendering html strings, cms content, rich text editors, markdown to html, blog posts, wysiwyg output, sanitized html injection, dynamic html content"
+}

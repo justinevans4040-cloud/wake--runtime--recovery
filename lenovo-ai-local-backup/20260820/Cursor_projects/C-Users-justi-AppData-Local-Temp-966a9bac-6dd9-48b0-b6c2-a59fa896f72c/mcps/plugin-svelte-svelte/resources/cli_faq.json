@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/faq.md",
+  "name": "cli/faq",
+  "description": "project setup, initializing new svelte projects, troubleshooting cli installation, package manager configuration"
+}

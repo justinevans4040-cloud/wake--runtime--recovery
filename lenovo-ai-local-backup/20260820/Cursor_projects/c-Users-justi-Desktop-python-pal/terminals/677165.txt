@@ -1,0 +1,9 @@
+---
+pid: 22916
+cwd: "C:\\Users\\justi\\Desktop\\python-pal"
+command: "sleep 7200; echo 'AGENT_LOOP_WAKE_redis_tailscale_reminder {\"prompt\":\"Remind Justin: Redis + Tailscale plan — set up Dell as build worker + Redis over Tailscale; S24 as enqueue/status only. Confirm next step if he still wants it.\"}'"
+title: "2h reminder wake for Redis/Tailscale"
+status: running  
+started_at: 2026-08-06T11:06:11.846Z
+running_for_ms: 1251876  
+---

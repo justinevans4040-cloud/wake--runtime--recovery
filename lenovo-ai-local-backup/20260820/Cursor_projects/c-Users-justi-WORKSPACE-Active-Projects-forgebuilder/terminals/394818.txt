@@ -1,0 +1,17 @@
+---
+pid: 131336
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\python-pal"
+command: "Set-Location \"C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\python-pal\"; npm run dev"
+title: "Start Python Pal Vite dev server"
+status: running  
+started_at: 2026-08-18T00:05:25.363Z
+running_for_ms: 65103    
+---
+
+> python-pal-app@0.1.0 dev
+> vite
+
+
+  VITE v7.3.6  ready in 330 ms
+
+  ➜  Local:   http://127.0.0.1:5173/

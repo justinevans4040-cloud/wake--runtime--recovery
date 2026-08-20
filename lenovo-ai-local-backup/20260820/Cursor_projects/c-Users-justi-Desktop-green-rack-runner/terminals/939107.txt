@@ -1,0 +1,71 @@
+---
+pid: 6424
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "python -m http.server 8766 --directory \"C:\\Users\\justi\\Desktop\\green-rack-runner\\app\\dist\""
+title: "Serve dist over HTTP for browser test"
+status: failed   
+started_at: 2026-08-06T22:25:28.268Z
+running_for_ms: 28820    
+---
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /index.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /api/sync?ts=1786055129533 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-ball-9.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-venue-hero.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-rack-hero.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-cue-break.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-felt-table.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-cueball.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-ball-8.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-ball-1.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:29] "GET /assets/billiards/grr-ball-2.jpg HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:30] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:30] "GET /api/sync?ts=1786055130738 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:31] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:31] "GET /api/sync?ts=1786055131941 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:33] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:33] "GET /api/sync?ts=1786055133138 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:34] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:34] "GET /api/sync?ts=1786055134339 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:35] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:35] "GET /api/sync?ts=1786055135538 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:36] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:36] "GET /api/sync?ts=1786055136734 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:37] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:37] "GET /api/sync?ts=1786055137936 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:39] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:39] "GET /api/sync?ts=1786055139135 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:40] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:40] "GET /api/sync?ts=1786055140346 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:41] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:41] "GET /api/sync?ts=1786055141538 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:42] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:42] "GET /api/sync?ts=1786055142735 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:43] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:43] "GET /api/sync?ts=1786055143944 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:45] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:45] "GET /api/sync?ts=1786055145146 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:46] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:46] "GET /api/sync?ts=1786055146341 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:47] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:47] "GET /api/sync?ts=1786055147544 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:48] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:48] "GET /api/sync?ts=1786055148738 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:49] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:49] "GET /api/sync?ts=1786055149942 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:51] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:51] "GET /api/sync?ts=1786055151141 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:52] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:52] "GET /api/sync?ts=1786055152347 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:53] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:53] "GET /api/sync?ts=1786055153542 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:54] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:54] "GET /api/sync?ts=1786055154738 HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:55] code 404, message File not found
+::ffff:127.0.0.1 - - [06/Aug/2026 15:25:55] "GET /api/sync?ts=1786055155939 HTTP/1.1" 404 -
+
+---
+exit_code: 4294967295
+elapsed_ms: 28819
+ended_at: 2026-08-06T22:25:57.087Z
+---

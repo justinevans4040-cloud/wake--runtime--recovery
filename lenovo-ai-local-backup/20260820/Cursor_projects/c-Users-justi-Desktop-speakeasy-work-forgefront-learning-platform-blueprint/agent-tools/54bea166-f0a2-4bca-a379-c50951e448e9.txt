@@ -1,0 +1,580 @@
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\bin\scoop.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\supporting\formats\ScoopTypes.Format.ps1xml
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\supporting\validator\Scoop.Validator.cs
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-alias.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-bucket.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-cache.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-cat.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-checkup.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-cleanup.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-config.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-create.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-depends.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-download.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-export.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-help.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-hold.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-home.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-import.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-info.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-install.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-list.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-prefix.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-reset.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-search.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-shim.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-status.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-unhold.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-uninstall.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-update.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-virustotal.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\libexec\scoop-which.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-00File.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-00Linting.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Commands.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Config.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Core.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Decompress.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Depends.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Download.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-GetOpts.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Install.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Manifest.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-TestLib.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\Scoop-Versions.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop-search\2.1.0\scoop-search.exe
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\buckets\main\Scoop-Bucket.Tests.ps1
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\buckets\main\bucket\scoop-search.json
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\buckets\main\bucket\scoop-shim.json
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\buckets\main\bucket\scoop-validator.json
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\cache\scoop-search#2.1.0#6991234.exe
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\shims\scoop
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\shims\scoop.cmd
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\shims\scoop.ps1
+D:\LENOVO_C_OFFLOAD\OFFLOAD_SITREP_20260816.txt
+D:\LENOVO_C_OFFLOAD\OFFLOAD_MONITOR_20260816.txt
+D:\LENOVO_C_OFFLOAD\rclone_batchA_to_gdrive.log
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\robocopy_batchA.log
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\robocopy_batchA_cont.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\logs_localhost\service.err.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\logs_localhost\service.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\logs_localhost\ui.err.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\logs_localhost\ui.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\nwsapi\dist\lint.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\voicecore-pwa\logs_localhost\voicecore_http.err.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\voicecore-pwa\logs_localhost\voicecore_http.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\autopost_task.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\miss-vale-voice-assistant.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\miss-vale-wake-listener.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\pipeline.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\wake-brief-now.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\wake-open-ai-stack.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\wake-site-dev.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\wake-site-preview.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\wakeforge-good-preview.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Extension Rules\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Extension Scripts\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Extension State\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\File System\Origins\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\GCM Store\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\GCM Store\Encryption\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\IndexedDB\https_www.instagram.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\IndexedDB\https_www.linkedin.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Local Storage\leveldb\000022.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Platform Notifications\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Service Worker\Database\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Session Storage\000004.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\shared_proto_db\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\shared_proto_db\metadata\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Site Characteristics Database\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Sync Data\LevelDB\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Extension Rules\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Extension Scripts\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Extension State\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\GCM Store\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\GCM Store\Encryption\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\IndexedDB\https_www.linkedin.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Local Storage\leveldb\000018.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Session Storage\000004.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Service Worker\Database\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\shared_proto_db\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\shared_proto_db\metadata\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Site Characteristics Database\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Sync Data\LevelDB\000003.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\miss-vale-actions\miss-vale-actions.log
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\reports\wake_site_audit\vite_preview.out.log
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\persist\postgresql\data\server.log
+D:\LENOVO_C_OFFLOAD\OFFLOAD_SITREP_20260816.txt
+D:\LENOVO_C_OFFLOAD\OFFLOAD_MONITOR_20260816.txt
+D:\LENOVO_C_OFFLOAD\00_INDEX\REORG_LOG.txt
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\00_PERSONAL_COLD\Email_Packages_For_Mom\HOW_TO_INSTALL_AND_EMAIL_INSTRUCTIONS.txt
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\01_DOWNLOADS_COLD\Downloads\github-recovery-2codes.txt
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\01_DOWNLOADS_COLD\Downloads\github-recovery-codes (1).txt
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\01_DOWNLOADS_COLD\Downloads\github-recovery-codes.txt
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\03_DESKTOP_NON_FF\portfolio_pics\RackRunner-UPTODOWN\UPTODOWN-README.txt
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\MOVE_LOG.txt
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\Downloads\github-recovery-2codes.txt
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\Downloads\github-recovery-codes (1).txt
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\Downloads\github-recovery-codes.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\WATCH_ME.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\ATHERE_TITAN_HOME.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\APPS_MOVED_TO_UBUNTU.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\api.key nosana.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\Email_Packages_For_Mom\HOW_TO_INSTALL_AND_EMAIL_INSTRUCTIONS.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\portfolio pics\RackRunner-UPTODOWN\UPTODOWN-README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\SpeakEasy-UPTODOWN\LISTING-PASTE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\SpeakEasy-UPTODOWN\UPTODOWN-README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_Flagship_Master_Repo\04_Documents_EvidencePacks\ForgeFront_Readiness_Docs\FORGEFRONT_FULL_SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_Flagship_Master_Repo\04_Documents_EvidencePacks\ForgeFront_Readiness_Docs\forgefront_systems_one_liners.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_SALES_REVISION_COMPARE\SALES_14_vs_15_DIFF.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_ZIP_RECOVERY_SCAN_20260812\HIGH_VALUE_FILENAME_HITS.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_ZIP_RECOVERY_SCAN_20260812\SOURCE_INFO.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\WAKE_ZIP_RECOVERY_SCAN_20260812\SCAN_SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\assets\icons\placeholder-icon.ico.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml\release\win-unpacked\LICENSE.electron.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\data-analytics\assets\icons\placeholder-icon.ico.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\smoke-app\assets\icons\placeholder-icon.ico.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\7zip-bin\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\@electron\osx-sign\bin\electron-osx-flat-usage.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\@electron\osx-sign\bin\electron-osx-sign-usage.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\@electron\osx-sign\node_modules\isbinaryfile\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\@isaacs\cliui\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\@isaacs\cliui\node_modules\emoji-regex\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\app-builder-lib\templates\nsis\empty-license.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\baseline-browser-mapping\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\boolean\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\cliui\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\ejs\usage.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\electron\path.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\emoji-regex\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\foreground-child\node_modules\signal-exit\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\isbinaryfile\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\jake\usage.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\jsesc\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2017_BuildTools_minimal.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2017_Community_workload.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2017_Express.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2017_Unusable.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2019_BuildTools_minimal.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2019_Community_workload.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2019_Preview.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\node-gyp\test\fixtures\VS_2022_Community_workload.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\ThirdPartyNotices.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\isomorphic.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\common\index.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\loader\loaderProcessEntry.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\matchers\expect.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\transform\babelBundle.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\transform\esmLoader.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\runner\index.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright\lib\worker\workerProcessEntry.js.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\playwright-core\ThirdPartyNotices.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\punycode\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\rxjs\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\set-blocking\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\signal-exit\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\tslib\CopyrightNotice.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\tslib\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\typescript\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\typescript\ThirdPartyNoticeText.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\utf8-byte-length\LICENSE.MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\utf8-byte-length\LICENSE.WTFPL.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\wait-on\bin\usage.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\node_modules\yargs-parser\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\templates\subject-app\assets\icons\placeholder-icon.ico.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgefront-learning-platform-blueprint\_blueprint_extract.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgefront-learning-platform-blueprint\phases\phase-01-learning-core\contracts\node_modules\typescript\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgefront-learning-platform-blueprint\phases\phase-01-learning-core\contracts\node_modules\typescript\ThirdPartyNoticeText.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\speakeasy\store\uptodown\LISTING-PASTE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\speakeasy\store\uptodown\UPTODOWN-README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\WAKE_Authority_Repo\bootstrap\NEW_THREAD_PROMPT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\WAKE_Authority_Repo\Video\TikTok_Ready\TikTok\VIRAL_042813_POST.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\WAKE_Authority_Repo\Video\TikTok_Ready\TikTok\VIRAL_044223_POST.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs_local_preview_8765.err.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs_local_preview_8765.out.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs_wake_site_dev_5174.err.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs_wake_site_dev_5174.out.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\Agents\WAKE_Vanguard_Agents_Source_For_Son\source\apps\voicecore-pwa\TESTER_README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\Agents\WAKE_Vanguard_Agents_Source_For_Son\_package_info\PACKAGE_MANIFEST.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\Agents\WAKE_Vanguard_Agents_Source_For_Son\_previous_damien_package\source\apps\voicecore-pwa\TESTER_README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\Agents\WAKE_Vanguard_Agents_Source_For_Son\_previous_damien_package\source\apps\voicecore-pwa\VoiceCore-App\TESTER_README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\Agents\WAKE_Vanguard_Agents_Source_For_Son\_previous_damien_package\_package_info\PACKAGE_MANIFEST.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\apk_ide_redirect_file\release\redirect.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\bundle_ide_redirect_file\release\redirect.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\incremental\packageRelease\tmp\release\dex-renamer-state.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\lint-cache\lintVitalAnalyzeRelease\lint-cache-version.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\lint-cache\lintVitalReportRelease\lint-cache-version.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\lint_vital_intermediate_text_report\release\lint-results-release.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\lint_vital_return_value\release\return-value-release.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\local_only_symbol_list\release\R-def.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\manifest_merge_blame_file\release\manifest-merger-blame-release-report.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\merged_art_profile\release\baseline-prof.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\runtime_symbol_list\release\R.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\source_set_path_map\release\file-map.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\stable_resource_ids_file\release\stableIds.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\intermediates\symbol_list_with_package_name\release\package-aware-r.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\outputs\logs\manifest-merger-release-report.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\app\build\outputs\sdk-dependencies\release\sdkDependencies.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\intermediates\lint-cache\lintVitalAnalyzeRelease\lint-cache-version.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\intermediates\local_only_symbol_list\release\R-def.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\intermediates\manifest_merge_blame_file\release\manifest-merger-blame-release-report.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\intermediates\source_set_path_map\release\file-map.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\intermediates\symbol_list_with_package_name\release\package-aware-r.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\speakeasy-mobile\android\capacitor-cordova-android-plugins\build\outputs\logs\manifest-merger-release-report.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\DEPLOY-GODADDY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\baseline-browser-mapping\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\css.escape\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\data-urls\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\html-encoding-sniffer\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\is-potential-custom-element-name\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\jsdom\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\jsesc\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\punycode\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\rrweb-cssom\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\tslib\CopyrightNotice.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\tslib\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\typescript\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\typescript\ThirdPartyNoticeText.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\whatwg-encoding\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\whatwg-mimetype\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\whatwg-url\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-dashboard\node_modules\xml-name-validator\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\voicecore-pwa\TESTER_README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\DEPLOY-GODADDY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\DEPLOY-NETLIFY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\node_modules\baseline-browser-mapping\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\node_modules\jsesc\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\node_modules\tslib\CopyrightNotice.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\apps\wake-site\node_modules\tslib\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\report.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\Aurora_Storytime_ARCHIVE_PASSWORD.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\Aurora_Storytime_Consolidated\source_full_copies\WAKE_Project_Overview_April_2026.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\Justins Cloud Vault\WAKE_IP_DUMP\_TRIAGE\REVIEW\RAW_NOTES\C____Users__justi__OneDrive__Documents__wakecodex__storage__transcripts__20260407-121253-sample__transcript.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\Justins Cloud Vault\WAKE_IP_DUMP\_TRIAGE\REVIEW\WEBSITE\C____Users__justi__OneDrive__Documents__wakecodex__.venv__Lib__site-packages__openai_whisper-20250625.dist-info__entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\Justins Cloud Vault\WAKE_IP_DUMP\_TRIAGE\REVIEW\WEBSITE\C____Users__justi__OneDrive__Documents__wakecodex__.venv__Lib__site-packages__openai_whisper-20250625.dist-info__top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\GodMode\CURSOR_SESSION_BOOTSTRAP.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\GodMode\VAL_GODMODE_PROMPT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\the forge by grok\(1) Grok _ X_files\f(1).txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\archive_QUARANTINED_20260422_003502\desktop-redo-20260419-092524\original\OneDriveDesktop\the forge by grok\(1) Grok _ X_files\f.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\artifacts\WAKE_Vanguard_Agents_Source_For_Son.sha256.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\docs\antigravity\scratch\logo_b64.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\forge\forge-init.ps1.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\forge\forge-list.ps1.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\forge\forge-validate.ps1.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\miss-vale-last-open.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\local_publisher_debug\20260410-142418-559801-a-system-beats-emotion-every-tim-36c939\facebook-caption.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\local_publisher_debug\20260410-142418-559801-a-system-beats-emotion-every-tim-36c939\instagram-caption.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\logs\local_publisher_debug\20260506-003727-wake-reel-001-55cd43\instagram-caption.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\src\wake_local_automation.egg-info\dependency_links.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\src\wake_local_automation.egg-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\src\wake_local_automation.egg-info\requires.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\src\wake_local_automation.egg-info\SOURCES.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\src\wake_local_automation.egg-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Service Worker\CacheStorage\2348e52d6de9218df880d9a88ad6a5d8c2c9555c\index.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Service Worker\CacheStorage\3d352674c8cae1c4291cdbd195b731883d99e567\index.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher\Default\Service Worker\CacheStorage\4cc699dd486af2551d01b1a74abd5337c6e052e5\index.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Service Worker\CacheStorage\2348e52d6de9218df880d9a88ad6a5d8c2c9555c\index.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\browser_profiles\local_publisher-20260505-143549\Default\Service Worker\CacheStorage\4cc699dd486af2551d01b1a74abd5337c6e052e5\index.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\backups\git_snapshots\working-tree-20260428-073055.status.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\reports\forgefront_assets\20260505_161006\SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\reports\forgefront_assets\20260505_161041\SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\reports\wake_visual_sort\20260505_161605\SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\reports\wake_visual_sort_strict\20260505_163109\SUMMARY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\tmp\candidate-previews\candidate-2-voicecore-pwa\TESTER_README.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\tmp\wake-site-aa17381\apps\wake-site\DEPLOY-GODADDY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\tmp\wake-site-aa17381\apps\wake-site\DEPLOY-NETLIFY.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\transcripts\20260407-121208-sample\transcript.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\wakecodex\storage\transcripts\20260407-121253-sample\transcript.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\WAKE_Engine_V6_And_Toms_Internet_Guide\HOW_TO_INSTALL_AND_EMAIL_INSTRUCTIONS.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\log.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\commandlinetools_3rd_party_licenses.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin_3rd_party_licenses.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin_license.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\StackBuilder_3rd_party_licenses.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\server_license.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\alembic-1.18.4.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\alembic-1.18.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\annotated_doc-0.0.4.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\authlib-1.7.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_common-1.1.28.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_core-1.41.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_identity-1.25.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_mgmt_core-1.6.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_mgmt_rdbms-10.1.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_mgmt_resource-25.0.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\babel-2.18.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\babel-2.18.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\azure_mgmt_subscription-3.1.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\backports_zstd-1.5.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\backports_zstd-1.5.0.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\backports_zstd-1.5.0.dist-info\licenses\LICENSE_zstd.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\bcrypt-5.0.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\bidict-0.23.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\blinker-1.9.0.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\botocore-1.43.6.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\botocore-1.43.6.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\boto3-1.43.6.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\brotli-1.2.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\certifi-2026.4.22.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\cffi-2.0.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\cffi-2.0.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\charset_normalizer-3.4.7.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\charset_normalizer-3.4.7.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\click-8.3.3.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\colorama-0.4.6.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\decorator-5.2.1.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\decorator-5.2.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\distlib-0.4.0.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\distlib-0.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\email_validator-2.3.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\email_validator-2.3.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask-3.1.3.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask-3.1.3.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\Flask_Login-0.6.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_compress-1.24.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_compress-1.24.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\Flask_Migrate-4.1.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_mail-0.10.0.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_principal-0.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\Flask_Paranoid-0.3.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_security\translations\pwl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_security_too-5.8.0.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\flask_socketio-5.6.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\googleapis_common_protos-1.75.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_api_core-2.30.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_api_python_client-2.196.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_auth-2.52.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_auth_oauthlib-1.3.1.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_auth_oauthlib-1.3.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\google_auth_httplib2-0.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\greenlet-3.5.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\gssapi-1.11.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\gssapi-1.11.1.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\h11-0.16.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\h11-0.16.0.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\httplib2-0.31.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\httplib2\cacerts.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\isodate-0.7.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jaraco.classes-3.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\itsdangerous-2.2.0.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jaraco_context-6.1.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jaraco_functools-4.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jinja2-3.1.6.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jinja2-3.1.6.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jmespath-1.1.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\joserfc-1.6.5.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\jsonformatter-0.3.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\keyring-25.7.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\keyring-25.7.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\ldap3-2.9.1.dist-info\COPYING.LESSER.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\ldap3-2.9.1.dist-info\COPYING.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\ldap3-2.9.1.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\ldap3-2.9.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\libgravatar-1.0.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\mako-1.3.12.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\mako-1.3.12.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\markdown_it_py-4.2.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\markupsafe-3.0.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\markupsafe-3.0.3.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\msal-1.36.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\msal_extensions-1.3.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\msrest-0.7.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\oauthlib-3.3.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\passlib\_data\wordsets\bip39.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\passlib\_data\wordsets\eff_prefixed.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\passlib\_data\wordsets\eff_long.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\passlib\_data\wordsets\eff_short.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\paramiko-3.5.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\passlib-1.7.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip-26.1.1.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip-26.1.1.dist-info\licenses\AUTHORS.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip-26.1.1.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pillow-12.2.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip\_vendor\vendor.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip\_vendor\cachecontrol\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip\_vendor\distlib\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pip\_vendor\urllib3\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\proto_plus-1.28.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\psutil-7.2.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\psycopg-3.3.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\psycopg-3.3.4.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\psycopg_c-3.3.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\psycopg_c-3.3.4.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pyasn1_modules-0.4.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pyasn1_modules-0.4.2.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pyasn1-0.6.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pycparser-3.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pygments-2.20.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pyjwt-2.12.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pynacl-1.6.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pynacl-1.6.2.dist-info\licenses\licenses\LICENSE.libsodium.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pyotp-2.9.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\python_dateutil-2.9.0.post0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\python_engineio-4.13.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pytz-2026.2.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pytz-2026.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\python_socketio-5.16.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pywin32_ctypes-0.2.3.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pywin32_ctypes-0.2.3.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\pywinpty-2.0.15.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\qrcode-8.2.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\requests-2.34.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\requests_oauthlib-2.0.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\s3transfer-0.17.0.dist-info\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\s3transfer-0.17.0.dist-info\NOTICE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\s3transfer-0.17.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\autocommand-2.2.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\backports.tarfile-1.2.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\importlib_metadata-8.7.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\jaraco.text-4.0.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\jaraco_context-6.1.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\jaraco_functools-4.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\wheel-0.46.3.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools\_vendor\zipp-3.23.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools-82.0.1.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\setuptools-82.0.1.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\shellingham-1.5.4.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\simple_websocket-1.1.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\six-1.17.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\sqlalchemy\dialects\type_migration_guidelines.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\sqlalchemy-2.0.49.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\sshtunnel-0.4.0.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\sshtunnel-0.4.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\sqlparse-0.5.5.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\typer-0.25.1.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\tzdata-2026.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\ua_parser-1.0.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\uritemplate-4.2.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\urllib3-2.6.3.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\user_agents-2.2.0.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\virtualenv-21.3.1.dist-info\entry_points.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\werkzeug-3.1.8.dist-info\licenses\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\python\Lib\site-packages\wsproto-1.3.2.dist-info\top_level.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\runtime\resources\app\node_modules\emoji-regex\LICENSE-MIT.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\72.chunk.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\app.bundle.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\vendor.main.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\vendor.others.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\vendor.react.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\static\js\generated\vendor.sqleditor.js.LICENSE.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\pgAdmin 4\web\pgadmin\templates\security\email\change_notice.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\errcodes.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\sql_features.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Africa.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\America.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Antarctica.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Asia.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Atlantic.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Australia.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Etc.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Europe.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Indian.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\postgresql\18.4\share\timezonesets\Pacific.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\History.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\License.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\readme.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\af.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\an.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ar.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ast.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\az.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ba.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\be.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\bg.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\bn.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\br.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ca.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\co.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\cs.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\cy.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\da.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\de.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\el.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\eo.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\es.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\et.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\eu.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ext.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\fa.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\fi.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\fr.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\fur.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\fy.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\gl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ga.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\gu.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\he.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\hi.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\hr.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\hu.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\hy.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\id.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\io.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\is.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\it.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ja.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ka.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\kaa.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\kab.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\kk.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ko.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ku-ckb.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ku.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ky.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\lij.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\lt.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\lv.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\mk.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\mn.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\mng.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\mng2.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\mr.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ms.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\nb.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ne.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\nl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\nn.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\pa-in.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\pl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ps.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\pt-br.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\pt.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ro.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ru.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sa.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\si.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sk.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sq.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sr-spc.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sr-spl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sv.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\sw.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ta.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\tg.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\th.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\tk.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\tr.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\tt.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\ug.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\uk.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\uz-cyrl.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\uz.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\va.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\vi.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\yo.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\zh-cn.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\7zip\26.02\Lang\zh-tw.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\supporting\shims\kiennq\version.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\supporting\shims\scoopcs\version.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\is_directory\i_am_a_file.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user\_tmp\test.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user\_tmp\subdir\test.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user with 'quote\_tmp\test.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user with 'quote\_tmp\subdir\test.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user with space\_tmp\test.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop\apps\scoop\current\test\fixtures\movedir\user with space\_tmp\subdir\test.txt

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/types.md",
+  "name": "kit/types",
+  "description": "typescript, type safety, route parameters, api endpoints, load functions, form actions, generated types, jsconfig setup"
+}

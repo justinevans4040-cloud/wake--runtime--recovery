@@ -1,0 +1,27 @@
+---
+pid: 47844
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "Get-PSDrive C | Select-Object @{n='UsedGB';e={[math]::Round(($_.Used/1GB),1)}},@{n='FreeGB';e={[math]::Round(($_.Free/1GB),1)}}\nWrite-Output '---C root---'\nGet-ChildItem C:\\ -Force -ErrorAction SilentlyContinue | Where-Object { $_.PSIsContainer } | ForEach-Object { $s = (Get-ChildItem $_.FullName -Recurse -File -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum).Sum; [PSCustomObject]@{Name=$_.Name; GB=[math]::Round(($s/1GB),2)} } | Sort-Object GB -Descending | Format-Table -AutoSize\nWrite-Output '---justi top---'\nGet-ChildItem C:\\Users\\justi -Force -ErrorAction SilentlyContinue | Where-Object { $_.PSIsContainer } | ForEach-Object { $s = (Get-ChildItem $_.FullName -Recurse -File -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum).Sum; [PSCustomObject]@{Name=$_.Name; GB=[math]::Round(($s/1GB),2)} } | Sort-Object GB -Descending | Select-Object -First 20 | Format-Table -AutoSize"
+title: "Measure C: top-level and user folder sizes"
+status: failed   
+started_at: 2026-08-17T11:46:12.976Z
+running_for_ms: 42792    
+---
+
+UsedGB FreeGB
+------ ------
+   227   10.5
+---C root---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-b25d57b5-c402-4118-b90d-867654ffbf1a.ps1:102 char:117
++ ... ect { $s = (Get-ChildItem $_.FullName -Recurse -File -ErrorAction Sil ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+---
+exit_code: 4294967295
+elapsed_ms: 42792
+ended_at: 2026-08-17T11:46:55.768Z
+---

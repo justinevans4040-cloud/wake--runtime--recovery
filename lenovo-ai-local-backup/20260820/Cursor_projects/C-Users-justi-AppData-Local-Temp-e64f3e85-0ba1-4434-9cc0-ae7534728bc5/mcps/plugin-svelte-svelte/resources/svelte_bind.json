@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/bind.md",
+  "name": "svelte/bind",
+  "description": "forms, user input, two-way data binding, interactive ui, media players, file uploads, checkboxes, radio buttons, select dropdowns, contenteditable, dimension tracking"
+}

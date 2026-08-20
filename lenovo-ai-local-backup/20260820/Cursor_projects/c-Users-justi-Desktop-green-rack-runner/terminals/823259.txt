@@ -1,0 +1,33 @@
+---
+pid: 21588
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Write-Host \"=== OTHER BIG DIRS (Users) ===\"; @(\"C:\\Users\\justi\\Documents\",\"C:\\Users\\justi\\Downloads\",\"C:\\Users\\justi\\.cursor\",\"C:\\Users\\justi\\AppData\\Local\\Temp\",\"C:\\Users\\justi\\AppData\\Local\\npm-cache\",\"C:\\Users\\justi\\AppData\\Roaming\\npm\",\"C:\\Users\\justi\\AppData\\Local\\pnpm\",\"C:\\Users\\justi\\AppData\\Local\\Yarn\") | ForEach-Object { if (Test-Path $_) { $s=(Get-ChildItem $_ -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum; [PSCustomObject]@{Path=$_; SizeGB=[math]::Round($s/1GB,2)} } } | Sort-Object SizeGB -Descending | Format-Table -AutoSize; Write-Host \"`n=== DOCUMENTS GIT? ===\"; Get-ChildItem \"C:\\Users\\justi\\Documents\" -Directory -EA SilentlyContinue | ForEach-Object { if (Test-Path (Join-Path $_.FullName \".git\")) { $_.FullName } }; Write-Host \"`n=== CODEX FOLDER ===\"; if (Test-Path \"C:\\Users\\justi\\Documents\\Codex\") { Get-ChildItem \"C:\\Users\\justi\\Documents\\Codex\" -Directory -EA SilentlyContinue | Select-Object -First 30 Name }"
+title: "Find other large user folders eating C:"
+status: succeeded
+started_at: 2026-08-07T11:59:19.425Z
+running_for_ms: 33358    
+---
+=== OTHER BIG DIRS (Users) ===
+
+Path                                   SizeGB
+----                                   ------
+C:\Users\justi\AppData\Local\Temp        7.12
+C:\Users\justi\Documents                 4.88
+C:\Users\justi\AppData\Local\npm-cache   3.19
+C:\Users\justi\.cursor                    0.4
+C:\Users\justi\AppData\Local\pnpm        0.38
+C:\Users\justi\AppData\Roaming\npm       0.37
+C:\Users\justi\Downloads                 0.03
+
+
+
+=== DOCUMENTS GIT? ===
+
+=== CODEX FOLDER ===
+
+
+---
+exit_code: 0
+elapsed_ms: 33358
+ended_at: 2026-08-07T11:59:52.783Z
+---

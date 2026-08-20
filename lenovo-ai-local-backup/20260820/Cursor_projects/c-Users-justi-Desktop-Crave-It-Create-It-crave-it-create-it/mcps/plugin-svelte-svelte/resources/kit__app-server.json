@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-server.md",
+  "name": "kit/$app-server",
+  "description": "remote functions, server-side logic, data fetching, form handling, api endpoints, client-server communication, prerendering, file reading, batch queries"
+}

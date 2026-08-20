@@ -1,0 +1,25 @@
+{
+  "name": "search_parade_db",
+  "description": "Search across the ParadeDB knowledge base to find relevant information, code examples, API references, and guides. Use this tool when you need to answer questions about ParadeDB, find specific documentation, understand how features work, or locate implementation details. The search returns contextual content with titles and direct links to the documentation pages. If you need the full content of a specific page, use the query_docs_filesystem tool to `head` or `cat` the page path (append `.mdx` to the path returned from search — e.g. `head -200 /api-reference/create-customer.mdx`).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "Search query"
+      },
+      "version": {
+        "type": "string",
+        "description": "Filter to specific version (e.g., 'v0.7')"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false
+  },
+  "plugin": "paradedb",
+  "marketplace": "cursor-public",
+  "pluginId": "13955831",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,23 @@
+---
+pid: 26460
+cwd: "C:\\Users\\justi"
+command: "$dest = 'D:\\LENOVO_C_OFFLOAD\\EMERGENCY_FREE_C_20260819'\n$before = (Get-PSDrive C).Free\n$dOk = Test-Path 'D:\\'\nif ($dOk) { New-Item -ItemType Directory -Force -Path $dest | Out-Null }\n\nfunction Free-Item($path, $label) {\n  if (-not (Test-Path $path)) { return }\n  if ($dOk) {\n    $out = Join-Path $dest $label\n    New-Item -ItemType Directory -Force -Path $out | Out-Null\n    robocopy $path $out /E /MOVE /R:0 /W:0 /MT:8 /NFL /NDL /NP /XJ | Out-Null\n  } else {\n    Remove-Item $path -Recurse -Force -ErrorAction SilentlyContinue\n  }\n}\n\n# Instant wins (known from prior pass)\n@($env:TEMP, 'C:\\Windows\\Temp', 'C:\\Users\\justi\\AppData\\Local\\Temp') | ForEach-Object {\n  if (Test-Path $_) { Get-ChildItem $_ -Force -EA SilentlyContinue | Remove-Item -Recurse -Force -EA SilentlyContinue }\n}\nRemove-Item 'C:\\Users\\justi\\npm-cache' -Recurse -Force -EA SilentlyContinue\nClear-RecycleBin -Force -EA SilentlyContinue\n\n# Cold folders — NOT ForgeFront keep (WORKSPACE, WAKE_DOCS, Wake_Repository, Git-Commit-Hub, athere-mesh, speakeasy stay)\nforeach ($pair in @(\n  @('Downloads','Downloads'),\n  @('LOCAL_DESKTOP','LOCAL_DESKTOP'),\n  @('BLOG_ASSETS','BLOG_ASSETS'),\n  @('CONTENT','CONTENT'),\n  @('PERSONAL','PERSONAL'),\n  @('AndroidStudioProjects','AndroidStudioProjects'),\n  @('CrossDevice','CrossDevice'),\n  @('toms-internet-guide','toms-internet-guide'),\n  @('The_Architects_Renaissance','The_Architects_Renaissance'),\n  @('CODE','CODE'),\n  @('Crave-It-Create-It','Crave-It-Create-It'),\n  @('craveit','craveit'),\n  @('Desktop\\WAKE_AGENTFORGE_DEEP_SCAN','Desktop_WAKE_AGENTFORGE_DEEP_SCAN'),\n  @('Desktop\\WAKE_ARTIFACT_14_15_FULL_COMPARE','Desktop_WAKE_ARTIFACT_14_15_FULL_COMPARE'),\n  @('Desktop\\WAKE_ARTIFACT_SCAN','Desktop_WAKE_ARTIFACT_SCAN'),\n  @('Desktop\\WAKE_SALES_REVISION_COMPARE','Desktop_WAKE_SALES_REVISION_COMPARE'),\n  @('Desktop\\WAKE_ZIP_RECOVERY_SCAN_20260812','Desktop_WAKE_ZIP_RECOVERY_SCAN'),\n  @('Desktop\\IMMUTABLE_BACKUP_SNAPSHOT_2026-08-15_09-37-52','Desktop_IMMUTABLE_SNAPSHOT'),\n  @('Desktop\\portfolio pics','Desktop_portfolio_pics'),\n  @('Desktop\\Screenshots','Desktop_Screenshots'),\n  @('Desktop\\Email_Packages_For_Mom','Desktop_Email_Packages'),\n  @('Desktop\\RackRunner-DRAG-INTO-PARTNER-CENTER','Desktop_RackRunner_PC'),\n  @('Desktop\\SpeakEasy-UPTODOWN','Desktop_SpeakEasy_UPTODOWN'),\n  @('Desktop\\_speakeasy-work','Desktop_speakeasy_work'),\n  @('Desktop\\WAKE_Flagship_Master_Repo','Desktop_WAKE_Flagship')\n)) {\n  Free-Item (Join-Path 'C:\\Users\\justi' $pair[0]) $pair[1]\n}\n\n# scoop + empty GoogleDrive folder if still there\nFree-Item 'C:\\Users\\justi\\scoop' 'scoop'\nif (Test-Path 'C:\\Users\\justi\\GoogleDrive') { Free-Item 'C:\\Users\\justi\\GoogleDrive' 'GoogleDrive' }\n\n# AppData rebuildable caches\n@(\n  'C:\\Users\\justi\\AppData\\Local\\npm-cache',\n  'C:\\Users\\justi\\AppData\\Local\\pip\\Cache',\n  'C:\\Users\\justi\\AppData\\Local\\Temp',\n  'C:\\Users\\justi\\.cache'\n) | ForEach-Object { Remove-Item $_ -Recurse -Force -EA SilentlyContinue }\n\n$after = (Get-PSDrive C).Free\n\"gainedGB=$([math]::Round(($after-$before)/1GB,2)) freeGB=$([math]::Round($after/1GB,2)) usedGB=$([math]::Round((Get-PSDrive C).Used/1GB,2)) dest=$dest dOk=$dOk\""
+title: "Emergency C: free — move cold junk to D, delete caches"
+status: failed   
+started_at: 2026-08-19T23:56:44.978Z
+running_for_ms: 120500   
+---
+Remove-Item : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-e9ba376f-e42a-48ae-97e5-6beb6914de9d.ps1:19 char:5
++     Remove-Item $path -Recurse -Force -ErrorAction SilentlyContinue
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Remove-Item], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.RemoveItemCommand
+ 
+gainedGB=4.68 freeGB=16.25 usedGB=221.19 dest=D:\LENOVO_C_OFFLOAD\EMERGENCY_FREE_C_20260819 dOk=False
+
+---
+exit_code: 4294967295
+elapsed_ms: 120500
+ended_at: 2026-08-19T23:58:45.478Z
+---

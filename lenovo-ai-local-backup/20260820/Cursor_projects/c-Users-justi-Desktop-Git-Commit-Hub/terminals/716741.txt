@@ -1,0 +1,45 @@
+---
+pid: 8288
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$watch = 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_WATCH_20260727.txt'\n$prevFiles = $null\n$stall = 0\nfor ($i=1; $i -le 6; $i++) {\n  Start-Sleep -Seconds 45\n  $ts = Get-Date -Format 'HH:mm:ss'\n  $rclone = @(Get-CimInstance Win32_Process -Filter \"Name='rclone.exe'\" -EA SilentlyContinue)\n  $driver = @(Get-CimInstance Win32_Process -Filter \"Name='powershell.exe'\" -EA SilentlyContinue | Where-Object { $_.CommandLine -like '*gdrive_offload_continue*' })\n  $msg = @(\"$ts poll=$i rclone=$($rclone.Count) driver=$($driver.Count)\")\n  $filesLeft = $null\n  $srcPath = $null\n  foreach ($r in $rclone) {\n    $m = [regex]::Match($r.CommandLine, 'move\\s+(.+?)\\s+gdrive:')\n    $srcPath = if ($m.Success) { $m.Groups[1].Value.Trim('\"') } else { '?' }\n    $filesLeft = -1\n    if ($srcPath -ne '?' -and (Test-Path -LiteralPath $srcPath)) {\n      try { $filesLeft = @([IO.Directory]::EnumerateFiles($srcPath,'*',[IO.SearchOption]::AllDirectories)).Count } catch { $filesLeft = -2 }\n    }\n    $cpu = (Get-Process -Id $r.ProcessId -EA SilentlyContinue).CPU\n    $msg += \"  pid=$($r.ProcessId) cpu=$cpu files_left=$filesLeft src=$srcPath\"\n  }\n  # freshest rclone log activity\n  $logs = Get-ChildItem $env:TEMP -Filter 'rclone_move_*.log' -EA SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 2\n  foreach ($lg in $logs) {\n    $age = [int]((Get-Date) - $lg.LastWriteTime).TotalSeconds\n    $last = (Get-Content $lg.FullName -Tail 1 -EA SilentlyContinue)\n    $errs = @(Select-String -Path $lg.FullName -Pattern ' ERROR ' -EA SilentlyContinue)\n    $msg += \"  log=$($lg.Name) age=${age}s errs=$($errs.Count) last=$last\"\n  }\n  # stall detect: same files_left across polls while rclone running\n  if ($null -ne $filesLeft -and $null -ne $prevFiles -and $filesLeft -eq $prevFiles -and $rclone.Count -gt 0) {\n    $stall++\n    $msg += \"  STALL_SIGNAL count=$stall (files_left unchanged)\"\n  } elseif ($null -ne $filesLeft -and $filesLeft -ne $prevFiles) {\n    $stall = 0\n    $msg += \"  PROGRESS files_left $prevFiles -> $filesLeft\"\n  }\n  $prevFiles = $filesLeft\n  # if stalled 3 polls (~135s) with no log update > 120s, restart that job\n  if ($stall -ge 3 -and $srcPath -and $srcPath -ne '?') {\n    $warLog = Get-ChildItem $env:TEMP -Filter '*ODIN_LINEFORGE_WAR_ROOM*.log' | Sort-Object LastWriteTime -Descending | Select-Object -First 1\n    $lage = if ($warLog) { [int]((Get-Date)-$warLog.LastWriteTime).TotalSeconds } else { 9999 }\n    if ($lage -gt 120) {\n      $msg += \"  ACTION: restarting stalled rclone for $srcPath (log age ${lage}s)\"\n      Get-Process -Id $rclone.ProcessId -EA SilentlyContinue | Stop-Process -Force\n      Start-Sleep 2\n      $rcloneExe = (Get-Command rclone).Source\n      $newLog = Join-Path $env:TEMP (\"rclone_restart_WARROOM_{0}.log\" -f (Get-Date -Format 'HHmmss'))\n      Start-Process -FilePath $rcloneExe -ArgumentList @('move',$srcPath,'gdrive:LENOVO_C_OFFLOAD/01_ODIN_LINEFORGE/ODIN_LINEFORGE_WAR_ROOM','--transfers','2','--checkers','4','--retries','5','--retries-sleep','10s','--log-file',$newLog,'--log-level','INFO','--exclude','.git/**','--delete-empty-src-dirs') -WindowStyle Hidden\n      $msg += \"  restarted with transfers=2 log=$newLog\"\n      $stall = 0\n    }\n  }\n  $out = $msg -join \"`n\"\n  Add-Content $watch $out\n  Add-Content $watch '---'\n  Write-Output $out\n  Write-Output '===='\n}\n# final driver/run status\nGet-Content 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_RUN_20260727.txt' -Tail 10\n"
+title: "Poll transfer progress; restart if stalled"
+status: failed   
+started_at: 2026-07-27T13:37:59.032Z
+running_for_ms: 252414   
+---
+06:38:44 poll=1 rclone=1 driver=1
+  pid=3052 cpu=3.015625 files_left=817 src=C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM
+  log=rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log age=100s errs=0 last=2026/07/27 06:38:44 INFO  : exports/ODIN_EXPORT_EVENT_DATASET_mlb_20260622T225925Z.xlsx: Deleted
+  log=rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log age=239s errs=0 last=
+  PROGRESS files_left  -> 817
+====
+06:39:30 poll=2 rclone=1 driver=1
+  pid=3052 cpu=3.25 files_left=762 src=C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM
+  log=rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log age=45s errs=0 last=2026/07/27 06:39:29 INFO  : exports/ODIN_EXPORT_EVENT_DATASET_mlb_20260625T072006Z.xlsx: Deleted
+  log=rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log age=284s errs=0 last=
+  PROGRESS files_left 817 -> 762
+====
+06:40:15 poll=3 rclone=1 driver=1
+  pid=3052 cpu=3.59375 files_left=680 src=C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM
+  log=rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log age=46s errs=0 last=2026/07/27 06:40:02 INFO  : exports/ODIN_EXPORT_EVENT_DATASET_mlb_20260628T161035Z.xlsx: Deleted
+  log=rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log age=329s errs=0 last=
+  PROGRESS files_left 762 -> 680
+====
+06:41:00 poll=4 rclone=1 driver=1
+  pid=3052 cpu=3.796875 files_left=602 src=C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM
+  log=rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log age=58s errs=0 last=2026/07/27 06:41:00 INFO  : exports/ODIN_EXPORT_EVENT_DATASET_mlb_20260701T190207Z.xlsx: Deleted
+  log=rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log age=375s errs=0 last=
+  PROGRESS files_left 680 -> 602
+====
+06:41:45 poll=5 rclone=1 driver=1
+  pid=3052 cpu=3.859375 files_left=564 src=C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM
+  log=rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log age=45s errs=0 last=2026/07/27 06:41:45 INFO  : exports/ODIN_EXPORT_EVENT_DATASET_mlb_20260702T142629Z.xlsx: Deleted
+  log=rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log age=420s errs=0 last=
+  PROGRESS files_left 602 -> 564
+====
+
+---
+exit_code: 4294967295
+elapsed_ms: 252414
+ended_at: 2026-07-27T13:42:11.446Z
+---

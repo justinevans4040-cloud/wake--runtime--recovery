@@ -1,0 +1,40 @@
+{
+  "name": "takeAppScreenshot",
+  "description": "Use this tool to take a screenshot of an app running on a BrowserStack device. This is useful for visual testing and debugging.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "desiredPhone": {
+        "type": "string",
+        "description": "The full name of the device to run the app on. Example: 'iPhone 12 Pro' or 'Samsung Galaxy S20'. Always ask the user for the device they want to use."
+      },
+      "desiredPlatformVersion": {
+        "type": "string",
+        "description": "The platform version to run the app on. Use 'latest' or 'oldest' for dynamic resolution."
+      },
+      "desiredPlatform": {
+        "type": "string",
+        "enum": [
+          "android",
+          "ios"
+        ],
+        "description": "Platform to run the app on. Either 'android' or 'ios'."
+      },
+      "appPath": {
+        "type": "string",
+        "description": "The path to the .apk or .ipa file. Required for app installation."
+      }
+    },
+    "required": [
+      "desiredPhone",
+      "desiredPlatformVersion",
+      "desiredPlatform",
+      "appPath"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

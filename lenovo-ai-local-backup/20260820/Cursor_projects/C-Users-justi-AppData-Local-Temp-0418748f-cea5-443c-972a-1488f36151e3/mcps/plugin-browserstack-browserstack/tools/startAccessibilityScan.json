@@ -1,0 +1,34 @@
+{
+  "name": "startAccessibilityScan",
+  "description": "Start an accessibility scan via BrowserStack and retrieve a local CSV report path.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Name of the accessibility scan"
+      },
+      "pageURL": {
+        "type": "string",
+        "description": "The URL to scan for accessibility issues"
+      },
+      "authConfigId": {
+        "description": "Optional auth config ID for authenticated scans",
+        "type": "number"
+      },
+      "advancedRules": {
+        "description": "Enable advanced accessibility rules in the scan settings",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "name",
+      "pageURL"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

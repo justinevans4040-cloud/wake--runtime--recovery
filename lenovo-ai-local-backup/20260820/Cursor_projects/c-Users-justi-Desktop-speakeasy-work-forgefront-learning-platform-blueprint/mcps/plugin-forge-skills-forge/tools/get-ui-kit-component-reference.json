@@ -1,0 +1,29 @@
+{
+  "name": "get-ui-kit-component-reference",
+  "description": "Returns prop types, required/optional flags, JSDoc descriptions, and a code-skeleton for one or more named Forge UI Kit components. This is the authoritative source for UI Kit component props — prefer it over search-forge-docs for prop details. Lookup is case-insensitive. Pass every component you plan to use in a single call (max 25). If a component is missing, the response includes close-name suggestions.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "names": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "minItems": 1,
+        "maxItems": 25,
+        "description": "Forge UI Kit component names to look up (e.g. [\"Button\", \"BarChart\"]). Case-insensitive. Pass every component you plan to use in a single call."
+      }
+    },
+    "required": [
+      "names"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

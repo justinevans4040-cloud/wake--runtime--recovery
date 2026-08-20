@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "Start-Sleep -Seconds 15; type \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\666606.txt\""
+title: "Wait and print sitrep read output"
+status: failed   
+started_at: 2026-08-16T10:24:16.532Z
+running_for_ms: 17       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 17
+ended_at: 2026-08-16T10:24:16.549Z
+---

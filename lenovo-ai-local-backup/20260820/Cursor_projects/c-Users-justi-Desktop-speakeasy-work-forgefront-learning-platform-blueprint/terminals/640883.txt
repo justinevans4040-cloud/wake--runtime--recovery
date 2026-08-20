@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "powershell -NoProfile -Command \"$files=@('640876','640878','640879','640880','640881','640882'); foreach($id in $files){ $p=\\\"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\$id.txt\\\"; Write-Output \\\"==== $id ====\\\"; if(Test-Path $p){ Get-Content $p -TotalCount 30; Write-Output '...'; Get-Content $p -Tail 80 } else { Write-Output 'missing' } }; Write-Output '==== EXTRACT ===='; if(Test-Path 'C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint\\FOCUS_HASH_EXTRACT.txt'){ Get-Content 'C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint\\FOCUS_HASH_EXTRACT.txt' } else { Write-Output 'no extract yet' }; Write-Output '==== HASH ===='; if(Test-Path 'D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt'){ Get-Item 'D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt' | Format-List FullName,Length,LastWriteTime; Get-Content 'D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt' } else { Write-Output 'no hash file' }\""
+title: "Dump all job terminals and hash file"
+status: failed   
+started_at: 2026-08-16T13:15:46.193Z
+running_for_ms: 13       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 13
+ended_at: 2026-08-16T13:15:46.206Z
+---

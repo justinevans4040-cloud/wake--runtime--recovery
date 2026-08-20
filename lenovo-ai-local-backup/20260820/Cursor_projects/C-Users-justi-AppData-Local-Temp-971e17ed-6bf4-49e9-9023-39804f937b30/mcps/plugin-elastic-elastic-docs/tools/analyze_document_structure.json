@@ -1,0 +1,20 @@
+{
+  "name": "analyze_document_structure",
+  "description": "Analyzes the structure of a Elastic documentation page. Use when evaluating page quality, checking heading hierarchy, or assessing AI enrichment status. Returns heading count, link count, parent pages, and whether AI summaries are present.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "description": "The URL of the document to analyze. Accepts a full URL (e.g. 'https://www.elastic.co/docs/deploy-manage/api-keys') or a path (e.g. '/docs/deploy-manage/api-keys'). Query strings, fragments, and trailing slashes are ignored.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "plugin": "elastic",
+  "marketplace": "cursor-public",
+  "pluginId": "4331",
+  "marketplaceId": "34"
+}

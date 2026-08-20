@@ -1,0 +1,12 @@
+{
+  "name": "forge-backend-developer-guide",
+  "description": "Developer guide for backend of the forge app. Covers architecture overview, best practices for building modern application backends. Agents MUST call this before developing backend of forge apps.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

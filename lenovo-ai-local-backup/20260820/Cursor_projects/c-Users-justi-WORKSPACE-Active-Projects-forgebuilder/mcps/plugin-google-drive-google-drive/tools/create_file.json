@@ -1,0 +1,124 @@
+{
+  "name": "create_file",
+  "description": "Call this tool to create or upload a File to Google Drive.\n\nIf uploading content, prefer \"text_content\" for text content. For non-UTF8 contents, use the \"base64_content\" field and base64 encode the data to set on that field.\n\nReturns a single File object upon successful creation.\n\nThe following Google first-party mime types can be created without providing content:\n\n - `application/vnd.google-apps.document` \n - `application/vnd.google-apps.spreadsheet` \n - `application/vnd.google-apps.presentation` \n\nFolders can be created by setting the mime type to `application/vnd.google-apps.folder`.\n\nWhen uploading content, the `content_mime_type` field is required and should match the type of the content being uploaded.\n\nBy default, supported content will be converted to Google first-party mime types.\n\nTo disable conversions for first-party mime types, set `disable_conversion_to_google_type` to true.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "base64Content": {
+        "description": "Optional. The base64 encoded content to upload. It's an error to set this and text_content.",
+        "type": "string"
+      },
+      "content": {
+        "description": "The content of the file encoded as base64. The content field should always be base64 encoded regardless of the mime type of the file. DEPRECATED. Use base64_content or text_content instead.",
+        "type": "string"
+      },
+      "contentMimeType": {
+        "description": "The mime type of the content being uploaded. Required when any type of content is provided.",
+        "type": "string"
+      },
+      "disableConversionToGoogleType": {
+        "description": "Set to true to retain the passed in content mime type and not convert to a Google type. For example, without this a text/plain content mime type will be converted to to an application/vnd.google-apps.document. Has no effect for types that do not have a Google equivalent.",
+        "type": "boolean"
+      },
+      "mimeType": {
+        "description": "DEPRECATED. DO NOT USE!! Set content_mime_type instead.",
+        "type": "string"
+      },
+      "parentId": {
+        "description": "The parent id of the file.",
+        "type": "string"
+      },
+      "textContent": {
+        "description": "Optional. The (UTF-8) text content to upload. It's an error to set this and base64_content.",
+        "type": "string"
+      },
+      "title": {
+        "description": "Required. The title of the file.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "title"
+    ],
+    "description": "Request to upload a file."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "canAddChildren": {
+        "description": "Whether the requester can add children to this folder. This is always false for non-folder types.",
+        "type": "boolean"
+      },
+      "contentSnippet": {
+        "description": "Generated snippet about the content of the file.",
+        "type": "string"
+      },
+      "createdTime": {
+        "description": "The time that the file was created.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "description": {
+        "description": "The description of the file.",
+        "type": "string"
+      },
+      "fileExtension": {
+        "description": "The original file extension of the file, this is only populated for files with content stored in Drive.",
+        "type": "string"
+      },
+      "fileSize": {
+        "description": "The size in bytes of the file.",
+        "format": "int64",
+        "type": "string"
+      },
+      "id": {
+        "description": "The id of the file that was fetched.",
+        "type": "string"
+      },
+      "mimeType": {
+        "description": "The mime type of the file.",
+        "type": "string"
+      },
+      "modifiedTime": {
+        "description": "The most recent time at which the file was modified.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "owner": {
+        "description": "The email address of the owner of the file.",
+        "type": "string"
+      },
+      "parentId": {
+        "description": "The (optional) id of the parent of the file.",
+        "type": "string"
+      },
+      "resourceUri": {
+        "description": "The resource URI of the file.",
+        "type": "string"
+      },
+      "sharedWithMeTime": {
+        "description": "The time that the file was shared with the requester.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "title": {
+        "description": "The title of the file.",
+        "type": "string"
+      },
+      "viewUrl": {
+        "description": "The URL to view the file.",
+        "type": "string"
+      },
+      "viewedByMeTime": {
+        "description": "The most recent time at which the file was viewed by requester.",
+        "format": "date-time",
+        "type": "string"
+      }
+    },
+    "description": "A file resource."
+  },
+  "plugin": "google-drive",
+  "marketplace": "cursor-public",
+  "pluginId": "45893413",
+  "marketplaceId": "34"
+}

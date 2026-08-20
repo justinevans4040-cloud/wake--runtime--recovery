@@ -1,0 +1,12 @@
+{
+  "name": "confluence-macro-developer-guide",
+  "description": "Developer guide for building Confluence macros with Forge UI Kit. Covers macro-specific concepts, configuration UI development, context access, and best practices. Agents MUST call this before developing Confluence macros.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/v4-migration-guide.md",
+  "name": "svelte/v4-migration-guide",
+  "description": "upgrading svelte 3 to 4, version migration, updating dependencies, breaking changes, legacy project maintenance"
+}

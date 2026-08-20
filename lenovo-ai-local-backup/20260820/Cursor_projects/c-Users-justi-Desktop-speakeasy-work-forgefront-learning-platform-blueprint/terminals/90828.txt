@@ -1,0 +1,17 @@
+---
+pid: 70088
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder"
+command: "npm run dev -w ai-ml-app"
+title: "Start AI/ML Vite on 5173"
+status: running  
+started_at: 2026-08-12T15:09:55.843Z
+running_for_ms: 105130   
+---
+
+> ai-ml-app@0.1.0 dev
+> vite
+
+
+  VITE v6.4.3  ready in 1698 ms
+
+  ➜  Local:   http://127.0.0.1:5173/

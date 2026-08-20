@@ -1,0 +1,57 @@
+{
+  "name": "get_deployment_build_logs",
+  "description": "Get the build logs for a deployment by ID or URL, to investigate why a build failed. Returns the most recent lines by default (where build errors appear). Use errorsOnly to see just the failing lines. Omit since and until for latest logs; use since to narrow the window and omit until when the end should be the current time.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "idOrUrl": {
+        "type": "string",
+        "description": "The unique identifier or hostname of the deployment."
+      },
+      "direction": {
+        "default": "tail",
+        "description": "Which end of the build log to return. \"tail\" (default) returns the most recent lines, where build errors appear. \"head\" returns the earliest lines.",
+        "type": "string",
+        "enum": [
+          "tail",
+          "head"
+        ]
+      },
+      "errorsOnly": {
+        "default": false,
+        "description": "Return only error, stderr, exit, and fatal events.",
+        "type": "boolean"
+      },
+      "limit": {
+        "default": 100,
+        "description": "Maximum number of log lines to return. Defaults is 100.",
+        "type": "number"
+      },
+      "since": {
+        "description": "Start of the window as an ISO date or relative lookback from now (e.g. \"1h\", \"30m\").",
+        "type": "string"
+      },
+      "until": {
+        "description": "Optional end of the window as an ISO date, relative lookback, or \"now\". Omit this when the end should be the current time.",
+        "type": "string"
+      },
+      "buildId": {
+        "description": "Filter to a specific build ID (bld_...) for multi-build deployments.",
+        "type": "string"
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      }
+    },
+    "required": [
+      "idOrUrl",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

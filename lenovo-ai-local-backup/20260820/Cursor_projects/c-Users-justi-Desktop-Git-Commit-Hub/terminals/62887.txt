@@ -1,0 +1,29 @@
+---
+pid: 14608
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\npython -c @\"\nimport os, json, sys\nsys.path.insert(0,'odin_lineforge')\nos.environ['ODIN_TEST_MODE']='1'\nimport ODIN_LINEFORGE_CORE as c\nprint('raven...')\nr = c.run_raven_watch('mlb')\nprint({k:r.get(k) for k in ('status','open_alert_count','created','cleared_noise','error') if True})\nprint('quant repair 90s...')\nrep = c.odin_self_repair_quant('mlb', timeout_seconds=90.0)\nprint({k:rep.get(k) for k in ('ok','timeout','pick_cards','actions')})\nfuel = c._live_forge_fuel_state('mlb')\nprint('fuel', fuel.get('open_cards'), fuel.get('odds_rows'), fuel.get('active_pregame_count'))\nbuilt = c.build_mlb_parlay_picker(include_props=False, leg_counts=list(range(2,10)))\nprint('cands', built.get('candidate_legs'), 'tickets', len(built.get('tickets') or []))\nres = c.odin_compile_daily_picks('mlb', fast=True)\nprint('compile', res.get('status'), 'picks', res.get('pick_count'), 'ready', res.get('ready'))\n\"@\n"
+started_at: 2026-07-25T02:05:32.919Z
+running_for_ms: 100164   
+---
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+raven...
+{'status': 'RAVEN_WATCH_READY', 'open_alert_count': 320, 'created': 1, 'cleared_noise': 0, 'error': None}
+quant repair 90s...
+[2026-07-24 19:05:36] [WARNING] ODIN REPAIR · MLB Quant self-heal start · slate=2026-07-24 · budget=90s · killable
+[2026-07-24 19:06:20] [SUCCESS] ODIN REPAIR · MLB Quant healed · cards=1 · models=18
+{'ok': True, 'timeout': False, 'pick_cards': 1, 'actions': ['killable_mlb_quant_research_fast']}
+fuel 1 500 8
+cands 1 tickets 0
+compile MLB_PARLAY_PICKS_EMPTY picks 0 ready False
+
+---
+exit_code: 0
+elapsed_ms: 101400
+ended_at: 2026-07-25T02:07:14.319Z
+---

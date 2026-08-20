@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-js-files.md",
+  "name": "svelte/svelte-js-files",
+  "description": "shared reactive state, reusable reactive logic, state management across components, global stores, custom reactive utilities"
+}

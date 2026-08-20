@@ -1,0 +1,21 @@
+{
+  "name": "aws___run_script",
+  "description": "Execute Python code in sandboxed environment with AWS API access via `call_boto3`. No network except `call_boto3`.\n\n⚠️ ALWAYS USE run_script FOR:\n- 2+ API calls: listing, filtering, counting, parallel, multi-step, multi-region\n- ANY analysis or comparison: configs, policies, tags, properties across resources\n- Diagnosis: why a resource fails, is unhealthy, or gets no traffic—gather it, its config, and dependencies in one script\n- Verification: confirm a claimed state before reporting it\n- Permission checks: identity, resource, and trust policies in one script\n- Cross-referencing: which resources reference which across services\n- Streaming APIs (live-tail, subscribe-to-shard)—auto-capped; say if partial\n\n```python\nasync def call_boto3(*, service_name: str, operation_name: str, region_name: str | None = None, params: dict | None = None) -> dict: ...\n```\n\nResponse includes `api_calls` list—verify APIs ran before trusting `return_value`.\n\nREQUIRED PATTERNS:\n- Return `result={...}` then `result` alone as final expression\n- Call each API once; results auto-paginate\n- Return ALL resources—missing one is wrong\n- Return raw data fields; let LLM judge thresholds\n- Use `asyncio.gather(*[...])` with `return_exceptions=True` for reads; let mutations raise\n\n⚠️ LIST→DESCRIBE: List* returns only names/ARNs. Use Get*/Describe* for attributes.\n\n⚠️ CONTENTS vs CONTAINER: \"empty buckets\"→ListObjects; \"records\"→Scan; \"X configured\"→Get*Configuration.\n\nRULES:\n1. SELF-CONTAINED: Discover resources inside script.\n2. ALL-REGIONS: DescribeRegions→gather per region.\n3. PERMISSIONS: All policies ONE script. `bucket`≠`bucket/*`. Report YES/PARTIAL/NO.\n\nPRE-IMPORTED: asyncio, collections, csv, dataclasses, datetime, decimal, enum, fractions, functools, itertools, json, math, re, statistics, string, time, typing, uuid, ClientError, io.StringIO, io.BytesIO.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "code": {
+        "description": "Python code to execute",
+        "type": "string"
+      }
+    },
+    "required": [
+      "code"
+    ],
+    "additionalProperties": false
+  },
+  "plugin": "aws-data-analytics",
+  "marketplace": "cursor-public",
+  "pluginId": "26098679",
+  "marketplaceId": "34"
+}

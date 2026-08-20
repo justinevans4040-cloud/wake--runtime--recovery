@@ -1,0 +1,198 @@
+{
+  "name": "create_filter",
+  "description": "Creates a new filter in the authenticated user's Gmail account.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "$ref": "#/$defs/FilterAction",
+        "description": "Required. The action to perform on matching messages."
+      },
+      "criteria": {
+        "$ref": "#/$defs/FilterCriteria",
+        "description": "Required. The criteria for matching messages."
+      }
+    },
+    "required": [
+      "criteria",
+      "action"
+    ],
+    "$defs": {
+      "FilterAction": {
+        "description": "A set of actions to perform on a message.",
+        "properties": {
+          "addLabelIds": {
+            "description": "List of labels to add to the message.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "removeLabelIds": {
+            "description": "List of labels to remove from the message.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "FilterCriteria": {
+        "description": "Matching criteria for the filter.",
+        "properties": {
+          "containWords": {
+            "description": "Optional. Words that the message must contain.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "doesNotContainWords": {
+            "description": "Optional. Words that the message must not contain.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "from": {
+            "description": "Optional. The sender's display name or email address. The \"Name \" format is NOT supported by this tool.",
+            "type": "string"
+          },
+          "hasAttachment": {
+            "description": "Optional. Whether the message has any attachment.",
+            "type": "boolean"
+          },
+          "size": {
+            "description": "Optional. The size of the entire RFC822 message in bytes.",
+            "format": "int32",
+            "type": "integer"
+          },
+          "sizeComparison": {
+            "description": "Optional. How the message size in bytes should be in relation to the `size` field.",
+            "enum": [
+              "SIZE_COMPARISON_UNSPECIFIED",
+              "SMALLER",
+              "LARGER"
+            ],
+            "type": "string",
+            "x-google-enum-descriptions": [
+              "Defaults to UNSPECIFIED.",
+              "The message size should be smaller than the size field.",
+              "The message size should be larger than the size field."
+            ]
+          },
+          "subject": {
+            "description": "Optional. Case-insensitive phrase found in the message's subject.",
+            "type": "string"
+          },
+          "to": {
+            "description": "Optional. The recipient's display name or email address. The \"Name \" format is NOT supported by this tool.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Request message for CreateFilter RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "$ref": "#/$defs/FilterAction",
+        "description": "Action that the filter performs."
+      },
+      "criteria": {
+        "$ref": "#/$defs/FilterCriteria",
+        "description": "Matching criteria for the filter."
+      },
+      "id": {
+        "description": "The server assigned ID of the filter.",
+        "type": "string"
+      }
+    },
+    "$defs": {
+      "FilterAction": {
+        "description": "A set of actions to perform on a message.",
+        "properties": {
+          "addLabelIds": {
+            "description": "List of labels to add to the message.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "removeLabelIds": {
+            "description": "List of labels to remove from the message.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "FilterCriteria": {
+        "description": "Matching criteria for the filter.",
+        "properties": {
+          "containWords": {
+            "description": "Optional. Words that the message must contain.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "doesNotContainWords": {
+            "description": "Optional. Words that the message must not contain.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "from": {
+            "description": "Optional. The sender's display name or email address. The \"Name \" format is NOT supported by this tool.",
+            "type": "string"
+          },
+          "hasAttachment": {
+            "description": "Optional. Whether the message has any attachment.",
+            "type": "boolean"
+          },
+          "size": {
+            "description": "Optional. The size of the entire RFC822 message in bytes.",
+            "format": "int32",
+            "type": "integer"
+          },
+          "sizeComparison": {
+            "description": "Optional. How the message size in bytes should be in relation to the `size` field.",
+            "enum": [
+              "SIZE_COMPARISON_UNSPECIFIED",
+              "SMALLER",
+              "LARGER"
+            ],
+            "type": "string",
+            "x-google-enum-descriptions": [
+              "Defaults to UNSPECIFIED.",
+              "The message size should be smaller than the size field.",
+              "The message size should be larger than the size field."
+            ]
+          },
+          "subject": {
+            "description": "Optional. Case-insensitive phrase found in the message's subject.",
+            "type": "string"
+          },
+          "to": {
+            "description": "Optional. The recipient's display name or email address. The \"Name \" format is NOT supported by this tool.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Details of a filter."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

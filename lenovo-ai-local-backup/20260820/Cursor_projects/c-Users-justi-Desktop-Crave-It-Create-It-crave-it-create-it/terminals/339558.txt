@@ -1,0 +1,13 @@
+---
+pid: 15248
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "# Kill stale npm run dev processes, then restart one clean stack\n$pids = @(24732, 26672, 27540)\nforeach ($p in $pids) { try { Stop-Process -Id $p -Force -ErrorAction SilentlyContinue } catch {} }\nStart-Sleep -Seconds 1\n# Also free ports if needed\nGet-NetTCPConnection -LocalPort 4173,8788 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }\nStart-Sleep -Seconds 1\nnpm run dev"
+started_at: 2026-07-25T04:09:17.917Z
+running_for_ms: 19553025 
+---
+
+> crave-it-create-it@0.2.0 dev
+> node scripts/dev.mjs
+
+Fleet API running at http://127.0.0.1:8788
+Website running at http://localhost:4173

@@ -1,0 +1,23 @@
+---
+pid: 97768
+cwd: "C:\\"
+command: "cd C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml; npm run dev"
+title: "Try starting ai-ml dev server briefly"
+status: aborted  
+started_at: 2026-08-16T18:15:49.760Z
+running_for_ms: 620191   
+---
+
+> ai-ml-app@0.1.0 dev
+> vite
+
+
+  VITE v6.4.3  ready in 1484 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+
+---
+exit_code: unknown
+elapsed_ms: 620186
+ended_at: 2026-08-16T18:26:09.946Z
+---

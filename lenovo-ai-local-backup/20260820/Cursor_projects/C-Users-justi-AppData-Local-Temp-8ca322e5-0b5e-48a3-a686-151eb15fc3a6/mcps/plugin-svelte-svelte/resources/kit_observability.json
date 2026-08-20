@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/observability.md",
+  "name": "kit/observability",
+  "description": "performance monitoring, debugging, observability, tracing requests, production diagnostics, analyzing slow requests, finding bottlenecks, monitoring server-side operations"
+}

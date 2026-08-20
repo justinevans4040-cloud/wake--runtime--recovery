@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/$host.md",
+  "name": "svelte/$host",
+  "description": "custom elements, web components, dispatching custom events, component library, framework-agnostic components"
+}

@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"mkdir D:\\LENOVO_C_OFFLOAD 2>nul & (echo import sqlite3& echo c = sqlite3.connect('/mnt/storage/forgefront-vault/10_DATABASE/dell_forensic_catalog_20260807.sqlite')& echo for (sql,) in c.execute('SELECT sql FROM sqlite_master WHERE sql IS NOT NULL ORDER BY type, name'):& echo     print(sql)& echo     print()) > C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py & echo ===LOCAL_SCRIPT=== & type C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py & echo ===SCP=== & scp -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes C:\\Users\\justi\\AppData\\Local\\Temp\\ff_schema.py the_founder@100.77.131.28:/tmp/ff_schema.py & echo SCP_EXIT=%ERRORLEVEL% & echo ===LSDB=== & ssh -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes the_founder@100.77.131.28 ls -la /mnt/storage/forgefront-vault/10_DATABASE/dell_forensic_catalog_20260807.sqlite & echo ===SCHEMA=== & ssh -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes the_founder@100.77.131.28 python3 /tmp/ff_schema.py > D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_MANUS_SCHEMA.txt & echo SCHEMA_EXIT=%ERRORLEVEL% & echo ===SCHEMA_FILE=== & type D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_MANUS_SCHEMA.txt & echo DONE_FF_SCHEMA\""
+title: "Full SCP SSH schema dump pipeline"
+status: failed   
+started_at: 2026-08-16T11:16:05.434Z
+running_for_ms: 15       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 15
+ended_at: 2026-08-16T11:16:05.449Z
+---

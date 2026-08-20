@@ -1,0 +1,22 @@
+{
+  "name": "scrape_as_markdown",
+  "description": "Scrape a single webpage URL with advanced options for content extraction and get back the results in MarkDown language. This tool can unlock any webpage even if it uses bot detection or CAPTCHA.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "required": [
+      "url"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "bright-data",
+  "marketplace": "cursor-public",
+  "pluginId": "4793",
+  "marketplaceId": "34"
+}

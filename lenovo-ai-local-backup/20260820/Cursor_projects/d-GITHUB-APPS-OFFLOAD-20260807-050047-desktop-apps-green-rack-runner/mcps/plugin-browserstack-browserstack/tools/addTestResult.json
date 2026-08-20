@@ -1,0 +1,48 @@
+{
+  "name": "addTestResult",
+  "description": "Add a test result to a specific test run via BrowserStack Test Management API.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project (Starts with 'PR-')"
+      },
+      "test_run_id": {
+        "type": "string",
+        "description": "Identifier of the test run (e.g., TR-678)"
+      },
+      "test_result": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "Status of the test result, e.g., 'passed', 'failed'."
+          },
+          "description": {
+            "description": "Optional description of the test result.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "test_case_id": {
+        "type": "string",
+        "description": "Identifier of the test case, e.g., 'TC-13'."
+      }
+    },
+    "required": [
+      "project_identifier",
+      "test_run_id",
+      "test_result",
+      "test_case_id"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

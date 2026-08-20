@@ -1,0 +1,35 @@
+{
+  "name": "ads_suggest_a11y_fixes",
+  "description": "Suggests remediation steps for an accessibility issue described in natural language (often pasted from **axe-core**, ESLint, or review).\n\nWHAT YOU GET (varies by match):\n- **Curated hit:** ADS-biased examples and patterns from this server’s recipe map (components, tokens, common fixes).\n- **No strong match:** Generic guidance (e.g. “use ADS components”, labeling, testing)—still useful, but **not** guaranteed to be ADS-specific. May reference axe/atlassian.design resources.\n\nWHEN TO USE:\nAfter `ads_analyze_a11y` or `ads_analyze_localhost_a11y`, or whenever you have a violation string. For **topic-level** Atlassian Design System accessibility guidance, call `ads_get_a11y_guidelines` (this tool is fix-oriented, not a full guideline browse).\n\nDoes not replace manual testing with assistive technologies or keyboard-only navigation.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "violation": {
+        "type": "string",
+        "description": "Human-readable description of the issue (e.g. axe rule help text, \"button has no accessible name\", \"missing alt\"). Used to match curated recipes when possible; otherwise the tool falls back to generic guidance."
+      },
+      "code": {
+        "type": "string",
+        "description": "Snippet of the problematic code or markup so the response can be tailored (may be shown in the output for traceability)."
+      },
+      "component": {
+        "type": "string",
+        "description": "Optional: React component name involved (e.g. `Button`, `TextField`)—may be ADS or app-specific."
+      },
+      "context": {
+        "type": "string",
+        "description": "Optional: where this appears (e.g. modal, table row, page section) or constraints."
+      }
+    },
+    "required": [
+      "violation",
+      "code"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

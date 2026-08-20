@@ -1,0 +1,26 @@
+{
+  "name": "trash_message",
+  "description": "Moves a specific message to the Trash in the authenticated user's Gmail account.\n\nTo find the message ID, use tools like `search_threads` or `get_thread`. To find the draft message ID, use tools like `list_drafts`.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "messageId": {
+        "description": "Required. The ID of the message to move to Trash.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "messageId"
+    ],
+    "description": "Request message for TrashMessage RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {},
+    "description": "Response message for TrashMessage RPC."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

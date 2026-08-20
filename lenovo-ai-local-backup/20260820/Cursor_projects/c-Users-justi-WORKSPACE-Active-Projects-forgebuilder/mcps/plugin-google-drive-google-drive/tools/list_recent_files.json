@@ -1,0 +1,125 @@
+{
+  "name": "list_recent_files",
+  "description": "Call this tool to find recent files for a user specified a sort order. Default sort order is `recency` if orderBy is not set or set to an unsupported value.\n\nSupported sort orders are:\n\n - `recency`: The most recent timestamp from the file's date-time fields.\n - `lastModified`: The last time the file was modified by anyone.\n - `lastModifiedByMe`: The last time the file was modified by the user.\n\nThe default page size is 10. Utilize `next_page_token` to paginate through the results.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "excludeContentSnippets": {
+        "description": "If true, the content snippet will be excluded from the response.",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "description": "The sort order for the files.",
+        "type": "string"
+      },
+      "pageSize": {
+        "description": "The maximum number of files to return.",
+        "format": "int32",
+        "type": "integer"
+      },
+      "pageToken": {
+        "description": "The page token to use for pagination.",
+        "type": "string"
+      }
+    },
+    "description": "Request to list files."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "files": {
+        "description": "The list of files.",
+        "items": {
+          "$ref": "#/$defs/File"
+        },
+        "type": "array"
+      },
+      "nextPageToken": {
+        "description": "The next page token.",
+        "type": "string"
+      }
+    },
+    "$defs": {
+      "File": {
+        "description": "A file resource.",
+        "properties": {
+          "canAddChildren": {
+            "description": "Whether the requester can add children to this folder. This is always false for non-folder types.",
+            "type": "boolean"
+          },
+          "contentSnippet": {
+            "description": "Generated snippet about the content of the file.",
+            "type": "string"
+          },
+          "createdTime": {
+            "description": "The time that the file was created.",
+            "format": "date-time",
+            "type": "string"
+          },
+          "description": {
+            "description": "The description of the file.",
+            "type": "string"
+          },
+          "fileExtension": {
+            "description": "The original file extension of the file, this is only populated for files with content stored in Drive.",
+            "type": "string"
+          },
+          "fileSize": {
+            "description": "The size in bytes of the file.",
+            "format": "int64",
+            "type": "string"
+          },
+          "id": {
+            "description": "The id of the file that was fetched.",
+            "type": "string"
+          },
+          "mimeType": {
+            "description": "The mime type of the file.",
+            "type": "string"
+          },
+          "modifiedTime": {
+            "description": "The most recent time at which the file was modified.",
+            "format": "date-time",
+            "type": "string"
+          },
+          "owner": {
+            "description": "The email address of the owner of the file.",
+            "type": "string"
+          },
+          "parentId": {
+            "description": "The (optional) id of the parent of the file.",
+            "type": "string"
+          },
+          "resourceUri": {
+            "description": "The resource URI of the file.",
+            "type": "string"
+          },
+          "sharedWithMeTime": {
+            "description": "The time that the file was shared with the requester.",
+            "format": "date-time",
+            "type": "string"
+          },
+          "title": {
+            "description": "The title of the file.",
+            "type": "string"
+          },
+          "viewUrl": {
+            "description": "The URL to view the file.",
+            "type": "string"
+          },
+          "viewedByMeTime": {
+            "description": "The most recent time at which the file was viewed by requester.",
+            "format": "date-time",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Response to list files."
+  },
+  "plugin": "google-drive",
+  "marketplace": "cursor-public",
+  "pluginId": "45893413",
+  "marketplaceId": "34"
+}

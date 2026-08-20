@@ -1,0 +1,12 @@
+{
+  "name": "list-forge-modules",
+  "description": "Lists all available Forge modules (extension points) organized by Atlassian product (Jira, Confluence, etc.). Use this to discover where your app can extend functionality.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ads_search_components",
+  "description": "Searches the bundled Atlassian Design System (ADS) component catalog. Returns JSON objects with **name**, **package**, **examples**, and **props** for each match (trimmed payload).\n\nWHEN TO USE:\n**Selecting which ADS component to use**—package name, examples, and props—before implementation. Use when composing a new view or swapping a primitive. Prefer `ads_plan` when you also need token and icon discovery in one shot.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "terms": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Required: one or more search terms (fuzzy over name, package, category, description, keywords, examples). Example: `[\"button\", \"modal\", \"select\"]`."
+      },
+      "limit": {
+        "type": "number",
+        "default": 2,
+        "description": "Max matches **per term** (default 2)."
+      }
+    },
+    "required": [
+      "terms"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

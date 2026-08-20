@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/context.md",
+  "name": "svelte/context",
+  "description": "shared state, avoiding prop drilling, component communication, theme providers, user context, authentication state, configuration sharing, deeply nested components"
+}

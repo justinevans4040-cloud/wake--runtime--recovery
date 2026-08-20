@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/sv-migrate.md",
+  "name": "cli/sv-migrate",
+  "description": "migration, upgrading svelte versions, upgrading sveltekit versions, modernizing codebase, svelte 3 to 4, svelte 4 to 5, sveltekit 1 to 2, adopting runes, refactoring deprecated apis"
+}

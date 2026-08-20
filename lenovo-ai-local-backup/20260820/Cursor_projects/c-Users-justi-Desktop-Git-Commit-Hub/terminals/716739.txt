@@ -1,0 +1,109 @@
+---
+pid: 18492
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "Get-ChildItem $env:TEMP -Filter 'rclone_move_*_*.log' | Sort-Object LastWriteTime -Descending | Select-Object -First 15 | ForEach-Object {\n  \"=== $($_.Name) len=$($_.Length) ===\"\n  if ($_.Length -gt 0) { Get-Content $_.FullName -Tail 12 } else { '(empty)' }\n}\n# Test one move in foreground briefly to see error\n$rclone = (Get-Command rclone).Source\n& $rclone move \"C:\\Users\\justi\\Desktop\\The Britt\" \"gdrive:LENOVO_C_OFFLOAD/03_PROJECTS/The Britt\" --dry-run --retries 1 2>&1 | Select-Object -First 20\n"
+title: "Diagnose why new rclone jobs exited"
+status: succeeded
+started_at: 2026-07-27T13:32:06.153Z
+running_for_ms: 54152    
+---
+=== rclone_move_C_Users_justi_Desktop_Crave-It-Create-It_063154.log len=687 ===
+2026/07/27 06:31:54 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is being retired and will stop working during 2026. Create your own client_id to avoid interruption: https://rclone.org/drive/#making-your-own-client-id
+2026/07/27 06:31:56 INFO  : crave-it-create-it: Set directory modification time (using SetModTime)
+2026/07/27 06:31:56 INFO  : crave-it-create-it: Removing directory
+2026/07/27 06:31:56 INFO  : There was nothing to transfer
+2026/07/27 06:31:56 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 22
+Deleted:                0 (files), 1 (dirs), 0 B (freed)
+Elapsed time:         1.1s
+
+=== rclone_move_C_Users_justi_Desktop_New_folder_2_063155.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_New_folder_063155.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_WAKE_Task_Pattern_063155.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_Data_Reports_-_JSON_TXT_Logs_063155.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_Images_-_PNG_Icons_Designs_063155.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_Documents_-_PDFs_Notes_Reports_063154.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_Programs_-_Apps_Shortcuts_Installers_Scripts_063154.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_The_Britt_063154.log len=0 ===
+(empty)
+=== rclone_move_D_C_DRIVE_OFFLOAD_20260727_Desktop_Odin_v6_063154.log len=0 ===
+(empty)
+=== rclone_move_D_LENOVO_C_OFFLOAD_01_ODIN_LINEFORGE_Odin_LineForge_063154.log len=0 ===
+(empty)
+=== rclone_move_C_Users_justi_Desktop_Odin_v6_063154.log len=0 ===
+(empty)
+=== rclone_move_C__Users_justi_Desktop_WAKE_IP_ALL_OFFLOAD_20260717.log len=201275 ===
+2026/07/27 06:32:00 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_003_united_machine__website_ui_003_about_desktop.png: Copied (new)
+2026/07/27 06:32:00 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_003_united_machine__website_ui_003_about_desktop.png: Deleted
+2026/07/27 06:32:00 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_001_united_machine__website_ui_001_404_desktop.png: Copied (new)
+2026/07/27 06:32:00 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_001_united_machine__website_ui_001_404_desktop.png: Deleted
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_004_united_machine__website_ui_004_about_mobile.png: Copied (new)
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_004_united_machine__website_ui_004_about_mobile.png: Deleted
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_005_united_machine__website_ui_005_contact_desktop.png: Copied (new)
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_005_united_machine__website_ui_005_contact_desktop.png: Deleted
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_006_united_machine__website_ui_006_contact_mobile.png: Copied (new)
+2026/07/27 06:32:02 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_006_united_machine__website_ui_006_contact_mobile.png: Deleted
+2026/07/27 06:32:04 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_009_united_machine__website_ui_009_home_desktop.png: Copied (new)
+2026/07/27 06:32:04 INFO  : WAKE-Sovereign/Archive-BURN-PIT-2026/Desktop-Junk/WAKE Docs/WAKE Visuals/WAKE_VISUALS_FINAL_CURATED/website_ui/website_ui_009_united_machine__website_ui_009_home_desktop.png: Deleted
+=== rclone_move_C__Users_justi_Desktop_ODIN_LINEFORGE_WAR_ROOM.log len=87455 ===
+2026/07/27 06:32:01 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T014252Z.csv: Copied (new)
+2026/07/27 06:32:01 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T021326Z.csv: Copied (new)
+2026/07/27 06:32:01 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T014252Z.csv: Deleted
+2026/07/27 06:32:01 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T021326Z.csv: Deleted
+2026/07/27 06:32:02 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T024401Z.csv: Copied (new)
+2026/07/27 06:32:02 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T024401Z.csv: Deleted
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T031436Z.csv: Copied (new)
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T031436Z.csv: Deleted
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T041546Z.csv: Copied (new)
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T041546Z.csv: Deleted
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T044620Z.csv: Copied (new)
+2026/07/27 06:32:03 INFO  : exports/ODIN_EVENT_DATASET_mlb_20260705T044620Z.csv: Deleted
+=== rclone_move_C__Users_justi_Desktop_Crave-It-Create-It.log len=14832 ===
+2026/07/27 06:24:46 INFO  : crave-it-create-it/.vercel: Removing directory
+2026/07/27 06:24:46 INFO  : crave-it-create-it/.cursor/rules: Removing directory
+2026/07/27 06:24:46 INFO  : crave-it-create-it/.cursor: Removing directory
+2026/07/27 06:24:46 INFO  : crave-it-create-it: Removing directory
+2026/07/27 06:24:46 INFO  : 
+Transferred:   	  191.613 KiB / 191.613 KiB, 100%, 160 B/s, ETA 0s
+Checks:                55 / 55, 100%, Listed 76
+Deleted:               55 (files), 20 (dirs), 185.169 KiB (freed)
+Renamed:               55
+Transferred:           55 / 55, 100%
+Elapsed time:       2m7.7s
+
+rclone.exe : 2026/07/27 06:32:06 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is 
+being retired and will stop working during 2026. Create your own client_id to avoid interruption: 
+https://rclone.org/drive/#making-your-own-client-id
+At C:\Users\justi\AppData\Local\Temp\ps-script-516b939c-febd-4300-a758-ec10d818d237.ps1:97 char:1
++ & $rclone move "C:\Users\justi\Desktop\The Britt" "gdrive:LENOVO_C_OF ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/07/27 06:3...r-own-client-id:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026/07/27 06:32:57 NOTICE: README.md: Skipped move as --dry-run is set (size 414)
+2026/07/27 06:32:57 NOTICE: manifest.json: Skipped move as --dry-run is set (size 3.492Ki)
+2026/07/27 06:32:57 NOTICE: notes/market.md: Skipped move as --dry-run is set (size 130)
+2026/07/27 06:32:57 NOTICE: prompts/system.md: Skipped move as --dry-run is set (size 1.567Ki)
+2026/07/27 06:32:57 NOTICE: prompts/tasks.md: Skipped move as --dry-run is set (size 149)
+2026/07/27 06:32:57 NOTICE: prompts: Skipped set directory modification time as --dry-run is set
+2026/07/27 06:32:57 NOTICE: notes: Skipped set directory modification time as --dry-run is set
+2026/07/27 06:32:57 NOTICE: 
+Transferred:   	    5.736 KiB / 5.736 KiB, 100%, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 7
+Renamed:                5
+Transferred:            5 / 5, 100%
+Elapsed time:         0.2s
+
+---
+exit_code: 0
+elapsed_ms: 54152
+ended_at: 2026-07-27T13:33:00.305Z
+---

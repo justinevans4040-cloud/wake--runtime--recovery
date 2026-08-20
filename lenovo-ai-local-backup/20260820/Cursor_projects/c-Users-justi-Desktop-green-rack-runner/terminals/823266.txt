@@ -1,0 +1,17 @@
+---
+pid: 9900
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "# Find top-level size hogs still on C for each app\nfunction TopKids($root) {\n  Write-Host \"`n==== $root ====\"\n  Get-ChildItem $root -Force -EA SilentlyContinue | ForEach-Object {\n    $p = $_.FullName\n    $tmp = \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\_sz3.txt\"\n    if ($_.PSIsContainer) {\n      cmd /c \"robocopy `\"$p`\" `\"$p`\" /L /S /NJH /NDL /NC /NFL /BYTES /NP > `\"$tmp`\" 2>&1\"\n      $text = Get-Content $tmp -Raw\n      $b = if ($text -match 'Bytes\\s*:\\s*([\\d,]+)') { [int64]($Matches[1] -replace ',','') } else { 0 }\n    } else { $b = $_.Length }\n    [PSCustomObject]@{Name=$_.Name; MB=[math]::Round($b/1MB,1)}\n  } | Sort-Object MB -Descending | Select-Object -First 12 | Format-Table -AutoSize\n}\nTopKids \"C:\\Users\\justi\\Desktop\\Speakeasy\"\nTopKids \"C:\\Users\\justi\\Desktop\\python-pal\"\nTopKids \"C:\\Users\\justi\\Desktop\\green-rack-runner\"\nTopKids \"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\"\n"
+title: "Find remaining size hogs in Desktop apps"
+status: failed   
+started_at: 2026-08-07T12:52:27.015Z
+running_for_ms: 205604   
+---
+
+==== C:\Users\justi\Desktop\Speakeasy ====
+
+---
+exit_code: 4294967295
+elapsed_ms: 205604
+ended_at: 2026-08-07T12:55:52.619Z
+---

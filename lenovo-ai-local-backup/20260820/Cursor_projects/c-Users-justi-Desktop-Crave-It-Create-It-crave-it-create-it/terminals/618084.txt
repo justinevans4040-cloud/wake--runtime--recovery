@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "$log = \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\_agent_clone_log.txt\"\n\"=== START $(Get-Date -Format o) ===\" | Set-Content $log\n\nWrite-Host \"=== 1. gh auth status ===\"\ngh auth status 2>&1 | Tee-Object -FilePath $log -Append\n\"gh_auth_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n\nWrite-Host \"=== 2. New-Item parent ===\"\nNew-Item -ItemType Directory -Force -Path \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\" 2>&1 | Tee-Object -FilePath $log -Append\n\"newitem_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n\n$repo = \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it\"\n$gitDir = Join-Path $repo \".git\"\n\nif (-not (Test-Path $gitDir)) {\n  Write-Host \"=== 3. CLONE (no .git) ===\"\n  \"CLONE_NEEDED=true\" | Tee-Object -FilePath $log -Append\n  gh repo clone justinevans4040-cloud/crave-it-create-it $repo 2>&1 | Tee-Object -FilePath $log -Append\n  \"clone_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n} else {\n  Write-Host \"=== 4. FETCH (repo exists) ===\"\n  \"REPO_EXISTS=true\" | Tee-Object -FilePath $log -Append\n  Set-Location $repo\n  git fetch 2>&1 | Tee-Object -FilePath $log -Append\n  \"fetch_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n  git status -sb 2>&1 | Tee-Object -FilePath $log -Append\n  \"status_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n  git rev-parse HEAD 2>&1 | Tee-Object -FilePath $log -Append\n  \"rev_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n}\n\nWrite-Host \"=== 5. Confirm ===\"\n\"path_exists=$(Test-Path $repo)\" | Tee-Object -FilePath $log -Append\n\"git_exists=$(Test-Path $gitDir)\" | Tee-Object -FilePath $log -Append\nif (Test-Path $gitDir) {\n  Set-Location $repo\n  $head = (git rev-parse HEAD 2>&1)\n  \"HEAD=$head\" | Tee-Object -FilePath $log -Append\n  \"final_rev_exit=$LASTEXITCODE\" | Tee-Object -FilePath $log -Append\n}\n\"=== END ===\" | Tee-Object -FilePath $log -Append\nGet-Content $log -Raw\nWrite-Host \"SCRIPT_COMPLETE\""
+title: "Clone or fetch repo full sequence"
+status: failed   
+started_at: 2026-07-29T01:10:43.944Z
+running_for_ms: 15       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 15
+ended_at: 2026-07-29T01:10:43.959Z
+---

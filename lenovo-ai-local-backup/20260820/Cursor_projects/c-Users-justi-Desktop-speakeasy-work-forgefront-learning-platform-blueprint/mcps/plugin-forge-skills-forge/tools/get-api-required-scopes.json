@@ -1,0 +1,33 @@
+{
+  "name": "get-api-required-scopes",
+  "description": "Get the exact required OAuth scopes for a specific Atlassian REST API endpoint and method, read straight from the Atlassian OpenAPI spec. This is the authoritative answer for scopes: declare what `requiredScopes` lists — classic scopes (e.g. write:jira-work) when the operation publishes them, otherwise granular ones (e.g. write:page:confluence); `alternativeScopes` is informational only. It returns scopes only; for request/response fields, parameters, or body schema use fetch-api-operation. `appAccessRuleCovered` tells you an admin data security policy can block the app from this data — it does NOT mean the call needs user context. Use whenever you need the scopes for manifest.yml.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "endpoint": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500,
+        "pattern": "^\\/",
+        "description": "The API endpoint (e.g., /rest/agile/1.0/sprint/{sprintId}/issue)"
+      },
+      "method": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 10,
+        "pattern": "^[A-Z]+$",
+        "description": "The HTTP method (GET, POST, etc.)"
+      }
+    },
+    "required": [
+      "endpoint",
+      "method"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

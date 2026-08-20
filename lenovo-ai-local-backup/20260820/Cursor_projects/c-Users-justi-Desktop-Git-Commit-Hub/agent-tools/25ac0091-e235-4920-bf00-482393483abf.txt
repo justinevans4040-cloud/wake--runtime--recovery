@@ -1,0 +1,306 @@
+=== EMPTY FOLDER COUNT (before cleanup) ===
+C:\Users\justi\Desktop => 207 empty
+C:\Users\justi\Desktop\_TEMP_PULLS => 3 empty
+C:\Users\justi\Desktop\PC_TOOLS => 0 empty
+C:\Users\justi\Desktop\BLOG_ASSETS => 0 empty
+C:\Users\justi\Desktop\WAKEFORGED_AGENT_PICS => 0 empty
+C:\Users\justi\Desktop\HACKERNOON_DRAFT => 0 empty
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\ba18b3bd720a69dcd4ba71f37e7b6e69580497e4e5209f5e0dcaebf8c40c6d1a\1784278800442
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\b58af9a34ee80ccfd24ea4bb0aac17bca5dd842967ae517508bfcb7c6db745a7\1784282926188
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\5e77ffc9d949a4f1e380547b31521cf22d249240e06147e8a64a2e288cd2d0d3\1784280635193
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\596fb170b78d098fbece294f5d6ea5f7ef1c10c35d4f8b01e6c8a42f32861aed\1784279963288
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\bfd913aa95776488284f808f6690a9a5a4d5df468620e3742dd9b271c3755958\1784277836787
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\cfe1fee58a4d7954ad3535807c7de2535b07d5b56b4445d77bfd37123662daf1\1784279922743
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\d911942c3c8b1f7850cb28400d6ce33d87cf113abe549cdfccbb5cbf645eac21\1784278034904
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\cb31bcca8999a7254413b4f07810fff6abbf5c826590dc199f1cc203c9292aa7\1784277513468
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\4ca552acd95e00ba0ddc09e60d9e65279203542b94ad303475107e4c0f336498\1784276788564
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\7e4d929931e62ede1502cbec7009982e76851b81234cbd0b7c1fdc084a6d969f\1784280124629
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\7ffc86e91075e13317bd5abd73924f8aedbe9cbb2ff6e4f82934b66cb41184b8\1784276778446
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\6f9c94ebf4f2468d2588ece135793ef62516a36d7176f2ca996e0bd2030f93b4\1784274972412
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\71479ff7790c019ce71a07c775171ce08baad3a3993e3b62eaf6d25aeb82e524\1784275954777
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\808c4786a97c90c6449d0fb1cb5be860cbdd36bd00480853375a60849b90c2b1\1784278481033
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\a52e95787f1c1ad521fbd0834ba34db21564e93303be8913dc0aba6640bf357e\1784274266636
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\af7676052bbea492698d5bb07511ca9bab9362091e8cd8202a903697b80074a6\1784274225426
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\8e2a589cae001f6d384eb931be302d97e2eaa91ee1e7a903839111a6cfb8de99\1784280817295
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\9d553463e70f63958606712ba048189ace35a94a9b34037382bcdac7466e710a\1784280642633
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\fafe1b51c9104829eab9d3c4379f67121b886dc958b9eaa385a9bcba2ffd37f4\1784281006132
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\21bc5117a6a9ed517ad3f2ab188de72544818e7e63f50ce1196e0c4a292988b9\1784280930904
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\1689d1bb27f65d5f2dc574c2323c6846f69cdefc862ac5b4f8d39f433a29205e\1784274498634
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\2419c0b219888fbbaf6a41f2a560120191fdd2fe2603202cae7b7b771d9bd569\1784278329013
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\e04f3e27bb0050e96626d5bbccc55602bbede5338a7a8f5667878a9b1f75950c\1784274400417
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\ea6a68e40333d25d92554943cda91d389e023e3890350523d1064efa8c2186b7\1784281013066
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\3b6139726deb0fe93922e936a037cfd4a1cfdbe08e92c0d9e1338d7c41be74cd\1784274918242
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages\services
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\components
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive\backup_20260603_123919
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page\2026-05-12_171007
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\layouts
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML\2026-05-12_172132
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages\services
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\data
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports\20260505_172052
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161006
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161041
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\scripts
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\public
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\components
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive\backup_20260603_123919
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML\2026-05-12_172132
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\layouts
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page\2026-05-12_171007
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\data
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161041
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports\20260505_172052
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161006
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\scripts
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\public
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\odin_lineforge
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\.cursor\rules
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\.cursor\hooks
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\strategy_cards
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\gdrive_retry\MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\weather_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\injury_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\01_Public_ForgeFront_Systems
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\performance
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\sheets_sync
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\scripts
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\core_fragments
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\guardrails
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\odds_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_inbox
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\training
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\bankroll
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\backtest
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\gdrive\MISS VALE G�� VALE VEIL VAL VIEL G�� CONSOLIDATED 2026-07-21
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\exports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\ui
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\strategy_cards
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\picks
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\agent
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\logs
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\weather_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\injury_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\exports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\01_Public_ForgeFront_Systems
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\performance
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\sheets_sync
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\odds_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_inbox
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\guardrails
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\training
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\backtest
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\bankroll
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\exports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\agent
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\picks
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\logs
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\gdrive\ALL PYTHON FILES G�� CONSOLIDATED 2026-07-21
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\02_Aurora_Storytime
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\09_RespawnAcademy
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\01_Wake_Podcast
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\06_Social_Media
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\03_ForgeFront
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\08_Documents
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\02_Aurora_Storytime
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WORKSPACE_athere-titan
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\09_RespawnAcademy
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\gdrive_retry\FOLDERS\Python Files
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\06_Social_Media
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\01_Wake_Podcast
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\03_ForgeFront
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages\services
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\08_Documents
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive\backup_20260603_123919
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\Agent-Upgrades
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\components
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Titan\FROM_HARVEST_TREE\WORKSPACE_athere-titan
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - Workflow Design
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\layouts
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page\2026-05-12_171007
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML\2026-05-12_172132
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - Orchestration
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Founder Opportunity Radar
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Pinch Domain Slot
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core Loop Captain
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - Data Curator
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\data
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Ethics Liaison Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core QC Sentinel
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core Intake Sort
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\scripts
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports\20260505_172052
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - MLOps Data
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161041
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports\20260505_161006
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\public
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core Ship Lead
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - AI SecOps
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Executive Proxy Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Emerge - Eval QA
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core Metrics
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Governance Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Route Controller
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Agent Upgrades Pack\FROM_HARVEST_TREE
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Recovery Driver
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Ops Commander Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Loop Captain Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Cluster Core Comms
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Sales Hunter Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Sentinel Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Ethics Liaison
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Context Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x\post_01
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Comms Runner
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Signal Watch
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Audit Super
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Governance
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Miss Val Core
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Ops Commander
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\Sales Hunter
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Context
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Triage
+REMOVED_EMPTY: C:\Users\justi\Desktop\athere-mesh\archive\iterations\2026-07-brochure-v0\docs\current
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\strategy_cards
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster\QRA Audit
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\weather_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\injury_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\01_Public_ForgeFront_Systems
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\performance
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\sheets_sync
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\guardrails
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\data_inbox
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\odds_cache
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Mesh_Fleet\Agent Vale
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\bankroll
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\training
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Mesh_Fleet\Caretaker
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\backtest
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\exports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Founder Elite Pack
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\agent
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\picks
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM\logs
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Unsorted_Review
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Mesh_Fleet\AEGIS
+REMOVED_EMPTY: C:\Users\justi\Desktop\_TEMP_PULLS\wakeforged-site-pull\.git\refs\tags
+REMOVED_EMPTY: C:\Users\justi\Desktop\_TEMP_PULLS\wakecodex-pull\.git\objects\info
+REMOVED_EMPTY: C:\Users\justi\Desktop\_TEMP_PULLS\wakecodex-pull\.git\refs\tags
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\02_Aurora_Storytime
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\09_RespawnAcademy
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\06_Social_Media
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\01_Wake_Podcast
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\tags
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\03_ForgeFront
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\08_Documents
+REMOVED_EMPTY: C:\Users\justi\Desktop\athere-mesh\.git\refs\tags
+REMOVED_EMPTY: C:\Users\justi\Desktop\ViralForge-Local
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\4ca552acd95e00ba0ddc09e60d9e65279203542b94ad303475107e4c0f336498
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\3b6139726deb0fe93922e936a037cfd4a1cfdbe08e92c0d9e1338d7c41be74cd
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\5e77ffc9d949a4f1e380547b31521cf22d249240e06147e8a64a2e288cd2d0d3
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\596fb170b78d098fbece294f5d6ea5f7ef1c10c35d4f8b01e6c8a42f32861aed
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\1689d1bb27f65d5f2dc574c2323c6846f69cdefc862ac5b4f8d39f433a29205e
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\2419c0b219888fbbaf6a41f2a560120191fdd2fe2603202cae7b7b771d9bd569
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\21bc5117a6a9ed517ad3f2ab188de72544818e7e63f50ce1196e0c4a292988b9
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\bfd913aa95776488284f808f6690a9a5a4d5df468620e3742dd9b271c3755958
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\cb31bcca8999a7254413b4f07810fff6abbf5c826590dc199f1cc203c9292aa7
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\b58af9a34ee80ccfd24ea4bb0aac17bca5dd842967ae517508bfcb7c6db745a7
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\ba18b3bd720a69dcd4ba71f37e7b6e69580497e4e5209f5e0dcaebf8c40c6d1a
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\cfe1fee58a4d7954ad3535807c7de2535b07d5b56b4445d77bfd37123662daf1
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\ea6a68e40333d25d92554943cda91d389e023e3890350523d1064efa8c2186b7
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\fafe1b51c9104829eab9d3c4379f67121b886dc958b9eaa385a9bcba2ffd37f4
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\d911942c3c8b1f7850cb28400d6ce33d87cf113abe549cdfccbb5cbf645eac21
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\e04f3e27bb0050e96626d5bbccc55602bbede5338a7a8f5667878a9b1f75950c
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\71479ff7790c019ce71a07c775171ce08baad3a3993e3b62eaf6d25aeb82e524
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\8e2a589cae001f6d384eb931be302d97e2eaa91ee1e7a903839111a6cfb8de99
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\808c4786a97c90c6449d0fb1cb5be860cbdd36bd00480853375a60849b90c2b1
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\7e4d929931e62ede1502cbec7009982e76851b81234cbd0b7c1fdc084a6d969f
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\7ffc86e91075e13317bd5abd73924f8aedbe9cbb2ff6e4f82934b66cb41184b8
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\a52e95787f1c1ad521fbd0834ba34db21564e93303be8913dc0aba6640bf357e
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\af7676052bbea492698d5bb07511ca9bab9362091e8cd8202a903697b80074a6
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\9d553463e70f63958606712ba048189ace35a94a9b34037382bcdac7466e710a
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93\6f9c94ebf4f2468d2588ece135793ef62516a36d7176f2ca996e0bd2030f93b4
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources\.cursor
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\11_United_Machine\00_Sale_Ready_Package\01_Source\site\src\pages
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\instagram
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\facebook
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\linkedin
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\tiktok
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\03_Vault_ForgeFront_Sales_Page
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\02_Vault_ForgeFront_Sales_HTML
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack\x
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\05_ForgeFront_Review_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys\04_ForgeFront_Assets_Reports
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\05_Books\The_Architects_Renaissance\05_Archive
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Titan\FROM_HARVEST_TREE
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Agent Upgrades Pack
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\01_AGENTS\Inventory_Roster
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents\ODIN_LINEFORGE_WAR_ROOM
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724\sources
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints\f30dc5c8edd1a43152c2de7279da1c3b8853e379f2a4a78006826679f38bde93
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\05_Books\The_Architects_Renaissance
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\05_Books\The_Architects_Renaissance
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\04_ForgeFront_Sys
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\07_Agents
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\04_ForgeFront_Sys
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\07_Agents
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas\01_2026-05-08_Agent_Sales_Pack
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\05_Books\The_Architects_Renaissance
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\04_ForgeFront_Sys
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\07_Agents
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\Hub_Coordination\FROM_HARVEST_TREE\C_and_C_COMS\ODIN_REBUILD_VAULT_20260724
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\10_Sales_Ideas
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\KNOWN_TREES\WAKE_Registry\05_Books
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\10_Sales_Ideas
+REMOVED_EMPTY: C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\00_SYSTEMS\WAKE\FROM_HARVEST_TREE\WAKE_Registry\05_Books
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs\checkpoints
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\10_Sales_Ideas
+REMOVED_EMPTY: C:\Users\justi\Desktop\WAKE_Registry\05_Books
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex\turn-diffs
+REMOVED_EMPTY: C:\Users\justi\Desktop\Git-Commit-Hub\.git\refs\codex
+TOTAL_EMPTY_REMOVED=296
+=== EMPTY FOLDER COUNT (after) ===
+Desktop empty remaining: 0

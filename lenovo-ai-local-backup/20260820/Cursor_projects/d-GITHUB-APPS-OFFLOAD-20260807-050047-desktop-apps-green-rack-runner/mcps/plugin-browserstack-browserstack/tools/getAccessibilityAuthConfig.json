@@ -1,0 +1,21 @@
+{
+  "name": "getAccessibilityAuthConfig",
+  "description": "Retrieve an existing authentication configuration by ID.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "configId": {
+        "type": "number",
+        "description": "ID of the auth configuration to retrieve"
+      }
+    },
+    "required": [
+      "configId"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

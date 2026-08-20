@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/$props.md",
+  "name": "svelte/$props",
+  "description": "always, any svelte project, passing data to components, component communication, reusable components, component props"
+}

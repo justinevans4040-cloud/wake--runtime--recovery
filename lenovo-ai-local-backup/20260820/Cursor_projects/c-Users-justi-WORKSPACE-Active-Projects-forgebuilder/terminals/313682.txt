@@ -1,0 +1,16 @@
+---
+pid: 47956
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "$tar = 'C:\\Program Files\\Git\\usr\\bin\\tar.exe'\n$env:MSYS_NO_PATHCONV = '1'\nssh -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'mkdir -p /mnt/storage/archive/lenovo/FROM_C'\nWrite-Output \"COPY_START $(Get-Date -Format s) LAN rest-of-C-data\"\n& $tar --ignore-failed-read --exclude=node_modules --exclude=.next --exclude=dist --exclude=release --exclude='Code Cache' --exclude=GPUCache --exclude=Cache --exclude=desktop.ini -cf - -C /c android-sdk AndroidSDK ForgeFront ONEDRIVE_PULL_FROM_20250701 Python314 wakecodex WAKE_MEDIA_VAULT Users/justi/WORKSPACE Users/justi/WAKE_DOCS Users/justi/Wake_Repository Users/justi/Wake_SystemsRnD Users/justi/speakeasy Users/justi/Documents Users/justi/Git-Commit-Hub Users/justi/AppData/Roaming Users/justi/.cursor | ssh.exe -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'tar -xf - -C /mnt/storage/archive/lenovo/FROM_C'\n$code = $LASTEXITCODE\nssh -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'du -sh /mnt/storage/archive/lenovo/FROM_C; echo COUNT=$(find /mnt/storage/archive/lenovo/FROM_C -type f | wc -l)'\nif ($code -ne 0) { Write-Output \"COPY_FAIL exit=$code\" } else { Write-Output \"COPY_OK $(Get-Date -Format s)\" }"
+title: "LAN-copy remaining C: data folders to Dell"
+status: failed   
+started_at: 2026-08-17T11:48:49.189Z
+running_for_ms: 302038   
+---
+COPY_START 2026-08-17T04:48:50 LAN rest-of-C-data
+
+---
+exit_code: 4294967295
+elapsed_ms: 302037
+ended_at: 2026-08-17T11:53:51.226Z
+---

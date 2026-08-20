@@ -1,0 +1,43 @@
+---
+pid: 13772
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "$destRoot = \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"\n$log = \"$destRoot\\robocopy-light.log\"\nNew-Item -ItemType Directory -Force -Path \"$destRoot\\desktop-apps\",\"$destRoot\\store-builds\",\"$destRoot\\other-desktop\",\"$destRoot\\partner-center-packs\" | Out-Null\n\nfunction Copy-Light($src, $dst, $extraXd=@()) {\n  $xd = @(\"node_modules\",\".venv\",\"venv\",\"win-unpacked\",\"dist-unpacked\") + $extraXd\n  $args = @($src, $dst, \"/E\", \"/R:1\", \"/W:1\", \"/MT:8\", \"/NFL\", \"/NDL\", \"/NP\", \"/LOG+:$log\")\n  foreach ($d in $xd) { $args += \"/XD\"; $args += $d }\n  & robocopy @args | Out-Null\n  return $LASTEXITCODE\n}\n\nWrite-Host \"==== 1) SOURCE TREES (light) ====\"\n$map = @{\n  \"Speakeasy\" = @(\"build-130\",\"build-tilefix\",\"build\",\"release\",\"out\",\"dist\")\n  \"python-pal\" = @(\"release-clean\",\"release-v2\",\"release\",\"out\",\"dist\")\n  \"terminal-forge\" = @(\"release\",\"out\",\"dist\",\"build\")\n  \"green-rack-runner\" = @(\"release\",\"out\",\"build\")\n}\nforeach ($name in $map.Keys) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  $dst = \"$destRoot\\desktop-apps\\$name\"\n  Write-Host \"COPY $name (source light)\"\n  $code = Copy-Light $src $dst $map[$name]\n  # quick size via robocopy list would be slow; use dir summary\n  $bytes = 0L; Get-ChildItem $dst -Recurse -File -EA SilentlyContinue | ForEach-Object { $bytes += $_.Length }\n  Write-Host (\"  exit={0} ok={1} MB={2:N1}\" -f $code, ($code -le 7), ($bytes/1MB))\n}\n\nWrite-Host \"`n==== 2) STORE / BUILD ARCHIVES ====\"\n$builds = @(\n  @{src=\"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\build-130\"; dst=\"$destRoot\\store-builds\\Speakeasy-build-130\"},\n  @{src=\"C:\\Users\\justi\\Desktop\\Speakeasy\\electron\\build-tilefix\"; dst=\"$destRoot\\store-builds\\Speakeasy-build-tilefix\"},\n  @{src=\"C:\\Users\\justi\\Desktop\\python-pal\\release-clean\"; dst=\"$destRoot\\store-builds\\python-pal-release-clean\"},\n  @{src=\"C:\\Users\\justi\\Desktop\\python-pal\\release-v2\"; dst=\"$destRoot\\store-builds\\python-pal-release-v2\"},\n  @{src=\"C:\\Users\\justi\\Desktop\\Python-Pal-DRAG-INTO-PARTNER-CENTER\"; dst=\"$destRoot\\partner-center-packs\\Python-Pal-DRAG-INTO-PARTNER-CENTER\"},\n  @{src=\"C:\\Users\\justi\\Desktop\\Green-Rack-Runner-DRAG-INTO-PARTNER-CENTER\"; dst=\"$destRoot\\partner-center-packs\\Green-Rack-Runner-DRAG-INTO-PARTNER-CENTER\"}\n)\nforeach ($b in $builds) {\n  if (-not (Test-Path $b.src)) { Write-Host \"SKIP $($b.src)\"; continue }\n  Write-Host \"COPY $($b.src)\"\n  robocopy $b.src $b.dst /E /R:1 /W:1 /MT:8 /NFL /NDL /NP /LOG+:$log | Out-Null\n  Write-Host (\"  exit={0}\" -f $LASTEXITCODE)\n}\n\nWrite-Host \"`n==== 3) OTHER DESKTOP HEAVIES ====\"\nforeach ($name in @(\"ATHERE_MESH_CONSOLIDATION\",\"Sovereign_Releases\",\"_TEMP_PULLS\",\"WAKE_Registry\",\"SpeakEasy-CERT-REPORT\",\"Screenshots\")) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  if (-not (Test-Path $src)) { continue }\n  Write-Host \"COPY $name\"\n  robocopy $src \"$destRoot\\other-desktop\\$name\" /E /XD node_modules /R:1 /W:1 /MT:8 /NFL /NDL /NP /LOG+:$log | Out-Null\n  Write-Host (\"  exit={0}\" -f $LASTEXITCODE)\n}\n\nWrite-Host \"`nDONE LIGHT OFFLOAD\"\nWrite-Host (\"C={0:N2}GB D={1:N2}GB\" -f ((Get-Volume C).SizeRemaining/1GB), ((Get-Volume D).SizeRemaining/1GB))\n"
+title: "Light robocopy sources+builds to D:"
+status: failed   
+started_at: 2026-08-07T12:20:01.982Z
+running_for_ms: 2352257  
+---
+==== 1) SOURCE TREES (light) ====
+COPY python-pal (source light)
+  exit=1 ok=True MB=24.2
+COPY terminal-forge (source light)
+  exit=1 ok=True MB=2.0
+COPY green-rack-runner (source light)
+  exit=1 ok=True MB=131.1
+COPY Speakeasy (source light)
+  exit=1 ok=True MB=40.0
+
+==== 2) STORE / BUILD ARCHIVES ====
+COPY C:\Users\justi\Desktop\Speakeasy\electron\build-130
+  exit=1
+COPY C:\Users\justi\Desktop\Speakeasy\electron\build-tilefix
+  exit=1
+COPY C:\Users\justi\Desktop\python-pal\release-clean
+  exit=1
+COPY C:\Users\justi\Desktop\python-pal\release-v2
+  exit=1
+COPY C:\Users\justi\Desktop\Python-Pal-DRAG-INTO-PARTNER-CENTER
+  exit=1
+COPY C:\Users\justi\Desktop\Green-Rack-Runner-DRAG-INTO-PARTNER-CENTER
+  exit=1
+
+==== 3) OTHER DESKTOP HEAVIES ====
+COPY ATHERE_MESH_CONSOLIDATION
+  exit=1
+COPY Sovereign_Releases
+
+---
+exit_code: 4294967295
+elapsed_ms: 2352256
+ended_at: 2026-08-07T12:59:14.238Z
+---

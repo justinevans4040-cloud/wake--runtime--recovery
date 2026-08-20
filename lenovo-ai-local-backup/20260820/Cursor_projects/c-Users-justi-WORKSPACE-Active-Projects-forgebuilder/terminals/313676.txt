@@ -1,0 +1,16 @@
+---
+pid: 34836
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "$tar = 'C:\\Program Files\\Git\\usr\\bin\\tar.exe'\n$env:MSYS_NO_PATHCONV = '1'\n$dest = '/mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD'\nWrite-Output \"COPY_START $(Get-Date -Format s) LAN 192.168.0.133\"\nssh -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'mkdir -p /mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD'\n& $tar --ignore-failed-read --exclude=node_modules --exclude=.next --exclude=dist --exclude=release --exclude='Code Cache' --exclude=GPUCache --exclude=Cache --exclude=desktop.ini -cf - -C /d/LENOVO_C_OFFLOAD . | ssh.exe -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'tar -xf - -C /mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD'\n$code = $LASTEXITCODE\nssh -o BatchMode=yes -o HostName=192.168.0.133 ichabodcrane 'echo COUNT=$(find /mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD -type f | wc -l); du -sh /mnt/storage/archive/lenovo/FROM_D/LENOVO_C_OFFLOAD'\nif ($code -ne 0) { Write-Output \"COPY_FAIL exit=$code\" } else { Write-Output \"COPY_OK $(Get-Date -Format s)\" }"
+title: "Copy LENOVO_C_OFFLOAD over LAN SSH"
+status: failed   
+started_at: 2026-08-17T11:05:18.195Z
+running_for_ms: 393007   
+---
+COPY_START 2026-08-17T04:05:18 LAN 192.168.0.133
+
+---
+exit_code: 4294967295
+elapsed_ms: 393006
+ended_at: 2026-08-17T11:11:51.201Z
+---

@@ -1,0 +1,73 @@
+---
+cwd: "D:\\ForgeFront_Recovery\\wake--runtime--recovery"
+command: "Get-Process robocopy -ErrorAction SilentlyContinue | Select-Object Id, CPU, StartTime; Get-ChildItem 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816' -Recurse -ErrorAction SilentlyContinue | Select-Object -First 40 FullName; if (Test-Path 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816\\robocopy_batchA.log') { Get-Content 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816\\robocopy_batchA.log' -Tail 40 }; $s = Get-ChildItem 'D:\\LENOVO_C_OFFLOAD\\ARCHIVE_TO_GDRIVE_20260816' -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum; \"staged files=$($s.Count) GB=$([math]::Round($s.Sum/1GB,2))\""
+title: "Check robocopy progress and staged bytes"
+status: succeeded
+started_at: 2026-08-16T07:36:24.874Z
+running_for_ms: 964042   
+---
+
+   Id    CPU StartTime            
+   --    --- ---------            
+19852 0.1875 8/16/2026 12:32:43 AM
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+                                  
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, August 16, 2026 12:32:43 AM
+   Source : C:\Users\justi\Downloads\
+     Dest = D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\01_DOWNLOADS_COLD\Downloads\
+
+    Files : *.*
+	    
+  Options : *.* /NDL /NFL /TEE /S /E /DCOPY:DA /COPY:DAT /NP /XO /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+staged files=38 GB=0.82
+
+---
+exit_code: 0
+elapsed_ms: 964041
+ended_at: 2026-08-16T07:52:28.915Z
+---

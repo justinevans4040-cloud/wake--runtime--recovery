@@ -1,0 +1,25 @@
+---
+pid: 40200
+cwd: "C:\\Users\\justi\\Desktop"
+command: "Get-ChildItem -Path 'D:\\LENOVO_C_OFFLOAD','C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Documents' -Recurse -Include *.log,*.txt -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt (Get-Date).AddDays(-2) -and $_.Length -lt 5MB } | Select-Object FullName,LastWriteTime,Length"
+status: succeeded
+started_at: 2026-08-16T09:48:28.363Z
+running_for_ms: 336819   
+---
+
+FullName                                                                                                               
+--------                                                                                                               
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\00_PERSONAL_COLD\Email_Packages_For_Mom\HOW_TO_INSTALL_AND_EMAIL_INST...
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\robocopy_batchA.log                                                     
+D:\LENOVO_C_OFFLOAD\ARCHIVE_TO_GDRIVE_20260816\robocopy_batchA_cont.log                                                
+D:\LENOVO_C_OFFLOAD\C_TO_D_20260816-005924\MOVE_LOG.txt                                                                
+D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\Email_Packages_For_Mom\HOW_TO_INSTALL_AND_EMAIL_INSTRUCTIONS.txt                    
+D:\LENOVO_C_OFFLOAD\FROM_C\GoogleDrive\WAKE_Engine_V6_And_Toms_Internet_Guide\HOW_TO_INSTALL_AND_EMAIL_INSTRUCTIONS.txt
+D:\LENOVO_C_OFFLOAD\FROM_C\WATCH_ME.txt                                                                                
+D:\LENOVO_C_OFFLOAD\rclone_batchA_to_gdrive.log                                                                        
+
+---
+exit_code: 0
+elapsed_ms: 336819
+ended_at: 2026-08-16T09:54:05.182Z
+---

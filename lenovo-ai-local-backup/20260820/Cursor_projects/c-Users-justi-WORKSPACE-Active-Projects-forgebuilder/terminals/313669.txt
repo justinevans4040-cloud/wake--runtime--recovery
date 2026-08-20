@@ -1,0 +1,184 @@
+---
+pid: 29308
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "gh api repos/justinevans4040-cloud/wakecodex/git/trees/HEAD --jq '.tree[].path' | Select-Object -First 80\nWrite-Output '==== wakeforged ===='\ngh api repos/justinevans4040-cloud/wakeforged/git/trees/HEAD --jq '.tree[].path' | Select-Object -First 40\nWrite-Output '==== wake-engine.github tree ===='\ngh api repos/justinevans4040-cloud/wake-engine.github.8.1.2026/git/trees/HEAD --jq '.tree[].path' | Select-Object -First 40\nWrite-Output '==== remaining READMEs ===='\nforeach ($r in @('python-pal','speakeasy','terminal-forge','toms-internet-guide','green-rack-runner','crave-it-create-it','forgebuilder','forgefront-learning-platform-blueprint')) {\n  Write-Output \"---- $r ----\"\n  gh api \"repos/justinevans4040-cloud/$r/readme\" -H \"Accept: application/vnd.github.raw\" 2>&1 | Select-Object -First 12\n}"
+title: "List wakecodex tree and remaining product READMEs"
+status: succeeded
+started_at: 2026-08-17T09:42:59.569Z
+running_for_ms: 33931    
+---
+.firebaserc.example
+.gitignore
+DCE_COMMAND_CENTER_V3.md
+README.md
+agent_packs
+agent_vale_prompts.md
+apps
+artifacts
+branding
+config
+deploy_directives.py
+docs
+firebase.json
+fix_queue.py
+forge
+forgefront-systems
+netlify.toml
+package-lock.json
+package.json
+pyproject.toml
+scripts
+src
+templates
+tests
+==== wakeforged ====
+.github
+.gitignore
+.netlifyignore
+.well-known
+CREATE-WAKEFORGE-CURSOR-SHORTCUT.bat
+OPEN-HOUSTON-BAYS.bat
+README.md
+START-HERE.txt
+START-WAKEFORGE-DESKTOP.bat
+START-WAKEFORGE.bat
+UPDATE-WAKEFORGE.bat
+WAKE_AGENT_PATHS.md
+agent-forge
+android
+apps
+assets
+capacitor.config.json
+desktop
+docs
+in
+index.html
+llms.txt
+manifest.webmanifest
+netlify.toml
+netlify
+package-lock.json
+package.json
+raffle
+robots.txt
+scripts
+shop
+sitemap.xml
+stackbit.config.ts
+sw.js
+tests
+wakeforge-icon.svg
+wakeforge.agent-card.json
+wakeforge.deploy.json
+==== wake-engine.github tree ====
+.gitignore
+README.md
+docs
+==== remaining READMEs ====
+---- python-pal ----
+# Python Pal
+
+**ForgeFront Systems — Bilingual Python Learning**
+
+Python Pal is a bilingual English/Spanish Python-learning application. The current canonical source contains 19 progressive lessons and 6 portfolio project briefs. The expanded curriculum requested later is **not present in this release**.
+
+No account is required. Learner progress is stored locally on the device.
+
+## Current repository state
+
+- Canonical branch: `master`
+- Canonical release commit: `995ecd116ef28d799fb95fecdff7b186a9289588`
+---- speakeasy ----
+gh : Get "https://api.github.com/repos/justinevans4040-cloud/speakeasy/readme": dial tcp 140.82.112.5:443: connectex: 
+A connection attempt failed because the connected party did not properly respond after a period of time, or 
+established connection failed because connected host has failed to respond.
+At C:\Users\justi\AppData\Local\Temp\ps-script-94b52ab2-b99e-4b3a-8426-f44fa97ccf1b.ps1:98 char:3
++   gh api "repos/justinevans4040-cloud/$r/readme" -H "Accept: applicat ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Get "https://ap...led to respond.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+---- terminal-forge ----
+# Terminal Forge
+
+Bilingual command-line learning lab by **ForgeFront Systems**.
+
+Safe simulated terminal · English / Español · Progress on-device · No account.
+
+## Develop
+
+```bash
+npm install
+npm run assets:store
+npm run dev
+---- toms-internet-guide ----
+# TOM'S INTERNET GUIDE
+
+**ForgeFront Systems — Plain-Language Internet Safety Learning**
+
+Tom's Internet Guide is an offline-capable learning application for understanding internet accounts, privacy, permissions, passwords, verification, scams, tracking, subscriptions, and safe online decisions without unnecessary technical jargon.
+
+No account is required. Learning progress is stored locally on the device.
+
+## Current application
+
+The canonical application source is **version 1.2.0** under [`app/`](./app/).
+
+---- green-rack-runner ----
+# RackRunner
+
+**ForgeFront Systems — Pool Tournament Director**
+
+RackRunner is an offline-first tournament control desk for running live pool events from a laptop or Android device. It handles player registration, double-elimination brackets, live table assignment, scoring, check-in and payment tracking, payouts, backups, and director reporting without requiring a cloud backend.
+
+> **Product name:** `RackRunner` is the current canonical public name and matches the Microsoft Store product. The product was previously referred to as **Green Rack Runner** and **Rack Runner**. Historical snapshots and fixed asset filenames may retain those earlier names so release lineage and hashes remain intact. See `deployment/microsoft-store/NAME-CHANGE.md`.
+
+## Product lanes
+
+| Lane | Location | Status |
+|---|---|---|
+---- crave-it-create-it ----
+# Crave It, I Create It
+
+Standalone mobile kitchen fleet site for a Las Vegas tamale / street-corn business.
+
+**Core idea:** every truck is its own moving kitchen with live inventory. Customers see where it is, what’s left, and reserve pickup or nearby drop-off. Sales deduct that truck’s stock. Concept Lab: *you crave it, I create it.*
+
+## Live / production
+
+```bash
+npm start
+```
+
+---- forgebuilder ----
+# ForgeBuilder
+
+Internal **ForgeFront Systems** app factory. Generate subject learning apps from a shared foundation.
+
+```bash
+npm install
+npm run build
+npx forge new ai-ml
+npm run check
+npx playwright install chromium
+npm run smoketest
+```
+---- forgefront-learning-platform-blueprint ----
+# ForgeFront Learning Platform Blueprint
+
+Standalone artifact repository for the ForgeFront Systems learning-platform concept.
+
+This repository preserves the initial master blueprint and dashboard concept for the theory-first technical education suite connected to Terminal Forge practice.
+
+## Contents
+
+- `artifacts/ForgeFront_Learning_Platform_Master_Blueprint_v1.0.docx`
+  - Master product blueprint for the ForgeFront Learning Platform.
+  - Defines the subject-app suite, shared learning core, Terminal Forge 2.0 practice engine, bilingual content contract, security boundaries, release roadmap, and governance.
+- `artifacts/Forgefront Systems Dashboard.png`
+
+---
+exit_code: 0
+elapsed_ms: 33931
+ended_at: 2026-08-17T09:43:33.500Z
+---

@@ -1,0 +1,12 @@
+{
+  "name": "aws___list_regions",
+  "description": "Retrieve a list of all AWS regions.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "aws-data-analytics",
+  "marketplace": "cursor-public",
+  "pluginId": "26098679",
+  "marketplaceId": "34"
+}

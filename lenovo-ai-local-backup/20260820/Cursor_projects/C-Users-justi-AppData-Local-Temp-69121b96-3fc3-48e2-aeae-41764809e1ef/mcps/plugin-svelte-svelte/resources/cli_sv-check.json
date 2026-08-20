@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/sv-check.md",
+  "name": "cli/sv-check",
+  "description": "code quality, ci/cd pipelines, error checking, typescript projects, pre-commit hooks, finding unused css, accessibility auditing, production builds"
+}

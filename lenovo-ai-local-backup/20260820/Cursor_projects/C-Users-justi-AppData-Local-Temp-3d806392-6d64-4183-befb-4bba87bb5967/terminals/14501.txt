@@ -1,0 +1,24 @@
+---
+pid: 262568
+cwd: "C:\\Users\\justi"
+command: "Get-ChildItem -Path \"C:\\Users\\justi\" -Recurse -Filter \"*hook*\" -ErrorAction SilentlyContinue 2>$null | Where-Object { $_.FullName -match 'WAKE|wake' -and $_.Extension -match '\\.(ts|js|mjs|cjs)$' } | Select-Object -First 40 FullName, Length, LastWriteTime; Get-ChildItem -Path \"C:\\Users\\justi\\Documents\",\"C:\\Users\\justi\\Desktop\",\"C:\\Users\\justi\\Downloads\" -Recurse -Filter \"*HOOK*\" -ErrorAction SilentlyContinue 2>$null | Select-Object -First 30 FullName"
+title: "Find WAKE hook engine source files"
+status: running  
+started_at: 2026-08-15T07:06:02.691Z
+running_for_ms: 112134   
+---
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@babel\traverse\lib\path\lib\removal-hooks.js   
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@electron\windows-sign\dist\cjs\sign-with-hoo...
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@electron\windows-sign\dist\cjs\sign-with-hoo...
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@electron\windows-sign\dist\esm\sign-with-hoo...
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@electron\windows-sign\dist\esm\sign-with-hoo...
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@types\node\async_hooks.d.ts                    
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\@types\node\perf_hooks.d.ts                     
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\jiti\lib\jiti-hooks.mjs                         
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\lucide-react\dist\esm\icons\webhook-off.js      
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\lucide-react\dist\esm\icons\webhook.js          
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\node_modules\source-map-support\register-hook-require.js     
+C:\Users\justi\.gemini\antigravity\scratch\wake-engine-v6\server\hook-matrix.js                                        

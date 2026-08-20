@@ -1,0 +1,31 @@
+---
+pid: 26176
+cwd: "C:\\Users\\justi\\Desktop\\athere-mesh"
+command: "tailscale status --self=false 2>&1 | Select-String -Pattern 'ichabod|s24|justinlenovo'; Write-Host '---'; Test-NetConnection -ComputerName 100.77.131.28 -Port 5432 -WarningAction SilentlyContinue | Select-Object ComputerName, TcpTestSucceeded, PingSucceeded | Format-List; Write-Host '---'; if (Test-Path 'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan\\.env') { Select-String -Path 'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan\\.env' -Pattern 'POSTGRES|DATABASE|PG' } else { 'no .env' }; Get-ChildItem 'C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan' -Filter '.env*' | Select-Object Name"
+status: succeeded
+started_at: 2026-07-30T19:28:52.495Z
+running_for_ms: 38154    
+---
+
+100.77.131.28   ichabodcrane     justin.evans4040@  linux    offline, last seen 5d ago   
+100.83.225.17   justins-s24      justin.evans4040@  android  -                           
+---
+
+
+
+
+ComputerName     : 100.77.131.28
+TcpTestSucceeded : False
+PingSucceeded    : False
+
+
+
+---
+no .env
+
+
+---
+exit_code: 0
+elapsed_ms: 38154
+ended_at: 2026-07-30T19:29:30.649Z
+---

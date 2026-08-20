@@ -1,0 +1,31 @@
+{
+  "name": "createTestCasesFromFile",
+  "description": "Generate test cases from a file in BrowserStack Test Management using the Test Case Generator AI Agent.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "documentId": {
+        "type": "string",
+        "description": "Internal document identifier"
+      },
+      "folderId": {
+        "type": "string",
+        "description": "BrowserStack folder ID"
+      },
+      "projectReferenceId": {
+        "type": "string",
+        "description": "The BrowserStack project reference ID is a unique identifier found in the project URL within the BrowserStack Test Management Platform. This ID is also returned by the Upload Document tool."
+      }
+    },
+    "required": [
+      "documentId",
+      "folderId",
+      "projectReferenceId"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

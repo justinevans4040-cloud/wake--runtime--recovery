@@ -1,0 +1,718 @@
+=== hdd ===
+ls: cannot access '/run/media/the_founder/921150e8-3cc9-4984-a78c-664291bd0322': No such file or directory
+df: /run/media/the_founder/921150e8-3cc9-4984-a78c-664291bd0322: No such file or directory
+=== lenovo-offload ===
+desktop-apps
+partner-center-packs
+=== runtime ===
+total 20
+drwxrwxr-x  4 the_founder the_founder 4096 Jul  5 10:26 .
+drwxr-x--- 34 the_founder the_founder 4096 Aug 16 15:24 ..
+drwxrwxr-x  2 the_founder the_founder 4096 Jul  5 10:26 compose
+lrwxrwxrwx  1 the_founder the_founder   97 Jul  5 10:26 logs -> /run/media/the_founder/921150e8-3cc9-4984-a78c-664291bd0322/home/the_founder/storage/runtime/logs
+drwxrwxr-x  2 the_founder the_founder 4096 Jul  5 10:26 services
+=== local remotes ===
+---- C:\Users\justi\WORKSPACE\Active_Projects\forgebuilder ----
+origin	https://github.com/justinevans4040-cloud/forgebuilder.git (fetch)
+origin	https://github.com/justinevans4040-cloud/forgebuilder.git (push)
+## master
+ M examples/ai-ml/README.md
+ M examples/ai-ml/assets/art/README.md
+ M examples/ai-ml/assets/icons/README.md
+ M examples/ai-ml/assets/icons/placeholder-icon.ico.txt
+ M examples/ai-ml/content/app.manifest.json
+ D examples/ai-ml/content/assessments/sample-check-01.json
+ M examples/ai-ml/content/i18n/en.json
+ M examples/ai-ml/content/i18n/es.json
+ M examples/ai-ml/content/lessons/sample-lesson-01.json
+ D examples/ai-ml/content/simulations/sample-sim-01.json
+ D examples/ai-ml/content/terminal-labs/sample-tf-01.json
+ D examples/ai-ml/content/tf-scenarios/tf-ai-ml-01.json
+ M examples/ai-ml/e2e/smoke.spec.ts
+ M examples/ai-ml/electron-builder.json
+ M examples/ai-ml/electron/main.cjs
+ M examples/ai-ml/electron/preload.cjs
+ M examples/ai-ml/index.html
+ M examples/ai-ml/package.json
+ M examples/ai-ml/playwright.config.ts
+ M examples/ai-ml/src/App.tsx
+ M examples/ai-ml/src/i18n.parity.test.ts
+ M examples/ai-ml/src/main.tsx
+ M examples/ai-ml/src/pages/HomePage.tsx
+ M examples/ai-ml/src/pages/LessonPage.tsx
+ M examples/ai-ml/src/pages/OnboardingPage.tsx
+ M examples/ai-ml/src/pages/ProgressPage.tsx
+ M examples/ai-ml/src/pages/SettingsPage.tsx
+ M examples/ai-ml/src/state.tsx
+ M examples/ai-ml/src/styles.css
+ M examples/ai-ml/src/vite-env.d.ts
+ M examples/ai-ml/tsconfig.json
+ M examples/ai-ml/vite.config.ts
+ M packages/learner-state/package.json
+ M packages/learner-state/src/index.test.ts
+ M packages/learner-state/src/index.ts
+ M packages/learner-state/tsconfig.json
+ M packages/lesson-engine/package.json
+ M packages/lesson-engine/src/index.ts
+ M packages/lesson-engine/tsconfig.json
+ M packages/localization/package.json
+ M packages/localization/src/index.test.ts
+ M packages/localization/src/index.ts
+ M packages/localization/tsconfig.json
+ M packages/schema/json-schema/app-manifest.schema.json
+ M packages/schema/json-schema/assessment-manifest.schema.json
+ M packages/schema/json-schema/curriculum-module.schema.json
+ M packages/schema/json-schema/lesson-manifest.schema.json
+ M packages/schema/json-schema/localization-bundle.schema.json
+ M packages/schema/json-schema/simulation-manifest.schema.json
+ M packages/schema/json-schema/terminal-lab-manifest.schema.json
+ M packages/schema/package.json
+ M packages/schema/scripts/generate-json-schema.ts
+ M packages/schema/src/index.test.ts
+ M packages/schema/src/index.ts
+ M packages/schema/tsconfig.json
+ M packages/terminal-forge-sdk/package.json
+ M packages/terminal-forge-sdk/src/index.test.ts
+ M packages/terminal-forge-sdk/src/index.ts
+ M packages/terminal-forge-sdk/tsconfig.json
+ M packages/ui-components/package.json
+ M packages/ui-components/src/index.tsx
+ M packages/ui-components/tsconfig.json
+?? examples/ai-ml/.hostile-chapter-intro.png
+?? examples/ai-ml/.hostile-course-map-top.png
+?? examples/ai-ml/.hostile-embers.png
+?? examples/ai-ml/.hostile-home.png
+?? examples/ai-ml/.hostile-lesson-frame.png
+?? examples/ai-ml/.hostile-lesson.png
+?? examples/ai-ml/.hostile-mental-model-prose.png
+?? examples/ai-ml/.hostile-neural-unique.png
+?? examples/ai-ml/.hostile-no-dup-featured.png
+?? examples/ai-ml/.hostile-sim.png
+?? examples/ai-ml/.hostile-terms.png
+?? examples/ai-ml/.show-home-mlops.png
+?? examples/ai-ml/.show-home.png
+?? examples/ai-ml/.show-lesson-model.png
+?? examples/ai-ml/.show-lesson-theory.png
+?? examples/ai-ml/assets/icons/app.ico
+?? examples/ai-ml/content/assessments/cert-exam-01-check.json
+?? examples/ai-ml/content/assessments/data-02-check.json
+?? examples/ai-ml/content/assessments/data-03-check.json
+?? examples/ai-ml/content/assessments/data-04-check.json
+?? examples/ai-ml/content/assessments/data-05-check.json
+?? examples/ai-ml/content/assessments/data-exam-01-check.json
+?? examples/ai-ml/content/assessments/data-features-01-check.json
+?? examples/ai-ml/content/assessments/ethics-01-check.json
+?? examples/ai-ml/content/assessments/ethics-02-check.json
+?? examples/ai-ml/content/assessments/ethics-03-check.json
+?? examples/ai-ml/content/assessments/ethics-04-check.json
+?? examples/ai-ml/content/assessments/ethics-05-check.json
+?? examples/ai-ml/content/assessments/ethics-06-check.json
+?? examples/ai-ml/content/assessments/ethics-07-check.json
+?? examples/ai-ml/content/assessments/ethics-exam-01-check.json
+?? examples/ai-ml/content/assessments/eval-02-check.json
+?? examples/ai-ml/content/assessments/eval-03-check.json
+?? examples/ai-ml/content/assessments/eval-04-check.json
+?? examples/ai-ml/content/assessments/eval-05-check.json
+?? examples/ai-ml/content/assessments/eval-06-check.json
+?? examples/ai-ml/content/assessments/eval-07-check.json
+?? examples/ai-ml/content/assessments/eval-exam-01-check.json
+?? examples/ai-ml/content/assessments/evaluation-01-check.json
+?? examples/ai-ml/content/assessments/foundations-03-check.json
+?? examples/ai-ml/content/assessments/foundations-04-check.json
+?? examples/ai-ml/content/assessments/foundations-05-check.json
+?? examples/ai-ml/content/assessments/foundations-06-check.json
+?? examples/ai-ml/content/assessments/foundations-exam-01-check.json
+?? examples/ai-ml/content/assessments/mlops-01-check.json
+?? examples/ai-ml/content/assessments/mlops-02-check.json
+?? examples/ai-ml/content/assessments/mlops-03-check.json
+?? examples/ai-ml/content/assessments/mlops-04-check.json
+?? examples/ai-ml/content/assessments/mlops-05-check.json
+?? examples/ai-ml/content/assessments/mlops-06-check.json
+?? examples/ai-ml/content/assessments/mlops-07-check.json
+?? examples/ai-ml/content/assessments/mlops-exam-01-check.json
+?? examples/ai-ml/content/assessments/model-training-01-check.json
+?? examples/ai-ml/content/assessments/neural-01-check.json
+?? examples/ai-ml/content/assessments/neural-02-check.json
+?? examples/ai-ml/content/assessments/neural-03-check.json
+?? examples/ai-ml/content/assessments/neural-04-check.json
+?? examples/ai-ml/content/assessments/neural-05-check.json
+?? examples/ai-ml/content/assessments/neural-06-check.json
+?? examples/ai-ml/content/assessments/neural-exam-01-check.json
+?? examples/ai-ml/content/assessments/sample-lesson-01-check.json
+?? examples/ai-ml/content/assessments/train-02-check.json
+?? examples/ai-ml/content/assessments/train-03-check.json
+?? examples/ai-ml/content/assessments/train-04-check.json
+?? examples/ai-ml/content/assessments/train-05-check.json
+?? examples/ai-ml/content/assessments/train-06-check.json
+?? examples/ai-ml/content/assessments/train-exam-01-check.json
+?? examples/ai-ml/content/assessments/types-of-ml-check.json
+?? examples/ai-ml/content/lessons/cert-exam-01.json
+?? examples/ai-ml/content/lessons/data-02.json
+?? examples/ai-ml/content/lessons/data-03.json
+?? examples/ai-ml/content/lessons/data-04.json
+?? examples/ai-ml/content/lessons/data-05.json
+?? examples/ai-ml/content/lessons/data-exam-01.json
+?? examples/ai-ml/content/lessons/data-features-01.json
+?? examples/ai-ml/content/lessons/ethics-01.json
+?? examples/ai-ml/content/lessons/ethics-02.json
+?? examples/ai-ml/content/lessons/ethics-03.json
+?? examples/ai-ml/content/lessons/ethics-04.json
+?? examples/ai-ml/content/lessons/ethics-05.json
+?? examples/ai-ml/content/lessons/ethics-06.json
+?? examples/ai-ml/content/lessons/ethics-07.json
+?? examples/ai-ml/content/lessons/ethics-exam-01.json
+?? examples/ai-ml/content/lessons/eval-02.json
+?? examples/ai-ml/content/lessons/eval-03.json
+?? examples/ai-ml/content/lessons/eval-04.json
+?? examples/ai-ml/content/lessons/eval-05.json
+?? examples/ai-ml/content/lessons/eval-06.json
+?? examples/ai-ml/content/lessons/eval-07.json
+?? examples/ai-ml/content/lessons/eval-exam-01.json
+?? examples/ai-ml/content/lessons/evaluation-01.json
+?? examples/ai-ml/content/lessons/foundations-03.json
+?? examples/ai-ml/content/lessons/foundations-04.json
+?? examples/ai-ml/content/lessons/foundations-05.json
+?? examples/ai-ml/content/lessons/foundations-06.json
+?? examples/ai-ml/content/lessons/foundations-exam-01.json
+?? examples/ai-ml/content/lessons/mlops-01.json
+?? examples/ai-ml/content/lessons/mlops-02.json
+?? examples/ai-ml/content/lessons/mlops-03.json
+?? examples/ai-ml/content/lessons/mlops-04.json
+?? examples/ai-ml/content/lessons/mlops-05.json
+?? examples/ai-ml/content/lessons/mlops-06.json
+?? examples/ai-ml/content/lessons/mlops-07.json
+?? examples/ai-ml/content/lessons/mlops-exam-01.json
+?? examples/ai-ml/content/lessons/model-training-01.json
+?? examples/ai-ml/content/lessons/neural-01.json
+?? examples/ai-ml/content/lessons/neural-02.json
+?? examples/ai-ml/content/lessons/neural-03.json
+?? examples/ai-ml/content/lessons/neural-04.json
+?? examples/ai-ml/content/lessons/neural-05.json
+?? examples/ai-ml/content/lessons/neural-06.json
+?? examples/ai-ml/content/lessons/neural-exam-01.json
+?? examples/ai-ml/content/lessons/train-02.json
+?? examples/ai-ml/content/lessons/train-03.json
+?? examples/ai-ml/content/lessons/train-04.json
+?? examples/ai-ml/content/lessons/train-05.json
+?? examples/ai-ml/content/lessons/train-06.json
+?? examples/ai-ml/content/lessons/train-exam-01.json
+?? examples/ai-ml/content/lessons/types-of-ml.json
+?? examples/ai-ml/content/simulations/data-02-sim.json
+?? examples/ai-ml/content/simulations/data-03-sim.json
+?? examples/ai-ml/content/simulations/data-04-sim.json
+?? examples/ai-ml/content/simulations/data-05-sim.json
+?? examples/ai-ml/content/simulations/data-features-01-sim.json
+?? examples/ai-ml/content/simulations/ethics-01-sim.json
+?? examples/ai-ml/content/simulations/ethics-02-sim.json
+?? examples/ai-ml/content/simulations/ethics-03-sim.json
+?? examples/ai-ml/content/simulations/ethics-04-sim.json
+?? examples/ai-ml/content/simulations/ethics-05-sim.json
+?? examples/ai-ml/content/simulations/ethics-06-sim.json
+?? examples/ai-ml/content/simulations/ethics-07-sim.json
+?? examples/ai-ml/content/simulations/eval-02-sim.json
+?? examples/ai-ml/content/simulations/eval-03-sim.json
+?? examples/ai-ml/content/simulations/eval-04-sim.json
+?? examples/ai-ml/content/simulations/eval-05-sim.json
+?? examples/ai-ml/content/simulations/eval-06-sim.json
+?? examples/ai-ml/content/simulations/eval-07-sim.json
+?? examples/ai-ml/content/simulations/evaluation-01-sim.json
+?? examples/ai-ml/content/simulations/foundations-03-sim.json
+?? examples/ai-ml/content/simulations/foundations-04-sim.json
+?? examples/ai-ml/content/simulations/foundations-05-sim.json
+?? examples/ai-ml/content/simulations/foundations-06-sim.json
+?? examples/ai-ml/content/simulations/mlops-01-sim.json
+?? examples/ai-ml/content/simulations/mlops-02-sim.json
+?? examples/ai-ml/content/simulations/mlops-03-sim.json
+?? examples/ai-ml/content/simulations/mlops-04-sim.json
+?? examples/ai-ml/content/simulations/mlops-05-sim.json
+?? examples/ai-ml/content/simulations/mlops-06-sim.json
+?? examples/ai-ml/content/simulations/mlops-07-sim.json
+?? examples/ai-ml/content/simulations/model-training-01-sim.json
+?? examples/ai-ml/content/simulations/neural-01-sim.json
+?? examples/ai-ml/content/simulations/neural-02-sim.json
+?? examples/ai-ml/content/simulations/neural-03-sim.json
+?? examples/ai-ml/content/simulations/neural-04-sim.json
+?? examples/ai-ml/content/simulations/neural-05-sim.json
+?? examples/ai-ml/content/simulations/neural-06-sim.json
+?? examples/ai-ml/content/simulations/sample-lesson-01-sim.json
+?? examples/ai-ml/content/simulations/train-02-sim.json
+?? examples/ai-ml/content/simulations/train-03-sim.json
+?? examples/ai-ml/content/simulations/train-04-sim.json
+?? examples/ai-ml/content/simulations/train-05-sim.json
+?? examples/ai-ml/content/simulations/train-06-sim.json
+?? examples/ai-ml/content/simulations/types-of-ml-sim.json
+?? examples/ai-ml/content/terminal-labs/data-02-tf.json
+?? examples/ai-ml/content/terminal-labs/data-03-tf.json
+?? examples/ai-ml/content/terminal-labs/data-04-tf.json
+?? examples/ai-ml/content/terminal-labs/data-05-tf.json
+?? examples/ai-ml/content/terminal-labs/data-features-01-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-01-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-02-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-03-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-04-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-05-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-06-tf.json
+?? examples/ai-ml/content/terminal-labs/ethics-07-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-02-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-03-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-04-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-05-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-06-tf.json
+?? examples/ai-ml/content/terminal-labs/eval-07-tf.json
+?? examples/ai-ml/content/terminal-labs/evaluation-01-tf.json
+?? examples/ai-ml/content/terminal-labs/foundations-03-tf.json
+?? examples/ai-ml/content/terminal-labs/foundations-04-tf.json
+?? examples/ai-ml/content/terminal-labs/foundations-05-tf.json
+?? examples/ai-ml/content/terminal-labs/foundations-06-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-01-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-02-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-03-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-04-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-05-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-06-tf.json
+?? examples/ai-ml/content/terminal-labs/mlops-07-tf.json
+?? examples/ai-ml/content/terminal-labs/model-training-01-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-01-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-02-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-03-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-04-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-05-tf.json
+?? examples/ai-ml/content/terminal-labs/neural-06-tf.json
+?? examples/ai-ml/content/terminal-labs/sample-lesson-01-tf.json
+?? examples/ai-ml/content/terminal-labs/train-02-tf.json
+?? examples/ai-ml/content/terminal-labs/train-03-tf.json
+?? examples/ai-ml/content/terminal-labs/train-04-tf.json
+?? examples/ai-ml/content/terminal-labs/train-05-tf.json
+?? examples/ai-ml/content/terminal-labs/train-06-tf.json
+?? examples/ai-ml/content/terminal-labs/types-of-ml-tf.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-data-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-ethics-07.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-eval-07.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-foundations-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-mlops-07.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-neural-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-01.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-02.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-03.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-04.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-05.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-train-06.json
+?? examples/ai-ml/content/tf-scenarios/tf-ai-ml-types-01.json
+?? examples/ai-ml/public/
+?? examples/ai-ml/scripts/
+?? examples/ai-ml/src/components/
+?? examples/ai-ml/src/content/
+?? examples/ai-ml/src/contentCatalog.ts
+?? examples/ai-ml/src/pages/CredentialPage.tsx
+?? examples/ai-ml/src/pages/TermsPage.tsx
+?? examples/ai-ml/src/suiteNotepad.ts
+?? examples/ai-ml/src/tfLaunch.ts
+?? examples/ai-ml/src/visual/
+?? examples/ai-ml/tmp-notepad-proof.png
+?? examples/ai-ml__stub_backup_20260817-015008/
+?? packages/lesson-engine/src/index.test.ts
+?? packages/schema/json-schema/course-credential.schema.json
+?? packages/terminal-forge-sdk/fixtures/
+?? packages/terminal-forge-sdk/json-schema/
+---- C:\Users\justi\WORKSPACE\Active_Projects\forgefront-learning-platform-blueprint ----
+origin	https://github.com/justinevans4040-cloud/forgefront-learning-platform-blueprint.git (fetch)
+origin	https://github.com/justinevans4040-cloud/forgefront-learning-platform-blueprint.git (push)
+## master...origin/master
+ M README.md
+ M phases/phase-00-spine.md
+---- C:\Users\justi\WORKSPACE\Active_Projects\wake-engine-v6 ----
+origin	https://github.com/justinevans4040-cloud/wake-engine-v6.git (fetch)
+origin	https://github.com/justinevans4040-cloud/wake-engine-v6.git (push)
+## HEAD (no branch)
+A  .route-ui-audit-profile-11580-1786198548267/.wake-wal/json-bWlncmF0aW9uLXYxLmpzb24.ndjson
+A  .route-ui-audit-profile-11580-1786198548267/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.meta.json
+A  .route-ui-audit-profile-11580-1786198548267/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.sha256
+A  ".route-ui-audit-profile-11580-1786198548267/Code Cache/js/ba0817c4379cc67d_0"
+A  ".route-ui-audit-profile-11580-1786198548267/Code Cache/js/index"
+A  ".route-ui-audit-profile-11580-1786198548267/Code Cache/js/index-dir/the-real-index"
+A  ".route-ui-audit-profile-11580-1786198548267/Code Cache/wasm/index"
+A  ".route-ui-audit-profile-11580-1786198548267/Code Cache/wasm/index-dir/the-real-index"
+A  .route-ui-audit-profile-11580-1786198548267/DIPS
+A  .route-ui-audit-profile-11580-1786198548267/DIPS-wal
+A  .route-ui-audit-profile-11580-1786198548267/DawnGraphiteCache/data_0
+A  .route-ui-audit-profile-11580-1786198548267/DawnGraphiteCache/data_1
+A  .route-ui-audit-profile-11580-1786198548267/DawnGraphiteCache/data_2
+A  .route-ui-audit-profile-11580-1786198548267/DawnGraphiteCache/data_3
+A  .route-ui-audit-profile-11580-1786198548267/DawnGraphiteCache/index
+A  .route-ui-audit-profile-11580-1786198548267/DawnWebGPUCache/data_0
+A  .route-ui-audit-profile-11580-1786198548267/DawnWebGPUCache/data_1
+A  .route-ui-audit-profile-11580-1786198548267/DawnWebGPUCache/data_2
+A  .route-ui-audit-profile-11580-1786198548267/DawnWebGPUCache/data_3
+A  .route-ui-audit-profile-11580-1786198548267/DawnWebGPUCache/index
+A  .route-ui-audit-profile-11580-1786198548267/DevToolsActivePort
+A  .route-ui-audit-profile-11580-1786198548267/GPUCache/data_0
+A  .route-ui-audit-profile-11580-1786198548267/GPUCache/data_1
+A  .route-ui-audit-profile-11580-1786198548267/GPUCache/data_2
+A  .route-ui-audit-profile-11580-1786198548267/GPUCache/data_3
+A  .route-ui-audit-profile-11580-1786198548267/GPUCache/index
+A  ".route-ui-audit-profile-11580-1786198548267/Local State"
+A  ".route-ui-audit-profile-11580-1786198548267/Local Storage/leveldb/000003.log"
+A  ".route-ui-audit-profile-11580-1786198548267/Local Storage/leveldb/CURRENT"
+A  ".route-ui-audit-profile-11580-1786198548267/Local Storage/leveldb/LOCK"
+A  ".route-ui-audit-profile-11580-1786198548267/Local Storage/leveldb/LOG"
+A  ".route-ui-audit-profile-11580-1786198548267/Local Storage/leveldb/MANIFEST-000001"
+A  .route-ui-audit-profile-11580-1786198548267/Network/8ee9768e-4ce3-4193-931f-9d85b957e816.tmp
+A  .route-ui-audit-profile-11580-1786198548267/Network/Cookies
+A  .route-ui-audit-profile-11580-1786198548267/Network/Cookies-journal
+A  ".route-ui-audit-profile-11580-1786198548267/Network/Network Persistent State"
+A  .route-ui-audit-profile-11580-1786198548267/Network/NetworkDataMigrated
+A  ".route-ui-audit-profile-11580-1786198548267/Network/Trust Tokens"
+A  ".route-ui-audit-profile-11580-1786198548267/Network/Trust Tokens-journal"
+A  .route-ui-audit-profile-11580-1786198548267/Preferences
+A  ".route-ui-audit-profile-11580-1786198548267/Session Storage/000003.log"
+A  ".route-ui-audit-profile-11580-1786198548267/Session Storage/CURRENT"
+A  ".route-ui-audit-profile-11580-1786198548267/Session Storage/LOCK"
+A  ".route-ui-audit-profile-11580-1786198548267/Session Storage/LOG"
+A  ".route-ui-audit-profile-11580-1786198548267/Session Storage/MANIFEST-000001"
+A  ".route-ui-audit-profile-11580-1786198548267/Shared Dictionary/cache/index"
+A  ".route-ui-audit-profile-11580-1786198548267/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".route-ui-audit-profile-11580-1786198548267/Shared Dictionary/db"
+A  ".route-ui-audit-profile-11580-1786198548267/Shared Dictionary/db-journal"
+A  .route-ui-audit-profile-11580-1786198548267/SharedStorage
+A  .route-ui-audit-profile-11580-1786198548267/SharedStorage-wal
+A  .route-ui-audit-profile-11580-1786198548267/cache/Cache_Data/data_0
+A  .route-ui-audit-profile-11580-1786198548267/cache/Cache_Data/data_1
+A  .route-ui-audit-profile-11580-1786198548267/cache/Cache_Data/data_2
+A  .route-ui-audit-profile-11580-1786198548267/cache/Cache_Data/data_3
+A  .route-ui-audit-profile-11580-1786198548267/cache/Cache_Data/index
+A  .route-ui-audit-profile-11580-1786198548267/cache/No_Vary_Search/journal.baj
+A  .route-ui-audit-profile-11580-1786198548267/cache/No_Vary_Search/snapshot.baf
+A  .route-ui-audit-profile-11580-1786198548267/data/backups/migration/.wake-wal/json-bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODU0ODQyMC5qc29u.ndjson
+A  .route-ui-audit-profile-11580-1786198548267/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODU0ODQyMC5qc29u.meta.json
+A  .route-ui-audit-profile-11580-1786198548267/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODU0ODQyMC5qc29u.sha256
+A  .route-ui-audit-profile-11580-1786198548267/data/backups/migration/legacy-wake-v6-store-1786198548420.json
+A  .route-ui-audit-profile-11580-1786198548267/data/journal/wake-v6-store.ndjson
+A  .route-ui-audit-profile-11580-1786198548267/data/wake-v6-store.json
+A  .route-ui-audit-profile-11580-1786198548267/data/wake-v6-store.json.meta.json
+A  .route-ui-audit-profile-11580-1786198548267/data/wake-v6-store.json.sha256
+A  .route-ui-audit-profile-11580-1786198548267/logs/wake-engine.ndjson
+A  .route-ui-audit-profile-11580-1786198548267/migration-v1.json
+A  .route-ui-audit-profile-23424-1786197563949/.wake-wal/json-bWlncmF0aW9uLXYxLmpzb24.ndjson
+A  .route-ui-audit-profile-23424-1786197563949/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.meta.json
+A  .route-ui-audit-profile-23424-1786197563949/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.sha256
+A  ".route-ui-audit-profile-23424-1786197563949/Code Cache/js/3a810b5655ee8b44_0"
+A  ".route-ui-audit-profile-23424-1786197563949/Code Cache/js/index"
+A  ".route-ui-audit-profile-23424-1786197563949/Code Cache/js/index-dir/the-real-index"
+A  ".route-ui-audit-profile-23424-1786197563949/Code Cache/wasm/index"
+A  ".route-ui-audit-profile-23424-1786197563949/Code Cache/wasm/index-dir/the-real-index"
+A  .route-ui-audit-profile-23424-1786197563949/DIPS
+A  .route-ui-audit-profile-23424-1786197563949/DawnGraphiteCache/data_0
+A  .route-ui-audit-profile-23424-1786197563949/DawnGraphiteCache/data_1
+A  .route-ui-audit-profile-23424-1786197563949/DawnGraphiteCache/data_2
+A  .route-ui-audit-profile-23424-1786197563949/DawnGraphiteCache/data_3
+A  .route-ui-audit-profile-23424-1786197563949/DawnGraphiteCache/index
+A  .route-ui-audit-profile-23424-1786197563949/DawnWebGPUCache/data_0
+A  .route-ui-audit-profile-23424-1786197563949/DawnWebGPUCache/data_1
+A  .route-ui-audit-profile-23424-1786197563949/DawnWebGPUCache/data_2
+A  .route-ui-audit-profile-23424-1786197563949/DawnWebGPUCache/data_3
+A  .route-ui-audit-profile-23424-1786197563949/DawnWebGPUCache/index
+A  .route-ui-audit-profile-23424-1786197563949/DevToolsActivePort
+A  .route-ui-audit-profile-23424-1786197563949/GPUCache/data_0
+A  .route-ui-audit-profile-23424-1786197563949/GPUCache/data_1
+A  .route-ui-audit-profile-23424-1786197563949/GPUCache/data_2
+A  .route-ui-audit-profile-23424-1786197563949/GPUCache/data_3
+A  .route-ui-audit-profile-23424-1786197563949/GPUCache/index
+A  ".route-ui-audit-profile-23424-1786197563949/Local State"
+A  ".route-ui-audit-profile-23424-1786197563949/Local Storage/leveldb/000003.log"
+A  ".route-ui-audit-profile-23424-1786197563949/Local Storage/leveldb/CURRENT"
+A  ".route-ui-audit-profile-23424-1786197563949/Local Storage/leveldb/LOCK"
+A  ".route-ui-audit-profile-23424-1786197563949/Local Storage/leveldb/LOG"
+A  ".route-ui-audit-profile-23424-1786197563949/Local Storage/leveldb/MANIFEST-000001"
+A  .route-ui-audit-profile-23424-1786197563949/Network/Cookies
+A  .route-ui-audit-profile-23424-1786197563949/Network/Cookies-journal
+A  ".route-ui-audit-profile-23424-1786197563949/Network/Network Persistent State"
+A  .route-ui-audit-profile-23424-1786197563949/Network/NetworkDataMigrated
+A  ".route-ui-audit-profile-23424-1786197563949/Network/Trust Tokens"
+A  ".route-ui-audit-profile-23424-1786197563949/Network/Trust Tokens-journal"
+A  .route-ui-audit-profile-23424-1786197563949/Preferences
+A  ".route-ui-audit-profile-23424-1786197563949/Session Storage/000003.log"
+A  ".route-ui-audit-profile-23424-1786197563949/Session Storage/CURRENT"
+A  ".route-ui-audit-profile-23424-1786197563949/Session Storage/LOCK"
+A  ".route-ui-audit-profile-23424-1786197563949/Session Storage/LOG"
+A  ".route-ui-audit-profile-23424-1786197563949/Session Storage/MANIFEST-000001"
+A  ".route-ui-audit-profile-23424-1786197563949/Shared Dictionary/cache/index"
+A  ".route-ui-audit-profile-23424-1786197563949/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".route-ui-audit-profile-23424-1786197563949/Shared Dictionary/db"
+A  ".route-ui-audit-profile-23424-1786197563949/Shared Dictionary/db-journal"
+A  .route-ui-audit-profile-23424-1786197563949/cache/Cache_Data/data_0
+A  .route-ui-audit-profile-23424-1786197563949/cache/Cache_Data/data_1
+A  .route-ui-audit-profile-23424-1786197563949/cache/Cache_Data/data_2
+A  .route-ui-audit-profile-23424-1786197563949/cache/Cache_Data/data_3
+A  .route-ui-audit-profile-23424-1786197563949/cache/Cache_Data/index
+A  .route-ui-audit-profile-23424-1786197563949/cache/No_Vary_Search/journal.baj
+A  .route-ui-audit-profile-23424-1786197563949/cache/No_Vary_Search/snapshot.baf
+A  .route-ui-audit-profile-23424-1786197563949/data/backups/migration/.wake-wal/json-bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzU2NDE2Ny5qc29u.ndjson
+A  .route-ui-audit-profile-23424-1786197563949/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzU2NDE2Ny5qc29u.meta.json
+A  .route-ui-audit-profile-23424-1786197563949/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzU2NDE2Ny5qc29u.sha256
+A  .route-ui-audit-profile-23424-1786197563949/data/backups/migration/legacy-wake-v6-store-1786197564167.json
+A  .route-ui-audit-profile-23424-1786197563949/data/journal/wake-v6-store.ndjson
+A  .route-ui-audit-profile-23424-1786197563949/data/wake-v6-store.json
+A  .route-ui-audit-profile-23424-1786197563949/data/wake-v6-store.json.meta.json
+A  .route-ui-audit-profile-23424-1786197563949/data/wake-v6-store.json.sha256
+A  .route-ui-audit-profile-23424-1786197563949/logs/wake-engine.ndjson
+A  .route-ui-audit-profile-23424-1786197563949/migration-v1.json
+A  .route-ui-audit-profile-28720-1786197876667/.wake-wal/json-bWlncmF0aW9uLXYxLmpzb24.ndjson
+A  .route-ui-audit-profile-28720-1786197876667/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.meta.json
+A  .route-ui-audit-profile-28720-1786197876667/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.sha256
+A  ".route-ui-audit-profile-28720-1786197876667/Code Cache/js/765346a3e6ee0e42_0"
+A  ".route-ui-audit-profile-28720-1786197876667/Code Cache/js/index"
+A  ".route-ui-audit-profile-28720-1786197876667/Code Cache/js/index-dir/the-real-index"
+A  ".route-ui-audit-profile-28720-1786197876667/Code Cache/wasm/index"
+A  ".route-ui-audit-profile-28720-1786197876667/Code Cache/wasm/index-dir/the-real-index"
+A  .route-ui-audit-profile-28720-1786197876667/DIPS
+A  .route-ui-audit-profile-28720-1786197876667/DIPS-wal
+A  .route-ui-audit-profile-28720-1786197876667/DawnGraphiteCache/data_0
+A  .route-ui-audit-profile-28720-1786197876667/DawnGraphiteCache/data_1
+A  .route-ui-audit-profile-28720-1786197876667/DawnGraphiteCache/data_2
+A  .route-ui-audit-profile-28720-1786197876667/DawnGraphiteCache/data_3
+A  .route-ui-audit-profile-28720-1786197876667/DawnGraphiteCache/index
+A  .route-ui-audit-profile-28720-1786197876667/DawnWebGPUCache/data_0
+A  .route-ui-audit-profile-28720-1786197876667/DawnWebGPUCache/data_1
+A  .route-ui-audit-profile-28720-1786197876667/DawnWebGPUCache/data_2
+A  .route-ui-audit-profile-28720-1786197876667/DawnWebGPUCache/data_3
+A  .route-ui-audit-profile-28720-1786197876667/DawnWebGPUCache/index
+A  .route-ui-audit-profile-28720-1786197876667/DevToolsActivePort
+A  .route-ui-audit-profile-28720-1786197876667/GPUCache/data_0
+A  .route-ui-audit-profile-28720-1786197876667/GPUCache/data_1
+A  .route-ui-audit-profile-28720-1786197876667/GPUCache/data_2
+A  .route-ui-audit-profile-28720-1786197876667/GPUCache/data_3
+A  .route-ui-audit-profile-28720-1786197876667/GPUCache/index
+A  ".route-ui-audit-profile-28720-1786197876667/Local State"
+A  ".route-ui-audit-profile-28720-1786197876667/Local Storage/leveldb/000003.log"
+A  ".route-ui-audit-profile-28720-1786197876667/Local Storage/leveldb/CURRENT"
+A  ".route-ui-audit-profile-28720-1786197876667/Local Storage/leveldb/LOCK"
+A  ".route-ui-audit-profile-28720-1786197876667/Local Storage/leveldb/LOG"
+A  ".route-ui-audit-profile-28720-1786197876667/Local Storage/leveldb/MANIFEST-000001"
+A  .route-ui-audit-profile-28720-1786197876667/Network/Cookies
+A  .route-ui-audit-profile-28720-1786197876667/Network/Cookies-journal
+A  ".route-ui-audit-profile-28720-1786197876667/Network/Network Persistent State"
+A  .route-ui-audit-profile-28720-1786197876667/Network/NetworkDataMigrated
+A  ".route-ui-audit-profile-28720-1786197876667/Network/Trust Tokens"
+A  ".route-ui-audit-profile-28720-1786197876667/Network/Trust Tokens-journal"
+A  .route-ui-audit-profile-28720-1786197876667/Preferences
+A  ".route-ui-audit-profile-28720-1786197876667/Session Storage/000003.log"
+A  ".route-ui-audit-profile-28720-1786197876667/Session Storage/CURRENT"
+A  ".route-ui-audit-profile-28720-1786197876667/Session Storage/LOCK"
+A  ".route-ui-audit-profile-28720-1786197876667/Session Storage/LOG"
+A  ".route-ui-audit-profile-28720-1786197876667/Session Storage/MANIFEST-000001"
+A  ".route-ui-audit-profile-28720-1786197876667/Shared Dictionary/cache/index"
+A  ".route-ui-audit-profile-28720-1786197876667/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".route-ui-audit-profile-28720-1786197876667/Shared Dictionary/db"
+A  ".route-ui-audit-profile-28720-1786197876667/Shared Dictionary/db-journal"
+A  .route-ui-audit-profile-28720-1786197876667/SharedStorage
+A  .route-ui-audit-profile-28720-1786197876667/SharedStorage-wal
+A  .route-ui-audit-profile-28720-1786197876667/cache/Cache_Data/data_0
+A  .route-ui-audit-profile-28720-1786197876667/cache/Cache_Data/data_1
+A  .route-ui-audit-profile-28720-1786197876667/cache/Cache_Data/data_2
+A  .route-ui-audit-profile-28720-1786197876667/cache/Cache_Data/data_3
+A  .route-ui-audit-profile-28720-1786197876667/cache/Cache_Data/index
+A  .route-ui-audit-profile-28720-1786197876667/cache/No_Vary_Search/journal.baj
+A  .route-ui-audit-profile-28720-1786197876667/cache/No_Vary_Search/snapshot.baf
+A  .route-ui-audit-profile-28720-1786197876667/data/backups/migration/.wake-wal/json-bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5Nzg3NjgwMC5qc29u.ndjson
+A  .route-ui-audit-profile-28720-1786197876667/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5Nzg3NjgwMC5qc29u.meta.json
+A  .route-ui-audit-profile-28720-1786197876667/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5Nzg3NjgwMC5qc29u.sha256
+A  .route-ui-audit-profile-28720-1786197876667/data/backups/migration/legacy-wake-v6-store-1786197876800.json
+A  .route-ui-audit-profile-28720-1786197876667/data/journal/wake-v6-store.ndjson
+A  .route-ui-audit-profile-28720-1786197876667/data/wake-v6-store.json
+A  .route-ui-audit-profile-28720-1786197876667/data/wake-v6-store.json.meta.json
+A  .route-ui-audit-profile-28720-1786197876667/data/wake-v6-store.json.sha256
+A  .route-ui-audit-profile-28720-1786197876667/logs/wake-engine.ndjson
+A  .route-ui-audit-profile-28720-1786197876667/migration-v1.json
+A  .route-ui-audit-profile/.wake-wal/json-bWlncmF0aW9uLXYxLmpzb24.ndjson
+A  .route-ui-audit-profile/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.meta.json
+A  .route-ui-audit-profile/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.sha256
+A  ".route-ui-audit-profile/Code Cache/js/6f0cb7699647b8d1_0"
+A  ".route-ui-audit-profile/Code Cache/js/index"
+A  ".route-ui-audit-profile/Code Cache/js/index-dir/the-real-index"
+A  ".route-ui-audit-profile/Code Cache/wasm/index"
+A  ".route-ui-audit-profile/Code Cache/wasm/index-dir/the-real-index"
+A  .route-ui-audit-profile/DIPS
+A  .route-ui-audit-profile/DawnGraphiteCache/data_0
+A  .route-ui-audit-profile/DawnGraphiteCache/data_1
+A  .route-ui-audit-profile/DawnGraphiteCache/data_2
+A  .route-ui-audit-profile/DawnGraphiteCache/data_3
+A  .route-ui-audit-profile/DawnGraphiteCache/index
+A  .route-ui-audit-profile/DawnWebGPUCache/data_0
+A  .route-ui-audit-profile/DawnWebGPUCache/data_1
+A  .route-ui-audit-profile/DawnWebGPUCache/data_2
+A  .route-ui-audit-profile/DawnWebGPUCache/data_3
+A  .route-ui-audit-profile/DawnWebGPUCache/index
+A  .route-ui-audit-profile/DevToolsActivePort
+A  .route-ui-audit-profile/GPUCache/data_0
+A  .route-ui-audit-profile/GPUCache/data_1
+A  .route-ui-audit-profile/GPUCache/data_2
+A  .route-ui-audit-profile/GPUCache/data_3
+A  .route-ui-audit-profile/GPUCache/index
+A  ".route-ui-audit-profile/Local State"
+A  ".route-ui-audit-profile/Local Storage/leveldb/000003.log"
+A  ".route-ui-audit-profile/Local Storage/leveldb/CURRENT"
+A  ".route-ui-audit-profile/Local Storage/leveldb/LOCK"
+A  ".route-ui-audit-profile/Local Storage/leveldb/LOG"
+A  ".route-ui-audit-profile/Local Storage/leveldb/MANIFEST-000001"
+A  .route-ui-audit-profile/Network/Cookies
+A  .route-ui-audit-profile/Network/Cookies-journal
+A  ".route-ui-audit-profile/Network/Network Persistent State"
+A  .route-ui-audit-profile/Network/NetworkDataMigrated
+A  ".route-ui-audit-profile/Network/Trust Tokens"
+A  ".route-ui-audit-profile/Network/Trust Tokens-journal"
+A  .route-ui-audit-profile/Preferences
+A  ".route-ui-audit-profile/Session Storage/000003.log"
+A  ".route-ui-audit-profile/Session Storage/CURRENT"
+A  ".route-ui-audit-profile/Session Storage/LOCK"
+A  ".route-ui-audit-profile/Session Storage/LOG"
+A  ".route-ui-audit-profile/Session Storage/MANIFEST-000001"
+A  ".route-ui-audit-profile/Shared Dictionary/cache/index"
+A  ".route-ui-audit-profile/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".route-ui-audit-profile/Shared Dictionary/db"
+A  ".route-ui-audit-profile/Shared Dictionary/db-journal"
+A  .route-ui-audit-profile/cache/Cache_Data/data_0
+A  .route-ui-audit-profile/cache/Cache_Data/data_1
+A  .route-ui-audit-profile/cache/Cache_Data/data_2
+A  .route-ui-audit-profile/cache/Cache_Data/data_3
+A  .route-ui-audit-profile/cache/Cache_Data/index
+A  .route-ui-audit-profile/cache/No_Vary_Search/journal.baj
+A  .route-ui-audit-profile/cache/No_Vary_Search/snapshot.baf
+A  .route-ui-audit-profile/data/backups/migration/.wake-wal/json-bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzQ3NzE2My5qc29u.ndjson
+A  .route-ui-audit-profile/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzQ3NzE2My5qc29u.meta.json
+A  .route-ui-audit-profile/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5NzQ3NzE2My5qc29u.sha256
+A  .route-ui-audit-profile/data/backups/migration/legacy-wake-v6-store-1786197477163.json
+A  .route-ui-audit-profile/data/journal/wake-v6-store.ndjson
+A  .route-ui-audit-profile/data/wake-v6-store.json
+A  .route-ui-audit-profile/data/wake-v6-store.json.meta.json
+A  .route-ui-audit-profile/data/wake-v6-store.json.sha256
+A  .route-ui-audit-profile/logs/wake-engine.ndjson
+A  .route-ui-audit-profile/migration-v1.json
+A  .route-ui-audit-run-11580-1786198548267/automation-source/brief.txt
+A  .route-ui-audit-run-11580-1786198548267/backups/automatic/wake-v6-store_2026-08-08T14-15-53-342Z_0b43e4662a98.json
+A  .route-ui-audit-run-11580-1786198548267/journal/wake-v6-store.ndjson
+A  .route-ui-audit-run-11580-1786198548267/wake-v6-store.json
+A  .route-ui-audit-run-11580-1786198548267/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-11580-1786198548267/wake-v6-store.json.sha256
+A  .route-ui-audit-run-22832-1786197756814/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-22832-1786197756814/wake-v6-store.json.sha256
+A  .route-ui-audit-run-23424-1786197563949/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-23424-1786197563949/wake-v6-store.json.sha256
+A  .route-ui-audit-run-25520-1786197689222/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-25520-1786197689222/wake-v6-store.json.sha256
+A  .route-ui-audit-run-2796-1786198383555/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-2796-1786198383555/wake-v6-store.json.sha256
+A  .route-ui-audit-run-28720-1786197876667/automation-source/brief.txt
+A  .route-ui-audit-run-28720-1786197876667/journal/wake-v6-store.ndjson
+A  .route-ui-audit-run-28720-1786197876667/wake-v6-store.json
+A  .route-ui-audit-run-28720-1786197876667/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-28720-1786197876667/wake-v6-store.json.sha256
+A  .route-ui-audit-run-31320-1786198333092/wake-v6-store.json.meta.json
+A  .route-ui-audit-run-31320-1786198333092/wake-v6-store.json.sha256
+A  .route-ui-audit-run/wake-v6-store.json.meta.json
+A  .route-ui-audit-run/wake-v6-store.json.sha256
+A  .ui-audit-profile/.wake-wal/json-bWlncmF0aW9uLXYxLmpzb24.ndjson
+A  .ui-audit-profile/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.meta.json
+A  .ui-audit-profile/.wake-wal/sidecars/bWlncmF0aW9uLXYxLmpzb24.sha256
+A  ".ui-audit-profile/Code Cache/js/422cf21c3100c30c_0"
+A  ".ui-audit-profile/Code Cache/js/index"
+A  ".ui-audit-profile/Code Cache/js/index-dir/the-real-index"
+A  ".ui-audit-profile/Code Cache/wasm/index"
+A  ".ui-audit-profile/Code Cache/wasm/index-dir/the-real-index"
+A  .ui-audit-profile/DIPS
+A  .ui-audit-profile/DawnGraphiteCache/data_0
+A  .ui-audit-profile/DawnGraphiteCache/data_1
+A  .ui-audit-profile/DawnGraphiteCache/data_2
+A  .ui-audit-profile/DawnGraphiteCache/data_3
+A  .ui-audit-profile/DawnGraphiteCache/index
+A  .ui-audit-profile/DawnWebGPUCache/data_0
+A  .ui-audit-profile/DawnWebGPUCache/data_1
+A  .ui-audit-profile/DawnWebGPUCache/data_2
+A  .ui-audit-profile/DawnWebGPUCache/data_3
+A  .ui-audit-profile/DawnWebGPUCache/index
+A  .ui-audit-profile/DevToolsActivePort
+A  .ui-audit-profile/GPUCache/data_0
+A  .ui-audit-profile/GPUCache/data_1
+A  .ui-audit-profile/GPUCache/data_2
+A  .ui-audit-profile/GPUCache/data_3
+A  .ui-audit-profile/GPUCache/index
+A  ".ui-audit-profile/Local State"
+A  ".ui-audit-profile/Local Storage/leveldb/000003.log"
+A  ".ui-audit-profile/Local Storage/leveldb/CURRENT"
+A  ".ui-audit-profile/Local Storage/leveldb/LOCK"
+A  ".ui-audit-profile/Local Storage/leveldb/LOG"
+A  ".ui-audit-profile/Local Storage/leveldb/MANIFEST-000001"
+A  .ui-audit-profile/Network/Cookies
+A  .ui-audit-profile/Network/Cookies-journal
+A  ".ui-audit-profile/Network/Network Persistent State"
+A  .ui-audit-profile/Network/NetworkDataMigrated
+A  ".ui-audit-profile/Network/Trust Tokens"
+A  ".ui-audit-profile/Network/Trust Tokens-journal"
+A  .ui-audit-profile/Preferences
+A  ".ui-audit-profile/Session Storage/000003.log"
+A  ".ui-audit-profile/Session Storage/CURRENT"
+A  ".ui-audit-profile/Session Storage/LOCK"
+A  ".ui-audit-profile/Session Storage/LOG"
+A  ".ui-audit-profile/Session Storage/MANIFEST-000001"
+A  ".ui-audit-profile/Shared Dictionary/cache/index"
+A  ".ui-audit-profile/Shared Dictionary/cache/index-dir/the-real-index"
+A  ".ui-audit-profile/Shared Dictionary/db"
+A  ".ui-audit-profile/Shared Dictionary/db-journal"
+A  .ui-audit-profile/cache/Cache_Data/data_0
+A  .ui-audit-profile/cache/Cache_Data/data_1
+A  .ui-audit-profile/cache/Cache_Data/data_2
+A  .ui-audit-profile/cache/Cache_Data/data_3
+A  .ui-audit-profile/cache/Cache_Data/index
+A  .ui-audit-profile/cache/No_Vary_Search/journal.baj
+A  .ui-audit-profile/cache/No_Vary_Search/snapshot.baf
+A  .ui-audit-profile/data/backups/migration/.wake-wal/json-bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODc2MjMwMy5qc29u.ndjson
+A  .ui-audit-profile/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODc2MjMwMy5qc29u.meta.json
+A  .ui-audit-profile/data/backups/migration/.wake-wal/sidecars/bGVnYWN5LXdha2UtdjYtc3RvcmUtMTc4NjE5ODc2MjMwMy5qc29u.sha256
+A  .ui-audit-profile/data/backups/migration/legacy-wake-v6-store-1786198762303.json
+A  .ui-audit-profile/data/journal/wake-v6-store.ndjson
+A  .ui-audit-profile/data/wake-v6-store.json
+A  .ui-audit-profile/data/wake-v6-store.json.meta.json
+A  .ui-audit-profile/data/wake-v6-store.json.sha256
+A  .ui-audit-profile/logs/wake-engine.ndjson
+A  .ui-audit-profile/migration-v1.json
+A  .ui-audit-run-12624-1786198937741/wake-v6-store.json.meta.json
+A  .ui-audit-run-12624-1786198937741/wake-v6-store.json.sha256
+A  .ui-audit-run-26808-1786198986307/wake-v6-store.json.meta.json
+A  .ui-audit-run-26808-1786198986307/wake-v6-store.json.sha256
+A  .ui-audit-run-29900-1786198886305/wake-v6-store.json.meta.json
+A  .ui-audit-run-29900-1786198886305/wake-v6-store.json.sha256
+A  .ui-audit-run/wake-v6-store.json.meta.json
+A  .ui-audit-run/wake-v6-store.json.sha256
+A  .wake-dev.err.log
+A  .wake-dev.log
+A  audit/ui-button-audit/wake-v6-wak8-operator-flow.png

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/getting-started.md",
+  "name": "svelte/getting-started",
+  "description": "project setup, starting new svelte project, initial installation, choosing between sveltekit and vite, editor configuration"
+}

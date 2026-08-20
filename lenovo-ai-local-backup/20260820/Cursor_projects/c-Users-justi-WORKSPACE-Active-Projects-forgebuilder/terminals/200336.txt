@@ -1,0 +1,57 @@
+---
+pid: 100696
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\python-pal"
+command: "npm run dev"
+title: "Start Python Pal Vite server"
+status: failed   
+started_at: 2026-08-18T01:09:40.813Z
+running_for_ms: 2187950  
+---
+
+> python-pal-app@0.1.0 dev
+> vite
+
+
+  VITE v7.3.6  ready in 1140 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+6:29:13 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:29:13 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:29:23 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:29:23 PM [vite] (client) hmr update /src/pages/TermsPage.tsx
+6:29:23 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:29:23 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:30:18 PM [vite] (client) hmr update /src/pages/ProgressPage.tsx
+6:30:18 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+6:30:18 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:30:18 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+6:30:57 PM [vite] (client) hmr update /src/pages/TermsPage.tsx
+6:30:57 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:31:01 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:31:01 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:01 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:31:03 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:31:04 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:04 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:31:04 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:31:04 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:04 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:31:05 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:31:05 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:31:05 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:31:10 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:31:22 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:31:59 PM [vite] (client) hmr update /src/pages/TermsPage.tsx, /src/visual/GlossedText.tsx
+6:32:22 PM [vite] (client) hmr update /src/visual/LessonFigure.tsx
+6:32:22 PM [vite] (client) hmr update /src/visual/TrackArt.tsx
+6:32:22 PM [vite] (client) hmr invalidate /src/visual/LessonFigure.tsx Could not Fast Refresh ("figureIdFor" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:32:22 PM [vite] (client) hmr update /src/pages/LessonPage.tsx
+6:32:22 PM [vite] (client) hmr invalidate /src/visual/TrackArt.tsx Could not Fast Refresh ("trackArtSrc" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+6:32:22 PM [vite] (client) hmr update /src/pages/CredentialPage.tsx, /src/pages/HomePage.tsx, /src/pages/LessonPage.tsx
+6:33:17 PM [vite] (client) hmr update /src/pages/HomePage.tsx
+
+---
+exit_code: 1
+elapsed_ms: 2187950
+ended_at: 2026-08-18T01:46:08.763Z
+---

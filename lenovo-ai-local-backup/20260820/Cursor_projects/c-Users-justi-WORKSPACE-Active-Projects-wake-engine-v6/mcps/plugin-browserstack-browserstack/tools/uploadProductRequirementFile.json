@@ -1,0 +1,26 @@
+{
+  "name": "uploadProductRequirementFile",
+  "description": "Upload files (e.g., PDRs, PDFs) to BrowserStack Test Management and retrieve a file mapping ID. This is utilized for generating test cases from files and is part of the Test Case Generator AI Agent in BrowserStack.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "ID of the project where the file should be uploaded. Do not assume it, always ask user for it."
+      },
+      "file_path": {
+        "type": "string",
+        "description": "Full path to the file that should be uploaded"
+      }
+    },
+    "required": [
+      "project_identifier",
+      "file_path"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

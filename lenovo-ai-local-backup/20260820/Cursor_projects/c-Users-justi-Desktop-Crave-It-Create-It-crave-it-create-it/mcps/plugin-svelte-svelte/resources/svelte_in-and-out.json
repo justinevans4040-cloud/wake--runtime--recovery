@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/in-and-out.md",
+  "name": "svelte/in-and-out",
+  "description": "animation, transitions, interactive ui, conditional rendering, independent enter/exit effects, modals, tooltips, notifications"
+}

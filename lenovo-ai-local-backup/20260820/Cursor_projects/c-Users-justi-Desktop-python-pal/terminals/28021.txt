@@ -1,0 +1,20 @@
+---
+pid: 21476
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "cd \"C:\\Users\\justi\\Desktop\\terminal-forge\"; npm run preview"
+title: "Start Terminal Forge preview server"
+status: failed   
+started_at: 2026-08-06T07:42:20.107Z
+running_for_ms: 1320041  
+---
+
+> terminal-forge@1.0.0 preview
+> vite preview
+
+  ➜  Local:   http://127.0.0.1:4174/
+
+---
+exit_code: 4294967295
+elapsed_ms: 1320040
+ended_at: 2026-08-06T08:04:20.147Z
+---

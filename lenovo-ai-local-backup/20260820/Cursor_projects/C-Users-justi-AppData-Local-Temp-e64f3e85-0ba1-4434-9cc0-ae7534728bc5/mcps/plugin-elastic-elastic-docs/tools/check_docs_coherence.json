@@ -1,0 +1,25 @@
+{
+  "name": "check_docs_coherence",
+  "description": "Checks how coherently a topic is covered across all Elastic documentation. Use when reviewing documentation quality, auditing coverage of a feature or concept, or checking whether a topic is documented consistently across products and sections.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "description": "Topic or concept to check coherence for",
+        "type": "string"
+      },
+      "limit": {
+        "description": "Maximum number of documents to analyze (default: 20)",
+        "type": "integer",
+        "default": 20
+      }
+    },
+    "required": [
+      "topic"
+    ]
+  },
+  "plugin": "elastic",
+  "marketplace": "cursor-public",
+  "pluginId": "4331",
+  "marketplaceId": "34"
+}

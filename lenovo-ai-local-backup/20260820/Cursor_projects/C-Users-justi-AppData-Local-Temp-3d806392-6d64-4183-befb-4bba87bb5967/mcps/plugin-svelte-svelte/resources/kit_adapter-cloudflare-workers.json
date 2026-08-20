@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/adapter-cloudflare-workers.md",
+  "name": "kit/adapter-cloudflare-workers",
+  "description": "deploying to cloudflare workers, cloudflare workers sites deployment, legacy cloudflare adapter, wrangler configuration, cloudflare platform bindings"
+}

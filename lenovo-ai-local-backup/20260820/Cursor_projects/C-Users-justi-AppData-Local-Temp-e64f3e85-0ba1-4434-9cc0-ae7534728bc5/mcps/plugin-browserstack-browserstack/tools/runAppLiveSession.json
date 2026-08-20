@@ -1,0 +1,40 @@
+{
+  "name": "runAppLiveSession",
+  "description": "Use this tool when user wants to manually check their app on a particular mobile device using BrowserStack's cloud infrastructure. Can be used to debug crashes, slow performance, etc.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "desiredPhone": {
+        "type": "string",
+        "description": "The full name of the device to run the app on. Example: 'iPhone 12 Pro' or 'Samsung Galaxy S20' or 'Google Pixel 6'. Always ask the user for the device they want to use, do not assume it. "
+      },
+      "desiredPlatformVersion": {
+        "type": "string",
+        "description": "Specifies the platform version to run the app on. For example, use '12.0' for Android or '16.0' for iOS. If the user says 'latest', 'newest', or similar, normalize it to 'latest'. Likewise, convert terms like 'earliest' or 'oldest' to 'oldest'."
+      },
+      "desiredPlatform": {
+        "type": "string",
+        "enum": [
+          "android",
+          "ios"
+        ],
+        "description": "Which platform to run on, examples: 'android', 'ios'. Set this based on the app path provided."
+      },
+      "appPath": {
+        "type": "string",
+        "description": "The path to the .ipa or .apk file to install on the device. Always ask the user for the app path, do not assume it."
+      }
+    },
+    "required": [
+      "desiredPhone",
+      "desiredPlatformVersion",
+      "desiredPlatform",
+      "appPath"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

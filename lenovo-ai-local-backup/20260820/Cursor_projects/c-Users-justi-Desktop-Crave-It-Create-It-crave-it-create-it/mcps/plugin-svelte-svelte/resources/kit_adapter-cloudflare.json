@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/adapter-cloudflare.md",
+  "name": "kit/adapter-cloudflare",
+  "description": "deployment, cloudflare workers, cloudflare pages, hosting setup, production builds, serverless deployment, edge computing"
+}

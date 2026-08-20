@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/runtime-warnings.md",
+  "name": "svelte/runtime-warnings",
+  "description": "debugging state proxies, console logging reactive values, inspecting state changes, development troubleshooting"
+}

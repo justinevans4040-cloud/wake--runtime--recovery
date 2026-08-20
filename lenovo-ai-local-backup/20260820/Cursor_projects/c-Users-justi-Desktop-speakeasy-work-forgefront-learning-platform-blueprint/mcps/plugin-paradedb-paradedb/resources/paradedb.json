@@ -1,0 +1,6 @@
+{
+  "uri": "mintlify://skills/paradedb",
+  "name": "paradedb",
+  "description": "Use when building search functionality into Postgres applications, implementing full-text search with BM25 scoring, vector search, hybrid search combining text and semantic matching, faceted search and aggregations, or migrating from Elasticsearch. Agents should reach for this skill when users need to index tables, run relevance-ranked queries, filter and sort search results, or optimize search performance.",
+  "mimeType": "text/markdown"
+}

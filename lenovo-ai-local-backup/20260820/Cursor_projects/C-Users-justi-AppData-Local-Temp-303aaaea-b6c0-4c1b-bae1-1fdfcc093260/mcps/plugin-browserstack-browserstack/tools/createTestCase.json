@@ -1,0 +1,152 @@
+{
+  "name": "createTestCase",
+  "description": "Use this tool to create a test case in BrowserStack Test Management.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "The ID of the BrowserStack project where the test case should be created. If no project identifier is provided, ask the user if they would like to create a new project using the createProjectOrFolder tool."
+      },
+      "folder_id": {
+        "type": "string",
+        "description": "The ID of the folder within the project where the test case should be created. If not provided, ask the user if they would like to create a new folder using the createProjectOrFolder tool."
+      },
+      "name": {
+        "type": "string",
+        "description": "Name of the test case."
+      },
+      "description": {
+        "description": "Brief description of the test case.",
+        "type": "string"
+      },
+      "owner": {
+        "type": "string",
+        "format": "email",
+        "pattern": "^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$",
+        "description": "Email of the test case owner."
+      },
+      "preconditions": {
+        "description": "Any preconditions (HTML allowed).",
+        "type": "string"
+      },
+      "test_case_steps": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "step": {
+              "type": "string",
+              "description": "Action to perform in this step."
+            },
+            "result": {
+              "type": "string",
+              "description": "Expected result of this step."
+            }
+          },
+          "required": [
+            "step",
+            "result"
+          ]
+        },
+        "description": "List of steps and expected results."
+      },
+      "issues": {
+        "description": "List of the linked Jira, Asana or Azure issues ID's. This should be strictly in array format not the string of json.",
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "issue_tracker": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Issue tracker name,  For example, use jira for Jira, azure for Azure DevOps, or asana for Asana."
+          },
+          "host": {
+            "type": "string",
+            "format": "uri",
+            "description": "Base URL of the issue tracker."
+          }
+        },
+        "required": [
+          "name",
+          "host"
+        ]
+      },
+      "tags": {
+        "description": "Tags to attach to the test case. This should be strictly in array format not the string of json",
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "custom_fields": {
+        "description": "Map of custom field NAME to value; use an array for multi-select fields.",
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "automation_status": {
+        "description": "Automation status of the test case. Common values include 'not_automated', 'automated', 'automation_not_required'.",
+        "type": "string"
+      },
+      "priority": {
+        "description": "Priority of the test case. Accepts either display name (e.g. 'Critical', 'High', 'Medium', 'Low') or internal name (e.g. 'medium'). If omitted, the project default (usually 'Medium') is applied. Valid values are per-project and discoverable via the form-fields endpoint.",
+        "type": "string"
+      },
+      "case_type": {
+        "description": "Test case type display or internal name (per-project). Omit for project default.",
+        "type": "string"
+      },
+      "template": {
+        "description": "System template slug only: 'test_case_steps' or 'test_case_bdd'. For a custom template, use template_id instead.",
+        "type": "string"
+      },
+      "template_id": {
+        "description": "Numeric ID of a custom template (from listTestCaseTemplates); applies that template. Overrides 'template'.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "project_identifier",
+      "folder_id",
+      "name",
+      "test_case_steps"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

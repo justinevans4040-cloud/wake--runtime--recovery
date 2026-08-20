@@ -1,0 +1,67 @@
+---
+pid: 20792
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Write-Output '=== Local RackRunner ==='\nGet-ChildItem 'C:\\Users\\justi\\AppData\\Local\\RackRunner' -ErrorAction SilentlyContinue | Format-Table Name, Length, LastWriteTime -AutoSize\nWrite-Output '=== TV bat content ==='\nGet-Content 'C:\\Users\\justi\\AppData\\Local\\RackRunner\\START-RACK-RUNNER-TV.bat' -ErrorAction SilentlyContinue\nWrite-Output '=== TV html ==='\nGet-Content 'C:\\Users\\justi\\AppData\\Local\\RackRunner\\RACK-RUNNER-TV-MODE.html' -ErrorAction SilentlyContinue\nWrite-Output '=== spectator-host search ==='\n@(\n  'C:\\Users\\justi\\Desktop\\rack-runner-spectator-host',\n  'C:\\Users\\justi\\Documents\\rack-runner-spectator-host',\n  'C:\\Users\\justi\\Downloads\\rack-runner-spectator-host'\n) | ForEach-Object { \"$_ -> $(Test-Path $_)\" }\nGet-ChildItem 'C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Documents','C:\\Users\\justi\\Downloads','C:\\Users\\justi' -Directory -ErrorAction SilentlyContinue |\n  Where-Object { $_.Name -match 'spectator|rack-runner|RackRunner' } |\n  Select-Object FullName\nWrite-Output '=== script name hunt ==='\nGet-ChildItem 'C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Documents','C:\\Users\\justi\\Downloads','C:\\Users\\justi\\AppData\\Local' -Recurse -Include 'RACK_RUNNER_BAR_FOCUS.ps1','WATCH_PLAYER_ALERTS.ps1','*BAR_FOCUS*','*PLAYER_ALERT*' -ErrorAction SilentlyContinue |\n  Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize\n"
+title: "Inspect TV pack and missing spectator scripts"
+status: failed   
+started_at: 2026-08-06T16:45:22.416Z
+running_for_ms: 61212    
+---
+=== Local RackRunner ===
+
+Name                                                                          Length LastWriteTime       
+----                                                                          ------ -------------       
+preserved-versions                                                                   7/22/2026 3:35:47 PM
+green-rack-runner-sync-server.cjs                                             2280   7/22/2026 5:32:24 PM
+previous-20260704-201158-rack-runner-tonight-phone-v29-clickable-players.html 121218 7/4/2026 8:10:22 PM 
+rack-runner-tonight-phone-v29-clickable-players.html                          121218 7/4/2026 8:10:22 PM 
+rack-runner-tournament-director.html                                          135347 7/22/2026 9:57:02 PM
+RACK-RUNNER-TV-MODE.html                                                      1054   7/22/2026 9:57:06 PM
+START-RACK-RUNNER-TV.bat                                                      220    7/22/2026 3:02:10 PM
+START-RACK-RUNNER.bat                                                         233    7/22/2026 3:02:10 PM
+
+
+=== TV bat content ===
+@echo off
+setlocal
+set "APPFILE=%LOCALAPPDATA%\RackRunner\RACK-RUNNER-TV-MODE.html"
+if not exist "%APPFILE%" (
+  echo Rack Runner TV file not found:
+  echo %APPFILE%
+  pause
+  exit /b 1
+)
+start "" "%APPFILE%"
+exit /b 0
+=== TV html ===
+<!doctype html><html><head><meta charset="utf-8">
+<title>Rack Runner TV Mode</title>
+<style>
+body{margin:0;background:#05070d;color:#fff;font-family:Arial,sans-serif;padding:32px}
+.card{max-width:960px;margin:0 auto;background:#0b1220;border:2px solid #3dff9f;border-radius:24px;padding:28px}
+h1{font-size:52px;margin:0 0 12px;color:#3dff9f}
+p,li{font-size:24px;line-height:1.4;color:#d7e4ff}
+a{display:block;text-align:center;margin:20px 0;padding:22px;border-radius:18px;background:linear-gradient(135deg,#3dff9f,#27e6ff);color:#031014;text-decoration:none;font-size:30px;font-weight:900}
+</style></head><body><div class="card">
+<h1>Rack Runner TV Mode</h1>
+<p>Use HDMI from the Lenovo to the TV. No internet required.</p>
+<a href="rack-runner-tournament-director.html">OPEN RACK RUNNER</a>
+<ol>
+<li>Plug HDMI from Lenovo into the TV.</li>
+<li>Press Windows + P.</li>
+<li>Choose Duplicate for easiest setup.</li>
+<li>Open Rack Runner and press F11 for full screen.</li>
+<li>Use Ctrl + Plus / Ctrl + Minus to adjust size.</li>
+</ol>
+</div></body></html>
+=== spectator-host search ===
+C:\Users\justi\Desktop\rack-runner-spectator-host -> False
+C:\Users\justi\Documents\rack-runner-spectator-host -> False
+C:\Users\justi\Downloads\rack-runner-spectator-host -> False
+
+
+---
+exit_code: 4294967295
+elapsed_ms: 61212
+ended_at: 2026-08-06T16:46:23.628Z
+---

@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd.exe /c \"scp -i C:\\Users\\justi\\.ssh\\id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes C:\\Users\\justi\\AppData\\Local\\Temp\\ff_focus_content_hash.py the_founder@100.77.131.28:/tmp/ff_focus_content_hash.py > D:\\LENOVO_C_OFFLOAD\\scp_hash_log.txt 2>&1 & echo EXIT=%ERRORLEVEL%>> D:\\LENOVO_C_OFFLOAD\\scp_hash_log.txt\""
+title: "Background SCP with log file"
+status: failed   
+started_at: 2026-08-16T13:14:31.261Z
+running_for_ms: 14       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 13
+ended_at: 2026-08-16T13:14:31.274Z
+---

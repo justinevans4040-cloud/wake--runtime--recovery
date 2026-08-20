@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/transition.md",
+  "name": "svelte/transition",
+  "description": "animations, interactive ui, modals, dropdowns, notifications, conditional content, show/hide elements, smooth state changes"
+}

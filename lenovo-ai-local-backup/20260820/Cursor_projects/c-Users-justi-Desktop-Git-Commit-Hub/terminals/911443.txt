@@ -1,0 +1,63 @@
+---
+pid: 24424
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$arHome = 'C:\\Users\\justi\\Desktop\\The_Architects_Renaissance'\nWrite-Output '=== TREE ==='\nGet-ChildItem -LiteralPath $arHome -Directory | ForEach-Object {\n  $files = Get-ChildItem $_.FullName -Recurse -File -Force -EA SilentlyContinue\n  $mb = [math]::Round((($files | Measure-Object Length -Sum).Sum)/1MB, 2)\n  Write-Output (\"{0}  files={1}  MB={2}\" -f $_.Name, @($files).Count, $mb)\n}\nWrite-Output '---'\nGet-ChildItem -LiteralPath $arHome -Recurse -File -Force | Select-Object @{N='Rel';E={$_.FullName.Replace($arHome+'\\','')}} | Format-Table -AutoSize\n# quick pdf hunt\ncmd /c \"dir /s /b C:\\Users\\justi\\*Architect*Renaissance*.pdf 2>nul\" | Select-Object -First 20\n"
+title: "Verify AR home tree and hunt missing PDF"
+status: succeeded
+started_at: 2026-07-28T20:16:08.151Z
+running_for_ms: 56025    
+---
+=== TREE ===
+00_HOME_INDEX  files=2  MB=0
+01_BOOK_ONE_The_Architects_Forge  files=1  MB=0
+02_BOOK_TWO_The_Auroras_Dawn  files=1  MB=0
+03_BOOK_THREE_The_Divergence  files=1  MB=0
+04_BOOK_FOUR_Title_Withheld  files=1  MB=0
+05_COVERS  files=15  MB=46.37
+06_VISUAL_BIBLE  files=1  MB=41.55
+07_WRITING_RULES_AND_PLOT  files=2  MB=0.15
+08_IDEAS_CAPTURE  files=1  MB=0
+09_SOURCE_LOCATIONS  files=1  MB=0
+10_PROJECT_BIBLE_AND_LORE  files=2  MB=0.01
+11_ARCHIVE_BACKUPS  files=0  MB=0
+---
+
+Rel                                                                                          
+---                                                                                          
+00_HOME_INDEX\00_THE_ARCHITECTS_RENAISSANCE_SINGLE_HOME.md                                   
+00_HOME_INDEX\README_from_C_drive_project.md                                                 
+01_BOOK_ONE_The_Architects_Forge\01_Book_One_Manuscript.md                                   
+02_BOOK_TWO_The_Auroras_Dawn\02_Book_Two_Notes.md                                            
+03_BOOK_THREE_The_Divergence\00_BOOK_THREE_HOME.txt                                          
+04_BOOK_FOUR_Title_Withheld\00_BOOK_FOUR_HOME.txt                                            
+05_COVERS\03_Covers_and_Titles.md                                                            
+05_COVERS\Cover_Asset_01.png                                                                 
+05_COVERS\Cover_Asset_02.webp                                                                
+05_COVERS\Cover_Asset_03.webp                                                                
+05_COVERS\Cover_Asset_04.webp                                                                
+05_COVERS\Cover_Asset_05.webp                                                                
+05_COVERS\Cover_Asset_06.png                                                                 
+05_COVERS\Cover_Asset_07.png                                                                 
+05_COVERS\RAW_ORIGINAL_FILENAMES\2641d850-559a-11f1-aa93-0f2216fd006b.png                    
+05_COVERS\RAW_ORIGINAL_FILENAMES\4deee630-559b-11f1-aa93-0f2216fd006b.webp                   
+05_COVERS\RAW_ORIGINAL_FILENAMES\6bdec750-559b-11f1-aa93-0f2216fd006b.webp                   
+05_COVERS\RAW_ORIGINAL_FILENAMES\74c07da0-559b-11f1-aa93-0f2216fd006b.webp                   
+05_COVERS\RAW_ORIGINAL_FILENAMES\7dc6d2f0-559b-11f1-aa93-0f2216fd006b.webp                   
+05_COVERS\RAW_ORIGINAL_FILENAMES\a2f3c270-5598-11f1-aa93-0f2216fd006b.png                    
+05_COVERS\RAW_ORIGINAL_FILENAMES\a2f54910-5598-11f1-aa93-0f2216fd006b.png                    
+06_VISUAL_BIBLE\The_Architects_Renaissance_Visual_Bible.docx                                 
+07_WRITING_RULES_AND_PLOT\Behind_The_Veil.plot                                               
+07_WRITING_RULES_AND_PLOT\Controlled_Book_Writing_Prompt_Assistant_Rules.pdf                 
+08_IDEAS_CAPTURE\20260728_IDEA_Miss_Vale_Is_All_Agents_Across_Time_NYX_Unbinds_Singularity.md
+09_SOURCE_LOCATIONS\00_SOURCE_LOCATIONS_FOUND_20260728.md                                    
+10_PROJECT_BIBLE_AND_LORE\00_Project_Bible.md                                                
+10_PROJECT_BIBLE_AND_LORE\04_Research_and_Lore.md                                            
+
+
+C:\Users\justi\CrossDevice\Justin's S24+\storage\Architects_Renaissance_Outline.pdf
+
+---
+exit_code: 0
+elapsed_ms: 56025
+ended_at: 2026-07-28T20:17:04.176Z
+---

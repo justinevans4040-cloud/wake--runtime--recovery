@@ -1,0 +1,22 @@
+---
+pid: 36304
+cwd: "C:\\Users\\justi\\Downloads"
+command: "PowerShell -ExecutionPolicy Bypass -File \"$env:USERPROFILE\\Downloads\\Run-LenovoExistingForensicScanner.ps1\""
+title: "Run existing Lenovo forensic scanner"
+status: failed   
+started_at: 2026-08-19T12:01:45.066Z
+running_for_ms: 47600    
+---
+FORGEFRONT JUSTI PROFILE EXHAUSTIVE SCAN
+Target:  C:\Users\justi
+Scanner: C:\Users\justi\Downloads\forgefront_dell_forensic_scan.sh
+Output:  C:\Users\Public\Documents\ForgeFront\LenovoCatalogs\JUSTI_PROFILE_EXHAUSTIVE_20260819-050146
+Mode:    every-file SHA-256 + content + archives + SQLite inspection
+Copies:  none
+
+
+---
+exit_code: 4294967295
+elapsed_ms: 47600
+ended_at: 2026-08-19T12:02:32.666Z
+---

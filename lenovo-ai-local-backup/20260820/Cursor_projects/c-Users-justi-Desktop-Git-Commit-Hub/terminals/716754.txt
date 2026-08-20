@@ -1,0 +1,20 @@
+---
+pid: 20988
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Estimate remaining uv size + rate from free-space climb\n$c1 = (Get-PSDrive C).Free\n$uv = 'C:\\Users\\justi\\AppData\\Local\\uv'\n$exists = Test-Path $uv\n$robo = Get-Process robocopy -EA SilentlyContinue\n$stats1 = $null\nif ($exists) {\n  $stats = & robocopy $uv $uv /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n  $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n  $parts = if ($byteLine) { ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' } } else { @() }\n  $left1 = if ($parts.Count -ge 1) { [int64]$parts[0] } else { -1 }\n} else { $left1 = 0 }\nStart-Sleep -Seconds 20\n$c2 = (Get-PSDrive C).Free\nif ($exists -and (Test-Path $uv)) {\n  $stats = & robocopy $uv $uv /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n  $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n  $parts = if ($byteLine) { ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' } } else { @() }\n  $left2 = if ($parts.Count -ge 1) { [int64]$parts[0] } else { -1 }\n} else { $left2 = 0 }\n\n$freed = $c2 - $c1\n$rate = $freed / 20  # bytes/sec free space gain\n$deltaLeft = if ($left1 -ge 0 -and $left2 -ge 0) { $left1 - $left2 } else { $null }\n$etaSec = if ($rate -gt 0 -and $left2 -gt 0) { [math]::Round($left2 / $rate) } elseif ($deltaLeft -gt 0 -and $left2 -gt 0) { [math]::Round($left2 / ($deltaLeft/20)) } else { $null }\n\n\"C_free_GB=$([math]::Round($c2/1GB,2))\"\n\"uv_left_GB=$([math]::Round($left2/1GB,2))\"\n\"rate_MBps=$([math]::Round($rate/1MB,2))\"\n\"robo_running=$([bool]$robo)\"\nif ($null -ne $etaSec) { \"ETA_min=$([math]::Round($etaSec/60,1))\" } else { \"ETA=unknown (rate too low or stalled)\" }\n"
+title: "Measure uv remaining size and ETA"
+status: succeeded
+started_at: 2026-07-27T14:49:48.466Z
+running_for_ms: 105429   
+---
+C_free_GB=30.79
+uv_left_GB=6.79
+rate_MBps=8.2
+robo_running=True
+ETA_min=14.1
+
+---
+exit_code: 0
+elapsed_ms: 105429
+ended_at: 2026-07-27T14:51:33.895Z
+---

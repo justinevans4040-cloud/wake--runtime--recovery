@@ -1,0 +1,109 @@
+{
+  "name": "buy_domain",
+  "description": "Executes a single-domain registration previously quoted by get_purchase_quote (product:domain) — quoting first is REQUIRED; this tool rejects un-quoted calls. Get the quote, present it to the user for explicit approval (use a structured question tool such as AskUserQuestion when available), then call with confirm:true, the quote's idempotencyKey, the expectedPrice and years from the quote, and the full registrant contact to execute the non-refundable purchase. Vercel stores no reusable registrant profile, so contact details must be supplied each time. The quote returns required disclosures the assistant must relay before approval: the payment method (default card on file), that taxes/fees may apply on top of the price, the item terms (non-refundable), and, when auto-renew is on, the recurring-charge terms in disclosures.subscription (renews automatically each term at the then-current price until auto-renew is turned off), plus a full-terms link.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": "string",
+        "minLength": 1,
+        "description": "The domain to register, e.g. \"example.com\"."
+      },
+      "years": {
+        "description": "Registration term in years. Required on confirm — must match the term shown in the quote.",
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 10
+      },
+      "autoRenew": {
+        "description": "Whether to auto-renew at the end of the term. Defaults to true.",
+        "type": "boolean"
+      },
+      "expectedPrice": {
+        "description": "Required on confirm: the purchasePrice (USD) from the quote. The server rejects the order if it no longer matches the live price.",
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "contact": {
+        "description": "Registrant (WHOIS) contact. Not needed for the quote; REQUIRED on confirm. All fields must be provided.",
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lastName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "pattern": "^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$"
+          },
+          "phone": {
+            "type": "string",
+            "pattern": "^\\+\\d{10,15}$"
+          },
+          "address1": {
+            "type": "string",
+            "minLength": 1
+          },
+          "city": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "minLength": 1
+          },
+          "zip": {
+            "type": "string",
+            "minLength": 1
+          },
+          "country": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 2,
+            "description": "Two-letter ISO country code, e.g. US"
+          },
+          "companyName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "firstName",
+          "lastName",
+          "email",
+          "phone",
+          "address1",
+          "city",
+          "state",
+          "zip",
+          "country"
+        ]
+      },
+      "teamId": {
+        "type": "string",
+        "description": "The team ID to get the deployment events for. Alternatively the team slug can be used.\nTeam IDs start with \"team_\".\nIf you do not know the team ID or slug, it can be found through these mechanism:\n- Read the file .vercel/project.json if it exists and extract the orgId\n- Use the `list_teams` tool"
+      },
+      "confirm": {
+        "description": "Set true to execute the purchase; requires the idempotencyKey from get_purchase_quote.",
+        "type": "boolean"
+      },
+      "idempotencyKey": {
+        "description": "The idempotencyKey returned by get_purchase_quote.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "domain",
+      "teamId"
+    ],
+    "$schema": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "plugin": "vercel",
+  "marketplace": "cursor-public",
+  "pluginId": "649",
+  "marketplaceId": "34"
+}

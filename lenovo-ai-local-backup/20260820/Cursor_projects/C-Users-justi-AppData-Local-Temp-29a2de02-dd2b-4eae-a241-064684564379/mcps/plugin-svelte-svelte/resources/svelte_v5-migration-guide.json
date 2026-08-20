@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/v5-migration-guide.md",
+  "name": "svelte/v5-migration-guide",
+  "description": "migrating from svelte 4 to 5, upgrading projects, learning svelte 5 syntax changes, runes migration, event handler updates"
+}

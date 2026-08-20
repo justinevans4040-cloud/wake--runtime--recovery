@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/@render.md",
+  "name": "svelte/@render",
+  "description": "reusable ui patterns, component composition, conditional rendering, fallback content, layout components, slot alternatives, template reuse"
+}

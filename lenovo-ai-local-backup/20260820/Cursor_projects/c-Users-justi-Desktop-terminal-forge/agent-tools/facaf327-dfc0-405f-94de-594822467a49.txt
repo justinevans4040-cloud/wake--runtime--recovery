@@ -1,0 +1,1540 @@
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 40 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.39 kB
+dist/assets/index-CP4GGES1.css   14.78 kB │ gzip:  3.62 kB
+dist/assets/index-kTSx3bUz.js   258.54 kB │ gzip: 82.75 kB
+✓ built in 632ms
+
+dist\assets\index-kTSx3bUz.js:40:`+s.stack}return{value:e,source:t,stack:o,digest:null}}function 
+ws(e,t,n){return{value:e,source:null,stack:n??null,digest:t??null}}function 
+ra(e,t){try{console.error(t.value)}catch(n){setTimeout(function(){throw n})}}var ip=typeof 
+WeakMap=="function"?WeakMap:Map;function vc(e,t,n){n=rt(-1,n),n.tag=3,n.payload={element:null};var r=t.value;return 
+n.callback=function(){Eo||(Eo=!0,pa=r),ra(e,t)},n}function wc(e,t,n){n=rt(-1,n),n.tag=3;var 
+r=e.type.getDerivedStateFromError;if(typeof r=="function"){var o=t.value;n.payload=function(){return 
+r(o)},n.callback=function(){ra(e,t)}}var s=e.stateNode;return s!==null&&typeof 
+s.componentDidCatch=="function"&&(n.callback=function(){ra(e,t),typeof r!="function"&&(Lt===null?Lt=new 
+Set([this]):Lt.add(this));var a=t.stack;this.componentDidCatch(t.value,{componentStack:a!==null?a:""})}),n}function 
+hi(e,t,n){var r=e.pingCache;if(r===null){r=e.pingCache=new ip;var o=new Set;r.set(t,o)}else o=r.get(t),o===void 
+0&&(o=new Set,r.set(t,o));o.has(n)||(o.add(n),e=Sp.bind(null,e,t,n),t.then(e,e))}function yi(e){do{var 
+t;if((t=e.tag===13)&&(t=e.memoizedState,t=t!==null?t.dehydrated!==null:!0),t)return 
+e;e=e.return}while(e!==null);return null}function gi(e,t,n,r,o){return e.mode&1?(e.flags|=65536,e.lanes=o,e):(e===t?e.f
+lags|=65536:(e.flags|=128,n.flags|=131072,n.flags&=-52805,n.tag===1&&(n.alternate===null?n.tag=17:(t=rt(-1,1),t.tag=2,E
+t(n,t,1))),n.lanes|=1),e)}var up=it.ReactCurrentOwner,ve=!1;function 
+pe(e,t,n,r){t.child=e===null?Qu(t,null,n,r):jn(t,e.child,n,r)}function vi(e,t,n,r,o){n=n.render;var s=t.ref;return vn(t
+,o),r=Ka(e,t,n,r,s,o),n=Ya(),e!==null&&!ve?(t.updateQueue=e.updateQueue,t.flags&=-2053,e.lanes&=~o,lt(e,t,o)):(H&&n&&Da
+(t),t.flags|=1,pe(e,t,r,o),t.child)}function wi(e,t,n,r,o){if(e===null){var s=n.type;return typeof 
+s=="function"&&!al(s)&&s.defaultProps===void 0&&n.compare===null&&n.defaultProps===void 0?(t.tag=15,t.type=s,xc(e,t,s,r
+,o)):(e=oo(n.type,null,r,t,t.mode,o),e.ref=t.ref,e.return=t,t.child=e)}if(s=e.child,!(e.lanes&o)){var 
+a=s.memoizedProps;if(n=n.compare,n=n!==null?n:cr,n(a,r)&&e.ref===t.ref)return lt(e,t,o)}return 
+t.flags|=1,e=Tt(s,r),e.ref=t.ref,e.return=t,t.child=e}function xc(e,t,n,r,o){if(e!==null){var 
+s=e.memoizedProps;if(cr(s,r)&&e.ref===t.ref)if(ve=!1,t.pendingProps=r=s,(e.lanes&o)!==0)e.flags&131072&&(ve=!0);else 
+return t.lanes=e.lanes,lt(e,t,o)}return oa(e,t,n,r,o)}function kc(e,t,n){var r=t.pendingProps,o=r.children,s=e!==null?e
+.memoizedState:null;if(r.mode==="hidden")if(!(t.mode&1))t.memoizedState={baseLanes:0,cachePool:null,transitions:null},F
+(mn,Ce),Ce|=n;else{if(!(n&1073741824))return e=s!==null?s.baseLanes|n:n,t.lanes=t.childLanes=1073741824,t.memoizedState
+={baseLanes:e,cachePool:null,transitions:null},t.updateQueue=null,F(mn,Ce),Ce|=e,null;t.memoizedState={baseLanes:0,cach
+ePool:null,transitions:null},r=s!==null?s.baseLanes:n,F(mn,Ce),Ce|=r}else 
+s!==null?(r=s.baseLanes|n,t.memoizedState=null):r=n,F(mn,Ce),Ce|=r;return pe(e,t,o,n),t.child}function Sc(e,t){var 
+n=t.ref;(e===null&&n!==null||e!==null&&e.ref!==n)&&(t.flags|=512,t.flags|=2097152)}function oa(e,t,n,r,o){var 
+s=xe(n)?Bt:me.current;return s=Sn(t,s),vn(t,o),n=Ka(e,t,n,r,s,o),r=Ya(),e!==null&&!ve?(t.updateQueue=e.updateQueue,t.fl
+ags&=-2053,e.lanes&=~o,lt(e,t,o)):(H&&r&&Da(t),t.flags|=1,pe(e,t,n,o),t.child)}function xi(e,t,n,r,o){if(xe(n)){var 
+s=!0;yo(t)}else s=!1;if(vn(t,o),t.stateNode===null)to(e,t),gc(t,n,r),na(t,n,r,o),r=!0;else if(e===null){var 
+a=t.stateNode,l=t.memoizedProps;a.props=l;var i=a.context,d=n.contextType;typeof 
+d=="object"&&d!==null?d=Me(d):(d=xe(n)?Bt:me.current,d=Sn(t,d));var h=n.getDerivedStateFromProps,y=typeof 
+h=="function"||typeof a.getSnapshotBeforeUpdate=="function";y||typeof 
+a.UNSAFE_componentWillReceiveProps!="function"&&typeof 
+a.componentWillReceiveProps!="function"||(l!==r||i!==d)&&fi(t,a,r,d),gt=!1;var 
+f=t.memoizedState;a.state=f,ko(t,r,a,o),i=t.memoizedState,l!==r||f!==i||we.current||gt?(typeof 
+h=="function"&&(ta(t,n,h,r),i=t.memoizedState),(l=gt||pi(t,n,l,r,f,i,d))?(y||typeof 
+a.UNSAFE_componentWillMount!="function"&&typeof a.componentWillMount!="function"||(typeof 
+a.componentWillMount=="function"&&a.componentWillMount(),typeof 
+a.UNSAFE_componentWillMount=="function"&&a.UNSAFE_componentWillMount()),typeof 
+a.componentDidMount=="function"&&(t.flags|=4194308)):(typeof a.componentDidMount=="function"&&(t.flags|=4194308),t.memo
+izedProps=r,t.memoizedState=i),a.props=r,a.state=i,a.context=d,r=l):(typeof a.componentDidMount=="function"&&(t.flags|=
+4194308),r=!1)}else{a=t.stateNode,Yu(e,t),l=t.memoizedProps,d=t.type===t.elementType?l:De(t.type,l),a.props=d,y=t.pendi
+ngProps,f=a.context,i=n.contextType,typeof i=="object"&&i!==null?i=Me(i):(i=xe(n)?Bt:me.current,i=Sn(t,i));var 
+k=n.getDerivedStateFromProps;(h=typeof k=="function"||typeof a.getSnapshotBeforeUpdate=="function")||typeof 
+a.UNSAFE_componentWillReceiveProps!="function"&&typeof 
+a.componentWillReceiveProps!="function"||(l!==y||f!==i)&&fi(t,a,r,i),gt=!1,f=t.memoizedState,a.state=f,ko(t,r,a,o);var 
+v=t.memoizedState;l!==y||f!==v||we.current||gt?(typeof 
+k=="function"&&(ta(t,n,k,r),v=t.memoizedState),(d=gt||pi(t,n,d,r,f,v,i)||!1)?(h||typeof 
+a.UNSAFE_componentWillUpdate!="function"&&typeof a.componentWillUpdate!="function"||(typeof 
+a.componentWillUpdate=="function"&&a.componentWillUpdate(r,v,i),typeof 
+a.UNSAFE_componentWillUpdate=="function"&&a.UNSAFE_componentWillUpdate(r,v,i)),typeof 
+a.componentDidUpdate=="function"&&(t.flags|=4),typeof a.getSnapshotBeforeUpdate=="function"&&(t.flags|=1024)):(typeof 
+a.componentDidUpdate!="function"||l===e.memoizedProps&&f===e.memoizedState||(t.flags|=4),typeof a.getSnapshotBeforeUpda
+te!="function"||l===e.memoizedProps&&f===e.memoizedState||(t.flags|=1024),t.memoizedProps=r,t.memoizedState=v),a.props=
+r,a.state=v,a.context=i,r=d):(typeof 
+a.componentDidUpdate!="function"||l===e.memoizedProps&&f===e.memoizedState||(t.flags|=4),typeof 
+a.getSnapshotBeforeUpdate!="function"||l===e.memoizedProps&&f===e.memoizedState||(t.flags|=1024),r=!1)}return 
+sa(e,t,n,r,s,o)}function sa(e,t,n,r,o,s){Sc(e,t);var a=(t.flags&128)!==0;if(!r&&!a)return 
+o&&si(t,n,!1),lt(e,t,s);r=t.stateNode,up.current=t;var l=a&&typeof 
+n.getDerivedStateFromError!="function"?null:r.render();return t.flags|=1,e!==null&&a?(t.child=jn(t,e.child,null,s),t.ch
+ild=jn(t,null,l,s)):pe(e,t,l,s),t.memoizedState=r.state,o&&si(t,n,!0),t.child}function Cc(e){var t=e.stateNode;t.pendin
+gContext?oi(e,t.pendingContext,t.pendingContext!==t.context):t.context&&oi(e,t.context,!1),Ba(e,t.containerInfo)}functi
+on ki(e,t,n,r,o){return Cn(),qa(o),t.flags|=256,pe(e,t,n,r),t.child}var 
+aa={dehydrated:null,treeContext:null,retryLane:0};function 
+la(e){return{baseLanes:e,cachePool:null,transitions:null}}function jc(e,t,n){var r=t.pendingProps,o=G.current,s=!1,a=(t
+.flags&128)!==0,l;if((l=a)||(l=e!==null&&e.memoizedState===null?!1:(o&2)!==0),l?(s=!0,t.flags&=-129):(e===null||e.memoi
+zedState!==null)&&(o|=1),F(G,o&1),e===null)return Xs(t),e=t.memoizedState,e!==null&&(e=e.dehydrated,e!==null)?(t.mode&1
+?e.data==="$!"?t.lanes=8:t.lanes=1073741824:t.lanes=1,null):(a=r.children,e=r.fallback,s?(r=t.mode,s=t.child,a={mode:"h
+idden",children:a},!(r&1)&&s!==null?(s.childLanes=0,s.pendingProps=a):s=Fo(a,r,0,null),e=Ht(e,r,n,null),s.return=t,e.re
+turn=t,s.sibling=e,t.child=s,t.child.memoizedState=la(n),t.memoizedState=aa,e):Xa(t,a));if(o=e.memoizedState,o!==null&&
+(l=o.dehydrated,l!==null))return cp(e,t,a,r,l,o,n);if(s){s=r.fallback,a=t.mode,o=e.child,l=o.sibling;var i={mode:"hidde
+n",children:r.children};return!(a&1)&&t.child!==o?(r=t.child,r.childLanes=0,r.pendingProps=i,t.deletions=null):(r=Tt(o,
+i),r.subtreeFlags=o.subtreeFlags&14680064),l!==null?s=Tt(l,s):(s=Ht(s,a,n,null),s.flags|=2),s.return=t,r.return=t,r.sib
+ling=s,t.child=r,r=s,s=t.child,a=e.child.memoizedState,a=a===null?la(n):{baseLanes:a.baseLanes|n,cachePool:null,transit
+ions:a.transitions},s.memoizedState=a,s.childLanes=e.childLanes&~n,t.memoizedState=aa,r}return s=e.child,e=s.sibling,r=
+Tt(s,{mode:"visible",children:r.children}),!(t.mode&1)&&(r.lanes=n),r.return=t,r.sibling=null,e!==null&&(n=t.deletions,
+n===null?(t.deletions=[e],t.flags|=16):n.push(e)),t.child=r,t.memoizedState=null,r}function Xa(e,t){return 
+t=Fo({mode:"visible",children:t},e.mode,0,null),t.return=e,e.child=t}function Ur(e,t,n,r){return 
+r!==null&&qa(r),jn(t,e.child,null,n),e=Xa(t,t.pendingProps.children),e.flags|=2,t.memoizedState=null,e}function 
+cp(e,t,n,r,o,s,a){if(n)return t.flags&256?(t.flags&=-257,r=ws(Error(x(422))),Ur(e,t,a,r)):t.memoizedState!==null?(t.chi
+ld=e.child,t.flags|=128,null):(s=r.fallback,o=t.mode,r=Fo({mode:"visible",children:r.children},o,0,null),s=Ht(s,o,a,nul
+l),s.flags|=2,r.return=t,s.return=t,r.sibling=s,t.child=r,t.mode&1&&jn(t,e.child,null,a),t.child.memoizedState=la(a),t.
+memoizedState=aa,s);if(!(t.mode&1))return 
+Ur(e,t,a,null);if(o.data==="$!"){if(r=o.nextSibling&&o.nextSibling.dataset,r)var l=r.dgst;return 
+r=l,s=Error(x(419)),r=ws(s,r,void 0),Ur(e,t,a,r)}if(l=(a&e.childLanes)!==0,ve||l){if(r=re,r!==null){switch(a&-a){case 
+4:o=2;break;case 16:o=8;break;case 64:case 128:case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 
+16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:case 4194304:case 
+8388608:case 16777216:case 33554432:case 67108864:o=32;break;case 536870912:o=268435456;break;default:o=0}o=o&(r.suspen
+dedLanes|a)?0:o,o!==0&&o!==s.retryLane&&(s.retryLane=o,at(e,o),Fe(r,e,o,-1))}return 
+sl(),r=ws(Error(x(421))),Ur(e,t,a,r)}return o.data==="$?"?(t.flags|=128,t.child=e.child,t=Cp.bind(null,e),o._reactRetry
+=t,null):(e=s.treeContext,je=Pt(o.nextSibling),Pe=t,H=!0,qe=null,e!==null&&(be[Ie++]=et,be[Ie++]=tt,be[Ie++]=Gt,et=e.id
+,tt=e.overflow,Gt=t),t=Xa(t,r.children),t.flags|=4096,t)}function Si(e,t,n){e.lanes|=t;var 
+r=e.alternate;r!==null&&(r.lanes|=t),ea(e.return,t,n)}function xs(e,t,n,r,o){var s=e.memoizedState;s===null?e.memoizedS
+tate={isBackwards:t,rendering:null,renderingStartTime:0,last:r,tail:n,tailMode:o}:(s.isBackwards=t,s.rendering=null,s.r
+enderingStartTime=0,s.last=r,s.tail=n,s.tailMode=o)}function Pc(e,t,n){var r=t.pendingProps,o=r.revealOrder,s=r.tail;if
+(pe(e,t,r.children,n),r=G.current,r&2)r=r&1|2,t.flags|=128;else{if(e!==null&&e.flags&128)e:for(e=t.child;e!==null;){if(
+e.tag===13)e.memoizedState!==null&&Si(e,n,t);else if(e.tag===19)Si(e,n,t);else 
+if(e.child!==null){e.child.return=e,e=e.child;continue}if(e===t)break 
+e;for(;e.sibling===null;){if(e.return===null||e.return===t)break 
+e;e=e.return}e.sibling.return=e.return,e=e.sibling}r&=1}if(F(G,r),!(t.mode&1))t.memoizedState=null;else switch(o){case"
+forwards":for(n=t.child,o=null;n!==null;)e=n.alternate,e!==null&&So(e)===null&&(o=n),n=n.sibling;n=o,n===null?(o=t.chil
+d,t.child=null):(o=n.sibling,n.sibling=null),xs(t,!1,o,n,s);break;case"backwards":for(n=null,o=t.child,t.child=null;o!=
+=null;){if(e=o.alternate,e!==null&&So(e)===null){t.child=o;break}e=o.sibling,o.sibling=n,n=o,o=e}xs(t,!0,n,null,s);brea
+k;case"together":xs(t,!1,null,null,void 0);break;default:t.memoizedState=null}return t.child}function 
+to(e,t){!(t.mode&1)&&e!==null&&(e.alternate=null,t.alternate=null,t.flags|=2)}function 
+lt(e,t,n){if(e!==null&&(t.dependencies=e.dependencies),Qt|=t.lanes,!(n&t.childLanes))return 
+null;if(e!==null&&t.child!==e.child)throw Error(x(153));if(t.child!==null){for(e=t.child,n=Tt(e,e.pendingProps),t.child
+=n,n.return=t;e.sibling!==null;)e=e.sibling,n=n.sibling=Tt(e,e.pendingProps),n.return=t;n.sibling=null}return 
+t.child}function dp(e,t,n){switch(t.tag){case 3:Cc(t),Cn();break;case 5:Ju(t);break;case 
+1:xe(t.type)&&yo(t);break;case 4:Ba(t,t.stateNode.containerInfo);break;case 10:var 
+r=t.type._context,o=t.memoizedProps.value;F(wo,r._currentValue),r._currentValue=o;break;case 
+13:if(r=t.memoizedState,r!==null)return r.dehydrated!==null?(F(G,G.current&1),t.flags|=128,null):n&t.child.childLanes?j
+c(e,t,n):(F(G,G.current&1),e=lt(e,t,n),e!==null?e.sibling:null);F(G,G.current&1);break;case 
+19:if(r=(n&t.childLanes)!==0,e.flags&128){if(r)return Pc(e,t,n);t.flags|=128}if(o=t.memoizedState,o!==null&&(o.renderin
+g=null,o.tail=null,o.lastEffect=null),F(G,G.current),r)break;return null;case 22:case 23:return 
+t.lanes=0,kc(e,t,n)}return lt(e,t,n)}var Ec,ia,Lc,Nc;Ec=function(e,t){for(var 
+n=t.child;n!==null;){if(n.tag===5||n.tag===6)e.appendChild(n.stateNode);else if(n.tag!==4&&n.child!==null){n.child.retu
+rn=n,n=n.child;continue}if(n===t)break;for(;n.sibling===null;){if(n.return===null||n.return===t)return;n=n.return}n.sib
+ling.return=n.return,n=n.sibling}};ia=function(){};Lc=function(e,t,n,r){var 
+o=e.memoizedProps;if(o!==r){e=t.stateNode,Ut(Qe.current);var 
+s=null;switch(n){case"input":o=bs(e,o),r=bs(e,r),s=[];break;case"select":o=Q({},o,{value:void 0}),r=Q({},r,{value:void 
+0}),s=[];break;case"textarea":o=zs(e,o),r=zs(e,r),s=[];break;default:typeof o.onClick!="function"&&typeof 
+r.onClick=="function"&&(e.onclick=fo)}Os(n,r);var a;n=null;for(d in 
+o)if(!r.hasOwnProperty(d)&&o.hasOwnProperty(d)&&o[d]!=null)if(d==="style"){var l=o[d];for(a in 
+l)l.hasOwnProperty(a)&&(n||(n={}),n[a]="")}else d!=="dangerouslySetInnerHTML"&&d!=="children"&&d!=="suppressContentEdit
+ableWarning"&&d!=="suppressHydrationWarning"&&d!=="autoFocus"&&(rr.hasOwnProperty(d)?s||(s=[]):(s=s||[]).push(d,null));
+for(d in r){var i=r[d];if(l=o!=null?o[d]:void 
+0,r.hasOwnProperty(d)&&i!==l&&(i!=null||l!=null))if(d==="style")if(l){for(a in 
+l)!l.hasOwnProperty(a)||i&&i.hasOwnProperty(a)||(n||(n={}),n[a]="");for(a in 
+i)i.hasOwnProperty(a)&&l[a]!==i[a]&&(n||(n={}),n[a]=i[a])}else n||(s||(s=[]),s.push(d,n)),n=i;else 
+d==="dangerouslySetInnerHTML"?(i=i?i.__html:void 0,l=l?l.__html:void 
+0,i!=null&&l!==i&&(s=s||[]).push(d,i)):d==="children"?typeof i!="string"&&typeof i!="number"||(s=s||[]).push(d,""+i):d!
+=="suppressContentEditableWarning"&&d!=="suppressHydrationWarning"&&(rr.hasOwnProperty(d)?(i!=null&&d==="onScroll"&&U("
+scroll",e),s||l===i||(s=[])):(s=s||[]).push(d,i))}n&&(s=s||[]).push("style",n);var 
+d=s;(t.updateQueue=d)&&(t.flags|=4)}};Nc=function(e,t,n,r){n!==r&&(t.flags|=4)};function 
+Un(e,t){if(!H)switch(e.tailMode){case"hidden":t=e.tail;for(var n=null;t!==null;)t.alternate!==null&&(n=t),t=t.sibling;n
+===null?e.tail=null:n.sibling=null;break;case"collapsed":n=e.tail;for(var r=null;n!==null;)n.alternate!==null&&(r=n),n=
+n.sibling;r===null?t||e.tail===null?e.tail=null:e.tail.sibling=null:r.sibling=null}}function ce(e){var 
+t=e.alternate!==null&&e.alternate.child===e.child,n=0,r=0;if(t)for(var 
+o=e.child;o!==null;)n|=o.lanes|o.childLanes,r|=o.subtreeFlags&14680064,r|=o.flags&14680064,o.return=e,o=o.sibling;else 
+for(o=e.child;o!==null;)n|=o.lanes|o.childLanes,r|=o.subtreeFlags,r|=o.flags,o.return=e,o=o.sibling;return 
+e.subtreeFlags|=r,e.childLanes=n,t}function mp(e,t,n){var r=t.pendingProps;switch(Wa(t),t.tag){case 2:case 16:case 
+15:case 0:case 11:case 7:case 8:case 12:case 9:case 14:return ce(t),null;case 1:return 
+xe(t.type)&&ho(),ce(t),null;case 3:return r=t.stateNode,Pn(),$(we),$(me),Va(),r.pendingContext&&(r.context=r.pendingCon
+text,r.pendingContext=null),(e===null||e.child===null)&&(Ar(t)?t.flags|=4:e===null||e.memoizedState.isDehydrated&&!(t.f
+lags&256)||(t.flags|=1024,qe!==null&&(ya(qe),qe=null))),ia(e,t),ce(t),null;case 5:Ga(t);var o=Ut(hr.current);if(n=t.typ
+e,e!==null&&t.stateNode!=null)Lc(e,t,n,r,o),e.ref!==t.ref&&(t.flags|=512,t.flags|=2097152);else{if(!r){if(t.stateNode==
+=null)throw Error(x(166));return ce(t),null}if(e=Ut(Qe.current),Ar(t)){r=t.stateNode,n=t.type;var s=t.memoizedProps;swi
+tch(r[Ge]=t,r[pr]=s,e=(t.mode&1)!==0,n){case"dialog":U("cancel",r),U("close",r);break;case"iframe":case"object":case"em
+bed":U("load",r);break;case"video":case"audio":for(o=0;o<Vn.length;o++)U(Vn[o],r);break;case"source":U("error",r);break
+;case"img":case"image":case"link":U("error",r),U("load",r);break;case"details":U("toggle",r);break;case"input":Il(r,s),
+U("invalid",r);break;case"select":r._wrapperState={wasMultiple:!!s.multiple},U("invalid",r);break;case"textarea":zl(r,s
+),U("invalid",r)}Os(n,s),o=null;for(var a in s)if(s.hasOwnProperty(a)){var l=s[a];a==="children"?typeof 
+l=="string"?r.textContent!==l&&(s.suppressHydrationWarning!==!0&&qr(r.textContent,l,e),o=["children",l]):typeof l=="num
+ber"&&r.textContent!==""+l&&(s.suppressHydrationWarning!==!0&&qr(r.textContent,l,e),o=["children",""+l]):rr.hasOwnPrope
+rty(a)&&l!=null&&a==="onScroll"&&U("scroll",r)}switch(n){case"input":Ir(r),_l(r,s,!0);break;case"textarea":Ir(r),Ml(r);
+break;case"select":case"option":break;default:typeof s.onClick=="function"&&(r.onclick=fo)}r=o,t.updateQueue=r,r!==null
+&&(t.flags|=4)}else{a=o.nodeType===9?o:o.ownerDocument,e==="http://www.w3.org/1999/xhtml"&&(e=nu(n)),e==="http://www.w3
+.org/1999/xhtml"?n==="script"?(e=a.createElement("div"),e.innerHTML="<script><\/script>",e=e.removeChild(e.firstChild))
+:typeof r.is=="string"?e=a.createElement(n,{is:r.is}):(e=a.createElement(n),n==="select"&&(a=e,r.multiple?a.multiple=!0
+:r.size&&(a.size=r.size))):e=a.createElementNS(e,n),e[Ge]=t,e[pr]=r,Ec(e,t,!1,!1),t.stateNode=e;e:{switch(a=Rs(n,r),n){
+case"dialog":U("cancel",e),U("close",e),o=r;break;case"iframe":case"object":case"embed":U("load",e),o=r;break;case"vide
+o":case"audio":for(o=0;o<Vn.length;o++)U(Vn[o],e);o=r;break;case"source":U("error",e),o=r;break;case"img":case"image":c
+ase"link":U("error",e),U("load",e),o=r;break;case"details":U("toggle",e),o=r;break;case"input":Il(e,r),o=bs(e,r),U("inv
+alid",e);break;case"option":o=r;break;case"select":e._wrapperState={wasMultiple:!!r.multiple},o=Q({},r,{value:void 
+0}),U("invalid",e);break;case"textarea":zl(e,r),o=zs(e,r),U("invalid",e);break;default:o=r}Os(n,o),l=o;for(s in 
+l)if(l.hasOwnProperty(s)){var i=l[s];s==="style"?su(e,i):s==="dangerouslySetInnerHTML"?(i=i?i.__html:void 
+0,i!=null&&ru(e,i)):s==="children"?typeof i=="string"?(n!=="textarea"||i!=="")&&or(e,i):typeof i=="number"&&or(e,""+i):
+s!=="suppressContentEditableWarning"&&s!=="suppressHydrationWarning"&&s!=="autoFocus"&&(rr.hasOwnProperty(s)?i!=null&&s
+==="onScroll"&&U("scroll",e):i!=null&&Ca(e,s,i,a))}switch(n){case"input":Ir(e),_l(e,r,!1);break;case"textarea":Ir(e),Ml
+(e);break;case"option":r.value!=null&&e.setAttribute("value",""+bt(r.value));break;case"select":e.multiple=!!r.multiple
+,s=r.value,s!=null?fn(e,!!r.multiple,s,!1):r.defaultValue!=null&&fn(e,!!r.multiple,r.defaultValue,!0);break;default:typ
+eof o.onClick=="function"&&(e.onclick=fo)}switch(n){case"button":case"input":case"select":case"textarea":r=!!r.autoFocu
+s;break e;case"img":r=!0;break e;default:r=!1}}r&&(t.flags|=4)}t.ref!==null&&(t.flags|=512,t.flags|=2097152)}return 
+ce(t),null;case 6:if(e&&t.stateNode!=null)Nc(e,t,e.memoizedProps,r);else{if(typeof 
+r!="string"&&t.stateNode===null)throw Error(x(166));if(n=Ut(hr.current),Ut(Qe.current),Ar(t)){if(r=t.stateNode,n=t.memo
+izedProps,r[Ge]=t,(s=r.nodeValue!==n)&&(e=Pe,e!==null))switch(e.tag){case 
+3:qr(r.nodeValue,n,(e.mode&1)!==0);break;case 
+5:e.memoizedProps.suppressHydrationWarning!==!0&&qr(r.nodeValue,n,(e.mode&1)!==0)}s&&(t.flags|=4)}else 
+r=(n.nodeType===9?n:n.ownerDocument).createTextNode(r),r[Ge]=t,t.stateNode=r}return ce(t),null;case 13:if($(G),r=t.memo
+izedState,e===null||e.memoizedState!==null&&e.memoizedState.dehydrated!==null){if(H&&je!==null&&t.mode&1&&!(t.flags&128
+))Gu(),Cn(),t.flags|=98560,s=!1;else if(s=Ar(t),r!==null&&r.dehydrated!==null){if(e===null){if(!s)throw 
+Error(x(318));if(s=t.memoizedState,s=s!==null?s.dehydrated:null,!s)throw Error(x(317));s[Ge]=t}else 
+Cn(),!(t.flags&128)&&(t.memoizedState=null),t.flags|=4;ce(t),s=!1}else qe!==null&&(ya(qe),qe=null),s=!0;if(!s)return 
+t.flags&65536?t:null}return t.flags&128?(t.lanes=n,t):(r=r!==null,r!==(e!==null&&e.memoizedState!==null)&&r&&(t.child.f
+lags|=8192,t.mode&1&&(e===null||G.current&1?te===0&&(te=3):sl())),t.updateQueue!==null&&(t.flags|=4),ce(t),null);case 
+4:return Pn(),ia(e,t),e===null&&dr(t.stateNode.containerInfo),ce(t),null;case 10:return 
+Ua(t.type._context),ce(t),null;case 17:return xe(t.type)&&ho(),ce(t),null;case 
+19:if($(G),s=t.memoizedState,s===null)return ce(t),null;if(r=(t.flags&128)!==0,a=s.rendering,a===null)if(r)Un(s,!1);els
+e{if(te!==0||e!==null&&e.flags&128)for(e=t.child;e!==null;){if(a=So(e),a!==null){for(t.flags|=128,Un(s,!1),r=a.updateQu
+eue,r!==null&&(t.updateQueue=r,t.flags|=4),t.subtreeFlags=0,r=n,n=t.child;n!==null;)s=n,e=r,s.flags&=14680066,a=s.alter
+nate,a===null?(s.childLanes=0,s.lanes=e,s.child=null,s.subtreeFlags=0,s.memoizedProps=null,s.memoizedState=null,s.updat
+eQueue=null,s.dependencies=null,s.stateNode=null):(s.childLanes=a.childLanes,s.lanes=a.lanes,s.child=a.child,s.subtreeF
+lags=0,s.deletions=null,s.memoizedProps=a.memoizedProps,s.memoizedState=a.memoizedState,s.updateQueue=a.updateQueue,s.t
+ype=a.type,e=a.dependencies,s.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext}),n=n.sibling;retur
+n F(G,G.current&1|2),t.child}e=e.sibling}s.tail!==null&&Y()>Ln&&(t.flags|=128,r=!0,Un(s,!1),t.lanes=4194304)}else{if(!r
+)if(e=So(a),e!==null){if(t.flags|=128,r=!0,n=e.updateQueue,n!==null&&(t.updateQueue=n,t.flags|=4),Un(s,!0),s.tail===nul
+l&&s.tailMode==="hidden"&&!a.alternate&&!H)return ce(t),null}else 2*Y()-s.renderingStartTime>Ln&&n!==1073741824&&(t.fla
+gs|=128,r=!0,Un(s,!1),t.lanes=4194304);s.isBackwards?(a.sibling=t.child,t.child=a):(n=s.last,n!==null?n.sibling=a:t.chi
+ld=a,s.last=a)}return s.tail!==null?(t=s.tail,s.rendering=t,s.tail=t.sibling,s.renderingStartTime=Y(),t.sibling=null,n=
+G.current,F(G,r?n&1|2:n&1),t):(ce(t),null);case 22:case 23:return ol(),r=t.memoizedState!==null,e!==null&&e.memoizedSta
+te!==null!==r&&(t.flags|=8192),r&&t.mode&1?Ce&1073741824&&(ce(t),t.subtreeFlags&6&&(t.flags|=8192)):ce(t),null;case 
+24:return null;case 25:return null}throw Error(x(156,t.tag))}function pp(e,t){switch(Wa(t),t.tag){case 1:return 
+xe(t.type)&&ho(),e=t.flags,e&65536?(t.flags=e&-65537|128,t):null;case 3:return 
+Pn(),$(we),$(me),Va(),e=t.flags,e&65536&&!(e&128)?(t.flags=e&-65537|128,t):null;case 5:return Ga(t),null;case 
+13:if($(G),e=t.memoizedState,e!==null&&e.dehydrated!==null){if(t.alternate===null)throw Error(x(340));Cn()}return 
+e=t.flags,e&65536?(t.flags=e&-65537|128,t):null;case 19:return $(G),null;case 4:return Pn(),null;case 10:return 
+Ua(t.type._context),null;case 22:case 23:return ol(),null;case 24:return null;default:return null}}var 
+$r=!1,de=!1,fp=typeof WeakSet=="function"?WeakSet:Set,P=null;function dn(e,t){var n=e.ref;if(n!==null)if(typeof 
+n=="function")try{n(null)}catch(r){K(e,t,r)}else n.current=null}function ua(e,t,n){try{n()}catch(r){K(e,t,r)}}var 
+Ci=!1;function hp(e,t){if(Gs=co,e=zu(),Ra(e)){if("selectionStart"in e)var 
+n={start:e.selectionStart,end:e.selectionEnd};else e:{n=(n=e.ownerDocument)&&n.defaultView||window;var 
+r=n.getSelection&&n.getSelection();if(r&&r.rangeCount!==0){n=r.anchorNode;var 
+o=r.anchorOffset,s=r.focusNode;r=r.focusOffset;try{n.nodeType,s.nodeType}catch{n=null;break e}var 
+a=0,l=-1,i=-1,d=0,h=0,y=e,f=null;t:for(;;){for(var k;y!==n||o!==0&&y.nodeType!==3||(l=a+o),y!==s||r!==0&&y.nodeType!==3
+||(i=a+r),y.nodeType===3&&(a+=y.nodeValue.length),(k=y.firstChild)!==null;)f=y,y=k;for(;;){if(y===e)break t;if(f===n&&+
++d===o&&(l=a),f===s&&++h===r&&(i=a),(k=y.nextSibling)!==null)break;y=f,f=y.parentNode}y=k}n=l===-1||i===-1?null:{start:
+l,end:i}}else n=null}n=n||{start:0,end:0}}else n=null;for(Vs={focusedElem:e,selectionRange:n},co=!1,P=t;P!==null;)if(t=
+P,e=t.child,(t.subtreeFlags&1028)!==0&&e!==null)e.return=t,P=e;else for(;P!==null;){t=P;try{var 
+v=t.alternate;if(t.flags&1024)switch(t.tag){case 0:case 11:case 15:break;case 1:if(v!==null){var S=v.memoizedProps,L=v.
+memoizedState,m=t.stateNode,c=m.getSnapshotBeforeUpdate(t.elementType===t.type?S:De(t.type,S),L);m.__reactInternalSnaps
+hotBeforeUpdate=c}break;case 3:var p=t.stateNode.containerInfo;p.nodeType===1?p.textContent="":p.nodeType===9&&p.docume
+ntElement&&p.removeChild(p.documentElement);break;case 5:case 6:case 4:case 17:break;default:throw 
+Error(x(163))}}catch(w){K(t,t.return,w)}if(e=t.sibling,e!==null){e.return=t.return,P=e;break}P=t.return}return 
+v=Ci,Ci=!1,v}function er(e,t,n){var r=t.updateQueue;if(r=r!==null?r.lastEffect:null,r!==null){var 
+o=r=r.next;do{if((o.tag&e)===e){var s=o.destroy;o.destroy=void 0,s!==void 0&&ua(t,n,s)}o=o.next}while(o!==r)}}function 
+qo(e,t){if(t=t.updateQueue,t=t!==null?t.lastEffect:null,t!==null){var n=t=t.next;do{if((n.tag&e)===e){var 
+r=n.create;n.destroy=r()}n=n.next}while(n!==t)}}function ca(e){var t=e.ref;if(t!==null){var 
+n=e.stateNode;switch(e.tag){case 5:e=n;break;default:e=n}typeof t=="function"?t(e):t.current=e}}function Tc(e){var t=e.
+alternate;t!==null&&(e.alternate=null,Tc(t)),e.child=null,e.deletions=null,e.sibling=null,e.tag===5&&(t=e.stateNode,t!=
+=null&&(delete t[Ge],delete t[pr],delete t[Ys],delete t[Jm],delete t[Zm])),e.stateNode=null,e.return=null,e.dependencie
+s=null,e.memoizedProps=null,e.memoizedState=null,e.pendingProps=null,e.stateNode=null,e.updateQueue=null}function 
+bc(e){return e.tag===5||e.tag===3||e.tag===4}function 
+ji(e){e:for(;;){for(;e.sibling===null;){if(e.return===null||bc(e.return))return null;e=e.return}for(e.sibling.return=e.
+return,e=e.sibling;e.tag!==5&&e.tag!==6&&e.tag!==18;){if(e.flags&2||e.child===null||e.tag===4)continue 
+e;e.child.return=e,e=e.child}if(!(e.flags&2))return e.stateNode}}function da(e,t,n){var r=e.tag;if(r===5||r===6)e=e.sta
+teNode,t?n.nodeType===8?n.parentNode.insertBefore(e,t):n.insertBefore(e,t):(n.nodeType===8?(t=n.parentNode,t.insertBefo
+re(e,n)):(t=n,t.appendChild(e)),n=n._reactRootContainer,n!=null||t.onclick!==null||(t.onclick=fo));else 
+if(r!==4&&(e=e.child,e!==null))for(da(e,t,n),e=e.sibling;e!==null;)da(e,t,n),e=e.sibling}function ma(e,t,n){var 
+r=e.tag;if(r===5||r===6)e=e.stateNode,t?n.insertBefore(e,t):n.appendChild(e);else 
+if(r!==4&&(e=e.child,e!==null))for(ma(e,t,n),e=e.sibling;e!==null;)ma(e,t,n),e=e.sibling}var se=null,We=!1;function 
+pt(e,t,n){for(n=n.child;n!==null;)Ic(e,t,n),n=n.sibling}function Ic(e,t,n){if(Ve&&typeof 
+Ve.onCommitFiberUnmount=="function")try{Ve.onCommitFiberUnmount(Io,n)}catch{}switch(n.tag){case 5:de||dn(n,t);case 
+6:var r=se,o=We;se=null,pt(e,t,n),se=r,We=o,se!==null&&(We?(e=se,n=n.stateNode,e.nodeType===8?e.parentNode.removeChild(
+n):e.removeChild(n)):se.removeChild(n.stateNode));break;case 18:se!==null&&(We?(e=se,n=n.stateNode,e.nodeType===8?ps(e.
+parentNode,n):e.nodeType===1&&ps(e,n),ir(e)):ps(se,n.stateNode));break;case 
+4:r=se,o=We,se=n.stateNode.containerInfo,We=!0,pt(e,t,n),se=r,We=o;break;case 0:case 11:case 14:case 
+15:if(!de&&(r=n.updateQueue,r!==null&&(r=r.lastEffect,r!==null))){o=r=r.next;do{var s=o,a=s.destroy;s=s.tag,a!==void 
+0&&(s&2||s&4)&&ua(n,t,a),o=o.next}while(o!==r)}pt(e,t,n);break;case 1:if(!de&&(dn(n,t),r=n.stateNode,typeof r.component
+WillUnmount=="function"))try{r.props=n.memoizedProps,r.state=n.memoizedState,r.componentWillUnmount()}catch(l){K(n,t,l)
+}pt(e,t,n);break;case 21:pt(e,t,n);break;case 
+22:n.mode&1?(de=(r=de)||n.memoizedState!==null,pt(e,t,n),de=r):pt(e,t,n);break;default:pt(e,t,n)}}function Pi(e){var 
+t=e.updateQueue;if(t!==null){e.updateQueue=null;var n=e.stateNode;n===null&&(n=e.stateNode=new 
+fp),t.forEach(function(r){var o=jp.bind(null,e,r);n.has(r)||(n.add(r),r.then(o,o))})}}function Re(e,t){var 
+n=t.deletions;if(n!==null)for(var r=0;r<n.length;r++){var o=n[r];try{var 
+s=e,a=t,l=a;e:for(;l!==null;){switch(l.tag){case 5:se=l.stateNode,We=!1;break e;case 
+3:se=l.stateNode.containerInfo,We=!0;break e;case 4:se=l.stateNode.containerInfo,We=!0;break 
+e}l=l.return}if(se===null)throw Error(x(160));Ic(s,a,o),se=null,We=!1;var i=o.alternate;i!==null&&(i.return=null),o.ret
+urn=null}catch(d){K(o,t,d)}}if(t.subtreeFlags&12854)for(t=t.child;t!==null;)_c(t,e),t=t.sibling}function _c(e,t){var 
+n=e.alternate,r=e.flags;switch(e.tag){case 0:case 11:case 14:case 15:if(Re(t,e),He(e),r&4){try{er(3,e,e.return),qo(3,e)
+}catch(S){K(e,e.return,S)}try{er(5,e,e.return)}catch(S){K(e,e.return,S)}}break;case 
+1:Re(t,e),He(e),r&512&&n!==null&&dn(n,n.return);break;case 
+5:if(Re(t,e),He(e),r&512&&n!==null&&dn(n,n.return),e.flags&32){var 
+o=e.stateNode;try{or(o,"")}catch(S){K(e,e.return,S)}}if(r&4&&(o=e.stateNode,o!=null)){var s=e.memoizedProps,a=n!==null?
+n.memoizedProps:s,l=e.type,i=e.updateQueue;if(e.updateQueue=null,i!==null)try{l==="input"&&s.type==="radio"&&s.name!=nu
+ll&&eu(o,s),Rs(l,a);var d=Rs(l,s);for(a=0;a<i.length;a+=2){var h=i[a],y=i[a+1];h==="style"?su(o,y):h==="dangerouslySetI
+nnerHTML"?ru(o,y):h==="children"?or(o,y):Ca(o,h,y,d)}switch(l){case"input":Is(o,s);break;case"textarea":tu(o,s);break;c
+ase"select":var f=o._wrapperState.wasMultiple;o._wrapperState.wasMultiple=!!s.multiple;var k=s.value;k!=null?fn(o,!!s.m
+ultiple,k,!1):f!==!!s.multiple&&(s.defaultValue!=null?fn(o,!!s.multiple,s.defaultValue,!0):fn(o,!!s.multiple,s.multiple
+?[]:"",!1))}o[pr]=s}catch(S){K(e,e.return,S)}}break;case 6:if(Re(t,e),He(e),r&4){if(e.stateNode===null)throw 
+Error(x(162));o=e.stateNode,s=e.memoizedProps;try{o.nodeValue=s}catch(S){K(e,e.return,S)}}break;case 3:if(Re(t,e),He(e)
+,r&4&&n!==null&&n.memoizedState.isDehydrated)try{ir(t.containerInfo)}catch(S){K(e,e.return,S)}break;case 
+4:Re(t,e),He(e);break;case 13:Re(t,e),He(e),o=e.child,o.flags&8192&&(s=o.memoizedState!==null,o.stateNode.isHidden=s,!s
+||o.alternate!==null&&o.alternate.memoizedState!==null||(nl=Y())),r&4&&Pi(e);break;case 22:if(h=n!==null&&n.memoizedSta
+te!==null,e.mode&1?(de=(d=de)||h,Re(t,e),de=d):Re(t,e),He(e),r&8192){if(d=e.memoizedState!==null,(e.stateNode.isHidden=
+d)&&!h&&e.mode&1)for(P=e,h=e.child;h!==null;){for(y=P=h;P!==null;){switch(f=P,k=f.child,f.tag){case 0:case 11:case 
+14:case 15:er(4,f,f.return);break;case 1:dn(f,f.return);var v=f.stateNode;if(typeof v.componentWillUnmount=="function")
+{r=f,n=f.return;try{t=r,v.props=t.memoizedProps,v.state=t.memoizedState,v.componentWillUnmount()}catch(S){K(r,n,S)}}bre
+ak;case 5:dn(f,f.return);break;case 22:if(f.memoizedState!==null){Li(y);continue}}k!==null?(k.return=f,P=k):Li(y)}h=h.s
+ibling}e:for(h=null,y=e;;){if(y.tag===5){if(h===null){h=y;try{o=y.stateNode,d?(s=o.style,typeof s.setProperty=="functio
+n"?s.setProperty("display","none","important"):s.display="none"):(l=y.stateNode,i=y.memoizedProps.style,a=i!=null&&i.ha
+sOwnProperty("display")?i.display:null,l.style.display=ou("display",a))}catch(S){K(e,e.return,S)}}}else 
+if(y.tag===6){if(h===null)try{y.stateNode.nodeValue=d?"":y.memoizedProps}catch(S){K(e,e.return,S)}}else if((y.tag!==22&
+&y.tag!==23||y.memoizedState===null||y===e)&&y.child!==null){y.child.return=y,y=y.child;continue}if(y===e)break 
+e;for(;y.sibling===null;){if(y.return===null||y.return===e)break 
+e;h===y&&(h=null),y=y.return}h===y&&(h=null),y.sibling.return=y.return,y=y.sibling}}break;case 
+19:Re(t,e),He(e),r&4&&Pi(e);break;case 21:break;default:Re(t,e),He(e)}}function He(e){var 
+t=e.flags;if(t&2){try{e:{for(var n=e.return;n!==null;){if(bc(n)){var r=n;break e}n=n.return}throw 
+Error(x(160))}switch(r.tag){case 5:var o=r.stateNode;r.flags&32&&(or(o,""),r.flags&=-33);var 
+s=ji(e);ma(e,s,o);break;case 3:case 4:var a=r.stateNode.containerInfo,l=ji(e);da(e,l,a);break;default:throw 
+Error(x(161))}}catch(i){K(e,e.return,i)}e.flags&=-3}t&4096&&(e.flags&=-4097)}function yp(e,t,n){P=e,zc(e)}function 
+zc(e,t,n){for(var r=(e.mode&1)!==0;P!==null;){var o=P,s=o.child;if(o.tag===22&&r){var 
+a=o.memoizedState!==null||$r;if(!a){var l=o.alternate,i=l!==null&&l.memoizedState!==null||de;l=$r;var d=de;if($r=a,(de=
+i)&&!d)for(P=o;P!==null;)a=P,i=a.child,a.tag===22&&a.memoizedState!==null?Ni(o):i!==null?(i.return=a,P=i):Ni(o);for(;s!
+==null;)P=s,zc(s),s=s.sibling;P=o,$r=l,de=d}Ei(e)}else o.subtreeFlags&8772&&s!==null?(s.return=o,P=s):Ei(e)}}function 
+Ei(e){for(;P!==null;){var t=P;if(t.flags&8772){var n=t.alternate;try{if(t.flags&8772)switch(t.tag){case 0:case 11:case 
+15:de||qo(5,t);break;case 1:var r=t.stateNode;if(t.flags&4&&!de)if(n===null)r.componentDidMount();else{var o=t.elementT
+ype===t.type?n.memoizedProps:De(t.type,n.memoizedProps);r.componentDidUpdate(o,n.memoizedState,r.__reactInternalSnapsho
+tBeforeUpdate)}var s=t.updateQueue;s!==null&&ci(t,s,r);break;case 3:var 
+a=t.updateQueue;if(a!==null){if(n=null,t.child!==null)switch(t.child.tag){case 5:n=t.child.stateNode;break;case 
+1:n=t.child.stateNode}ci(t,a,n)}break;case 5:var l=t.stateNode;if(n===null&&t.flags&4){n=l;var i=t.memoizedProps;switch
+(t.type){case"button":case"input":case"select":case"textarea":i.autoFocus&&n.focus();break;case"img":i.src&&(n.src=i.sr
+c)}}break;case 6:break;case 4:break;case 12:break;case 13:if(t.memoizedState===null){var 
+d=t.alternate;if(d!==null){var h=d.memoizedState;if(h!==null){var y=h.dehydrated;y!==null&&ir(y)}}}break;case 19:case 
+17:case 21:case 22:case 23:case 25:break;default:throw Error(x(163))}de||t.flags&512&&ca(t)}catch(f){K(t,t.return,f)}}i
+f(t===e){P=null;break}if(n=t.sibling,n!==null){n.return=t.return,P=n;break}P=t.return}}function 
+Li(e){for(;P!==null;){var t=P;if(t===e){P=null;break}var 
+n=t.sibling;if(n!==null){n.return=t.return,P=n;break}P=t.return}}function Ni(e){for(;P!==null;){var 
+t=P;try{switch(t.tag){case 0:case 11:case 15:var n=t.return;try{qo(4,t)}catch(i){K(t,n,i)}break;case 1:var 
+r=t.stateNode;if(typeof r.componentDidMount=="function"){var 
+o=t.return;try{r.componentDidMount()}catch(i){K(t,o,i)}}var s=t.return;try{ca(t)}catch(i){K(t,s,i)}break;case 5:var 
+a=t.return;try{ca(t)}catch(i){K(t,a,i)}}}catch(i){K(t,t.return,i)}if(t===e){P=null;break}var 
+l=t.sibling;if(l!==null){l.return=t.return,P=l;break}P=t.return}}var gp=Math.ceil,Po=it.ReactCurrentDispatcher,el=it.Re
+actCurrentOwner,ze=it.ReactCurrentBatchConfig,D=0,re=null,Z=null,ae=0,Ce=0,mn=zt(0),te=0,wr=null,Qt=0,Ao=0,tl=0,tr=null
+,ge=null,nl=0,Ln=1/0,Ze=null,Eo=!1,pa=null,Lt=null,Hr=!1,kt=null,Lo=0,nr=0,fa=null,no=-1,ro=0;function fe(){return 
+D&6?Y():no!==-1?no:no=Y()}function Nt(e){return 
+e.mode&1?D&2&&ae!==0?ae&-ae:ep.transition!==null?(ro===0&&(ro=gu()),ro):(e=q,e!==0||(e=window.event,e=e===void 
+0?16:ju(e.type)),e):1}function Fe(e,t,n,r){if(50<nr)throw nr=0,fa=null,Error(x(185));kr(e,n,r),(!(D&2)||e!==re)&&(e===r
+e&&(!(D&2)&&(Ao|=n),te===4&&wt(e,ae)),ke(e,r),n===1&&D===0&&!(t.mode&1)&&(Ln=Y()+500,Ro&&Mt()))}function ke(e,t){var 
+n=e.callbackNode;em(e,t);var 
+r=uo(e,e===re?ae:0);if(r===0)n!==null&&Dl(n),e.callbackNode=null,e.callbackPriority=0;else if(t=r&-r,e.callbackPriority
+!==t){if(n!=null&&Dl(n),t===1)e.tag===0?Xm(Ti.bind(null,e)):$u(Ti.bind(null,e)),Km(function(){!(D&6)&&Mt()}),n=null;els
+e{switch(vu(r)){case 1:n=Na;break;case 4:n=hu;break;case 16:n=io;break;case 
+536870912:n=yu;break;default:n=io}n=Fc(n,Mc.bind(null,e))}e.callbackPriority=t,e.callbackNode=n}}function 
+Mc(e,t){if(no=-1,ro=0,D&6)throw Error(x(327));var n=e.callbackNode;if(wn()&&e.callbackNode!==n)return null;var 
+r=uo(e,e===re?ae:0);if(r===0)return null;if(r&30||r&e.expiredLanes||t)t=No(e,r);else{t=r;var o=D;D|=2;var 
+s=Rc();(re!==e||ae!==t)&&(Ze=null,Ln=Y()+500,$t(e,t));do try{xp();break}catch(l){Oc(e,l)}while(!0);Fa(),Po.current=s,D=
+o,Z!==null?t=0:(re=null,ae=0,t=te)}if(t!==0){if(t===2&&(o=Fs(e),o!==0&&(r=o,t=ha(e,o))),t===1)throw n=wr,$t(e,0),wt(e,r
+),ke(e,Y()),n;if(t===6)wt(e,r);else{if(o=e.current.alternate,!(r&30)&&!vp(o)&&(t=No(e,r),t===2&&(s=Fs(e),s!==0&&(r=s,t=
+ha(e,s))),t===1))throw n=wr,$t(e,0),wt(e,r),ke(e,Y()),n;switch(e.finishedWork=o,e.finishedLanes=r,t){case 0:case 
+1:throw Error(x(345));case 2:qt(e,ge,Ze);break;case 3:if(wt(e,r),(r&130023424)===r&&(t=nl+500-Y(),10<t)){if(uo(e,0)!==0
+)break;if(o=e.suspendedLanes,(o&r)!==r){fe(),e.pingedLanes|=e.suspendedLanes&o;break}e.timeoutHandle=Ks(qt.bind(null,e,
+ge,Ze),t);break}qt(e,ge,Ze);break;case 4:if(wt(e,r),(r&4194240)===r)break;for(t=e.eventTimes,o=-1;0<r;){var a=31-Ae(r);
+s=1<<a,a=t[a],a>o&&(o=a),r&=~s}if(r=o,r=Y()-r,r=(120>r?120:480>r?480:1080>r?1080:1920>r?1920:3e3>r?3e3:4320>r?4320:1960
+*gp(r/1960))-r,10<r){e.timeoutHandle=Ks(qt.bind(null,e,ge,Ze),r);break}qt(e,ge,Ze);break;case 
+5:qt(e,ge,Ze);break;default:throw Error(x(329))}}}return ke(e,Y()),e.callbackNode===n?Mc.bind(null,e):null}function 
+ha(e,t){var n=tr;return 
+e.current.memoizedState.isDehydrated&&($t(e,t).flags|=256),e=No(e,t),e!==2&&(t=ge,ge=n,t!==null&&ya(t)),e}function 
+ya(e){ge===null?ge=e:ge.push.apply(ge,e)}function vp(e){for(var t=e;;){if(t.flags&16384){var 
+n=t.updateQueue;if(n!==null&&(n=n.stores,n!==null))for(var r=0;r<n.length;r++){var o=n[r],s=o.getSnapshot;o=o.value;try
+{if(!Ue(s(),o))return!1}catch{return!1}}}if(n=t.child,t.subtreeFlags&16384&&n!==null)n.return=t,t=n;else{if(t===e)break
+;for(;t.sibling===null;){if(t.return===null||t.return===e)return!0;t=t.return}t.sibling.return=t.return,t=t.sibling}}re
+turn!0}function wt(e,t){for(t&=~tl,t&=~Ao,e.suspendedLanes|=t,e.pingedLanes&=~t,e=e.expirationTimes;0<t;){var 
+n=31-Ae(t),r=1<<n;e[n]=-1,t&=~r}}function Ti(e){if(D&6)throw Error(x(327));wn();var t=uo(e,0);if(!(t&1))return 
+ke(e,Y()),null;var n=No(e,t);if(e.tag!==0&&n===2){var r=Fs(e);r!==0&&(t=r,n=ha(e,r))}if(n===1)throw 
+n=wr,$t(e,0),wt(e,t),ke(e,Y()),n;if(n===6)throw Error(x(345));return 
+e.finishedWork=e.current.alternate,e.finishedLanes=t,qt(e,ge,Ze),ke(e,Y()),null}function rl(e,t){var 
+n=D;D|=1;try{return e(t)}finally{D=n,D===0&&(Ln=Y()+500,Ro&&Mt())}}function 
+Kt(e){kt!==null&&kt.tag===0&&!(D&6)&&wn();var t=D;D|=1;var n=ze.transition,r=q;try{if(ze.transition=null,q=1,e)return 
+e()}finally{q=r,ze.transition=n,D=t,!(D&6)&&Mt()}}function ol(){Ce=mn.current,$(mn)}function 
+$t(e,t){e.finishedWork=null,e.finishedLanes=0;var 
+n=e.timeoutHandle;if(n!==-1&&(e.timeoutHandle=-1,Qm(n)),Z!==null)for(n=Z.return;n!==null;){var 
+r=n;switch(Wa(r),r.tag){case 1:r=r.type.childContextTypes,r!=null&&ho();break;case 3:Pn(),$(we),$(me),Va();break;case 
+5:Ga(r);break;case 4:Pn();break;case 13:$(G);break;case 19:$(G);break;case 10:Ua(r.type._context);break;case 22:case 23
+:ol()}n=n.return}if(re=e,Z=e=Tt(e.current,null),ae=Ce=t,te=0,wr=null,tl=Ao=Qt=0,ge=tr=null,Ft!==null){for(t=0;t<Ft.leng
+th;t++)if(n=Ft[t],r=n.interleaved,r!==null){n.interleaved=null;var o=r.next,s=n.pending;if(s!==null){var 
+a=s.next;s.next=o,r.next=a}n.pending=r}Ft=null}return e}function Oc(e,t){do{var 
+n=Z;try{if(Fa(),Xr.current=jo,Co){for(var r=V.memoizedState;r!==null;){var o=r.queue;o!==null&&(o.pending=null),r=r.nex
+t}Co=!1}if(Vt=0,ne=ee=V=null,Xn=!1,yr=0,el.current=null,n===null||n.return===null){te=1,wr=t,Z=null;break}e:{var 
+s=e,a=n.return,l=n,i=t;if(t=ae,l.flags|=32768,i!==null&&typeof i=="object"&&typeof i.then=="function"){var 
+d=i,h=l,y=h.tag;if(!(h.mode&1)&&(y===0||y===11||y===15)){var f=h.alternate;f?(h.updateQueue=f.updateQueue,h.memoizedSta
+te=f.memoizedState,h.lanes=f.lanes):(h.updateQueue=null,h.memoizedState=null)}var 
+k=yi(a);if(k!==null){k.flags&=-257,gi(k,a,l,s,t),k.mode&1&&hi(s,d,t),t=k,i=d;var v=t.updateQueue;if(v===null){var 
+S=new Set;S.add(i),t.updateQueue=S}else v.add(i);break e}else{if(!(t&1)){hi(s,d,t),sl();break e}i=Error(x(426))}}else 
+if(H&&l.mode&1){var L=yi(a);if(L!==null){!(L.flags&65536)&&(L.flags|=256),gi(L,a,l,s,t),qa(En(i,l));break 
+e}}s=i=En(i,l),te!==4&&(te=2),tr===null?tr=[s]:tr.push(s),s=a;do{switch(s.tag){case 
+3:s.flags|=65536,t&=-t,s.lanes|=t;var m=vc(s,i,t);ui(s,m);break e;case 1:l=i;var 
+c=s.type,p=s.stateNode;if(!(s.flags&128)&&(typeof c.getDerivedStateFromError=="function"||p!==null&&typeof 
+p.componentDidCatch=="function"&&(Lt===null||!Lt.has(p)))){s.flags|=65536,t&=-t,s.lanes|=t;var 
+w=wc(s,l,t);ui(s,w);break 
+e}}s=s.return}while(s!==null)}Wc(n)}catch(C){t=C,Z===n&&n!==null&&(Z=n=n.return);continue}break}while(!0)}function 
+Rc(){var e=Po.current;return Po.current=jo,e===null?jo:e}function 
+sl(){(te===0||te===3||te===2)&&(te=4),re===null||!(Qt&268435455)&&!(Ao&268435455)||wt(re,ae)}function No(e,t){var 
+n=D;D|=2;var r=Rc();(re!==e||ae!==t)&&(Ze=null,$t(e,t));do 
+try{wp();break}catch(o){Oc(e,o)}while(!0);if(Fa(),D=n,Po.current=r,Z!==null)throw Error(x(261));return 
+re=null,ae=0,te}function wp(){for(;Z!==null;)Dc(Z)}function xp(){for(;Z!==null&&!Bd();)Dc(Z)}function Dc(e){var 
+t=Ac(e.alternate,e,Ce);e.memoizedProps=e.pendingProps,t===null?Wc(e):Z=t,el.current=null}function Wc(e){var t=e;do{var 
+n=t.alternate;if(e=t.return,t.flags&32768){if(n=pp(n,t),n!==null){n.flags&=32767,Z=n;return}if(e!==null)e.flags|=32768,
+e.subtreeFlags=0,e.deletions=null;else{te=6,Z=null;return}}else 
+if(n=mp(n,t,Ce),n!==null){Z=n;return}if(t=t.sibling,t!==null){Z=t;return}Z=t=e}while(t!==null);te===0&&(te=5)}function 
+qt(e,t,n){var r=q,o=ze.transition;try{ze.transition=null,q=1,kp(e,t,n,r)}finally{ze.transition=o,q=r}return 
+null}function kp(e,t,n,r){do wn();while(kt!==null);if(D&6)throw Error(x(327));n=e.finishedWork;var 
+o=e.finishedLanes;if(n===null)return null;if(e.finishedWork=null,e.finishedLanes=0,n===e.current)throw 
+Error(x(177));e.callbackNode=null,e.callbackPriority=0;var s=n.lanes|n.childLanes;if(tm(e,s),e===re&&(Z=re=null,ae=0),!
+(n.subtreeFlags&2064)&&!(n.flags&2064)||Hr||(Hr=!0,Fc(io,function(){return 
+wn(),null})),s=(n.flags&15990)!==0,n.subtreeFlags&15990||s){s=ze.transition,ze.transition=null;var a=q;q=1;var 
+l=D;D|=4,el.current=null,hp(e,n),_c(n,e),Fm(Vs),co=!!Gs,Vs=Gs=null,e.current=n,yp(n),Gd(),D=l,q=a,ze.transition=s}else 
+e.current=n;if(Hr&&(Hr=!1,kt=e,Lo=o),s=e.pendingLanes,s===0&&(Lt=null),Kd(n.stateNode),ke(e,Y()),t!==null)for(r=e.onRec
+overableError,n=0;n<t.length;n++)o=t[n],r(o.value,{componentStack:o.stack,digest:o.digest});if(Eo)throw 
+Eo=!1,e=pa,pa=null,e;return Lo&1&&e.tag!==0&&wn(),s=e.pendingLanes,s&1?e===fa?nr++:(nr=0,fa=e):nr=0,Mt(),null}function 
+wn(){if(kt!==null){var e=vu(Lo),t=ze.transition,n=q;try{if(ze.transition=null,q=16>e?16:e,kt===null)var 
+r=!1;else{if(e=kt,kt=null,Lo=0,D&6)throw Error(x(331));var o=D;for(D|=4,P=e.current;P!==null;){var 
+s=P,a=s.child;if(P.flags&16){var l=s.deletions;if(l!==null){for(var i=0;i<l.length;i++){var 
+d=l[i];for(P=d;P!==null;){var h=P;switch(h.tag){case 0:case 11:case 15:er(8,h,s)}var 
+y=h.child;if(y!==null)y.return=h,P=y;else for(;P!==null;){h=P;var 
+f=h.sibling,k=h.return;if(Tc(h),h===d){P=null;break}if(f!==null){f.return=k,P=f;break}P=k}}}var 
+v=s.alternate;if(v!==null){var S=v.child;if(S!==null){v.child=null;do{var 
+L=S.sibling;S.sibling=null,S=L}while(S!==null)}}P=s}}if(s.subtreeFlags&2064&&a!==null)a.return=s,P=a;else 
+e:for(;P!==null;){if(s=P,s.flags&2048)switch(s.tag){case 0:case 11:case 15:er(9,s,s.return)}var 
+m=s.sibling;if(m!==null){m.return=s.return,P=m;break e}P=s.return}}var c=e.current;for(P=c;P!==null;){a=P;var 
+p=a.child;if(a.subtreeFlags&2064&&p!==null)p.return=a,P=p;else 
+e:for(a=c;P!==null;){if(l=P,l.flags&2048)try{switch(l.tag){case 0:case 11:case 
+15:qo(9,l)}}catch(C){K(l,l.return,C)}if(l===a){P=null;break e}var w=l.sibling;if(w!==null){w.return=l.return,P=w;break 
+e}P=l.return}}if(D=o,Mt(),Ve&&typeof 
+Ve.onPostCommitFiberRoot=="function")try{Ve.onPostCommitFiberRoot(Io,e)}catch{}r=!0}return 
+r}finally{q=n,ze.transition=t}}return!1}function 
+bi(e,t,n){t=En(n,t),t=vc(e,t,1),e=Et(e,t,1),t=fe(),e!==null&&(kr(e,1,t),ke(e,t))}function 
+K(e,t,n){if(e.tag===3)bi(e,e,n);else for(;t!==null;){if(t.tag===3){bi(t,e,n);break}else if(t.tag===1){var 
+r=t.stateNode;if(typeof t.type.getDerivedStateFromError=="function"||typeof r.componentDidCatch=="function"&&(Lt===null
+||!Lt.has(r))){e=En(n,e),e=wc(t,e,1),t=Et(t,e,1),e=fe(),t!==null&&(kr(t,1,e),ke(t,e));break}}t=t.return}}function 
+Sp(e,t,n){var r=e.pingCache;r!==null&&r.delete(t),t=fe(),e.pingedLanes|=e.suspendedLanes&n,re===e&&(ae&n)===n&&(te===4|
+|te===3&&(ae&130023424)===ae&&500>Y()-nl?$t(e,0):tl|=n),ke(e,t)}function 
+qc(e,t){t===0&&(e.mode&1?(t=Mr,Mr<<=1,!(Mr&130023424)&&(Mr=4194304)):t=1);var 
+n=fe();e=at(e,t),e!==null&&(kr(e,t,n),ke(e,n))}function Cp(e){var 
+t=e.memoizedState,n=0;t!==null&&(n=t.retryLane),qc(e,n)}function jp(e,t){var n=0;switch(e.tag){case 13:var 
+r=e.stateNode,o=e.memoizedState;o!==null&&(n=o.retryLane);break;case 19:r=e.stateNode;break;default:throw 
+Error(x(314))}r!==null&&r.delete(t),qc(e,n)}var Ac;Ac=function(e,t,n){if(e!==null)if(e.memoizedProps!==t.pendingProps||
+we.current)ve=!0;else{if(!(e.lanes&n)&&!(t.flags&128))return ve=!1,dp(e,t,n);ve=!!(e.flags&131072)}else 
+ve=!1,H&&t.flags&1048576&&Hu(t,vo,t.index);switch(t.lanes=0,t.tag){case 2:var r=t.type;to(e,t),e=t.pendingProps;var 
+o=Sn(t,me.current);vn(t,n),o=Ka(null,t,r,e,o,n);var s=Ya();return t.flags|=1,typeof o=="object"&&o!==null&&typeof 
+o.render=="function"&&o.$$typeof===void 0?(t.tag=1,t.memoizedState=null,t.updateQueue=null,xe(r)?(s=!0,yo(t)):s=!1,t.me
+moizedState=o.state!==null&&o.state!==void 0?o.state:null,Ha(t),o.updater=Wo,t.stateNode=o,o._reactInternals=t,na(t,r,e
+,n),t=sa(null,t,r,!0,s,n)):(t.tag=0,H&&s&&Da(t),pe(null,t,o,n),t=t.child),t;case 16:r=t.elementType;e:{switch(to(e,t),e
+=t.pendingProps,o=r._init,r=o(r._payload),t.type=r,o=t.tag=Ep(r),e=De(r,e),o){case 0:t=oa(null,t,r,e,n);break e;case 
+1:t=xi(null,t,r,e,n);break e;case 11:t=vi(null,t,r,e,n);break e;case 14:t=wi(null,t,r,De(r.type,e),n);break e}throw 
+Error(x(306,r,""))}return t;case 0:return r=t.type,o=t.pendingProps,o=t.elementType===r?o:De(r,o),oa(e,t,r,o,n);case 
+1:return r=t.type,o=t.pendingProps,o=t.elementType===r?o:De(r,o),xi(e,t,r,o,n);case 3:e:{if(Cc(t),e===null)throw 
+Error(x(387));r=t.pendingProps,s=t.memoizedState,o=s.element,Yu(e,t),ko(t,r,null,n);var a=t.memoizedState;if(r=a.elemen
+t,s.isDehydrated)if(s={element:r,isDehydrated:!1,cache:a.cache,pendingSuspenseBoundaries:a.pendingSuspenseBoundaries,tr
+ansitions:a.transitions},t.updateQueue.baseState=s,t.memoizedState=s,t.flags&256){o=En(Error(x(423)),t),t=ki(e,t,r,n,o)
+;break e}else if(r!==o){o=En(Error(x(424)),t),t=ki(e,t,r,n,o);break e}else for(je=Pt(t.stateNode.containerInfo.firstChi
+ld),Pe=t,H=!0,qe=null,n=Qu(t,null,r,n),t.child=n;n;)n.flags=n.flags&-3|4096,n=n.sibling;else{if(Cn(),r===o){t=lt(e,t,n)
+;break e}pe(e,t,r,n)}t=t.child}return t;case 5:return Ju(t),e===null&&Xs(t),r=t.type,o=t.pendingProps,s=e!==null?e.memo
+izedProps:null,a=o.children,Qs(r,o)?a=null:s!==null&&Qs(r,s)&&(t.flags|=32),Sc(e,t),pe(e,t,a,n),t.child;case 6:return 
+e===null&&Xs(t),null;case 13:return jc(e,t,n);case 4:return 
+Ba(t,t.stateNode.containerInfo),r=t.pendingProps,e===null?t.child=jn(t,null,r,n):pe(e,t,r,n),t.child;case 11:return 
+r=t.type,o=t.pendingProps,o=t.elementType===r?o:De(r,o),vi(e,t,r,o,n);case 7:return 
+pe(e,t,t.pendingProps,n),t.child;case 8:return pe(e,t,t.pendingProps.children,n),t.child;case 12:return 
+pe(e,t,t.pendingProps.children,n),t.child;case 10:e:{if(r=t.type._context,o=t.pendingProps,s=t.memoizedProps,a=o.value,
+F(wo,r._currentValue),r._currentValue=a,s!==null)if(Ue(s.value,a)){if(s.children===o.children&&!we.current){t=lt(e,t,n)
+;break e}}else for(s=t.child,s!==null&&(s.return=t);s!==null;){var l=s.dependencies;if(l!==null){a=s.child;for(var 
+i=l.firstContext;i!==null;){if(i.context===r){if(s.tag===1){i=rt(-1,n&-n),i.tag=2;var 
+d=s.updateQueue;if(d!==null){d=d.shared;var h=d.pending;h===null?i.next=i:(i.next=h.next,h.next=i),d.pending=i}}s.lanes
+|=n,i=s.alternate,i!==null&&(i.lanes|=n),ea(s.return,n,t),l.lanes|=n;break}i=i.next}}else 
+if(s.tag===10)a=s.type===t.type?null:s.child;else if(s.tag===18){if(a=s.return,a===null)throw 
+Error(x(341));a.lanes|=n,l=a.alternate,l!==null&&(l.lanes|=n),ea(a,n,t),a=s.sibling}else 
+a=s.child;if(a!==null)a.return=s;else for(a=s;a!==null;){if(a===t){a=null;break}if(s=a.sibling,s!==null){s.return=a.ret
+urn,a=s;break}a=a.return}s=a}pe(e,t,o.children,n),t=t.child}return t;case 9:return 
+o=t.type,r=t.pendingProps.children,vn(t,n),o=Me(o),r=r(o),t.flags|=1,pe(e,t,r,n),t.child;case 14:return 
+r=t.type,o=De(r,t.pendingProps),o=De(r.type,o),wi(e,t,r,o,n);case 15:return xc(e,t,t.type,t.pendingProps,n);case 
+17:return r=t.type,o=t.pendingProps,o=t.elementType===r?o:De(r,o),to(e,t),t.tag=1,xe(r)?(e=!0,yo(t)):e=!1,vn(t,n),gc(t,
+r,o),na(t,r,o,n),sa(null,t,r,!0,e,n);case 19:return Pc(e,t,n);case 22:return kc(e,t,n)}throw 
+Error(x(156,t.tag))};function Fc(e,t){return fu(e,t)}function Pp(e,t,n,r){this.tag=e,this.key=n,this.sibling=this.child
+=this.return=this.stateNode=this.type=this.elementType=null,this.index=0,this.ref=null,this.pendingProps=t,this.depende
+ncies=this.memoizedState=this.updateQueue=this.memoizedProps=null,this.mode=r,this.subtreeFlags=this.flags=0,this.delet
+ions=null,this.childLanes=this.lanes=0,this.alternate=null}function _e(e,t,n,r){return new Pp(e,t,n,r)}function 
+al(e){return e=e.prototype,!(!e||!e.isReactComponent)}function Ep(e){if(typeof e=="function")return 
+al(e)?1:0;if(e!=null){if(e=e.$$typeof,e===Pa)return 11;if(e===Ea)return 14}return 2}function Tt(e,t){var 
+n=e.alternate;return n===null?(n=_e(e.tag,t,e.key,e.mode),n.elementType=e.elementType,n.type=e.type,n.stateNode=e.state
+Node,n.alternate=e,e.alternate=n):(n.pendingProps=t,n.type=e.type,n.flags=0,n.subtreeFlags=0,n.deletions=null),n.flags=
+e.flags&14680064,n.childLanes=e.childLanes,n.lanes=e.lanes,n.child=e.child,n.memoizedProps=e.memoizedProps,n.memoizedSt
+ate=e.memoizedState,n.updateQueue=e.updateQueue,t=e.dependencies,n.dependencies=t===null?null:{lanes:t.lanes,firstConte
+xt:t.firstContext},n.sibling=e.sibling,n.index=e.index,n.ref=e.ref,n}function oo(e,t,n,r,o,s){var a=2;if(r=e,typeof 
+e=="function")al(e)&&(a=1);else if(typeof e=="string")a=5;else e:switch(e){case tn:return Ht(n.children,o,s,t);case 
+ja:a=8,o|=8;break;case Es:return e=_e(12,n,t,o|2),e.elementType=Es,e.lanes=s,e;case Ls:return 
+e=_e(13,n,t,o),e.elementType=Ls,e.lanes=s,e;case Ns:return e=_e(19,n,t,o),e.elementType=Ns,e.lanes=s,e;case Ji:return 
+Fo(n,o,s,t);default:if(typeof e=="object"&&e!==null)switch(e.$$typeof){case Ki:a=10;break e;case Yi:a=9;break e;case 
+Pa:a=11;break e;case Ea:a=14;break e;case yt:a=16,r=null;break e}throw Error(x(130,e==null?e:typeof e,""))}return 
+t=_e(a,n,t,o),t.elementType=e,t.type=r,t.lanes=s,t}function Ht(e,t,n,r){return e=_e(7,e,r,t),e.lanes=n,e}function 
+Fo(e,t,n,r){return e=_e(22,e,r,t),e.elementType=Ji,e.lanes=n,e.stateNode={isHidden:!1},e}function ks(e,t,n){return 
+e=_e(6,e,null,t),e.lanes=n,e}function Ss(e,t,n){return t=_e(4,e.children!==null?e.children:[],e.key,t),t.lanes=n,t.stat
+eNode={containerInfo:e.containerInfo,pendingChildren:null,implementation:e.implementation},t}function Lp(e,t,n,r,o){thi
+s.tag=t,this.containerInfo=e,this.finishedWork=this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle
+=-1,this.callbackNode=this.pendingContext=this.context=null,this.callbackPriority=0,this.eventTimes=ns(0),this.expirati
+onTimes=ns(-1),this.entangledLanes=this.finishedLanes=this.mutableReadLanes=this.expiredLanes=this.pingedLanes=this.sus
+pendedLanes=this.pendingLanes=0,this.entanglements=ns(0),this.identifierPrefix=r,this.onRecoverableError=o,this.mutable
+SourceEagerHydrationData=null}function ll(e,t,n,r,o,s,a,l,i){return e=new Lp(e,t,n,l,i),t===1?(t=1,s===!0&&(t|=8)):t=0,
+s=_e(3,null,null,t),e.current=s,s.stateNode=e,s.memoizedState={element:r,isDehydrated:n,cache:null,transitions:null,pen
+dingSuspenseBoundaries:null},Ha(s),e}function Np(e,t,n){var r=3<arguments.length&&arguments[3]!==void 
+0?arguments[3]:null;return{$$typeof:en,key:r==null?null:""+r,children:e,containerInfo:t,implementation:n}}function 
+Uc(e){if(!e)return It;e=e._reactInternals;e:{if(Jt(e)!==e||e.tag!==1)throw Error(x(170));var t=e;do{switch(t.tag){case 
+3:t=t.stateNode.context;break e;case 1:if(xe(t.type)){t=t.stateNode.__reactInternalMemoizedMergedChildContext;break 
+e}}t=t.return}while(t!==null);throw Error(x(171))}if(e.tag===1){var n=e.type;if(xe(n))return Uu(e,n,t)}return 
+t}function $c(e,t,n,r,o,s,a,l,i){return e=ll(n,r,!0,e,o,s,a,l,i),e.context=Uc(null),n=e.current,r=fe(),o=Nt(n),s=rt(r,o
+),s.callback=t??null,Et(n,s,o),e.current.lanes=o,kr(e,o,r),ke(e,r),e}function Uo(e,t,n,r){var 
+o=t.current,s=fe(),a=Nt(o);return 
+n=Uc(n),t.context===null?t.context=n:t.pendingContext=n,t=rt(s,a),t.payload={element:e},r=r===void 
+0?null:r,r!==null&&(t.callback=r),e=Et(o,t,a),e!==null&&(Fe(e,o,a,s),Zr(e,o,a)),a}function 
+To(e){if(e=e.current,!e.child)return null;switch(e.child.tag){case 5:return e.child.stateNode;default:return 
+e.child.stateNode}}function Ii(e,t){if(e=e.memoizedState,e!==null&&e.dehydrated!==null){var 
+n=e.retryLane;e.retryLane=n!==0&&n<t?n:t}}function il(e,t){Ii(e,t),(e=e.alternate)&&Ii(e,t)}function Tp(){return 
+null}var Hc=typeof reportError=="function"?reportError:function(e){console.error(e)};function 
+ul(e){this._internalRoot=e}$o.prototype.render=ul.prototype.render=function(e){var 
+t=this._internalRoot;if(t===null)throw 
+Error(x(409));Uo(e,t,null,null)};$o.prototype.unmount=ul.prototype.unmount=function(){var 
+e=this._internalRoot;if(e!==null){this._internalRoot=null;var 
+t=e.containerInfo;Kt(function(){Uo(null,e,null,null)}),t[st]=null}};function 
+$o(e){this._internalRoot=e}$o.prototype.unstable_scheduleHydration=function(e){if(e){var 
+t=ku();e={blockedOn:null,target:e,priority:t};for(var 
+n=0;n<vt.length&&t!==0&&t<vt[n].priority;n++);vt.splice(n,0,e),n===0&&Cu(e)}};function 
+cl(e){return!(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11)}function 
+Ho(e){return!(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11&&(e.nodeType!==8||e.nodeValue!==" 
+react-mount-point-unstable "))}function _i(){}function bp(e,t,n,r,o){if(o){if(typeof r=="function"){var 
+s=r;r=function(){var d=To(a);s.call(d)}}var a=$c(t,r,e,0,null,!1,!1,"",_i);return e._reactRootContainer=a,e[st]=a.curre
+nt,dr(e.nodeType===8?e.parentNode:e),Kt(),a}for(;o=e.lastChild;)e.removeChild(o);if(typeof r=="function"){var 
+l=r;r=function(){var d=To(i);l.call(d)}}var i=ll(e,0,!1,null,null,!1,!1,"",_i);return 
+e._reactRootContainer=i,e[st]=i.current,dr(e.nodeType===8?e.parentNode:e),Kt(function(){Uo(t,i,n,r)}),i}function 
+Bo(e,t,n,r,o){var s=n._reactRootContainer;if(s){var a=s;if(typeof o=="function"){var l=o;o=function(){var 
+i=To(a);l.call(i)}}Uo(t,a,e,o)}else a=bp(n,t,e,o,r);return To(a)}wu=function(e){switch(e.tag){case 3:var 
+t=e.stateNode;if(t.current.memoizedState.isDehydrated){var 
+n=Gn(t.pendingLanes);n!==0&&(Ta(t,n|1),ke(t,Y()),!(D&6)&&(Ln=Y()+500,Mt()))}break;case 13:Kt(function(){var 
+r=at(e,1);if(r!==null){var o=fe();Fe(r,e,1,o)}}),il(e,1)}};ba=function(e){if(e.tag===13){var 
+t=at(e,134217728);if(t!==null){var n=fe();Fe(t,e,134217728,n)}il(e,134217728)}};xu=function(e){if(e.tag===13){var 
+t=Nt(e),n=at(e,t);if(n!==null){var r=fe();Fe(n,e,t,r)}il(e,t)}};ku=function(){return q};Su=function(e,t){var 
+n=q;try{return q=e,t()}finally{q=n}};Ws=function(e,t,n){switch(t){case"input":if(Is(e,n),t=n.name,n.type==="radio"&&t!=
+null){for(n=e;n.parentNode;)n=n.parentNode;for(n=n.querySelectorAll("input[name="+JSON.stringify(""+t)+'][type="radio"]
+'),t=0;t<n.length;t++){var r=n[t];if(r!==e&&r.form===e.form){var o=Oo(r);if(!o)throw Error(x(90));Xi(r),Is(r,o)}}}break
+;case"textarea":tu(e,n);break;case"select":t=n.value,t!=null&&fn(e,!!n.multiple,t,!1)}};iu=rl;uu=Kt;var Ip={usingClient
+EntryPoint:!1,Events:[Cr,sn,Oo,au,lu,rl]},$n={findFiberByHostInstance:At,bundleType:0,version:"18.3.1",rendererPackageN
+ame:"react-dom"},_p={bundleType:$n.bundleType,version:$n.version,rendererPackageName:$n.rendererPackageName,rendererCon
+fig:$n.rendererConfig,overrideHookState:null,overrideHookStateDeletePath:null,overrideHookStateRenamePath:null,override
+Props:null,overridePropsDeletePath:null,overridePropsRenamePath:null,setErrorHandler:null,setSuspenseHandler:null,sched
+uleUpdate:null,currentDispatcherRef:it.ReactCurrentDispatcher,findHostInstanceByFiber:function(e){return e=mu(e),e===nu
+ll?null:e.stateNode},findFiberByHostInstance:$n.findFiberByHostInstance||Tp,findHostInstancesForRefresh:null,scheduleRe
+fresh:null,scheduleRoot:null,setRefreshHandler:null,getCurrentFiber:null,reconcilerVersion:"18.3.1-next-f1338f8080-2024
+0426"};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<"u"){var Br=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(!Br.isDisabled&&Br.suppor
+tsFiber)try{Io=Br.inject(_p),Ve=Br}catch{}}Le.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=Ip;Le.createPortal=fun
+ction(e,t){var n=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!cl(t))throw Error(x(200));return 
+Np(e,t,null,n)};Le.createRoot=function(e,t){if(!cl(e))throw Error(x(299));var n=!1,r="",o=Hc;return 
+t!=null&&(t.unstable_strictMode===!0&&(n=!0),t.identifierPrefix!==void 
+0&&(r=t.identifierPrefix),t.onRecoverableError!==void 
+0&&(o=t.onRecoverableError)),t=ll(e,1,!1,null,null,n,!1,r,o),e[st]=t.current,dr(e.nodeType===8?e.parentNode:e),new 
+ul(t)};Le.findDOMNode=function(e){if(e==null)return null;if(e.nodeType===1)return e;var 
+t=e._reactInternals;if(t===void 0)throw typeof 
+e.render=="function"?Error(x(188)):(e=Object.keys(e).join(","),Error(x(268,e)));return 
+e=mu(t),e=e===null?null:e.stateNode,e};Le.flushSync=function(e){return 
+Kt(e)};Le.hydrate=function(e,t,n){if(!Ho(t))throw Error(x(200));return 
+Bo(null,e,t,!0,n)};Le.hydrateRoot=function(e,t,n){if(!cl(e))throw Error(x(405));var r=n!=null&&n.hydratedSources||null,
+o=!1,s="",a=Hc;if(n!=null&&(n.unstable_strictMode===!0&&(o=!0),n.identifierPrefix!==void 
+0&&(s=n.identifierPrefix),n.onRecoverableError!==void 0&&(a=n.onRecoverableError)),t=$c(t,null,e,1,n??null,o,!1,s,a),e[
+st]=t.current,dr(e),r)for(e=0;e<r.length;e++)n=r[e],o=n._getVersion,o=o(n._source),t.mutableSourceEagerHydrationData==n
+ull?t.mutableSourceEagerHydrationData=[n,o]:t.mutableSourceEagerHydrationData.push(n,o);return new 
+$o(t)};Le.render=function(e,t,n){if(!Ho(t))throw Error(x(200));return 
+Bo(null,e,t,!1,n)};Le.unmountComponentAtNode=function(e){if(!Ho(e))throw Error(x(40));return e._reactRootContainer?(Kt(
+function(){Bo(null,null,e,!1,function(){e._reactRootContainer=null,e[st]=null})}),!0):!1};Le.unstable_batchedUpdates=rl
+;Le.unstable_renderSubtreeIntoContainer=function(e,t,n,r){if(!Ho(n))throw 
+Error(x(200));if(e==null||e._reactInternals===void 0)throw Error(x(38));return 
+Bo(e,t,n,!1,r)};Le.version="18.3.1-next-f1338f8080-20240426";function Bc(){if(!(typeof 
+__REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GL
+OBAL_HOOK__.checkDCE(Bc)}catch(e){console.error(e)}}Bc(),Bi.exports=Le;var 
+zp=Bi.exports,zi=zp;js.createRoot=zi.createRoot,js.hydrateRoot=zi.hydrateRoot;const 
+Mp=[{id:"t1-what-terminal",track:1,icon:"01",minutes:8,xp:40,title:{en:"What a terminal is",es:"Qu� es una 
+terminal"},subtitle:{en:"A text window - not magic",es:"Una ventana de texto - no magia"},what:{en:"A terminal is a 
+text window. You type instructions. The computer answers in text. Behind the scenes, a small program reads what you 
+type - on Windows that is often PowerShell; on Linux and phones it might be bash. Pros call that program a "shell." 
+You do not need that word yet.",es:"Una terminal es una ventana de texto. Escribes instrucciones. La computadora 
+responde en texto. Por detr�s, un programa peque�o lee lo que escribes - en Windows suele ser PowerShell; en Linux y 
+tel�fonos puede ser bash. Los pros lo llaman "shell." Todav�a no necesitas esa palabra."},why:{en:"Vibe-coded apps, 
+Git, servers, and phone tools often show you this window when something breaks. Reading it is how you understand how 
+your product is really built.",es:"Las apps hechas con IA, Git, servidores y herramientas del tel�fono suelen mostrar 
+esta ventana cuando algo falla. Leerla es entender c�mo se construye de verdad tu producto."},where:{en:"Windows 
+Terminal, PowerShell, the old Command Prompt, Linux terminals, and Termux on Android.",es:"Windows Terminal, 
+PowerShell, el S�mbolo del sistema, terminales Linux y Termux en Android."},platforms:{windows:{en:"Open Windows 
+Terminal or PowerShell from Start. Windows Terminal is nicer (tabs).",es:"Abre Windows Terminal o PowerShell desde 
+Inicio. Windows Terminal es m�s c�modo (pesta�as)."},linux:{en:"Open the Terminal app, or use WSL inside Windows 
+Terminal.",es:"Abre la app Terminal, o usa WSL dentro de Windows Terminal."},termux:{en:"Open Termux from your Android 
+app list. It feels like a tiny Linux box on the phone.",es:"Abre Termux desde la lista de apps. Se siente como una 
+cajita Linux en el tel�fono."}},breakdown:[{part:"waiting line",meaning:{en:"The line that says "type here" (often 
+ends with $ or >)",es:"La l�nea que dice "escribe aqu�" (suele terminar en $ o >)"}},{part:"command",meaning:{en:"The 
+instruction you type",es:"La instrucci�n que escribes"}},{part:"reply",meaning:{en:"What the computer prints 
+back",es:"Lo que la computadora imprime de vuelta"}}],example:'echo 
+"ready"',expectedOutput:"ready",mistakes:[{en:"Thinking "terminal = only Linux." Windows has this window 
+too.",es:"Creer que "terminal = solo Linux." Windows tambi�n tiene esta ventana."},{en:"Pasting something you do not 
+understand from a chat or blog.",es:"Pegar algo que no entiendes de un chat o un blog."}],practice:{prompt:{en:"Print 
+the word ready using echo (safe practice box).",es:"Imprime la palabra ready usando echo (caja 
+segura)."},accept:["echo ready",'echo "ready"',{cmd:"Write-Output ready",note:{en:"PowerShell way to print 
+text.",es:"Forma PowerShell de imprimir texto."}}],output:"ready",hint:{en:'Try: echo "ready"',es:'Prueba: echo 
+"ready"'}},check:{question:{en:"What is a terminal, in plain words?",es:"�Qu� es una terminal, en palabras 
+claras?"},choices:[{en:"A text window where you type instructions and read replies",es:"Una ventana de texto donde 
+escribes instrucciones y lees respuestas"},{en:"Only a place that draws icons",es:"Solo un sitio que dibuja 
+iconos"},{en:"A button that deletes all your files",es:"Un bot�n que borra todos tus 
+archivos"}],answer:0}},{id:"t1-prompt",track:1,icon:"02",minutes:8,xp:45,title:{en:"Reading the waiting line",es:"Leer 
+la l�nea que espera"},subtitle:{en:"Know who and where you are",es:"Saber qui�n y d�nde est�s"},what:{en:"Before you 
+type, the computer shows a waiting line. It often tells you who you are, which machine, and which folder. When it ends 
+with $ or >, it is your turn. (Pros call this line the "prompt." Open the Symbol Index for $ and > 
+anytime.)",es:"Antes de escribir, la computadora muestra una l�nea que espera. Suele decir qui�n eres, qu� m�quina y 
+qu� carpeta. Si termina en $ o >, es tu turno. (Los pros llaman a esto "prompt." Abre el Indice de s�mbolos para $ y > 
+cuando quieras.)"},why:{en:"If you ignore that line, you type in the wrong folder and break the wrong thing - 
+including your own projects.",es:"Si ignoras esa l�nea, escribes en la carpeta equivocada y rompes lo incorrecto - 
+incluso tus propios proyectos."},where:{en:"Every terminal window. Looks change: PowerShell, bash, cmd, 
+Termux.",es:"En toda ventana de terminal. Cambia el aspecto: PowerShell, bash, cmd, 
+Termux."},platforms:{windows:{en:"PowerShell often shows PS C:\\Users\\Justin>. The old cmd shows 
+C:\\Users\\Justin>.",es:"PowerShell suele mostrar PS C:\\Users\\Justin>. El cmd antiguo muestra 
+C:\\Users\\Justin>."},linux:{en:"Common look: justin@DESKTOP:~/folder$",es:"Aspecto com�n: 
+justin@DESKTOP:~/carpeta$"},termux:{en:"Often ends like ~ $ for your Termux home folder.",es:"A menudo termina como ~ 
+$ en la carpeta home de Termux."}},breakdown:[{part:"justin@DESKTOP",meaning:{en:"Who you are and which 
+computer",es:"Qui�n eres y en qu� computadora"}},{part:"~ or path",meaning:{en:"Hint of the folder you are 
+in",es:"Pista de la carpeta donde est�s"}},{part:"$ or >",meaning:{en:"Ready - your turn to type",es:"Listo - tu turno 
+de escribir"}}],example:"whoami",expectedOutput:"justin",mistakes:[{en:"Missing that you are in a powerful "admin" 
+session - extra care needed.",es:"No notar que est�s en una sesi�n "admin" poderosa - hay que tener m�s 
+cuidado."}],practice:{prompt:{en:"Ask who you are with whoami.",es:"Pregunta qui�n eres con 
+whoami."},accept:["whoami",{cmd:"echo %USERNAME%",note:{en:"Windows cmd-style username.",es:"Nombre de usuario estilo 
+cmd de Windows."}}],output:"justin",hint:{en:"One word: whoami",es:"Una palabra: whoami"}},check:{question:{en:"What 
+does $ at the end of the waiting line usually mean?",es:"�Qu� significa normalmente $ al final de la l�nea que 
+espera?"},choices:[{en:"The computer is waiting for your command",es:"La computadora espera tu comando"},{en:"The 
+computer is offline",es:"La computadora est� sin red"},{en:"A file was deleted",es:"Se borr� un 
+archivo"}],answer:0}},{id:"t1-pwd",track:1,icon:"03",minutes:10,xp:50,title:{en:"Where am I?",es:"�D�nde 
+estoy?"},subtitle:{en:"Print the working directory",es:"Imprime el directorio de trabajo"},what:{en:"pwd prints your 
+current working directory - the folder your next relative commands use.",es:"pwd imprime tu directorio de trabajo 
+actual - la carpeta que usan tus siguientes comandos relativos."},why:{en:"Before creating or deleting anything, 
+confirm location. Wrong folder = wrong files.",es:"Antes de crear o borrar, confirma la ubicaci�n. Carpeta incorrecta 
+= archivos incorrectos."},where:{en:"bash/zsh/Termux: pwd. PowerShell: Get-Location or pwd alias. cmd: cd (with no 
+args) shows path.",es:"bash/zsh/Termux: pwd. PowerShell: Get-Location o alias pwd. cmd: cd (sin args) muestra la 
+ruta."},platforms:{windows:{en:"In PowerShell, pwd usually works as an alias to Get-Location.",es:"En PowerShell, pwd 
+suele ser un alias de Get-Location."},linux:{en:"pwd is standard. Paths look like /home/justin.",es:"pwd es est�ndar. 
+Las rutas se ven como /home/justin."},termux:{en:"pwd often shows /data/data/com.termux/files/home.",es:"pwd suele 
+mostrar /data/data/com.termux/files/home."}},breakdown:[{part:"pwd",meaning:{en:"print working directory",es:"imprimir 
+directorio de trabajo"}}],example:"pwd",expectedOutput:"/home/justin",mistakes:[{en:"Confusing home (~) with the 
+folder you actually entered.",es:"Confundir home (~) con la carpeta a la que realmente 
+entraste."}],practice:{prompt:{en:"Show your current directory.",es:"Muestra tu directorio 
+actual."},accept:["pwd",{cmd:"Get-Location",note:{en:"Native PowerShell cmdlet.",es:"Cmdlet nativo de 
+PowerShell."}},{cmd:"gl",note:{en:"Short PowerShell alias for Get-Location.",es:"Alias corto de 
+Get-Location."}}],output:"/home/justin",hint:{en:"Three letters: pwd",es:"Tres letras: pwd"}},check:{question:{en:"pwd 
+tells you.",es:"pwd te dice."},choices:[{en:"Your current folder path",es:"La ruta de tu carpeta actual"},{en:"Your Wi
+Fi password",es:"Tu contrase�a de WiFi"},{en:"A list of all apps",es:"Una lista de todas las 
+apps"}],answer:0}},{id:"t1-help",track:1,icon:"04",minutes:10,xp:55,title:{en:"Get help safely",es:"Obtener ayuda con 
+seguridad"},subtitle:{en:"--help, man, Get-Help",es:"--help, man, Get-Help"},what:{en:"Most commands document 
+themselves. --help, man, or Get-Help shows syntax without changing your system.",es:"La mayor�a de comandos se 
+documentan solos. --help, man o Get-Help muestran la sintaxis sin cambiar el sistema."},why:{en:"Reading help beats 
+guessing extra options (the little - and -- switches). Guessing is how people wipe folders.",es:"Leer la ayuda supera 
+adivinar opciones extras (los interruptores - y --). Adivinar es c�mo se borran carpetas."},where:{en:"Linux/Termux: 
+command --help or man. PowerShell: Get-Help. Many Windows tools accept /? or --help.",es:"Linux/Termux: comando --help 
+o man. PowerShell: Get-Help. Muchas herramientas Windows aceptan /? o --help."},platforms:{windows:{en:"Try Get-Help 
+Get-ChildItem -Full in PowerShell.",es:"Prueba Get-Help Get-ChildItem -Full en PowerShell."},linux:{en:"ls --help is 
+quick; man ls is deeper.",es:"ls --help es r�pido; man ls es m�s profundo."},termux:{en:"If man is missing you can 
+still try --help on many tools.",es:"Si falta man, igual puedes probar --help en muchas 
+herramientas."}},breakdown:[{part:"ls",meaning:{en:"command name",es:"nombre del 
+comando"}},{part:"--help",meaning:{en:"ask for built-in help",es:"pedir ayuda integrada"}}],example:"ls 
+--help",expectedOutput:`Usage: ls [OPTION]... [FILE]...
+dist\assets\index-kTSx3bUz.js:48:(interrupted)`,hint:{en:"Type ctrl+c",es:"Escribe 
+ctrl+c"}},check:{question:{en:"Ctrl+C primarily.",es:"Ctrl+C principalmente."},choices:[{en:"Stops the current 
+foreground command",es:"Detiene el comando en primer plano"},{en:"Formats the disk",es:"Formatea el 
+disco"},{en:"Installs updates",es:"Instala 
+actualizaciones"}],answer:0}},{id:"t1-exit",track:1,icon:"08",minutes:6,xp:35,title:{en:"Close a session 
+cleanly",es:"Cerrar una sesi�n bien"},subtitle:{en:"exit vs killing the window",es:"exit vs matar la 
+ventana"},what:{en:"exit (or logout) ends the shell session cleanly. Prefer it over force-closing when connected over 
+SSH.",es:"exit (o logout) termina la sesi�n del shell limpiamente. Prefi�relo a forzar cierre en SSH."},why:{en:"Clean 
+exits avoid hung remote sessions and half-written configs.",es:"Salidas limpias evitan sesiones remotas colgadas y 
+configs a medias."},where:{en:"All shells. SSH sessions especially benefit from exit.",es:"Todos los shells. Las 
+sesiones SSH se benefician especialmente de exit."},platforms:{windows:{en:"exit works in PowerShell and 
+cmd.",es:"exit funciona en PowerShell y cmd."},linux:{en:"exit or Ctrl+D (EOF) often ends the shell.",es:"exit o 
+Ctrl+D (EOF) suelen terminar el shell."},termux:{en:"exit leaves the session; swipe away the app is 
+different.",es:"exit sale de la sesi�n; deslizar la app es otra cosa."}},breakdown:[{part:"exit",meaning:{en:"end this 
+shell session",es:"terminar esta sesi�n de shell"}}],example:"exit",expectedOutput:"(session 
+closed)",mistakes:[{en:"Typing exit inside a nested program (like less) - leave that program first.",es:"Escribir exit 
+dentro de un programa anidado (como less) - sal de ese programa primero."}],practice:{prompt:{en:"End the simulated 
+session.",es:"Termina la sesi�n simulada."},accept:["exit","logout"],output:"(session closed)",hint:{en:"Type 
+exit",es:"Escribe exit"}},check:{question:{en:"Best way to leave an SSH shell?",es:"�Mejor forma de salir de un shell 
+SSH?"},choices:[{en:"Type exit",es:"Escribir exit"},{en:"Unplug the router",es:"Desconectar el router"},{en:"Delete 
+~/.ssh",es:"Borrar ~/.ssh"}],answer:0}}],Op=[{id:"t2-ls",track:2,icon:"01",minutes:10,xp:50,title:{en:"List directory 
+contents",es:"Listar el contenido"},subtitle:{en:"ls, dir, Get-ChildItem",es:"ls, dir, 
+Get-ChildItem"},what:{en:"Listing shows files and folders in the current directory so you can see what exists before 
+acting.",es:"Listar muestra archivos y carpetas del directorio actual para ver qu� existe antes de 
+actuar."},why:{en:"You cannot safely move, delete, or edit what you cannot see.",es:"No puedes mover, borrar o editar 
+con seguridad lo que no ves."},where:{en:"Linux/Termux: ls. Windows cmd: dir. PowerShell: Get-ChildItem (aliases ls, 
+dir, gci).",es:"Linux/Termux: ls. Windows cmd: dir. PowerShell: Get-ChildItem (alias ls, dir, 
+gci)."},platforms:{windows:{en:"dir and ls often both work in PowerShell.",es:"dir y ls suelen funcionar ambos en 
+PowerShell."},linux:{en:"ls -la shows hidden files and details.",es:"ls -la muestra ocultos y 
+detalles."},termux:{en:"Same as Linux ls.",es:"Igual que ls en Linux."}},breakdown:[{part:"ls",meaning:{en:"list 
+files",es:"listar archivos"}},{part:"-la",meaning:{en:"long format + almost all (includes hidden)",es:"formato largo + 
+casi todos (incluye ocultos)"}}],example:"ls",expectedOutput:"Documents  Downloads  Projects",mistakes:[{en:"Assuming 
+a missing name means the disk failed - often you are simply in the wrong folder.",es:"Asumir que un nombre ausente = 
+disco roto - a menudo solo est�s en la carpeta equivocada."}],practice:{prompt:{en:"List files in the current 
+folder.",es:"Lista archivos de la carpeta actual."},accept:["ls","ls -la","ls -l",{cmd:"dir",note:{en:"Windows-style 
+listing; same idea as ls.",es:"Listado estilo Windows; misma idea que ls."}},{cmd:"Get-ChildItem",note:{en:"PowerShell 
+native listing cmdlet.",es:"Cmdlet nativo de listado en PowerShell."}},{cmd:"gci",note:{en:"Short alias for 
+Get-ChildItem.",es:"Alias corto de Get-ChildItem."}}],output:"Documents  Downloads  Projects",hint:{en:"Try ls or 
+dir",es:"Prueba ls o dir"}},check:{question:{en:"ls and Get-ChildItem are.",es:"ls y Get-ChildItem 
+son."},choices:[{en:"Different names for listing contents",es:"Nombres distintos para listar contenido"},{en:"Ways to 
+format the disk",es:"Formas de formatear el disco"},{en:"Git commit tools",es:"Herramientas de commit de 
+Git"}],answer:0}},{id:"t2-cd",track:2,icon:"02",minutes:10,xp:55,title:{en:"Change directory",es:"Cambiar de 
+directorio"},subtitle:{en:"cd moves your working folder",es:"cd mueve tu carpeta de trabajo"},what:{en:"cd changes the 
+current working directory. Relative paths start from here; absolute paths start from a root.",es:"cd cambia el 
+directorio de trabajo. Las rutas relativas parten de aqu�; las absolutas desde una ra�z."},why:{en:"Almost every file 
+command is relative to where you are.",es:"Casi todo comando de archivos es relativo a d�nde est�s."},where:{en:"cd 
+exists on Windows, Linux, and Termux (behavior differs with drive letters vs /).",es:"cd existe en Windows, Linux y 
+Termux (cambia con letras de unidad vs /)."},platforms:{windows:{en:"cd Documents or Set-Location Documents. Drive 
+letters: cd D:\\",es:"cd Documents o Set-Location Documents. Letras: cd D:\\"},linux:{en:"cd ~/Projects - ~ is 
+home.",es:"cd ~/Projects - ~ es el home."},termux:{en:"cd storage/shared after termux-setup-storage (when 
+configured).",es:"cd storage/shared tras termux-setup-storage (si est� 
+configurado)."}},breakdown:[{part:"cd",meaning:{en:"change directory",es:"cambiar 
+directorio"}},{part:"Projects",meaning:{en:"destination folder name",es:"nombre de la carpeta destino"}}],example:"cd 
+Projects",expectedOutput:"(now in /home/justin/Projects)",mistakes:[{en:'Forgetting quotes when a folder name has 
+spaces: cd "My Stuff".',es:'Olvidar comillas si el nombre tiene espacios: cd "My 
+Stuff".'}],practice:{prompt:{en:"Enter the Projects folder.",es:"Entra a la carpeta Projects."},accept:["cd 
+Projects","cd ./Projects",{cmd:"Set-Location Projects",note:{en:"PowerShell form of cd.",es:"Forma PowerShell de 
+cd."}}],output:"(now in /home/justin/Projects)",hint:{en:"cd Projects",es:"cd Projects"}},check:{question:{en:"After 
+cd, relative commands run.",es:"Despu�s de cd, los comandos relativos corren."},choices:[{en:"In the new current 
+folder",es:"En la nueva carpeta actual"},{en:"Always at disk root only",es:"Siempre solo en la ra�z del 
+disco"},{en:"On another computer automatically",es:"En otra computadora 
+autom�ticamente"}],answer:0}},{id:"t2-cd-up",track:2,icon:"03",minutes:8,xp:45,title:{en:"Go up one level",es:"Subir 
+un nivel"},subtitle:{en:"cd .. parent directory",es:"cd .. directorio padre"},what:{en:".. means the parent folder. cd 
+.. moves up one level.",es:".. significa la carpeta padre. cd .. sube un nivel."},why:{en:"You often need to back out 
+after entering a deep path.",es:"A menudo necesitas salir tras entrar a una ruta profunda."},where:{en:"Same idea on 
+Windows, Linux, and Termux.",es:"Misma idea en Windows, Linux y Termux."},platforms:{windows:{en:"cd .. works in 
+PowerShell and cmd.",es:"cd .. funciona en PowerShell y cmd."},linux:{en:"cd .. is universal in bash.",es:"cd .. es 
+universal en bash."},termux:{en:"Same as Linux.",es:"Igual que Linux."}},breakdown:[{part:"cd",meaning:{en:"change 
+directory",es:"cambiar directorio"}},{part:"..",meaning:{en:"parent directory",es:"directorio padre"}}],example:"cd 
+..",expectedOutput:"(now in /home/justin)",mistakes:[{en:"Confusing .. (parent) with . (current).",es:"Confundir .. 
+(padre) con . (actual)."}],practice:{prompt:{en:"Move up one directory.",es:"Sube un directorio."},accept:["cd ..","cd 
+../"],output:"(now in /home/justin)",hint:{en:"cd ..",es:"cd .."}},check:{question:{en:".. refers to.",es:".. se 
+refiere a."},choices:[{en:"The parent folder",es:"La carpeta padre"},{en:"A hidden virus",es:"Un virus 
+oculto"},{en:"Your desktop wallpaper",es:"El fondo de 
+escritorio"}],answer:0}},{id:"t2-home",track:2,icon:"04",minutes:8,xp:45,title:{en:"Jump to your home folder",es:"Ir a 
+tu carpeta home"},subtitle:{en:"The ~ mark and cd ~",es:"La marca ~ y cd ~"},what:{en:'Your home folder is your 
+personal starting place. The ~ mark is a short way to say "home" on many Linux-style windows (and often in PowerShell 
+too). Open Symbol Index for ~ anytime.',es:'Tu carpeta home es tu punto de partida personal. La marca ~ es un atajo 
+para decir "home" en muchas ventanas estilo Linux (y a menudo en PowerShell tambi�n). Abre el Indice de s�mbolos para 
+~ cuando quieras.'},why:{en:"Your projects and settings often live under home. Knowing ~ keeps you from getting 
+lost.",es:"Tus proyectos y ajustes suelen vivir bajo home. Saber ~ evita que te 
+pierdas."},where:{en:"Linux/Termux/WSL: ~. PowerShell: $HOME or ~. Windows user profile is similar to 
+home.",es:"Linux/Termux/WSL: ~. PowerShell: $HOME o ~. El perfil de Windows es similar al 
+home."},platforms:{windows:{en:"cd ~ or cd $HOME in PowerShell; often C:\\Users\\Justin.",es:"cd ~ o cd $HOME en 
+PowerShell; a menudo C:\\Users\\Justin."},linux:{en:"cd ~ or just cd with no args.",es:"cd ~ o solo cd sin 
+argumentos."},termux:{en:"~ is Termux home, not Android shared storage by default.",es:"~ es el home de Termux, no el 
+almacenamiento compartido de Android por defecto."}},breakdown:[{part:"cd",meaning:{en:"change directory",es:"cambiar 
+directorio"}},{part:"~",meaning:{en:"home directory shortcut",es:"atajo al directorio home"}}],example:"cd 
+~",expectedOutput:"(now in /home/justin)",mistakes:[{en:"Assuming Termux ~ equals phone Downloads - it does not until 
+storage is set up.",es:"Asumir que ~ de Termux es Descargas del tel�fono - no, hasta configurar 
+almacenamiento."}],practice:{prompt:{en:"Go to your home directory.",es:"Ve a tu directorio home."},accept:["cd 
+~","cd","cd $HOME",{cmd:"Set-Location $HOME",note:{en:"PowerShell home jump.",es:"Salto a home en 
+PowerShell."}}],output:"(now in /home/justin)",hint:{en:"cd ~",es:"cd ~"}},check:{question:{en:"~ usually 
+means.",es:"~ suele significar."},choices:[{en:"Home directory",es:"Directorio home"},{en:"Root of another 
+PC",es:"Ra�z de otra PC"},{en:"Recycle 
+Bin",es:"Papelera"}],answer:0}},{id:"t2-absolute",track:2,icon:"05",minutes:10,xp:55,title:{en:"Full paths (from the 
+start)",es:"Rutas completas (desde el inicio)"},subtitle:{en:"Start from the top of the drive",es:"Empezar desde 
+arriba del disco"},what:{en:'A full path names a place from the top of the drive (C:\\. or /.), not from the folder 
+you are standing in. Pros say "absolute path."',es:'Una ruta completa nombra un lugar desde arriba del disco (C:\\. o 
+/.), no desde la carpeta donde est�s. Los pros dicen "ruta absoluta."'},why:{en:"Scripts and shortcuts need absolute 
+paths so they work no matter where you started.",es:"Scripts y atajos necesitan rutas absolutas para funcionar sin 
+importar d�nde empezaste."},where:{en:"Windows: C:\\Users\\Justin\\file.txt. Linux/Termux: 
+/home/justin/file.txt.",es:"Windows: C:\\Users\\Justin\\file.txt. Linux/Termux: 
+/home/justin/file.txt."},platforms:{windows:{en:"Drive letter + backslashes are common; PowerShell also accepts 
+/.",es:"Letra de unidad + barras invertidas son comunes; PowerShell tambi�n acepta /."},linux:{en:"Paths start with 
+/.",es:"Las rutas empiezan con /."},termux:{en:"Still Unix-style / paths inside Termux.",es:"Siguen siendo rutas 
+estilo Unix con / en Termux."}},breakdown:[{part:"cd",meaning:{en:"change directory",es:"cambiar 
+directorio"}},{part:"/home/justin/Documents",meaning:{en:"absolute destination",es:"destino absoluto"}}],example:"cd 
+/home/justin/Documents",expectedOutput:"(now in /home/justin/Documents)",mistakes:[{en:"Mixing Windows backslashes 
+into Linux paths casually.",es:"Mezclar barras invertidas de Windows en rutas Linux a la 
+ligera."}],practice:{prompt:{en:"cd to /home/justin/Documents using an absolute path.",es:"Haz cd a 
+/home/justin/Documents con ruta absoluta."},accept:["cd /home/justin/Documents","cd 
+/home/justin/Documents/"],output:"(now in /home/justin/Documents)",hint:{en:"Start with /home/...",es:"Empieza con 
+/home/..."}},check:{question:{en:"Absolute paths.",es:"Las rutas absolutas."},choices:[{en:"Do not depend on your 
+current folder",es:"No dependen de tu carpeta actual"},{en:"Only work offline",es:"Solo funcionan sin 
+internet"},{en:"Always delete files",es:"Siempre borran 
+archivos"}],answer:0}},{id:"t2-spaces",track:2,icon:"06",minutes:8,xp:50,title:{en:"Paths with spaces",es:"Rutas con 
+espacios"},subtitle:{en:"Quote the name",es:"Pon comillas al nombre"},what:{en:"Spaces split your words apart. Put 
+quotes around folder names with spaces so the computer treats them as one name.",es:"Los espacios parten tus palabras. 
+Pon comillas alrededor de nombres con espacios para que la computadora los trate como un solo 
+nombre."},why:{en:"Unquoted spaces cause "too many arguments" or "not found" errors.",es:"Espacios sin comillas causan 
+errores de "demasiados argumentos" o "no encontrado"."},where:{en:"All shells. PowerShell also allows escaping 
+differently, but quotes are clearest.",es:"Todos los shells. PowerShell permite otros escapes, pero las comillas son 
+m�s claras."},platforms:{windows:{en:'cd "My Documents" is the reliable habit.',es:'cd "My Documents" es el h�bito 
+fiable.'},linux:{en:"Same quoting rules.",es:"Misma regla de comillas."},termux:{en:"Same quoting rules.",es:"Misma 
+regla de comillas."}},breakdown:[{part:"cd",meaning:{en:"change directory",es:"cambiar directorio"}},{part:'"My 
+Notes"',meaning:{en:"one path argument with a space",es:"un argumento de ruta con espacio"}}],example:'cd "My 
+Notes"',expectedOutput:"(now in /home/justin/My Notes)",mistakes:[{en:"cd My Notes - shell sees two arguments: My and 
+Notes.",es:"cd My Notes - el shell ve dos argumentos: My y Notes."}],practice:{prompt:{en:"Enter the folder My Notes 
+(with a space).",es:"Entra a la carpeta My Notes (con espacio)."},accept:['cd "My Notes"',"cd 'My 
+Notes'"],output:"(now in /home/justin/My Notes)",hint:{en:"Use quotes around My Notes",es:"Usa comillas alrededor de 
+My Notes"}},check:{question:{en:"Why quote My Notes?",es:"�Por qu� poner comillas a My Notes?"},choices:[{en:"So the 
+space stays inside one path",es:"Para que el espacio quede dentro de una sola ruta"},{en:"To make it 
+uppercase",es:"Para ponerlo en may�sculas"},{en:"To delete it",es:"Para 
+borrarlo"}],answer:0}}],Rp=[{id:"t3-mkdir",track:3,icon:"01",minutes:10,xp:55,title:{en:"Create a folder",es:"Crear 
+una carpeta"},subtitle:{en:"mkdir projects",es:"mkdir projects"},what:{en:"mkdir creates a new directory. projects is 
+the new folder name. It is created inside your current working directory unless you give an absolute path.",es:"mkdir 
+crea un directorio nuevo. projects es el nombre. Se crea dentro del directorio actual salvo que des una ruta 
+absoluta."},why:{en:"Organized folders keep projects, backups, and scripts from mixing.",es:"Carpetas organizadas 
+evitan mezclar proyectos, respaldos y scripts."},where:{en:"mkdir on Linux/Termux/PowerShell. cmd also has mkdir / 
+md.",es:"mkdir en Linux/Termux/PowerShell. cmd tambi�n tiene mkdir / md."},platforms:{windows:{en:"mkdir projects or 
+New-Item -ItemType Directory projects.",es:"mkdir projects o New-Item -ItemType Directory projects."},linux:{en:"mkdir 
+projects. Use mkdir -p a/b/c to create parents.",es:"mkdir projects. Usa mkdir -p a/b/c para crear 
+padres."},termux:{en:"Same as Linux mkdir.",es:"Igual que mkdir en 
+Linux."}},breakdown:[{part:"mkdir",meaning:{en:"make directory",es:"crear 
+directorio"}},{part:"projects",meaning:{en:"new folder name",es:"nombre de la carpeta nueva"}}],example:"mkdir 
+projects",expectedOutput:"Directory created: projects",mistakes:[{en:"If the folder already exists, many shells error 
+- that is normal, not a broken disk.",es:"Si la carpeta ya existe, muchos shells dan error - es normal, no un disco 
+roto."},{en:"Creating folders in the wrong place because you skipped pwd.",es:"Crear carpetas en el lugar equivocado 
+por saltarte pwd."}],practice:{prompt:{en:"Create a folder named projects.",es:"Crea una carpeta llamada 
+projects."},accept:["mkdir projects",{cmd:"md projects",note:{en:"cmd shorthand for mkdir.",es:"Abreviatura de mkdir 
+en cmd."}},{cmd:"New-Item -ItemType Directory projects",note:{en:"Verbose PowerShell form.",es:"Forma verbosa de 
+PowerShell."}}],output:"Directory created: projects",hint:{en:"mkdir projects",es:"mkdir 
+projects"}},check:{question:{en:"Where is projects created by default?",es:"�D�nde se crea projects por 
+defecto?"},choices:[{en:"Inside the current working directory",es:"Dentro del directorio de trabajo 
+actual"},{en:"Always on another PC",es:"Siempre en otra PC"},{en:"Inside the Recycle Bin",es:"Dentro de la 
+Papelera"}],answer:0}},{id:"t3-touch",track:3,icon:"02",minutes:8,xp:45,title:{en:"Create an empty file",es:"Crear un 
+archivo vac�o"},subtitle:{en:"touch notes.txt",es:"touch notes.txt"},what:{en:"touch creates an empty file (or updates 
+timestamps). On Windows PowerShell you often use New-Item.",es:"touch crea un archivo vac�o (o actualiza marcas de 
+tiempo). En PowerShell de Windows suele usarse New-Item."},why:{en:"Placeholders and starter files are how projects 
+begin.",es:"Los archivos iniciales son c�mo empiezan los proyectos."},where:{en:"Linux/Termux: touch. PowerShell: 
+New-Item file.txt. cmd: type nul > file.txt.",es:"Linux/Termux: touch. PowerShell: New-Item file.txt. cmd: type nul > 
+file.txt."},platforms:{windows:{en:"New-Item notes.txt is the PowerShell-native approach.",es:"New-Item notes.txt es 
+el enfoque nativo de PowerShell."},linux:{en:"touch notes.txt",es:"touch notes.txt"},termux:{en:"touch 
+notes.txt",es:"touch notes.txt"}},breakdown:[{part:"touch",meaning:{en:"create/update a file",es:"crear/actualizar un 
+archivo"}},{part:"notes.txt",meaning:{en:"filename including extension",es:"nombre de archivo con 
+extensi�n"}}],example:"touch notes.txt",expectedOutput:"Created file: notes.txt",mistakes:[{en:"Overwriting content - 
+touch on an existing file usually keeps content but updates time.",es:"Sobrescribir contenido - touch en un archivo 
+existente suele conservar contenido y actualizar la hora."}],practice:{prompt:{en:"Create notes.txt.",es:"Crea 
+notes.txt."},accept:["touch notes.txt",{cmd:"New-Item notes.txt",note:{en:"PowerShell file creation.",es:"Creaci�n de 
+archivo en PowerShell."}},{cmd:"ni notes.txt",note:{en:"Alias for New-Item.",es:"Alias de 
+New-Item."}}],output:"Created file: notes.txt",hint:{en:"touch notes.txt",es:"touch 
+notes.txt"}},check:{question:{en:"touch notes.txt primarily.",es:"touch notes.txt 
+principalmente."},choices:[{en:"Creates an empty notes.txt (or updates its time)",es:"Crea notes.txt vac�o (o 
+actualiza su hora)"},{en:"Formats USB drives",es:"Formatea unidades USB"},{en:"Sends email",es:"Env�a 
+correo"}],answer:0}},{id:"t3-cp",track:3,icon:"03",minutes:10,xp:55,title:{en:"Copy a file",es:"Copiar un 
+archivo"},subtitle:{en:"cp / copy / Copy-Item",es:"cp / copy / Copy-Item"},what:{en:"Copying duplicates a file to a 
+new location while leaving the original.",es:"Copiar duplica un archivo en una nueva ubicaci�n y deja el 
+original."},why:{en:"Backups and experiments start with copies - not editing the only original.",es:"Respaldos y 
+experimentos empiezan con copias - no editando el �nico original."},where:{en:"Linux/Termux: cp. Windows cmd: copy. 
+PowerShell: Copy-Item (alias cp, copy).",es:"Linux/Termux: cp. Windows cmd: copy. PowerShell: Copy-Item (alias cp, 
+copy)."},platforms:{windows:{en:"Copy-Item notes.txt projects\\ or copy notes.txt projects\\",es:"Copy-Item notes.txt 
+projects\\ o copy notes.txt projects\\"},linux:{en:"cp notes.txt projects/",es:"cp notes.txt 
+projects/"},termux:{en:"cp notes.txt projects/",es:"cp notes.txt 
+projects/"}},breakdown:[{part:"cp",meaning:{en:"copy",es:"copiar"}},{part:"notes.txt",meaning:{en:"source 
+file",es:"archivo origen"}},{part:"projects/",meaning:{en:"destination folder",es:"carpeta destino"}}],example:"cp 
+notes.txt projects/",expectedOutput:"Copied notes.txt  projects/notes.txt",mistakes:[{en:"Swapping source and 
+destination.",es:"Intercambiar origen y destino."}],practice:{prompt:{en:"Copy notes.txt into the projects 
+folder.",es:"Copia notes.txt dentro de la carpeta projects."},accept:["cp notes.txt projects/","cp notes.txt 
+projects/notes.txt",{cmd:"copy notes.txt projects\\",note:{en:"cmd-style copy.",es:"Copia estilo 
+cmd."}},{cmd:"Copy-Item notes.txt projects\\",note:{en:"PowerShell Copy-Item.",es:"Copy-Item de 
+PowerShell."}}],output:"Copied notes.txt  projects/notes.txt",hint:{en:"cp notes.txt projects/",es:"cp notes.txt 
+projects/"}},check:{question:{en:"After a successful copy.",es:"Tras una copia exitosa."},choices:[{en:"The original 
+still exists",es:"El original sigue existiendo"},{en:"The original is always deleted",es:"El original siempre se 
+borra"},{en:"The disk is reformatted",es:"El disco se 
+reformatea"}],answer:0}},{id:"t3-mv",track:3,icon:"04",minutes:10,xp:55,title:{en:"Move or rename",es:"Mover o 
+renombrar"},subtitle:{en:"mv does both jobs",es:"mv hace ambos trabajos"},what:{en:"mv moves a file to another folder 
+or renames it in place. Windows uses move / Rename-Item.",es:"mv mueve un archivo a otra carpeta o lo renombra. 
+Windows usa move / Rename-Item."},why:{en:"Organization without leaving duplicate clutter.",es:"Organizar sin dejar 
+duplicados innecesarios."},where:{en:"Linux/Termux: mv. Windows: move, ren, Rename-Item, Move-Item.",es:"Linux/Termux: 
+mv. Windows: move, ren, Rename-Item, Move-Item."},platforms:{windows:{en:"Move-Item a.txt b.txt renames; Move-Item 
+a.txt folder\\ moves.",es:"Move-Item a.txt b.txt renombra; Move-Item a.txt folder\\ mueve."},linux:{en:"mv old.txt 
+new.txt or mv file.txt folder/",es:"mv old.txt new.txt o mv file.txt folder/"},termux:{en:"Same as Linux 
+mv.",es:"Igual que mv en Linux."}},breakdown:[{part:"mv",meaning:{en:"move/rename",es:"mover/renombrar"}},{part:"draft.
+txt",meaning:{en:"source",es:"origen"}},{part:"final.txt",meaning:{en:"new name",es:"nombre nuevo"}}],example:"mv 
+draft.txt final.txt",expectedOutput:"Renamed draft.txt  final.txt",mistakes:[{en:"Overwriting an existing destination 
+without noticing.",es:"Sobrescribir un destino existente sin notarlo."}],practice:{prompt:{en:"Rename draft.txt to 
+final.txt.",es:"Renombra draft.txt a final.txt."},accept:["mv draft.txt final.txt",{cmd:"ren draft.txt 
+final.txt",note:{en:"cmd rename.",es:"Renombrar en cmd."}},{cmd:"Rename-Item draft.txt final.txt",note:{en:"PowerShell 
+rename.",es:"Renombrar en PowerShell."}}],output:"Renamed draft.txt  final.txt",hint:{en:"mv draft.txt 
+final.txt",es:"mv draft.txt final.txt"}},check:{question:{en:"mv can.",es:"mv puede."},choices:[{en:"Rename or 
+relocate a file",es:"Renombrar o reubicar un archivo"},{en:"Only print the weather",es:"Solo imprimir el 
+clima"},{en:"Only install games",es:"Solo instalar 
+juegos"}],answer:0}},{id:"t3-rm-safe",track:3,icon:"05",minutes:12,xp:70,title:{en:"Delete carefully",es:"Borrar con 
+cuidado"},subtitle:{en:"rm / del - confirm first",es:"rm / del - confirma primero"},what:{en:"Deletion removes a file 
+from the working tree. Many terminal deletes skip the Recycle Bin.",es:"Borrar quita un archivo del �rbol de trabajo. 
+Muchos borrados de terminal no pasan por la Papelera."},why:{en:"Terminal Forge teaches safe habits: list, confirm 
+name, then delete - especially before -r / -rf.",es:"Terminal Forge ense�a h�bitos seguros: listar, confirmar nombre y 
+luego borrar - sobre todo antes de -r / -rf."},where:{en:"Linux/Termux: rm. Windows: del / Remove-Item. Avoid rm -rf 
+until you understand it (sim only here).",es:"Linux/Termux: rm. Windows: del / Remove-Item. Evita rm -rf hasta 
+entenderlo (aqu� solo sim)."},platforms:{windows:{en:"Remove-Item old.txt or del old.txt. -Recurse is powerful - 
+respect it.",es:"Remove-Item old.txt o del old.txt. -Recurse es poderoso - resp�talo."},linux:{en:"rm old.txt. Never 
+practice rm -rf / on a real machine.",es:"rm old.txt. Nunca practiques rm -rf / en una m�quina 
+real."},termux:{en:"Same danger model as Linux. Simulation only in this app.",es:"Mismo modelo de peligro que Linux. 
+Solo simulaci�n en esta app."}},breakdown:[{part:"rm",meaning:{en:"remove file",es:"eliminar 
+archivo"}},{part:"old.txt",meaning:{en:"target name - double-check it",es:"nombre objetivo - verif�calo dos 
+veces"}}],example:"rm old.txt",expectedOutput:"Removed: old.txt",mistakes:[{en:"Using wildcards (* ) 
+carelessly.",es:"Usar comodines (*) sin cuidado."},{en:"Assuming deletes are undoable like the Desktop Recycle 
+Bin.",es:"Asumir que el borrado se deshace como la Papelera del Escritorio."}],practice:{prompt:{en:"Delete old.txt in 
+the simulation (after you would have listed and confirmed in real life).",es:"Borra old.txt en la simulaci�n (tras 
+listar y confirmar en la vida real)."},accept:["rm old.txt",{cmd:"del old.txt",note:{en:"cmd delete.",es:"Borrado en 
+cmd."}},{cmd:"Remove-Item old.txt",note:{en:"PowerShell delete.",es:"Borrado en PowerShell."}}],output:"Removed: 
+old.txt",hint:{en:"rm old.txt",es:"rm old.txt"}},check:{question:{en:"Before rm/del you should.",es:"Antes de rm/del 
+debes."},choices:[{en:"Confirm the exact name and location",es:"Confirmar el nombre y la ubicaci�n exactos"},{en:"Add 
+-rf to every command",es:"A�adir -rf a cada comando"},{en:"Disable all backups forever",es:"Desactivar todos los 
+respaldos para siempre"}],answer:0}},{id:"t3-confirm-ls",track:3,icon:"06",minutes:8,xp:45,title:{en:"Verify after 
+changes",es:"Verificar despu�s de cambios"},subtitle:{en:"List again to confirm",es:"Lista de nuevo para 
+confirmar"},what:{en:"After mkdir/cp/mv/rm, list the directory again. Verification is part of the skill - not optional 
+polish.",es:"Tras mkdir/cp/mv/rm, lista el directorio otra vez. Verificar es parte de la habilidad - no un 
+adorno."},why:{en:"Silent failures and wrong folders are caught by verification.",es:"Los fallos silenciosos y 
+carpetas equivocadas se atrapan verificando."},where:{en:"Use ls / dir / Get-ChildItem after every meaningful 
+change.",es:"Usa ls / dir / Get-ChildItem tras cada cambio importante."},platforms:{windows:{en:"dir or 
+Get-ChildItem",es:"dir o Get-ChildItem"},linux:{en:"ls -la",es:"ls -la"},termux:{en:"ls -la",es:"ls 
+-la"}},breakdown:[{part:"ls",meaning:{en:"re-check what exists now",es:"volver a comprobar qu� 
+existe"}}],example:"ls",expectedOutput:"Documents  Downloads  Projects  notes.txt",mistakes:[{en:"Trusting a command 
+succeeded because it printed nothing - always verify.",es:"Confiar en que un comando funcion� porque no imprimi� nada 
+- siempre verifica."}],practice:{prompt:{en:"List the folder to verify your work.",es:"Lista la carpeta para verificar 
+tu trabajo."},accept:["ls","ls -la","dir","Get-ChildItem","gci"],output:"Documents  Downloads  Projects  
+notes.txt",hint:{en:"ls",es:"ls"}},check:{question:{en:"Best habit after file changes?",es:"�Mejor h�bito tras cambios 
+de archivos?"},choices:[{en:"List and confirm the result",es:"Listar y confirmar el resultado"},{en:"Reboot 
+immediately",es:"Reiniciar de inmediato"},{en:"Ignore all errors",es:"Ignorar todos los 
+errores"}],answer:0}}],ft=[{id:1,icon:"01",title:{en:"Terminal Foundations",es:"Fundamentos de 
+terminal"},desc:{en:"What this window is, how to read it, get help, and stay safe.",es:"Qu� es esta ventana, c�mo 
+leerla, pedir ayuda y estar seguro."}},{id:2,icon:"02",title:{en:"Moving around",es:"Moverse"},desc:{en:"Find folders, 
+jump around, and know where you are.",es:"Encuentra carpetas, salta entre ellas y sabe d�nde 
+est�s."}},{id:3,icon:"03",title:{en:"Files & folders",es:"Archivos y carpetas"},desc:{en:"Create, copy, move, and 
+clean up without fear.",es:"Crea, copia, mueve y ordena sin miedo."}}],ht={en:{tag:"For vibe coders and anyone 
+entering tech - learn how real products get built, from day one to confident.",progress:"Overall 
+progress",complete:"Lessons completed",safe:"Safe practice only. Nothing here changes your real computer or 
+phone.",training:"English � Spanish � beginner  confident",headline:"See the machine. Drive it safely.",sub:"Plain 
+words first. Real skill next. Industry jargon only when you are ready.",paths:"Learning tracks",lab:"Practice 
+box",reset:"Reset",run:"Run",done:"Mark complete",lessons:"lessons",correct:"Correct.",altOk:"That works too - 
+different name, same job.",try:"Not quite yet.",completed:"Lesson completed.",welcome:"Welcome to Terminal 
+Forge",welcomeSub:"Built for people who ship ideas with AI help and want to understand the real command line 
+underneath - and for anyone starting a tech path. English or Spanish. Practice stays on this 
+device.",namePrompt:"What's your name? (optional)",namePlaceholder:"Your name",choose:"Choose your learning 
+language",start:"Start learning",noAccount:"No account � Progress stays on this device",target:"Practice 
+goal",forgeBy:"Created by ForgeFront Systems",what:"What it does",why:"Why it matters",where:"Where it 
+works",platforms:"On Windows, Linux, and phone (Termux)",windows:"Windows",linux:"Linux / WSL",termux:"Termux 
+(Android)",breakdown:"Break it into pieces",example:"Safe example",expected:"What you should see",mistakes:"Easy 
+mistakes",practice:"Try it",check:"Quick check",hint:"Hint",next:"Next 
+lesson",teach:"Lesson",challenge:"Challenge",reveal:"Show goal",hide:"Hide 
+goal",modeLessons:"Lessons",modeSymbols:"Symbol index",defsLabel:"Definition help",defsFull:"Full help - teach 
+me",defsLight:"Short hints",defsOff:"No definition popups",termOpenIndex:"Open full card in Symbol 
+Index",termWhyLabel:"Why you care",openSymbols:"Lost on a mark? Open Symbol index",openSymbolsHint:"$, ~, |, >, *, 
+quotes - plain words first. Industry names later.",symbolsTitle:"Symbol index",symbolsSub:"Every weird mark ($ ~ | > 
+*) explained in plain words. Start here anytime you feel lost.",symbolsSearch:"Search a mark or word.",symbolsWhy:"Why 
+you care",symbolsExample:"Example",symbolsWatch:"Watch out",symbolsAlso:"What pros call it 
+(later)",symbolsLevel:"Level",symbolsEmpty:"No matches. Try $, ~, pipe, or quotes.",symbolsCount:"marks 
+explained",quickTitle:"First 5 minutes",quickSub:"One clean path to confidence.",quickStart:"Start quick 
+path",quickContinue:"Continue quick path",quickDone:"Quick path complete",quickStep:"Step",quickSafety:"Safety rule: 
+before delete, list first, confirm name, then delete.",levelsTitle:"Earned 
+levels",levelLocked:"Locked",levelEarned:"Earned"},es:{tag:"Para vibe coders y quien entra a la tech - entiende c�mo 
+se construyen productos reales, de cero a con confianza.",progress:"Progreso general",complete:"Lecciones 
+completadas",safe:"Solo pr�ctica segura. Nada aqu� cambia tu computadora o tel�fono real.",training:"Ingl�s � Espa�ol 
+� principiante  con confianza",headline:"Mira la m�quina. Conducela con cuidado.",sub:"Palabras claras primero. 
+Habilidad real despu�s. Jerga de la industria solo cuando est�s listo.",paths:"Rutas de aprendizaje",lab:"Caja de 
+pr�ctica",reset:"Restablecer",run:"Ejecutar",done:"Marcar 
+completada",lessons:"lecciones",correct:"Correcto.",altOk:"Tambi�n vale - otro nombre, mismo trabajo.",try:"Todav�a 
+no.",completed:"Lecci�n completada.",welcome:"Bienvenido a Terminal Forge",welcomeSub:"Hecho para quienes crean con 
+ayuda de IA y quieren entender la l�nea de comandos real - y para quien empieza en tech. Ingl�s o espa�ol. La pr�ctica 
+queda en este dispositivo.",namePrompt:"�C�mo te llamas? (opcional)",namePlaceholder:"Tu nombre",choose:"Elige tu 
+idioma de aprendizaje",start:"Empezar a aprender",noAccount:"Sin cuenta � El progreso queda en este 
+dispositivo",target:"Objetivo de pr�ctica",forgeBy:"Creado por ForgeFront Systems",what:"Qu� hace",why:"Por qu� 
+importa",where:"D�nde funciona",platforms:"En Windows, Linux y tel�fono (Termux)",windows:"Windows",linux:"Linux / 
+WSL",termux:"Termux (Android)",breakdown:"R�mpelo en piezas",example:"Ejemplo seguro",expected:"Qu� deber�as 
+ver",mistakes:"Errores f�ciles",practice:"Pru�balo",check:"Comprobaci�n r�pida",hint:"Pista",next:"Siguiente 
+lecci�n",teach:"Lecci�n",challenge:"Desaf�o",reveal:"Mostrar objetivo",hide:"Ocultar 
+objetivo",modeLessons:"Lecciones",modeSymbols:"Indice de s�mbolos",defsLabel:"Ayuda de definiciones",defsFull:"Ayuda 
+completa - ens��ame",defsLight:"Pistas cortas",defsOff:"Sin ventanas de definici�n",termOpenIndex:"Abrir ficha 
+completa en el Indice",termWhyLabel:"Por qu� te importa",openSymbols:"�Marca rara? Abre el Indice de 
+s�mbolos",openSymbolsHint:"$, ~, |, >, *, comillas - palabras claras primero. Nombres de la industria 
+despu�s.",symbolsTitle:"Indice de s�mbolos",symbolsSub:"Cada marca rara ($ ~ | > *) explicada con palabras claras. Ven 
+aqu� cuando te sientas perdido.",symbolsSearch:"Busca una marca o palabra.",symbolsWhy:"Por qu� te 
+importa",symbolsExample:"Ejemplo",symbolsWatch:"Cuidado",symbolsAlso:"C�mo lo llaman los pros 
+(despu�s)",symbolsLevel:"Nivel",symbolsEmpty:"Sin coincidencias. Prueba $, ~, pipe o comillas.",symbolsCount:"marcas 
+explicadas",quickTitle:"Primeros 5 minutos",quickSub:"Una ruta limpia para ganar confianza.",quickStart:"Iniciar ruta 
+r�pida",quickContinue:"Continuar ruta r�pida",quickDone:"Ruta r�pida completada",quickStep:"Paso",quickSafety:"Regla 
+de seguridad: antes de borrar, lista, confirma nombre y luego borra.",levelsTitle:"Niveles 
+ganados",levelLocked:"Bloqueado",levelEarned:"Ganado"}},pn=[...Mp,...Op,...Rp];function Gr(e){return 
+pn.filter(t=>t.track===e)}function Dp(){return pn}const Gc="terminal-forge-state-v2";function Wp(){try{const 
+e=localStorage.getItem(Gc);if(!e)return null;const 
+t=JSON.parse(e);return{lang:t.lang==="es"?"es":"en",completed:Array.isArray(t.completed)?t.completed.filter(n=>typeof 
+n=="string"):[],checks:Array.isArray(t.checks)?t.checks.filter(n=>typeof 
+n=="string"):[],onboarded:!!t.onboarded,userName:typeof t.userName=="string"?t.userName:"",mode:t.mode==="symbols"?"sym
+bols":"lessons",definitionMode:t.definitionMode==="light"||t.definitionMode==="off"?t.definitionMode:"full",trackId:Num
+ber.isInteger(t.trackId)?t.trackId:1,lessonId:typeof t.lessonId=="string"?t.lessonId:null}}catch{return null}}function 
+qp(e){try{localStorage.setItem(Gc,JSON.stringify({schemaVersion:1,...e}))}catch{}}function Cs(e){return 
+String(e||"").trim().replace(/\s+/g," ").replace(/^sudo\s+/i,"")}function Ap(e,t,n="en"){const 
+r=Cs(e);if(!r)return{ok:!1,exact:!1,matched:null,note:n==="en"?"Enter a command first.":"Escribe un comando 
+primero."};const o=(t||[]).map(s=>({raw:s.cmd||s,note:s.note||null}));for(const s of o){const a=Cs((typeof 
+s.raw=="string",s.raw));if(r===a){const l=Cs(o[0].raw)===r;let 
+i="";return!l&&s.note?i=s.note[n]||s.note.en||"":l||(i=n==="en"?`Accepted alternative to \`${o[0].raw}\`. Platforms 
+often ship more than one name for the same job.`:`Alternativa aceptada a \`${o[0].raw}\`. En distintas plataformas el 
+mismo trabajo puede tener otro 
+nombre.`),{ok:!0,exact:l,matched:a,note:i}}}return{ok:!1,exact:!1,matched:null,note:n==="en"?"Not quite. Compare your 
+command with the lesson target - spacing and spelling matter.":"Casi. Compara tu comando con el objetivo - importan 
+espacios y ortograf�a."}}const Fp=[{id:"all",title:{en:"All symbols",es:"Todos los 
+s�mbolos"}},{id:"prompt",title:{en:"The waiting line",es:"La l�nea que espera"}},{id:"path",title:{en:"Folders & 
+paths",es:"Carpetas y rutas"}},{id:"quotes",title:{en:"Quotes & grouping",es:"Comillas y 
+grupos"}},{id:"options",title:{en:"Switches (- and --)",es:"Opciones (- y --)"}},{id:"join",title:{en:"Joining 
+commands",es:"Unir comandos"}},{id:"wild",title:{en:"Match many names",es:"Coincidir con muchos 
+nombres"}},{id:"redirect",title:{en:"Send output somewhere",es:"Enviar la salida a otro 
+sitio"}},{id:"power",title:{en:"Stronger tools",es:"Herramientas m�s fuertes"}},{id:"words",title:{en:"Words you will 
+see",es:"Palabras que ver�s"}},{id:"danger",title:{en:"Handle with care",es:"Manejar con cuidado"}}],xn={start:{en:"Fun
+damentals",es:"Fundamentos"},growing:{en:"Applied",es:"Aplicado"},confident:{en:"Production",es:"Producci�n"}},nt=[{id:
+"wsl-linux-on-windows",symbol:"WSL",category:"power",level:"start",name:{en:"Linux tools on Windows",es:"Herramientas 
+Linux en Windows"},plain:{en:"WSL means Windows Subsystem for Linux - real Linux tools living inside Windows. You keep 
+your Windows desktop, and still run Linux-style commands when a tutorial expects them.",es:"WSL significa Subsistema 
+de Windows para Linux - herramientas Linux reales dentro de Windows. Mantienes tu escritorio Windows y a�n as� puedes 
+seguir tutoriales que esperan comandos estilo Linux."},why:{en:"A lot of learning material assumes Linux. WSL is how 
+Windows learners follow those steps without buying a second computer.",es:"Mucho material de aprendizaje asume Linux. 
+WSL es c�mo seguir esos pasos desde Windows sin otra computadora."},example:{en:"Open Windows Terminal, then choose 
+your Linux profile.",es:"Abre Windows Terminal y luego elige tu perfil de Linux."},alsoCalled:{en:"Full name: Windows 
+Subsystem for Linux (WSL).",es:"Nombre completo: Subsistema de Windows para Linux 
+(WSL)."}},{id:"shell-word",symbol:"shell",category:"prompt",level:"start",name:{en:"Command reader 
+program",es:"Programa que lee comandos"},plain:{en:"The small program behind the window that reads what you type and 
+decides what to run. You talk to the window; this program does the listening.",es:"El programa peque�o detr�s de la 
+ventana que lee lo que escribes y decide qu� ejecutar. T� hablas a la ventana; este programa escucha."},why:{en:"If 
+two windows "feel different," it is often because they use different command-reader programs.",es:"Si dos ventanas "se 
+sienten distintas," a menudo es porque usan distintos programas lectores de comandos."},example:{en:"PowerShell and 
+bash are both command-reader programs.",es:"PowerShell y bash son programas lectores de 
+comandos."},alsoCalled:{en:"Industry word: shell.",es:"Palabra de la industria: shell."}},{id:"prompt-word",symbol:"$ 
+>",category:"prompt",level:"start",name:{en:"Waiting line",es:"L�nea que espera"},plain:{en:"The line that shows it is 
+your turn to type - like a blinking "I'm listening." It often shows who you are and which folder you are in.",es:"La 
+l�nea que muestra que es tu turno de escribir - como un "te escucho" intermitente. Suele mostrar qui�n eres y en qu� 
+carpeta est�s."},why:{en:"Read it before you type. It saves you from running a command in the wrong place.",es:"L�ela 
+antes de escribir. Te evita ejecutar un comando en el lugar equivocado."},example:{en:`PowerShell:  PS 
+C:\\Users\\Justin>
+dist\assets\index-kTSx3bUz.js:49:WSL / Linux: justin@DESKTOP:~$`,es:`PowerShell:  PS C:\\Users\\Justin>
+dist\assets\index-kTSx3bUz.js:50:WSL / Linux: justin@DESKTOP:~$`},alsoCalled:{en:"Industry word: prompt.",es:"Palabra 
+de la industria: prompt."}},{id:"dollar-prompt",symbol:"$",category:"prompt",level:"start",name:{en:"Ready for your 
+command",es:"Listo para tu comando"},plain:{en:"When you see $ at the start of a line, the computer is waiting for you 
+to type. It is not part of the command you copy - leave it out when you type.",es:"Cuando ves $ al inicio de una 
+l�nea, la computadora espera que escribas. No forma parte del comando: no lo copies al escribir."},why:{en:"Tutorials 
+show $ so you know "this is what you type after." Beginners often paste the $ by mistake and get an error.",es:"Los 
+tutoriales muestran $ para decir "escribe despu�s de esto". Quien empieza a menudo pega el $ y obtiene un 
+error."},example:{en:`You see:  $ pwd
+dist\assets\index-kTSx3bUz.js:56:(va a tu carpeta personal)`},windows:{en:"In PowerShell, ~ usually works. Your home 
+is often like C:\\Users\\Justin.",es:"En PowerShell, ~ suele funcionar. Tu home suele ser como 
+C:\\Users\\Justin."},linux:{en:"On Linux / WSL / Termux, ~ is standard.",es:"En Linux / WSL / Termux, ~ es 
+est�ndar."}},{id:"dot",symbol:".",category:"path",level:"start",name:{en:"This folder (right here)",es:"Esta carpeta 
+(aqu� mismo)"},plain:{en:"A single . means "the folder I am in right now." It is a short way to point at the current 
+place.",es:"Un solo . significa "la carpeta en la que estoy ahora." Es una forma corta de se�alar el lugar 
+actual."},why:{en:"Useful when a command needs a path and you mean "here."",es:"Util cuando un comando necesita una 
+ruta y quieres decir "aqu�"."},example:{en:`ls .
+dist\assets\index-kTSx3bUz.js:62:(carpeta Documents bajo el home de Justin)`},windows:{en:"Windows often uses \\ 
+between folders (C:\\Users\\Justin). Many modern tools also accept /.",es:"Windows suele usar \\ entre carpetas 
+(C:\\Users\\Justin). Muchas herramientas modernas tambi�n aceptan 
+/."}},{id:"backslash",symbol:"\\",category:"path",level:"start",name:{en:"Windows path divider (also "escape" in some 
+tools)",es:"Divisor de ruta en Windows (tambi�n "escape" en algunas herramientas)"},plain:{en:"On Windows, \\ often 
+separates folders in a path. In some tools, \\ also means "the next character is special - treat it 
+carefully."",es:"En Windows, \\ suele separar carpetas en una ruta. En algunas herramientas, \\ tambi�n significa "el 
+siguiente car�cter es especial - tr�talo con cuidado"."},why:{en:"Copying a Linux path into Windows (or the reverse) 
+without fixing slashes is a classic beginner trip-up.",es:"Copiar una ruta de Linux a Windows (o al rev�s) sin 
+arreglar las barras es un tropiezo 
+cl�sico."},example:{en:"C:\\Users\\Justin\\Projects",es:"C:\\Users\\Justin\\Projects"},windows:{en:"Normal for File 
+Explorer-style paths.",es:"Normal en rutas estilo Explorador de archivos."},linux:{en:"Less common as a path divider; 
+more often an escape mark.",es:"Menos com�n como divisor de ruta; m�s como marca de 
+escape."}},{id:"space-in-path",symbol:'" "',category:"quotes",level:"start",name:{en:"Quotes keep a name with spaces 
+together",es:"Las comillas mantienen unido un nombre con espacios"},plain:{en:"The terminal splits words on spaces. If 
+a folder is called My Notes, wrap it in quotes so it stays one name.",es:"La terminal separa palabras por espacios. Si 
+una carpeta se llama My Notes, ponla entre comillas para que sea un solo nombre."},why:{en:"Without quotes, the 
+computer thinks you gave two names: My and Notes.",es:"Sin comillas, la computadora cree que diste dos nombres: My y 
+Notes."},example:{en:'cd "My Notes"',es:'cd "My 
+Notes"'}},{id:"double-quotes",symbol:'"..."',category:"quotes",level:"start",name:{en:"Double quotes",es:"Comillas 
+dobles"},plain:{en:"Double quotes group text. Inside them, some special marks (like $ for a saved value) can still be 
+filled in.",es:"Las comillas dobles agrupan texto. Dentro, algunas marcas especiales (como $ para un valor guardado) 
+a�n pueden rellenarse."},why:{en:"You need them for paths with spaces and for messages with spaces.",es:"Las necesitas 
+para rutas con espacios y mensajes con espacios."},example:{en:'echo "Hello from Terminal Forge"',es:'echo "Hola desde 
+Terminal Forge"'}},{id:"single-quotes",symbol:"'...'",category:"quotes",level:"growing",name:{en:"Single quotes (take 
+text exactly)",es:"Comillas simples (texto exacto)"},plain:{en:"Single quotes usually mean "use these characters 
+exactly as typed" - do not fill in special marks inside.",es:"Las comillas simples suelen significar "usa estos 
+caracteres tal cual" - no rellenes marcas especiales dentro."},why:{en:"Useful when you want a dollar sign or other 
+mark to stay literal.",es:"Util cuando quieres que un signo de d�lar u otra marca se quede 
+literal."},example:{en:"echo '$HOME stays as text'",es:"echo '$HOME se queda como 
+texto'"}},{id:"dash",symbol:"-",category:"options",level:"start",name:{en:"Short switch / option",es:"Opci�n 
+corta"},plain:{en:"A single dash before a letter turns on a setting for a command. Think of it as a light switch for 
+that tool.",es:"Un guion antes de una letra activa un ajuste del comando. Pi�nsalo como un interruptor de esa 
+herramienta."},why:{en:"Almost every real command has switches. Reading --help shows which ones exist.",es:"Casi todo 
+comando real tiene opciones. Leer --help muestra cu�les existen."},example:{en:`ls -l
+dist\assets\index-kTSx3bUz.js:66:(mostrar historial por pantallas - idea)`},alsoCalled:{en:"Industry word: 
+pipe.",es:"Palabra de la industria: pipe 
+(tuber�a)."}},{id:"and-and",symbol:"&&",category:"join",level:"growing",name:{en:"Do the next thing only if this 
+worked",es:"Haz lo siguiente solo si esto funcion�"},plain:{en:"&& means "run the next command only if the previous 
+one succeeded."",es:"&& significa "ejecuta el siguiente comando solo si el anterior tuvo �xito"."},why:{en:"Stops a 
+chain of steps when an early step fails - safer than running everything blindly.",es:"Detiene una cadena cuando un 
+paso falla - m�s seguro que ejecutar todo a ciegas."},example:{en:"mkdir projects && cd projects",es:"mkdir projects 
+&& cd projects"}},{id:"or-or",symbol:"||",category:"join",level:"growing",name:{en:"Do this if the last thing 
+failed",es:"Haz esto si lo anterior fall�"},plain:{en:"|| means "if the left command failed, try the right 
+one."",es:"|| significa "si el comando de la izquierda fall�, prueba el de la derecha"."},why:{en:"Handy for 
+fallbacks: try one approach, then another.",es:"Util para planes B: prueba un enfoque, luego otro."},example:{en:"cd 
+projects || mkdir projects",es:"cd projects || mkdir 
+projects"}},{id:"semicolon",symbol:";",category:"join",level:"growing",name:{en:"Run one after another",es:"Ejecutar 
+uno tras otro"},plain:{en:"; runs the next command after the previous one finishes - even if the first failed.",es:"; 
+ejecuta el siguiente comando cuando termine el anterior - aunque el primero haya fallado."},why:{en:"Different from 
+&&. Use when you truly want both steps either way.",es:"Distinto de &&. Usalo cuando de verdad quieras ambos pasos de 
+todos modos."},example:{en:"pwd ; ls",es:"pwd ; ls"},watchOut:{en:"Do not use ; for "only if success" - that is 
+&&.",es:"No uses ; para "solo si tuvo �xito" - eso es 
+&&."}},{id:"star",symbol:"*",category:"wild",level:"growing",name:{en:"Match many names",es:"Coincidir con muchos 
+nombres"},plain:{en:"* is a stand-in for "any characters." *.txt means "all names ending in .txt."",es:"* sustituye 
+"cualquier car�cter." *.txt significa "todos los nombres que terminan en .txt.""},why:{en:"Saves typing when working 
+with many files - and can touch more files than you expect.",es:"Ahorra escribir con muchos archivos - y puede tocar 
+m�s de los que esperas."},example:{en:"ls *.txt",es:"ls *.txt"},watchOut:{en:"Never combine * with delete commands 
+until you are sure what it matches. Practice in the simulator first.",es:"Nunca combines * con comandos de borrar 
+hasta estar seguro de qu� coincide. Practica primero en el simulador."},alsoCalled:{en:"Industry word: 
+wildcard.",es:"Palabra de la industria: comod�n 
+(wildcard)."}},{id:"question-wild",symbol:"?",category:"wild",level:"growing",name:{en:"Match exactly one 
+character",es:"Coincidir con exactamente un car�cter"},plain:{en:"? stands for one single character. file?.txt might 
+match file1.txt but not file10.txt.",es:"? representa un solo car�cter. file?.txt puede coincidir con file1.txt pero 
+no con file10.txt."},why:{en:"More precise than * when you know the length.",es:"M�s preciso que * cuando conoces la 
+longitud."},example:{en:"ls file?.txt",es:"ls 
+file?.txt"}},{id:"redirect-out",symbol:">",category:"redirect",level:"growing",name:{en:"Send output into a file 
+(replace)",es:"Enviar la salida a un archivo (reemplazar)"},plain:{en:"> takes what a command would print on screen 
+and writes it into a file instead. If the file exists, it is usually replaced.",es:"> toma lo que un comando 
+imprimir�a en pantalla y lo escribe en un archivo. Si el archivo existe, suele reemplazarlo."},why:{en:"How you save 
+reports and logs. Also how you accidentally wipe a file if you aim wrong.",es:"As� se guardan reportes y registros. 
+Tambi�n as� se borra un archivo por error si apuntas mal."},example:{en:"echo hello > note.txt",es:"echo hello > 
+note.txt"},watchOut:{en:"One > can overwrite. Use >> to add to the end instead.",es:"Un > puede sobrescribir. Usa >> 
+para a�adir al final."}},{id:"redirect-append",symbol:">>",category:"redirect",level:"growing",name:{en:"Add output to 
+the end of a file",es:"A�adir la salida al final de un archivo"},plain:{en:">> adds new text to the end of a file 
+without wiping what was already there.",es:">> a�ade texto nuevo al final de un archivo sin borrar lo que ya 
+hab�a."},why:{en:"Safer for logs and notes you want to keep building.",es:"M�s seguro para registros y notas que 
+quieres ir construyendo."},example:{en:"echo more >> note.txt",es:"echo more >> 
+note.txt"}},{id:"redirect-in",symbol:"<",category:"redirect",level:"confident",name:{en:"Read input from a 
+file",es:"Leer entrada desde un archivo"},plain:{en:"< feeds a file into a command as if you typed that file's 
+contents.",es:"< alimenta un archivo a un comando como si teclearas su contenido."},why:{en:"Useful in automation and 
+scripts once you are comfortable with files.",es:"Util en automatizaci�n y scripts cuando ya te sientes c�modo con 
+archivos."},example:{en:"sort < names.txt",es:"sort < names.txt"},alsoCalled:{en:"Industry phrase: input 
+redirection.",es:"Frase de la industria: redirecci�n de 
+entrada."}},{id:"ampersand-bg",symbol:"&",category:"power",level:"confident",name:{en:"Run in the background 
+(Unix-style) / special PowerShell uses",es:"Ejecutar en segundo plano (estilo Unix) / usos especiales en 
+PowerShell"},plain:{en:"On Linux-style shells, & at the end can mean "run this and give my waiting line back." 
+PowerShell also uses & in other ways (call operator). Same mark, different jobs - check your shell.",es:"En shells 
+estilo Linux, & al final puede significar "ejecuta esto y devu�lveme la l�nea de espera." PowerShell tambi�n usa & de 
+otras formas. Misma marca, trabajos distintos - revisa tu shell."},why:{en:"Background jobs and PowerShell calling are 
+advanced. Learn them after basics feel solid.",es:"Trabajos en segundo plano y llamadas de PowerShell son avanzados. 
+Apr�ndelos cuando lo b�sico est� s�lido."},example:{en:"long-task &",es:"long-task &"},watchOut:{en:"Do not guess with 
+&. Confirm which shell you are in.",es:"No adivines con &. Confirma en qu� shell 
+est�s."}},{id:"at-host",symbol:"user@host",category:"prompt",level:"start",name:{en:"Who and where (user @ 
+machine)",es:"Qui�n y d�nde (usuario @ m�quina)"},plain:{en:"Many waiting lines show name@computer so you know which 
+account and which machine you are on - important for remote work later.",es:"Muchas l�neas de espera muestran 
+nombre@computadora para saber qu� cuenta y qu� m�quina usas - importante para trabajo remoto despu�s."},why:{en:"Stops 
+you from running a command on the wrong computer.",es:"Evita ejecutar un comando en la computadora 
+equivocada."},example:{en:"justin@DESKTOP:~$   (and on Windows: PS C:\\Users\\Justin>)",es:"justin@DESKTOP:~$   (y en 
+Windows: PS C:\\Users\\Justin>)"}},{id:"env-dollar",symbol:"$NAME",category:"power",level:"growing",name:{en:"A saved 
+value (environment value)",es:"Un valor guardado (valor de entorno)"},plain:{en:"A $ stuck to a name (like $HOME) 
+means "insert the saved value for that name." It is a sticky note the system keeps for you.",es:"Un $ pegado a un 
+nombre (como $HOME) significa "inserta el valor guardado para ese nombre." Es una nota adhesiva que el sistema 
+guarda."},why:{en:"Homes, paths, and tool settings often live in these saved values.",es:"Homes, rutas y ajustes de 
+herramientas suelen vivir en estos valores guardados."},example:{en:`echo $HOME
+dist\assets\index-kTSx3bUz.js:68:(or on PowerShell: C:\\Users\\Justin)`,es:`echo $HOME
+dist\assets\index-kTSx3bUz.js:70:(o en PowerShell: C:\\Users\\Justin)`},windows:{en:"PowerShell often uses $HOME or 
+$env:USERPROFILE. cmd uses %USERNAME% style marks.",es:"PowerShell suele usar $HOME o $env:USERPROFILE. cmd usa marcas 
+estilo %USERNAME%."},alsoCalled:{en:"Industry words: environment variable, env var.",es:"Palabras de la industria: 
+variable de entorno, env var."}},{id:"sudo",symbol:"sudo",category:"danger",level:"growing",name:{en:"Do this with 
+admin power",es:"Haz esto con poder de administrador"},plain:{en:"sudo means "run the following command with higher 
+permission." It is not a toy. Wrong use can break a system.",es:"sudo significa "ejecuta el siguiente comando con m�s 
+permiso." No es un juguete. Un mal uso puede romper un sistema."},why:{en:"Some installs and system changes need it - 
+and scams love asking you to paste sudo commands.",es:"Algunas instalaciones y cambios de sistema lo necesitan - y las 
+estafas aman pedirte pegar comandos con sudo."},example:{en:`sudo apt update
+dist\assets\index-kTSx3bUz.js:72:(solo cuando conf�as en la fuente y lo entiendes)`},watchOut:{en:"Never paste a sudo 
+command from a stranger. Terminal Forge teaches this in simulation first.",es:"Nunca pegues un comando sudo de un 
+desconocido. Terminal Forge lo ense�a primero en simulaci�n."}},{id:"rm-rf",symbol:"rm 
+-rf",category:"danger",level:"confident",name:{en:"Force-delete a folder tree",es:"Borrar a la fuerza un �rbol de 
+carpetas"},plain:{en:"This combo can delete a folder and everything inside it without asking. On a real machine it can 
+be permanent.",es:"Esta combinaci�n puede borrar una carpeta y todo su contenido sin preguntar. En una m�quina real 
+puede ser permanente."},why:{en:"You will see it online. You must recognize it before you ever type it for 
+real.",es:"Lo ver�s en internet. Debes reconocerlo antes de escribirlo de verdad."},example:{en:"We show the shape so 
+you can spot it - practice deletes only in the safe lab.",es:"Mostramos la forma para que la detectes - practica 
+borrados solo en el laboratorio seguro."},watchOut:{en:"Never run this on / or your home folder on a real device. If 
+unsure, stop.",es:"Nunca lo ejecutes en / o tu carpeta personal en un dispositivo real. Si dudas, 
+para."}},{id:"ctrl-c",symbol:"Ctrl+C",category:"prompt",level:"start",name:{en:"Stop what is running",es:"Detener lo 
+que est� corriendo"},plain:{en:"Hold Ctrl and tap C to ask the current running command to stop. It does not undo file 
+changes already made.",es:"Mant�n Ctrl y pulsa C para pedir que el comando en curso se detenga. No deshace cambios de 
+archivos ya hechos."},why:{en:"Your seatbelt when something hangs or runs too long.",es:"Tu cintur�n cuando algo se 
+cuelga o dura demasiado."},example:{en:"Press Ctrl+C while a long command is running",es:"Pulsa Ctrl+C mientras corre 
+un comando largo"}},{id:"tab",symbol:"Tab",category:"prompt",level:"start",name:{en:"Auto-finish 
+names",es:"Autocompletar nombres"},plain:{en:"Press Tab to let the terminal finish a folder or command name for you. 
+Press twice to see options.",es:"Pulsa Tab para que la terminal termine un nombre de carpeta o comando. Pulsa dos 
+veces para ver opciones."},why:{en:"Fewer typos. Faster navigation. Pros use this constantly.",es:"Menos errores 
+tipogr�ficos. Navegaci�n m�s r�pida. Quien domina lo usa siempre."},example:{en:"Type Doc then Tab  
+Documents",es:"Escribe Doc y luego Tab  Documents"}},{id:"parens",symbol:"( 
+)",category:"quotes",level:"confident",name:{en:"Group work / sub-shell ideas",es:"Agrupar trabajo / ideas de 
+sub-shell"},plain:{en:"Parentheses group parts of a command in more advanced recipes. Exact meaning depends on the 
+shell.",es:"Los par�ntesis agrupan partes de un comando en recetas m�s avanzadas. El significado exacto depende del 
+shell."},why:{en:"You will see them in scripts. Learn them after quotes and paths feel easy.",es:"Los ver�s en 
+scripts. Apr�ndelos cuando comillas y rutas se sientan f�ciles."},example:{en:"(cd projects && ls)",es:"(cd projects 
+&& ls)"},alsoCalled:{en:"Industry idea: subshell / grouping.",es:"Idea de la industria: subshell / 
+agrupaci�n."}},{id:"brackets",symbol:"[ ]",category:"wild",level:"confident",name:{en:"Choose from a set of 
+characters",es:"Elegir entre un conjunto de caracteres"},plain:{en:"Square brackets can mean "match one character from 
+this set," like file[12].txt for file1 or file2.",es:"Los corchetes pueden significar "coincide con un car�cter de 
+este conjunto," como file[12].txt para file1 o file2."},why:{en:"Precise matching once wildcards feel 
+natural.",es:"Coincidencias precisas cuando los comodines se sientan naturales."},example:{en:"ls file[12].txt",es:"ls 
+file[12].txt"}},{id:"braces",symbol:"{ }",category:"power",level:"confident",name:{en:"Expand several endings at 
+once",es:"Expandir varios finales a la vez"},plain:{en:"Curly braces can expand into several related names in one go 
+on bash-like shells.",es:"Las llaves pueden expandirse en varios nombres relacionados de una vez en shells tipo 
+bash."},why:{en:"Powerful for batch naming - easy to overshoot if you are new.",es:"Potente para nombres en lote - 
+f�cil pasarse si eres nuevo."},example:{en:"echo file{1,2,3}.txt",es:"echo file{1,2,3}.txt"},alsoCalled:{en:"Industry 
+phrase: brace expansion.",es:"Frase de la industria: expansi�n de llaves."}},{id:"backtick",symbol:"` 
+`",category:"power",level:"confident",name:{en:"Old-style "run this and paste the result" / PowerShell 
+escape",es:"Estilo antiguo "ejecuta y pega el resultado" / escape en PowerShell"},plain:{en:"Backticks have different 
+jobs in different shells. On older Unix recipes they run a command and paste its output. In PowerShell, ` is often an 
+escape mark. Do not mix them up.",es:"Las comillas invertidas tienen trabajos distintos seg�n el shell. En recetas 
+Unix antiguas ejecutan un comando y pegan su salida. En PowerShell, ` suele ser marca de escape. No las 
+mezcles."},why:{en:"Copy-paste from the web breaks here often.",es:"Copiar y pegar de la web se rompe aqu� a 
+menudo."},example:{en:"Prefer modern $(command) on bash when you learn that pattern.",es:"Prefiere el moderno 
+$(command) en bash cuando aprendas ese patr�n."}},{id:"dollar-paren",symbol:"$( 
+)",category:"power",level:"confident",name:{en:"Run a command and use its result",es:"Ejecutar un comando y usar su 
+resultado"},plain:{en:"$(...) runs the inside command and drops its printed result into the outer command.",es:"$(...) 
+ejecuta el comando interior y pone su resultado impreso en el comando exterior."},why:{en:"Core of many real build 
+scripts - after you are solid on basics.",es:"N�cleo de muchos scripts de construcci�n reales - cuando lo b�sico est� 
+s�lido."},example:{en:'echo "Today is $(date)"',es:'echo "Hoy es $(date)"'},alsoCalled:{en:"Industry phrase: command 
+substitution.",es:"Frase de la industria: sustituci�n de comando."}},{id:"powershell-word",symbol:"PS",category:"words"
+,level:"start",name:{en:"PowerShell",es:"PowerShell"},plain:{en:"The common command window and tool set on modern 
+Windows. You type instructions; it answers in text. This is the "home base" most Windows tutorials expect.",es:"La 
+ventana de comandos y el conjunto de herramientas habitual en Windows moderno. Escribes instrucciones; responde en 
+texto. Es la base que esperan la mayor�a de tutoriales en Windows."},why:{en:"If you build on Windows, you will meet 
+PowerShell early - installs, paths, and troubleshooting often land here.",es:"Si construyes en Windows, PowerShell 
+aparece pronto - instalaciones, rutas y fallos suelen terminar aqu�."},example:{en:"Open Windows Terminal, then choose 
+the PowerShell profile.",es:"Abre Windows Terminal y elige el perfil PowerShell."},alsoCalled:{en:"Often shortened to 
+PS in menus.",es:"A menudo se acorta a PS en los 
+men�s."}},{id:"folder-word",symbol:"dir",category:"words",level:"start",name:{en:"Folder (directory)",es:"Carpeta 
+(directorio)"},plain:{en:"A place that holds files and other folders. Pros often say "directory" - same idea as 
+folder.",es:"Un lugar que guarda archivos y otras carpetas. Los pros suelen decir "directorio" - la misma idea que 
+carpeta."},why:{en:"Almost every command that works with files needs to know which folder you mean.",es:"Casi todo 
+comando que trabaja con archivos necesita saber qu� carpeta quieres."},example:{en:"Documents is a folder. Inside it 
+you might have a Projects folder.",es:"Documentos es una carpeta. Dentro puede haber una carpeta 
+Proyectos."}},{id:"path-word",symbol:"path",category:"words",level:"start",name:{en:"Path (address)",es:"Ruta 
+(direcci�n)"},plain:{en:"The address of a file or folder - the chain of folder names that leads to it.",es:"La 
+direcci�n de un archivo o carpeta - la cadena de nombres de carpetas que lleva hasta �l."},why:{en:"Commands need an 
+address to find the right file. Wrong path = "not found."",es:"Los comandos necesitan una direcci�n para hallar el 
+archivo correcto. Ruta mala = "no encontrado.""},example:{en:"C:\\Users\\Justin\\Documents\\notes.txt  or  
+/home/justin/notes.txt",es:"C:\\Users\\Justin\\Documents\\notes.txt  o  
+/home/justin/notes.txt"}},{id:"absolute-path-word",symbol:"full",category:"words",level:"growing",name:{en:"Full path 
+(from the top)",es:"Ruta completa (desde arriba)"},plain:{en:"A path that starts from the top of the drive (or disk 
+tree), not from the folder you are in right now.",es:"Una ruta que empieza desde arriba del disco (o �rbol), no desde 
+la carpeta donde est�s ahora."},why:{en:"Full paths work no matter which folder you are standing in.",es:"Las rutas 
+completas funcionan sin importar en qu� carpeta est�s."},example:{en:"C:\\Users\\Justin\\file.txt   or   
+/home/justin/file.txt",es:"C:\\Users\\Justin\\file.txt   o   /home/justin/file.txt"},alsoCalled:{en:"Pros say: 
+absolute path.",es:"Los pros dicen: ruta 
+absoluta."}},{id:"argument-word",symbol:"arg",category:"words",level:"growing",name:{en:"Argument (extra words after a 
+command)",es:"Argumento (palabras extra tras el comando)"},plain:{en:"Extra words after a command that tell it what to 
+use - often a file name or folder name.",es:"Palabras extra despu�s del comando que le dicen qu� usar - a menudo un 
+nombre de archivo o carpeta."},why:{en:"Same command, different job: echo hello vs echo bye - "hello" and "bye" are 
+arguments.",es:"Mismo comando, trabajo distinto: echo hola vs echo adi�s - "hola" y "adi�s" son 
+argumentos."},example:{en:"mkdir photos    "photos" is the argument",es:"mkdir fotos    "fotos" es el 
+argumento"}},{id:"syntax-word",symbol:"form",category:"words",level:"growing",name:{en:"Command shape 
+(syntax)",es:"Forma del comando (sintaxis)"},plain:{en:"The exact shape and order a command expects. Wrong shape = an 
+error message.",es:"La forma y el orden exactos que espera un comando. Forma mala = mensaje de error."},why:{en:"Help 
+text and docs show the shape so you can fill in the blanks safely.",es:"La ayuda y la documentaci�n muestran la forma 
+para que completes los huecos con cuidado."},example:{en:"Many commands look like: command -option name",es:"Muchos 
+comandos se ven as�: comando -opci�n nombre"},alsoCalled:{en:"Pros say: syntax.",es:"Los pros dicen: 
+sintaxis."}},{id:"script-word",symbol:".sh",category:"words",level:"growing",name:{en:"Script (saved command 
+list)",es:"Script (lista de comandos guardada)"},plain:{en:"A saved list of commands the computer can run in order - 
+like a recipe file.",es:"Una lista guardada de comandos que la computadora puede ejecutar en orden - como una 
+receta."},why:{en:"Real products and installs often run scripts. Reading them is part of understanding how software is 
+built.",es:"Productos e instalaciones reales suelen ejecutar scripts. Leerlos es parte de entender c�mo se construye 
+el software."},example:{en:"A file like setup.sh or install.ps1 is usually a script.",es:"Un archivo como setup.sh o 
+install.ps1 suele ser un script."}},{id:"alias-word",symbol:"aka",category:"words",level:"growing",name:{en:"Alias 
+(shortcut name)",es:"Alias (nombre corto)"},plain:{en:"A short nickname you (or the system) give to a longer command 
+so you type less.",es:"Un apodo corto que t� (o el sistema) das a un comando m�s largo para escribir 
+menos."},why:{en:"Handy later - but first learn the real command so aliases do not hide what is happening.",es:"Util 
+m�s adelante - pero primero aprende el comando real para que el alias no oculte lo que pasa."},example:{en:"Some 
+people make ll mean "list files with details."",es:"Algunas personas hacen que ll signifique "listar archivos con 
+detalle.""}},{id:"cmdlet-word",symbol:"Verb-Noun",category:"words",level:"growing",name:{en:"Cmdlet (PowerShell tool 
+name)",es:"Cmdlet (nombre de herramienta PowerShell)"},plain:{en:"A PowerShell command tool, often named like 
+Verb-Noun (Get-ChildItem). Same idea as a command - PowerShell's naming style.",es:"Una herramienta de comando de 
+PowerShell, a menudo llamada Verb-Noun (Get-ChildItem). Misma idea que un comando - el estilo de nombres de 
+PowerShell."},why:{en:"Windows docs say "cmdlet" a lot. You can treat it as "a PowerShell command."",es:"La 
+documentaci�n de Windows dice "cmdlet" mucho. Puedes tratarlo como "un comando de 
+PowerShell.""},example:{en:"Get-Help, Get-ChildItem, Set-Location",es:"Get-Help, Get-ChildItem, 
+Set-Location"}},{id:"man-word",symbol:"man",category:"words",level:"start",name:{en:"man (built-in help 
+pages)",es:"man (p�ginas de ayuda incluidas)"},plain:{en:"On Linux-style terminals, man opens the built-in help page 
+for a command. Think: "manual."",es:"En terminales estilo Linux, man abre la p�gina de ayuda incluida de un comando. 
+Piensa: "manual.""},why:{en:"Fast way to read what a command does without leaving the window - when you are on Linux, 
+WSL, or Termux.",es:"Forma r�pida de leer qu� hace un comando sin salir de la ventana - en Linux, WSL o 
+Termux."},example:{en:"man ls",es:"man ls"},watchOut:{en:"PowerShell uses Get-Help (or help), not man.",es:"PowerShell 
+usa Get-Help (o help), no man."}},{id:"git-word",symbol:"Git",category:"words",level:"start",name:{en:"Git (change 
+tracker)",es:"Git (rastreador de cambios)"},plain:{en:"A tool that tracks file changes over time so you can save 
+checkpoints and undo mistakes.",es:"Una herramienta que rastrea cambios de archivos en el tiempo para guardar puntos 
+de control y deshacer errores."},why:{en:"Almost every real software project uses Git. Vibe-coded apps usually live in 
+a Git project folder.",es:"Casi todo proyecto de software real usa Git. Las apps "vibe-coded" suelen vivir en una 
+carpeta de proyecto Git."},example:{en:"You will see Git in GitHub, and in messages like "commit your 
+changes."",es:"Ver�s Git en GitHub, y en mensajes como "haz commit de tus 
+cambios.""}},{id:"repo-word",symbol:"repo",category:"words",level:"growing",name:{en:"Repository (Git project 
+folder)",es:"Repositorio (carpeta de proyecto Git)"},plain:{en:"The project folder Git is tracking - your code plus 
+Git's history of changes.",es:"La carpeta de proyecto que Git est� rastreando - tu c�digo m�s el historial de cambios 
+de Git."},why:{en:"People say "clone the repo" meaning: download this project folder with its history.",es:"La gente 
+dice "clona el repo" = descarga esta carpeta de proyecto con su historial."},example:{en:"A folder with a hidden .git 
+inside is usually a repository.",es:"Una carpeta con un .git oculto dentro suele ser un 
+repositorio."},alsoCalled:{en:"Short name: repo.",es:"Nombre corto: 
+repo."}},{id:"branch-word",symbol:"branch",category:"words",level:"confident",name:{en:"Branch (parallel line of 
+work)",es:"Rama (l�nea paralela de trabajo)"},plain:{en:"In Git, a parallel line of work - a safe side path so you can 
+try changes without breaking the main line.",es:"En Git, una l�nea paralela de trabajo - un camino lateral seguro para 
+probar cambios sin romper la l�nea principal."},why:{en:"Teams use branches so many people can work at once. You will 
+meet this word early on GitHub.",es:"Los equipos usan ramas para que muchos trabajen a la vez. Ver�s esta palabra 
+pronto en GitHub."},example:{en:"main (or master) is often the main line. feature/login might be a side 
+branch.",es:"main (o master) suele ser la l�nea principal. feature/login puede ser una rama 
+lateral."}},{id:"commit-word",symbol:"commit",category:"words",level:"confident",name:{en:"Commit (saved 
+checkpoint)",es:"Commit (punto de control guardado)"},plain:{en:"A saved checkpoint of your code changes in Git - a 
+labeled snapshot you can return to.",es:"Un punto de control guardado de tus cambios en Git - una foto etiquetada a la 
+que puedes volver."},why:{en:"Commits are how real projects remember what changed and why.",es:"Los commits son c�mo 
+los proyectos reales recuerdan qu� cambi� y por qu�."},example:{en:""Make a commit" = save this set of changes with a 
+short note.",es:""Haz un commit" = guarda este conjunto de cambios con una nota 
+corta."}},{id:"ssh-word",symbol:"SSH",category:"words",level:"confident",name:{en:"SSH (secure remote login)",es:"SSH 
+(acceso remoto seguro)"},plain:{en:"A secure way to open a command window on another computer over the 
+network.",es:"Una forma segura de abrir una ventana de comandos en otra computadora por la red."},why:{en:"Servers and 
+cloud boxes are often managed with SSH. Learn local commands first, then remote.",es:"Servidores y m�quinas en la nube 
+a menudo se manejan con SSH. Primero comandos locales, luego remoto."},example:{en:"ssh user@example.com",es:"ssh 
+user@example.com"}},{id:"profile-word",symbol:"profile",category:"words",level:"growing",name:{en:"Terminal profile 
+(saved window setup)",es:"Perfil de terminal (configuraci�n guardada)"},plain:{en:"A saved setup for a command window 
+- colors, which tool starts (PowerShell, WSL, etc.), and starting folder.",es:"Una configuraci�n guardada de la 
+ventana de comandos - colores, qu� herramienta inicia (PowerShell, WSL, etc.) y carpeta inicial."},why:{en:"Windows 
+Terminal lets you pick a profile so you open the right tool in one click.",es:"Windows Terminal te deja elegir un 
+perfil para abrir la herramienta correcta en un clic."},example:{en:"In Windows Terminal: PowerShell profile vs Ubuntu 
+(WSL) profile.",es:"En Windows Terminal: perfil PowerShell vs perfil Ubuntu (WSL)."}}];function 
+Up(e){return!e||e==="all"?nt:nt.filter(t=>t.category===e)}function $p(e,t="en"){const 
+n=String(e||"").trim().toLowerCase();return n?nt.filter(r=>{var 
+s;return[r.symbol,r.name[t],r.plain[t],r.why[t],((s=r.alsoCalled)==null?void 0:s[t])||"",r.category,r.level].join(" 
+").toLowerCase().includes(n)||r.symbol.toLowerCase().includes(n)}):nt}const 
+Hp=[{id:"term-linux-on-windows",symbolId:"wsl-linux-on-windows",terms:{en:["WSL","Windows Subsystem for Linux","Linux 
+tools on Windows","Linux on Windows"],es:["WSL","Subsistema de Windows para Linux","Linux en Windows","Herramientas 
+Linux en Windows"]},short:{en:"Linux tools running inside Windows.",es:"Herramientas Linux corriendo dentro de 
+Windows."}},{id:"term-shell",symbolId:"shell-word",terms:{en:["shell"],es:["shell"]},short:{en:"Program behind the 
+window that reads your commands.",es:"Programa detr�s de la ventana que lee tus 
+comandos."}},{id:"term-prompt",symbolId:"prompt-word",terms:{en:["prompt","waiting line"],es:["prompt","l�nea que 
+espera"]},short:{en:"The "your turn to type" line - often shows who/where you are.",es:"La l�nea de "tu turno de 
+escribir" - suele mostrar qui�n/d�nde est�s."}},{id:"term-powershell",symbolId:"powershell-word",terms:{en:["PowerShell
+"],es:["PowerShell"]},short:{en:"Windows command window - the usual home base for Windows tutorials.",es:"Ventana de 
+comandos de Windows - la base habitual de los tutoriales."}},{id:"term-options",symbolId:"dash",terms:{en:["option","op
+tions","flag","flags","switch","switches"],es:["opci�n","opciones","flag","flags"]},short:{en:"Extra command setting, 
+often with - or --.",es:"Ajuste extra del comando, a menudo con - o --."}},{id:"term-directory-folder",symbolId:"folder
+-word",terms:{en:["directory","directories","folder","folders"],es:["directorio","directorios","carpeta","carpetas"]},s
+hort:{en:"A place that holds files and other folders.",es:"Un lugar que guarda archivos y otras 
+carpetas."}},{id:"term-path",symbolId:"path-word",terms:{en:["path","paths"],es:["ruta","rutas"]},short:{en:"The 
+address of a file or folder.",es:"La direcci�n de un archivo o 
+carpeta."}},{id:"term-absolute",symbolId:"absolute-path-word",terms:{en:["absolute path","full path"],es:["ruta 
+absoluta","ruta completa"]},short:{en:"A path from the top of the drive.",es:"Una ruta desde arriba del disco."}},{id:"
+term-argument",symbolId:"argument-word",terms:{en:["argument","arguments","arg","args"],es:["argumento","argumentos"]},
+short:{en:"Extra words after a command that tell it what to use.",es:"Palabras extra despu�s del comando que le dicen 
+qu� usar."}},{id:"term-syntax",symbolId:"syntax-word",terms:{en:["syntax"],es:["sintaxis"]},short:{en:"The exact 
+shape/order a command expects.",es:"La forma/orden exacto que espera un comando."}},{id:"term-script",symbolId:"script-
+word",terms:{en:["script","scripts"],es:["script","scripts"]},short:{en:"A saved list of commands run in 
+order.",es:"Una lista guardada de comandos en 
+orden."}},{id:"term-alias",symbolId:"alias-word",terms:{en:["alias","aliases"],es:["alias"]},short:{en:"A shortcut 
+name for a longer command.",es:"Un nombre corto para un comando m�s largo."}},{id:"term-cmdlet",symbolId:"cmdlet-word",
+terms:{en:["cmdlet","cmdlets"],es:["cmdlet","cmdlets"]},short:{en:"PowerShell command tool name.",es:"Nombre de 
+herramienta de comando de 
+PowerShell."}},{id:"term-man",symbolId:"man-word",terms:{en:["man"],es:["man"]},short:{en:"Built-in help page for a 
+command (Linux-style).",es:"P�gina de ayuda incluida de un comando (estilo 
+Linux)."}},{id:"term-root",symbolId:"hash-prompt",terms:{en:["root"],es:["root"]},short:{en:"Highest-power account on 
+many Linux systems.",es:"Cuenta de mayor poder en muchos sistemas Linux."}},{id:"term-admin",symbolId:"sudo",terms:{en:
+["admin","administrator"],es:["admin","administrador"]},short:{en:"Higher-permission mode; use extra care.",es:"Modo 
+con m�s permisos; �salo con m�s cuidado."}},{id:"term-wildcard",symbolId:"star",terms:{en:["wildcard","wildcards"],es:[
+"comod�n","comodines"]},short:{en:"Match pattern for many names (like *).",es:"Patr�n que coincide con muchos nombres 
+(como *)."}},{id:"term-profile",symbolId:"profile-word",terms:{en:["profile","profiles"],es:["perfil","perfiles"]},shor
+t:{en:"Saved setup for a command window.",es:"Configuraci�n guardada de una ventana de 
+comandos."}},{id:"term-ssh",symbolId:"ssh-word",terms:{en:["SSH"],es:["SSH"]},short:{en:"Secure way to connect to 
+another computer by command line.",es:"Forma segura de conectarte por comandos a otra 
+computadora."}},{id:"term-git",symbolId:"git-word",terms:{en:["Git"],es:["Git"]},short:{en:"Tool that tracks file 
+changes over time.",es:"Herramienta que guarda cambios de archivos en el tiempo."}},{id:"term-repo",symbolId:"repo-word
+",terms:{en:["repository","repositories","repo","repos"],es:["repositorio","repositorios","repo","repos"]},short:{en:"P
+roject folder tracked by Git.",es:"Carpeta de proyecto seguida por Git."}},{id:"term-branch",symbolId:"branch-word",ter
+ms:{en:["branch","branches"],es:["rama","ramas","branch","branches"]},short:{en:"A parallel line of work in 
+Git.",es:"Una l�nea paralela de trabajo en 
+Git."}},{id:"term-commit",symbolId:"commit-word",terms:{en:["commit","commits"],es:["commit","commits"]},short:{en:"A 
+saved checkpoint of your code changes.",es:"Un punto guardado de tus cambios de 
+c�digo."}},{id:"term-home",symbolId:"tilde",terms:{en:["home folder","home directory"],es:["carpeta home","directorio 
+home"]},short:{en:"Your personal starting folder.",es:"Tu carpeta personal de inicio."}}];function 
+Bp({lang:e,X:t,focusId:n=null}){var 
+S;const[r,o]=z.useState("all"),[s,a]=z.useState("all"),[l,i]=z.useState(""),[d,h]=z.useState(((S=nt[0])==null?void 
+0:S.id)||null),y=z.useRef(null),f=z.useRef(new 
+Map);z.useEffect(()=>{n&&nt.some(L=>L.id===n)&&(h(n),o("all"),a("all"),i(""))},[n]);const k=z.useMemo(()=>{let 
+L=l.trim()?$p(l,e):Up(r);return s!=="all"&&(L=L.filter(m=>m.level===s)),L},[r,s,l,e]),v=z.useMemo(()=>{if(d){const 
+L=nt.find(m=>m.id===d);if(L)return L}return k[0]||null},[d,k]);return 
+z.useEffect(()=>{k.length&&(d&&k.some(L=>L.id===d)||d||h(k[0].id))},[k,d]),z.useEffect(()=>{if(!d)return;const 
+L=f.current.get(d);L&&L.scrollIntoView({block:"nearest",behavior:"smooth"})},[d,k]),u.jsxs("section",{className:"grid s
+ymbols-grid",children:[u.jsxs("div",{className:"panel",children:[u.jsxs("div",{className:"panel-head",children:[u.jsx("
+h3",{children:t.symbolsTitle}),u.jsxs("span",{children:[nt.length," ",t.symbolsCount]})]}),u.jsxs("div",{className:"sym
+bols-side",children:[u.jsx("input",{className:"symbol-search",value:l,onChange:L=>i(L.target.value),placeholder:t.symbo
+lsSearch,"aria-label":t.symbolsSearch}),u.jsxs("div",{className:"symbol-filters",children:[u.jsx("button",{type:"button
+",className:`chip${s==="all"?" active":""}`,onClick:()=>a("all"),children:e==="en"?"All levels":"Todos los 
+niveles"}),["start","growing","confident"].map(L=>u.jsx("button",{type:"button",className:`chip${s===L?" active":""}`,o
+nClick:()=>a(L),children:xn[L][e]},L))]}),u.jsx("div",{className:"symbol-cats",children:Fp.map(L=>u.jsx("button",{type:
+"button",className:`cat-btn${r===L.id&&!l.trim()?" active":""}`,onClick:()=>{o(L.id),i("")},children:L.title[e]},L.id))
+}),u.jsxs("div",{className:"symbol-list",ref:y,children:[k.length===0&&u.jsx("p",{className:"symbols-empty",children:t.
+symbolsEmpty}),k.map(L=>u.jsxs("button",{type:"button",ref:m=>{m?f.current.set(L.id,m):f.current.delete(L.id)},classNam
+e:`symbol-row${(v==null?void 0:v.id)===L.id?" active":""}`,onClick:()=>h(L.id),children:[u.jsx("code",{className:"symbo
+l-glyph",children:L.symbol}),u.jsxs("span",{children:[u.jsx("b",{children:L.name[e]}),u.jsx("small",{children:xn[L.leve
+l][e]})]})]},L.id))]})]})]}),u.jsxs("div",{className:"panel lesson-panel",children:[u.jsxs("div",{className:"panel-head
+",children:[u.jsx("h3",{children:v?v.name[e]:t.symbolsTitle}),v&&u.jsx("span",{className:`level-pill level-${v.level}`,
+children:xn[v.level][e]})]}),u.jsxs("div",{className:"lesson-wrap",children:[!v&&u.jsx("p",{className:"symbols-empty",c
+hildren:t.symbolsEmpty}),v&&u.jsxs("article",{className:"lesson symbol-detail",children:[u.jsxs("div",{className:"symbo
+l-hero",children:[u.jsx("code",{className:"symbol-big",children:v.symbol}),u.jsxs("div",{children:[u.jsx("span",{classN
+ame:"eyebrow",children:t.modeSymbols}),u.jsx("h3",{children:v.name[e]}),u.jsx("p",{className:"subtitle",children:v.plai
+n[e]})]})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:t.symbolsWhy}),u.jsx("p",{children:v.why
+[e]})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:t.symbolsExample}),u.jsx("pre",{className:"c
+ode",children:v.example[e]})]}),v.watchOut&&u.jsxs("section",{className:"card watch-card",children:[u.jsx("h4",{childre
+n:t.symbolsWatch}),u.jsx("p",{children:v.watchOut[e]})]}),(v.windows||v.linux)&&u.jsxs("section",{className:"card",chil
+dren:[u.jsx("h4",{children:t.platforms}),u.jsxs("ul",{className:"platform-list",children:[v.windows&&u.jsxs("li",{child
+ren:[u.jsxs("strong",{children:[t.windows,":"]})," 
+",v.windows[e]]}),v.linux&&u.jsxs("li",{children:[u.jsxs("strong",{children:[t.linux," / Termux:"]})," 
+",v.linux[e]]})]})]}),v.alsoCalled&&u.jsxs("section",{className:"card later-card",children:[u.jsx("h4",{children:t.symb
+olsAlso}),u.jsx("p",{children:v.alsoCalled[e]})]})]})]})]})]})}function Gp(e){return 
+e.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}const Vp=["t1-prompt","t1-pwd","t2-cd","t2-ls"];function 
+Qp(){const[e,t]=z.useState(!1),[n,r]=z.useState("en"),[o,s]=z.useState(()=>new Set),[a,l]=z.useState(()=>new Set),[i,d]
+=z.useState(!1),[h,y]=z.useState(""),[f,k]=z.useState("lessons"),[v,S]=z.useState("full"),[L,m]=z.useState(null),[c,p]=
+z.useState(1),[w,C]=z.useState(pn[0].id),[T,N]=z.useState(""),[b,A]=z.useState(""),[O,X]=z.useState(""),[Ot,ut]=z.useSt
+ate(!1),[In,Pr]=z.useState(!1),[_n,ct]=z.useState(!1),[j,M]=z.useState(""),[_,B]=z.useState("en"),[J,Rt]=z.useState(nul
+l),[$e,Dt]=z.useState(""),[Ke,Se]=z.useState(null),E=ht[n],dt=z.useMemo(()=>Gr(c),[c]),I=pn.find(g=>g.id===w)||dt[0],Vc
+=ft.find(g=>g.id===c)||ft[0],dl=Dp().length,ml=Math.round(o.size/dl*100),Qc=Math.max(0,dt.findIndex(g=>g.id===I.id)),Go
+=z.useMemo(()=>Vp.map(g=>pn.find(W=>W.id===g)).filter(Boolean),[]),zn=Go.findIndex(g=>!o.has(g.id)),Mn=zn>=0?Go[zn]:nul
+l,pl=zn===-1,Vo=z.useMemo(()=>{const g=new Map;return ft.forEach(W=>{const ie=Gr(W.id);g.set(W.id,ie.length>0&&ie.every
+(Ye=>o.has(Ye.id)))}),g},[o]),Kc=[{id:"fundamentals",label:xn.start[n],earned:!!Vo.get(1)},{id:"applied",label:xn.growi
+ng[n],earned:!!Vo.get(2)},{id:"production",label:xn.confident[n],earned:!!Vo.get(3)}];z.useEffect(()=>{const 
+g=Wp();g&&(r(g.lang),s(new Set(g.completed)),l(new Set(g.checks||[])),d(g.onboarded),y(g.userName),(g.mode==="symbols"|
+|g.mode==="lessons")&&k(g.mode),g.definitionMode&&S(g.definitionMode),g.trackId&&p(g.trackId),g.lessonId&&pn.some(W=>W.
+id===g.lessonId)&&C(g.lessonId)),t(!0)},[]),z.useEffect(()=>{e&&qp({lang:n,completed:[...o],checks:[...a],onboarded:i,u
+serName:h,mode:f,definitionMode:v,trackId:c,lessonId:I.id})},[e,n,o,a,i,h,f,v,c,I.id]),z.useEffect(()=>{!e||!i||!I||(N(
+""),A(n==="en"?"Type your answer in the lab, then Run command.":"Escribe tu respuesta en el laboratorio y pulsa 
+Ejecutar."),X(o.has(I.id)?E.completed:""),ut(!1),Pr(!1),ct(o.has(I.id)),Rt(null),Dt(a.has(I.id)?n==="en"?"Check 
+passed.":"Comprobaci�n superada.":""),Se(null))},[e,i,I==null?void 
+0:I.id,n,o,a,E.completed]),z.useEffect(()=>{function g(){Se(null)}function W(ie){ie.key==="Escape"&&Se(null)}return win
+dow.addEventListener("click",g),window.addEventListener("keydown",W),()=>{window.removeEventListener("click",g),window.
+removeEventListener("keydown",W)}},[]);const fl=z.useMemo(()=>h.trim()?n==="en"?`Welcome back, 
+${h.trim()}.`:`Bienvenido de nuevo, ${h.trim()}.`:null,[h,n]),Yc=z.useMemo(()=>new 
+Map(nt.map(g=>[g.id,g])),[]),Qo=z.useMemo(()=>{const g=new 
+Map,W=[];Hp.forEach(oe=>{(oe.terms[n]||[]).forEach(Zt=>{const 
+Je=Zt.toLowerCase();g.has(Je)||(g.set(Je,oe),W.push(Zt))})}),W.sort((oe,Zt)=>Zt.length-oe.length);const 
+ie=W.map(oe=>Gp(oe)).join("|");return{regex:ie?new RegExp(`\\b(${ie})\\b`,"gi"):null,lookup:g}},[n]);function 
+Jc(g){m(g),k("symbols"),Se(null)}function Zc(){Mn&&(Se(null),k("lessons"),p(Mn.track),C(Mn.id))}function 
+Te(g,W,ie=!0){var gl,vl,wl,xl,kl;if(v==="off"||!Qo.regex)return g;const Ye=String(g||""),oe=[],Zt=new 
+RegExp(Qo.regex.source,"gi");let Je=0,Ko=null;for(;(Ko=Zt.exec(Ye))!==null;){const mt=Ko[0],Er=Qo.lookup.get(mt.toLower
+Case()),Lr=Ko.index,Sl=Lr+mt.length;if(Lr>Je&&oe.push(Ye.slice(Je,Lr)),!Er||!ie)oe.push(mt);else{const 
+On=Yc.get(Er.symbolId);if(!On){oe.push(mt),Je=Sl;continue}const 
+Nr=`${W}-${Lr}-${mt.toLowerCase()}`,rd=((gl=On.name)==null?void 0:gl[n])||mt,Cl=((vl=On.plain)==null?void 
+0:vl[n])||((wl=Er.short)==null?void 0:wl[n])||mt,jl=((xl=On.why)==null?void 0:xl[n])||"",od=((kl=Er.short)==null?void 0
+:kl[n])||Cl;oe.push(u.jsxs("span",{className:"term-wrap",children:[u.jsxs("button",{type:"button",className:"term-link"
+,onClick:Yo=>{Yo.stopPropagation(),Se(sd=>sd===Nr?null:Nr)},children:[mt,u.jsx("sup",{className:"term-cue","aria-hidden
+":"true",children:"?"})]}),Ke===Nr&&u.jsxs("span",{className:`term-bubble term-bubble-${v}`,children:[v==="full"?u.jsxs
+(u.Fragment,{children:[u.jsx("strong",{className:"term-bubble-title",children:rd}),u.jsx("span",{className:"term-bubble
+-plain",children:Cl}),jl?u.jsxs("span",{className:"term-bubble-why",children:[u.jsx("small",{children:E.termWhyLabel}),
+jl]}):null]}):u.jsx("span",{className:"term-bubble-plain",children:od}),u.jsx("button",{type:"button",className:"term-o
+pen-index",onClick:Yo=>{Yo.stopPropagation(),Jc(On.id)},children:E.termOpenIndex})]})]},Nr))}Je=Sl}return 
+Je<Ye.length&&oe.push(Ye.slice(Je)),oe}function hl(g){p(g);const W=Gr(g)[0];W&&C(W.id)}function yl(){const 
+g=Ap(T,I.practice.accept,n);g.ok?(A(I.practice.output+(g.note?`
+dist\assets\index-kTSx3bUz.js:74:${g.note}`:"")),X(g.exact?E.correct:E.altOk),ct(!0)):(A(g.note||E.try),X(E.try),ct(!1)
+)}function Xc(g){Rt(g),g===I.check.answer?(l(W=>new Set(W).add(I.id)),Dt(n==="en"?"Correct - knowledge check 
+passed.":"Correcto - comprobaci�n superada.")):Dt(n==="en"?"Not yet - re-read the lesson and try again.":"Todav�a no - 
+relee la lecci�n e int�ntalo.")}function ed(){if(!_n){X(n==="en"?"Complete the practice lab first.":"Completa primero 
+el laboratorio.");return}if(!a.has(I.id)){X(n==="en"?"Pass the knowledge check first.":"Supera primero la 
+comprobaci�n.");return}s(g=>new Set(g).add(I.id)),X(E.completed)}function td(){const 
+g=dt.findIndex(ie=>ie.id===I.id);if(g>=0&&g<dt.length-1){C(dt[g+1].id);return}const 
+W=ft.findIndex(ie=>ie.id===c);W>=0&&W<ft.length-1&&hl(ft[W+1].id)}function 
+nd(){r(_),y(j.trim()),d(!0)}return!e||!I?u.jsx("div",{className:"boot",children:"Terminal Forge"}):u.jsxs("div",{classN
+ame:"app",children:[u.jsxs("aside",{className:"side",children:[u.jsxs("div",{className:"brand",children:[u.jsx("div",{c
+lassName:"mark","aria-hidden":"true",children:u.jsxs("svg",{viewBox:"0 0 64 
+64",fill:"none",children:[u.jsx("path",{d:"M10 13h44v38H10z",stroke:"#67f52f",strokeWidth:"3"}),u.jsx("path",{d:"M18 
+23l10 9-10 9",stroke:"#d9e2dc",strokeWidth:"5",strokeLinecap:"round",strokeLinejoin:"round"}),u.jsx("path",{d:"M34 42h1
+2",stroke:"#67f52f",strokeWidth:"5",strokeLinecap:"round"})]})}),u.jsxs("div",{children:[u.jsx("span",{className:"eyebr
+ow",children:"ForgeFront Systems"}),u.jsx("h1",{children:"Terminal Forge"})]})]}),u.jsx("p",{className:"tag",children:E
+.tag}),fl&&u.jsx("p",{className:"greeting",children:fl}),u.jsx("button",{type:"button",className:"lang",onClick:()=>r(g
+=>g==="en"?"es":"en"),children:n==="en"?"Espa�ol":"English"}),u.jsxs("label",{className:"defs-label",children:[E.defsLa
+bel,u.jsxs("select",{className:"defs",value:v,onChange:g=>{S(g.target.value),Se(null)},children:[u.jsx("option",{value:
+"full",children:E.defsFull}),u.jsx("option",{value:"light",children:E.defsLight}),u.jsx("option",{value:"off",children:
+E.defsOff})]})]}),u.jsxs("div",{className:"mode-switch",role:"tablist","aria-label":"Main mode",children:[u.jsx("button
+",{type:"button",role:"tab","aria-selected":f==="lessons",className:f==="lessons"?"active":"",onClick:()=>{Se(null),k("
+lessons")},children:E.modeLessons}),u.jsx("button",{type:"button",role:"tab","aria-selected":f==="symbols",className:f=
+=="symbols"?"active":"",onClick:()=>{m(null),k("symbols")},children:E.modeSymbols})]}),u.jsxs("div",{className:"progres
+s",children:[u.jsxs("div",{className:"row",children:[u.jsx("span",{children:E.progress}),u.jsxs("strong",{children:[ml,
+"%"]})]}),u.jsx("div",{className:"bar","aria-hidden":"true",children:u.jsx("i",{style:{width:`${ml}%`}})}),u.jsxs("div"
+,{className:"row",children:[u.jsx("span",{children:E.complete}),u.jsxs("strong",{children:[o.size," / ",dl]})]})]}),u.j
+sxs("div",{className:"quick-path",children:[u.jsxs("div",{className:"quick-path-head",children:[u.jsx("strong",{childre
+n:E.quickTitle}),u.jsx("small",{children:E.quickSub})]}),!pl&&Mn&&u.jsxs(u.Fragment,{children:[u.jsxs("p",{className:"q
+uick-path-step",children:[E.quickStep," ",zn+1,"/",Go.length," � 
+",Mn.title[n]]}),u.jsx("button",{type:"button",className:"btn quick-path-btn",onClick:Zc,children:zn===0?E.quickStart:E
+.quickContinue})]}),pl&&u.jsx("p",{className:"quick-path-step",children:E.quickDone}),u.jsx("p",{className:"quick-path-
+safety",children:E.quickSafety})]}),u.jsxs("div",{className:"level-strip",children:[u.jsx("div",{className:"level-strip
+-head",children:E.levelsTitle}),Kc.map(g=>u.jsxs("div",{className:`level-row${g.earned?" earned":""}`,children:[u.jsx("
+span",{children:g.label}),u.jsx("b",{children:g.earned?E.levelEarned:E.levelLocked})]},g.id))]}),u.jsx("div",{className
+:"hint-box",children:E.safe})]}),u.jsxs("main",{children:[u.jsxs("section",{className:"hero",children:[u.jsxs("div",{ch
+ildren:[u.jsx("span",{className:"eyebrow",children:E.training}),u.jsx("h2",{children:f==="symbols"?E.symbolsTitle:E.hea
+dline}),u.jsx("p",{children:f==="symbols"?E.symbolsSub:E.sub})]}),u.jsx("div",{className:"seal","aria-hidden":"true",ch
+ildren:"TF"})]}),f==="symbols"?u.jsx(Bp,{lang:n,X:E,focusId:L}):u.jsxs("section",{className:"grid",children:[u.jsxs("di
+v",{className:"panel",children:[u.jsxs("div",{className:"panel-head",children:[u.jsx("h3",{children:E.paths}),u.jsx("sp
+an",{children:ft.length})]}),u.jsx("div",{className:"modules",children:ft.map(g=>{const 
+W=Gr(g.id),ie=W.every(oe=>o.has(oe.id)),Ye=W.filter(oe=>o.has(oe.id)).length;return 
+u.jsxs("button",{type:"button",className:`module${g.id===c?" active":""}${ie?" done":""}`,onClick:()=>hl(g.id),children
+:[u.jsx("span",{className:"ico",children:g.icon}),u.jsxs("span",{children:[u.jsx("b",{children:g.title[n]}),u.jsxs("sma
+ll",{children:[g.desc[n]," � ",Ye,"/",W.length]})]}),u.jsx("span",{"aria-hidden":"true",children:ie?"�":">"})]},g.id)})
+})]}),u.jsxs("div",{className:"panel lesson-panel",children:[u.jsxs("div",{className:"panel-head",children:[u.jsx("h3",
+{children:Vc.title[n]}),u.jsxs("span",{children:[dt.length," ",E.lessons]})]}),u.jsxs("div",{className:"lesson-wrap",ch
+ildren:[u.jsx("div",{className:"tabs",role:"tablist",children:dt.map(g=>u.jsx("button",{type:"button",role:"tab","aria-
+selected":g.id===I.id,className:`tab${g.id===I.id?" active":""}`,onClick:()=>C(g.id),children:(o.has(g.id)?"� ":"")+g.t
+itle[n]},g.id))}),u.jsxs("article",{className:"lesson",children:[u.jsx("span",{className:"eyebrow",children:E.teach}),u
+.jsx("h3",{children:I.title[n]}),u.jsx("p",{className:"subtitle",children:I.subtitle[n]}),u.jsxs("div",{className:"meta
+-pills",children:[u.jsxs("span",{children:[I.minutes," min"]}),u.jsxs("span",{children:["+",I.xp," XP"]}),u.jsxs("span"
+,{children:[Qc+1,"/",dt.length]})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:E.what}),u.jsx("
+p",{children:Te(I.what[n],`${I.id}-what`)})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:E.why}
+),u.jsx("p",{children:Te(I.why[n],`${I.id}-why`)})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children
+:E.where}),u.jsx("p",{children:Te(I.where[n],`${I.id}-where`)})]}),u.jsxs("section",{className:"card",children:[u.jsx("
+h4",{children:E.platforms}),u.jsxs("ul",{className:"platform-list",children:[u.jsxs("li",{children:[u.jsxs("strong",{ch
+ildren:[E.windows,":"]})," 
+",Te(I.platforms.windows[n],`${I.id}-windows`)]}),u.jsxs("li",{children:[u.jsxs("strong",{children:[E.linux,":"]})," 
+",Te(I.platforms.linux[n],`${I.id}-linux`)]}),u.jsxs("li",{children:[u.jsxs("strong",{children:[E.termux,":"]})," ",Te(
+I.platforms.termux[n],`${I.id}-termux`)]})]})]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:E.br
+eakdown}),u.jsx("div",{className:"breakdown",children:I.breakdown.map(g=>u.jsxs("div",{className:"break-row",children:[
+u.jsx("code",{children:g.part}),u.jsx("span",{children:Te(g.meaning[n],`${I.id}-break-${g.part}`)})]},g.part))}),u.jsx(
+"button",{type:"button",className:"btn symbols-jump",onClick:()=>{m("dollar-prompt"),k("symbols")},children:E.openSymbo
+ls}),u.jsx("p",{className:"symbols-jump-hint",children:E.openSymbolsHint})]}),u.jsxs("section",{className:"card twin",c
+hildren:[u.jsxs("div",{children:[u.jsx("h4",{children:E.example}),u.jsx("pre",{className:"code",children:I.example})]})
+,u.jsxs("div",{children:[u.jsx("h4",{children:E.expected}),u.jsx("pre",{className:"code",children:I.expectedOutput})]})
+]}),u.jsxs("section",{className:"card",children:[u.jsx("h4",{children:E.mistakes}),u.jsx("ul",{children:I.mistakes.map(
+g=>u.jsx("li",{children:Te(g[n],`${I.id}-mistake-${g.en}`)},g.en))})]}),u.jsxs("section",{className:"card practice-card
+",children:[u.jsx("h4",{children:E.practice}),u.jsx("p",{children:Te(I.practice.prompt[n],`${I.id}-practice-prompt`)}),
+u.jsxs("p",{className:"target-line",children:[u.jsxs("strong",{children:[E.target,":"]})," ",In?u.jsx("code",{children:
+I.example}):u.jsx("em",{children:""}),u.jsx("button",{type:"button",className:"linkish",onClick:()=>Pr(g=>!g),chil
+dren:In?E.hide:E.reveal})]}),u.jsxs("div",{className:"terminal",children:[u.jsxs("div",{className:"termbar",children:[u
+.jsx("span",{className:"dot"}),u.jsx("span",{className:"dot"}),u.jsx("span",{className:"dot"}),u.jsx("span",{className:
+"host",children:"justin@DESKTOP:~"})]}),u.jsxs("div",{className:"termbody",children:[u.jsxs("div",{className:"prompt",c
+hildren:[u.jsx("b",{children:"$"}),u.jsx("input",{value:T,onChange:g=>N(g.target.value),onKeyDown:g=>{g.key==="Enter"&&
+yl()},spellCheck:!1,autoComplete:"off","aria-label":E.run,placeholder:n==="en"?"Type command.":"Escribe el comando."})]
+}),u.jsx("pre",{children:b})]})]}),u.jsxs("div",{className:"actions",children:[u.jsx("button",{type:"button",className:
+"btn",onClick:()=>{N(""),A(""),X(""),ct(!1)},children:E.reset}),u.jsx("button",{type:"button",className:"btn",onClick:(
+)=>ut(g=>!g),children:E.hint}),u.jsx("button",{type:"button",className:"btn",onClick:yl,children:E.run}),u.jsx("button"
+,{type:"button",className:"btn primary",onClick:ed,children:E.done}),u.jsx("span",{className:"status",children:O})]}),O
+t&&u.jsx("p",{className:"hint-text",children:Te(I.practice.hint[n],`${I.id}-practice-hint`)})]}),u.jsxs("section",{clas
+sName:"card",children:[u.jsx("h4",{children:E.check}),u.jsx("p",{children:Te(I.check.question[n],`${I.id}-check-questio
+n`)}),u.jsx("div",{className:"choices",children:I.check.choices.map((g,W)=>u.jsx("button",{type:"button",className:`cho
+ice${J===W?" picked":""}`,onClick:()=>Xc(W),children:Te(g[n],`${I.id}-choice-${W}`,!1)},g.en))}),$e&&u.jsx("p",{classNa
+me:"check-msg",children:$e})]}),u.jsx("div",{className:"actions 
+bottom",children:u.jsxs("button",{type:"button",className:"btn primary",onClick:td,children:[E.next," "]})})]})]})]})]
+}),u.jsx("footer",{className:"ff-footer",children:u.jsx("a",{className:"ff-footer-btn",href:"https://justinevans4040-cl
+oud.github.io/wakecodex/forgefront-systems/terminal-forge.html",target:"_blank",rel:"noreferrer",children:u.jsx("span",
+{children:E.forgeBy})})})]}),!i&&u.jsx("div",{className:"onboarding",children:u.jsxs("div",{className:"onboard-card",ch
+ildren:[u.jsx("div",{className:"onboard-logo","aria-hidden":"true",children:u.jsxs("svg",{viewBox:"0 0 64 
+64",fill:"none",children:[u.jsx("path",{d:"M10 13h44v38H10z",stroke:"#67f52f",strokeWidth:"3"}),u.jsx("path",{d:"M18 
+23l10 9-10 9",stroke:"#d9e2dc",strokeWidth:"5",strokeLinecap:"round",strokeLinejoin:"round"}),u.jsx("path",{d:"M34 42h1
+2",stroke:"#67f52f",strokeWidth:"5",strokeLinecap:"round"})]})}),u.jsx("span",{className:"eyebrow",children:"ENGLISH � 
+ESPA�OL"}),u.jsx("h1",{children:ht[_].welcome}),u.jsx("p",{children:ht[_].welcomeSub}),u.jsx("label",{htmlFor:"name",ch
+ildren:ht[_].namePrompt}),u.jsx("input",{id:"name",className:"name-input",placeholder:ht[_].namePlaceholder,value:j,onC
+hange:g=>M(g.target.value)}),u.jsx("label",{style:{marginTop:16},children:ht[_].choose}),u.jsx("div",{className:"langua
+ge-choice",children:["en","es"].map(g=>u.jsx("button",{type:"button",className:_===g?"active":"",onClick:()=>B(g),child
+ren:g==="en"?"English":"Espa�ol"},g))}),u.jsxs("button",{type:"button",className:"btn primary 
+start",onClick:nd,children:[ht[_].start," "]}),u.jsxs("small",{className:"privacy-line",children:["� ",ht[_].noAccount
+]})]})})]})}js.createRoot(document.getElementById("root")).render(u.jsx(Sd.StrictMode,{children:u.jsx(Qp,{})}));
+prompt example EN: "PowerShell:  PS C:\\Users\\Justin>\nWSL / Linux: justin@DESKTOP:~$"
+levels: {
+  start: { en: 'Fundamentals', es: 'Fundamentos' },
+  growing: { en: 'Applied', es: 'Aplicado' },
+  confident: { en: 'Production', es: 'Producción' }
+}

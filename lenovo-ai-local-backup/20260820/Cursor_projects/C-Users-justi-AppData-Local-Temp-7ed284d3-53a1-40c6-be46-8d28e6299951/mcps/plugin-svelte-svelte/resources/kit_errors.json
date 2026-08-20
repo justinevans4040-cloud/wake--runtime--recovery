@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/errors.md",
+  "name": "kit/errors",
+  "description": "error handling, custom error pages, 404 pages, api error responses, production error logging, error tracking, type-safe errors"
+}

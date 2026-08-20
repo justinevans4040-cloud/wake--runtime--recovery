@@ -1,0 +1,15 @@
+---
+pid: 19560
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\gdrive_offload_continue.ps1\" *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_OFFLOAD_CONSOLE_20260727.txt\""
+title: "Background sequential GDrive offload script"
+status: failed   
+started_at: 2026-07-27T13:33:57.455Z
+running_for_ms: 785087   
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 785087
+ended_at: 2026-07-27T13:47:02.542Z
+---

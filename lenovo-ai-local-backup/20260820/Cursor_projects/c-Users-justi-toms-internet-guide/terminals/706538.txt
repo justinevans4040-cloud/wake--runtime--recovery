@@ -1,0 +1,374 @@
+---
+pid: 23132
+cwd: "C:\\Users\\justi\\toms-internet-guide"
+command: "Set-Location \"C:\\Users\\justi\\toms-internet-guide\"\n# gitignore large/build artifacts\n$gi = Get-Content .gitignore -Raw -ErrorAction SilentlyContinue\nif ($gi -notmatch 'windows/node_modules') {\n  $add = @\"\n\n# Windows packaging\nwindows/node_modules/\nwindows/build/\nstore-submission/packages/*.appx\n\"@\n  Add-Content .gitignore $add\n}\n# Also copy to Desktop for easy drag\nCopy-Item \"store-submission\\packages\\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx\" \"$env:USERPROFILE\\Desktop\\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx\" -Force\nWrite-Host \"Desktop copy ready\"\n# cleanup unpacked\nRemove-Item \"windows\\build\\_unpacked\" -Recurse -Force -ErrorAction SilentlyContinue\nRemove-Item \"windows\\build\\_appx_inspect\" -Recurse -Force -ErrorAction SilentlyContinue\n\n# Update HANDOFF\n$hand = Get-Content HANDOFF.md -Raw\nif ($hand -notmatch 'APPX ready') {\n  # simple replace of resume section already done earlier - append status\n}\ngit add -A\ngit status -sb\n# ensure appx not staged\ngit status --short | Select-String \"appx\"\n$msg = @\"\nEmbed Partner Center identity and ship Windows APPX packaging.\n\nLock ForgeFrontSystems publisher identity, add Electron APPX build under windows/, and mark Store package ready for Partner Center drag-and-drop (binary kept local).\n\"@\ngit commit -m $msg\ngit push origin HEAD\ngit status -sb\nGet-Item \"store-submission\\packages\\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx\",\"$env:USERPROFILE\\Desktop\\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx\" | Format-Table FullName, @{N='MB';E={[math]::Round($_.Length/1MB,1)}} -AutoSize\n"
+title: "Gitignore APPX, copy to Desktop, commit and push"
+status: succeeded
+started_at: 2026-08-04T18:03:40.494Z
+running_for_ms: 157602   
+---
+Desktop copy ready
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'store-submission/PARTNER_CENTER_CHECKLIST.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'store-submission/copy/notes-for-certification.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'store-submission/MICROSOFT_IDENTITY.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'store-submission/packages/README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/MOBILE_AND_WINDOWS_QA_REPORT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/PHONE_INSTALL_README.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/TEST_REPORT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/manifest.webmanifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/src/app.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/src/assets/fontawesome/css/all.min.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/src/content.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/dist/sw.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/main.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/windows/build/_appx_inspect/AppxManifest.xml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/windows/build/_appx_inspect/app/LICENSE.electron.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'windows/windows/build/_appx_inspect/app/LICENSES.chromium.html', LF will be replaced by CRLF the next time Git touches it
+## main...origin/main
+M  .gitignore
+A  store-submission/MICROSOFT_IDENTITY.md
+M  store-submission/PARTNER_CENTER_CHECKLIST.md
+ M store-submission/README.md
+M  store-submission/copy/notes-for-certification.md
+A  store-submission/packages/README.md
+A  windows/dist/MOBILE_AND_WINDOWS_QA_REPORT.md
+A  windows/dist/PHONE_INSTALL_README.txt
+A  windows/dist/TEST_REPORT.md
+A  windows/dist/icons/apple-touch-icon-180.png
+A  windows/dist/icons/icon-152.png
+A  windows/dist/icons/icon-167.png
+A  windows/dist/icons/icon-192.png
+A  windows/dist/icons/icon-32.png
+A  windows/dist/icons/icon-384.png
+A  windows/dist/icons/icon-512.png
+A  windows/dist/icons/maskable-192.png
+A  windows/dist/icons/maskable-512.png
+A  windows/dist/index.html
+A  windows/dist/manifest.webmanifest
+A  windows/dist/screenshots/design-comparison.png
+A  windows/dist/screenshots/desktop-home.png
+A  windows/dist/screenshots/phone-home.png
+A  windows/dist/src/app.js
+A  windows/dist/src/assets/fontawesome/css/all.min.css
+A  windows/dist/src/assets/fontawesome/webfonts/fa-brands-400.ttf
+A  windows/dist/src/assets/fontawesome/webfonts/fa-brands-400.woff2
+A  windows/dist/src/assets/fontawesome/webfonts/fa-regular-400.ttf
+A  windows/dist/src/assets/fontawesome/webfonts/fa-regular-400.woff2
+A  windows/dist/src/assets/fontawesome/webfonts/fa-solid-900.ttf
+A  windows/dist/src/assets/fontawesome/webfonts/fa-solid-900.woff2
+A  windows/dist/src/assets/fontawesome/webfonts/fa-v4compatibility.ttf
+A  windows/dist/src/assets/fontawesome/webfonts/fa-v4compatibility.woff2
+A  windows/dist/src/assets/tom-avatar.png
+A  windows/dist/src/content.js
+A  windows/dist/src/styles.css
+A  windows/dist/sw.js
+A  windows/icon.png
+A  windows/main.js
+A  windows/package-lock.json
+A  windows/package.json
+A  windows/windows/build/_appx_inspect/AppxBlockMap.xml
+A  windows/windows/build/_appx_inspect/AppxManifest.xml
+A  windows/windows/build/_appx_inspect/[Content_Types].xml
+A  windows/windows/build/_appx_inspect/app/LICENSE.electron.txt
+A  windows/windows/build/_appx_inspect/app/LICENSES.chromium.html
+A  windows/windows/build/_appx_inspect/app/Tom%27s%20Internet%20Guide.exe
+A  windows/windows/build/_appx_inspect/app/chrome_100_percent.pak
+A  windows/windows/build/_appx_inspect/app/chrome_200_percent.pak
+A  windows/windows/build/_appx_inspect/app/d3dcompiler_47.dll
+A  windows/windows/build/_appx_inspect/app/ffmpeg.dll
+A  windows/windows/build/_appx_inspect/app/icudtl.dat
+A  windows/windows/build/_appx_inspect/app/libEGL.dll
+A  windows/windows/build/_appx_inspect/app/libGLESv2.dll
+A  windows/windows/build/_appx_inspect/app/locales/af.pak
+A  windows/windows/build/_appx_inspect/app/locales/am.pak
+A  windows/windows/build/_appx_inspect/app/locales/ar.pak
+A  windows/windows/build/_appx_inspect/app/locales/bg.pak
+A  windows/windows/build/_appx_inspect/app/locales/bn.pak
+A  windows/windows/build/_appx_inspect/app/locales/ca.pak
+A  windows/windows/build/_appx_inspect/app/locales/cs.pak
+A  windows/windows/build/_appx_inspect/app/locales/da.pak
+A  windows/windows/build/_appx_inspect/app/locales/de.pak
+A  windows/windows/build/_appx_inspect/app/locales/el.pak
+A  windows/windows/build/_appx_inspect/app/locales/en-GB.pak
+A  windows/windows/build/_appx_inspect/app/locales/en-US.pak
+A  windows/windows/build/_appx_inspect/app/locales/es-419.pak
+A  windows/windows/build/_appx_inspect/app/locales/es.pak
+A  windows/windows/build/_appx_inspect/app/locales/et.pak
+A  windows/windows/build/_appx_inspect/app/locales/fa.pak
+A  windows/windows/build/_appx_inspect/app/locales/fi.pak
+A  windows/windows/build/_appx_inspect/app/locales/fil.pak
+A  windows/windows/build/_appx_inspect/app/locales/fr.pak
+A  windows/windows/build/_appx_inspect/app/locales/gu.pak
+A  windows/windows/build/_appx_inspect/app/locales/he.pak
+A  windows/windows/build/_appx_inspect/app/locales/hi.pak
+A  windows/windows/build/_appx_inspect/app/locales/hr.pak
+A  windows/windows/build/_appx_inspect/app/locales/hu.pak
+A  windows/windows/build/_appx_inspect/app/locales/id.pak
+A  windows/windows/build/_appx_inspect/app/locales/it.pak
+A  windows/windows/build/_appx_inspect/app/locales/ja.pak
+A  windows/windows/build/_appx_inspect/app/locales/kn.pak
+A  windows/windows/build/_appx_inspect/app/locales/ko.pak
+A  windows/windows/build/_appx_inspect/app/locales/lt.pak
+A  windows/windows/build/_appx_inspect/app/locales/lv.pak
+A  windows/windows/build/_appx_inspect/app/locales/ml.pak
+A  windows/windows/build/_appx_inspect/app/locales/mr.pak
+A  windows/windows/build/_appx_inspect/app/locales/ms.pak
+A  windows/windows/build/_appx_inspect/app/locales/nb.pak
+A  windows/windows/build/_appx_inspect/app/locales/nl.pak
+A  windows/windows/build/_appx_inspect/app/locales/pl.pak
+A  windows/windows/build/_appx_inspect/app/locales/pt-BR.pak
+A  windows/windows/build/_appx_inspect/app/locales/pt-PT.pak
+A  windows/windows/build/_appx_inspect/app/locales/ro.pak
+A  windows/windows/build/_appx_inspect/app/locales/ru.pak
+A  windows/windows/build/_appx_inspect/app/locales/sk.pak
+A  windows/windows/build/_appx_inspect/app/locales/sl.pak
+A  windows/windows/build/_appx_inspect/app/locales/sr.pak
+A  windows/windows/build/_appx_inspect/app/locales/sv.pak
+A  windows/windows/build/_appx_inspect/app/locales/sw.pak
+A  windows/windows/build/_appx_inspect/app/locales/ta.pak
+A  windows/windows/build/_appx_inspect/app/locales/te.pak
+A  windows/windows/build/_appx_inspect/app/locales/th.pak
+A  windows/windows/build/_appx_inspect/app/locales/tr.pak
+A  windows/windows/build/_appx_inspect/app/locales/uk.pak
+A  windows/windows/build/_appx_inspect/app/locales/ur.pak
+A  windows/windows/build/_appx_inspect/app/locales/vi.pak
+A  windows/windows/build/_appx_inspect/app/locales/zh-CN.pak
+A  windows/windows/build/_appx_inspect/app/locales/zh-TW.pak
+A  windows/windows/build/_appx_inspect/app/resources.pak
+A  windows/windows/build/_appx_inspect/app/resources/app.asar
+A  windows/windows/build/_appx_inspect/app/snapshot_blob.bin
+A  windows/windows/build/_appx_inspect/app/v8_context_snapshot.bin
+A  windows/windows/build/_appx_inspect/app/vk_swiftshader.dll
+A  windows/windows/build/_appx_inspect/app/vk_swiftshader_icd.json
+A  windows/windows/build/_appx_inspect/app/vulkan-1.dll
+A  windows/windows/build/_appx_inspect/assets/Square150x150Logo.png
+A  windows/windows/build/_appx_inspect/assets/Square44x44Logo.png
+A  windows/windows/build/_appx_inspect/assets/StoreLogo.png
+A  windows/windows/build/_appx_inspect/assets/Wide310x150Logo.png
+
+A  windows/windows/build/_appx_inspect/AppxBlockMap.xml
+A  windows/windows/build/_appx_inspect/AppxManifest.xml
+A  windows/windows/build/_appx_inspect/[Content_Types].xml
+A  windows/windows/build/_appx_inspect/app/LICENSE.electron.txt
+A  windows/windows/build/_appx_inspect/app/LICENSES.chromium.html
+A  windows/windows/build/_appx_inspect/app/Tom%27s%20Internet%20Guide.exe
+A  windows/windows/build/_appx_inspect/app/chrome_100_percent.pak
+A  windows/windows/build/_appx_inspect/app/chrome_200_percent.pak
+A  windows/windows/build/_appx_inspect/app/d3dcompiler_47.dll
+A  windows/windows/build/_appx_inspect/app/ffmpeg.dll
+A  windows/windows/build/_appx_inspect/app/icudtl.dat
+A  windows/windows/build/_appx_inspect/app/libEGL.dll
+A  windows/windows/build/_appx_inspect/app/libGLESv2.dll
+A  windows/windows/build/_appx_inspect/app/locales/af.pak
+A  windows/windows/build/_appx_inspect/app/locales/am.pak
+A  windows/windows/build/_appx_inspect/app/locales/ar.pak
+A  windows/windows/build/_appx_inspect/app/locales/bg.pak
+A  windows/windows/build/_appx_inspect/app/locales/bn.pak
+A  windows/windows/build/_appx_inspect/app/locales/ca.pak
+A  windows/windows/build/_appx_inspect/app/locales/cs.pak
+A  windows/windows/build/_appx_inspect/app/locales/da.pak
+A  windows/windows/build/_appx_inspect/app/locales/de.pak
+A  windows/windows/build/_appx_inspect/app/locales/el.pak
+A  windows/windows/build/_appx_inspect/app/locales/en-GB.pak
+A  windows/windows/build/_appx_inspect/app/locales/en-US.pak
+A  windows/windows/build/_appx_inspect/app/locales/es-419.pak
+A  windows/windows/build/_appx_inspect/app/locales/es.pak
+A  windows/windows/build/_appx_inspect/app/locales/et.pak
+A  windows/windows/build/_appx_inspect/app/locales/fa.pak
+A  windows/windows/build/_appx_inspect/app/locales/fi.pak
+A  windows/windows/build/_appx_inspect/app/locales/fil.pak
+A  windows/windows/build/_appx_inspect/app/locales/fr.pak
+A  windows/windows/build/_appx_inspect/app/locales/gu.pak
+A  windows/windows/build/_appx_inspect/app/locales/he.pak
+A  windows/windows/build/_appx_inspect/app/locales/hi.pak
+A  windows/windows/build/_appx_inspect/app/locales/hr.pak
+A  windows/windows/build/_appx_inspect/app/locales/hu.pak
+A  windows/windows/build/_appx_inspect/app/locales/id.pak
+A  windows/windows/build/_appx_inspect/app/locales/it.pak
+A  windows/windows/build/_appx_inspect/app/locales/ja.pak
+A  windows/windows/build/_appx_inspect/app/locales/kn.pak
+A  windows/windows/build/_appx_inspect/app/locales/ko.pak
+A  windows/windows/build/_appx_inspect/app/locales/lt.pak
+A  windows/windows/build/_appx_inspect/app/locales/lv.pak
+A  windows/windows/build/_appx_inspect/app/locales/ml.pak
+A  windows/windows/build/_appx_inspect/app/locales/mr.pak
+A  windows/windows/build/_appx_inspect/app/locales/ms.pak
+A  windows/windows/build/_appx_inspect/app/locales/nb.pak
+A  windows/windows/build/_appx_inspect/app/locales/nl.pak
+A  windows/windows/build/_appx_inspect/app/locales/pl.pak
+A  windows/windows/build/_appx_inspect/app/locales/pt-BR.pak
+A  windows/windows/build/_appx_inspect/app/locales/pt-PT.pak
+A  windows/windows/build/_appx_inspect/app/locales/ro.pak
+A  windows/windows/build/_appx_inspect/app/locales/ru.pak
+A  windows/windows/build/_appx_inspect/app/locales/sk.pak
+A  windows/windows/build/_appx_inspect/app/locales/sl.pak
+A  windows/windows/build/_appx_inspect/app/locales/sr.pak
+A  windows/windows/build/_appx_inspect/app/locales/sv.pak
+A  windows/windows/build/_appx_inspect/app/locales/sw.pak
+A  windows/windows/build/_appx_inspect/app/locales/ta.pak
+A  windows/windows/build/_appx_inspect/app/locales/te.pak
+A  windows/windows/build/_appx_inspect/app/locales/th.pak
+A  windows/windows/build/_appx_inspect/app/locales/tr.pak
+A  windows/windows/build/_appx_inspect/app/locales/uk.pak
+A  windows/windows/build/_appx_inspect/app/locales/ur.pak
+A  windows/windows/build/_appx_inspect/app/locales/vi.pak
+A  windows/windows/build/_appx_inspect/app/locales/zh-CN.pak
+A  windows/windows/build/_appx_inspect/app/locales/zh-TW.pak
+A  windows/windows/build/_appx_inspect/app/resources.pak
+A  windows/windows/build/_appx_inspect/app/resources/app.asar
+A  windows/windows/build/_appx_inspect/app/snapshot_blob.bin
+A  windows/windows/build/_appx_inspect/app/v8_context_snapshot.bin
+A  windows/windows/build/_appx_inspect/app/vk_swiftshader.dll
+A  windows/windows/build/_appx_inspect/app/vk_swiftshader_icd.json
+A  windows/windows/build/_appx_inspect/app/vulkan-1.dll
+A  windows/windows/build/_appx_inspect/assets/Square150x150Logo.png
+A  windows/windows/build/_appx_inspect/assets/Square44x44Logo.png
+A  windows/windows/build/_appx_inspect/assets/StoreLogo.png
+A  windows/windows/build/_appx_inspect/assets/Wide310x150Logo.png
+[main 2444fa5] Embed Partner Center identity and ship Windows APPX packaging.
+ 119 files changed, 176111 insertions(+), 6 deletions(-)
+ create mode 100644 store-submission/MICROSOFT_IDENTITY.md
+ create mode 100644 store-submission/packages/README.md
+ create mode 100644 windows/dist/MOBILE_AND_WINDOWS_QA_REPORT.md
+ create mode 100644 windows/dist/PHONE_INSTALL_README.txt
+ create mode 100644 windows/dist/TEST_REPORT.md
+ create mode 100644 windows/dist/icons/apple-touch-icon-180.png
+ create mode 100644 windows/dist/icons/icon-152.png
+ create mode 100644 windows/dist/icons/icon-167.png
+ create mode 100644 windows/dist/icons/icon-192.png
+ create mode 100644 windows/dist/icons/icon-32.png
+ create mode 100644 windows/dist/icons/icon-384.png
+ create mode 100644 windows/dist/icons/icon-512.png
+ create mode 100644 windows/dist/icons/maskable-192.png
+ create mode 100644 windows/dist/icons/maskable-512.png
+ create mode 100644 windows/dist/index.html
+ create mode 100644 windows/dist/manifest.webmanifest
+ create mode 100644 windows/dist/screenshots/design-comparison.png
+ create mode 100644 windows/dist/screenshots/desktop-home.png
+ create mode 100644 windows/dist/screenshots/phone-home.png
+ create mode 100644 windows/dist/src/app.js
+ create mode 100644 windows/dist/src/assets/fontawesome/css/all.min.css
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-brands-400.ttf
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-brands-400.woff2
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-regular-400.ttf
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-regular-400.woff2
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-solid-900.ttf
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-solid-900.woff2
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-v4compatibility.ttf
+ create mode 100644 windows/dist/src/assets/fontawesome/webfonts/fa-v4compatibility.woff2
+ create mode 100644 windows/dist/src/assets/tom-avatar.png
+ create mode 100644 windows/dist/src/content.js
+ create mode 100644 windows/dist/src/styles.css
+ create mode 100644 windows/dist/sw.js
+ create mode 100644 windows/icon.png
+ create mode 100644 windows/main.js
+ create mode 100644 windows/package-lock.json
+ create mode 100644 windows/package.json
+ create mode 100644 windows/windows/build/_appx_inspect/AppxBlockMap.xml
+ create mode 100644 windows/windows/build/_appx_inspect/AppxManifest.xml
+ create mode 100644 windows/windows/build/_appx_inspect/[Content_Types].xml
+ create mode 100644 windows/windows/build/_appx_inspect/app/LICENSE.electron.txt
+ create mode 100644 windows/windows/build/_appx_inspect/app/LICENSES.chromium.html
+ create mode 100644 windows/windows/build/_appx_inspect/app/Tom%27s%20Internet%20Guide.exe
+ create mode 100644 windows/windows/build/_appx_inspect/app/chrome_100_percent.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/chrome_200_percent.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/d3dcompiler_47.dll
+ create mode 100644 windows/windows/build/_appx_inspect/app/ffmpeg.dll
+ create mode 100644 windows/windows/build/_appx_inspect/app/icudtl.dat
+ create mode 100644 windows/windows/build/_appx_inspect/app/libEGL.dll
+ create mode 100644 windows/windows/build/_appx_inspect/app/libGLESv2.dll
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/af.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/am.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ar.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/bg.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/bn.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ca.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/cs.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/da.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/de.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/el.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/en-GB.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/en-US.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/es-419.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/es.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/et.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/fa.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/fi.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/fil.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/fr.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/gu.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/he.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/hi.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/hr.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/hu.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/id.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/it.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ja.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/kn.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ko.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/lt.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/lv.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ml.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/mr.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ms.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/nb.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/nl.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/pl.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/pt-BR.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/pt-PT.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ro.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ru.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/sk.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/sl.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/sr.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/sv.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/sw.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ta.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/te.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/th.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/tr.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/uk.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/ur.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/vi.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/zh-CN.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/locales/zh-TW.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/resources.pak
+ create mode 100644 windows/windows/build/_appx_inspect/app/resources/app.asar
+ create mode 100644 windows/windows/build/_appx_inspect/app/snapshot_blob.bin
+ create mode 100644 windows/windows/build/_appx_inspect/app/v8_context_snapshot.bin
+ create mode 100644 windows/windows/build/_appx_inspect/app/vk_swiftshader.dll
+ create mode 100644 windows/windows/build/_appx_inspect/app/vk_swiftshader_icd.json
+ create mode 100644 windows/windows/build/_appx_inspect/app/vulkan-1.dll
+ create mode 100644 windows/windows/build/_appx_inspect/assets/Square150x150Logo.png
+ create mode 100644 windows/windows/build/_appx_inspect/assets/Square44x44Logo.png
+ create mode 100644 windows/windows/build/_appx_inspect/assets/StoreLogo.png
+ create mode 100644 windows/windows/build/_appx_inspect/assets/Wide310x150Logo.png
+remote: error: Trace: 8123787d817a5d484d955ecf0cd056abe003d8522c4e4f60ade6490dcbc8d04b        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File windows/windows/build/_appx_inspect/app/Tom%27s%20Internet%20Guide.exe is 172.52 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+To https://github.com/justinevans4040-cloud/toms-internet-guide.git
+ ! [remote rejected] HEAD -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/justinevans4040-cloud/toms-internet-guide.git'
+## main...origin/main [ahead 1]
+ M store-submission/README.md
+
+
+
+FullName                                                                                                             MB
+--------                                                                                                             --
+C:\Users\justi\toms-internet-guide\store-submission\packages\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx 111.1
+C:\Users\justi\Desktop\ForgeFrontSystems.Tomsinternetguide_1.1.0.0_x64.appx                                       111.1
+
+
+
+---
+exit_code: 0
+elapsed_ms: 157602
+ended_at: 2026-08-04T18:06:18.096Z
+---

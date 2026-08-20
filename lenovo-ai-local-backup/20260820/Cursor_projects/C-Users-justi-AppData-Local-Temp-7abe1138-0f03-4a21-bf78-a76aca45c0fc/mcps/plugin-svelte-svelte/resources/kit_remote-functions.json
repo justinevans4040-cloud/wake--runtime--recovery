@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/remote-functions.md",
+  "name": "kit/remote-functions",
+  "description": "data fetching, server-side logic, database queries, type-safe client-server communication, forms, user input, mutations, authentication, crud operations, optimistic updates"
+}

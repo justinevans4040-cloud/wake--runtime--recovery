@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-$$props-and-$$restProps.md",
+  "name": "svelte/legacy-$$props-and-$$restProps",
+  "description": "legacy mode migration, component wrappers, prop forwarding, button components, reusable ui components, spreading props to child elements"
+}

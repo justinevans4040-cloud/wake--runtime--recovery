@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-compiler.md",
+  "name": "svelte/svelte-compiler",
+  "description": "build tools, custom compilers, ast manipulation, preprocessors, code transformation, migration scripts, syntax analysis, bundler plugins, dev tools"
+}

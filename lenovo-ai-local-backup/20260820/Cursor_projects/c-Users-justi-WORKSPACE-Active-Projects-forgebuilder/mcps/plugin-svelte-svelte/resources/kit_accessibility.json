@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/accessibility.md",
+  "name": "kit/accessibility",
+  "description": "always, any sveltekit project, screen reader support, keyboard navigation, multi-page apps, client-side routing, internationalization, multilingual sites"
+}

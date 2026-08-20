@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$env-static-private.md",
+  "name": "kit/$env-static-private",
+  "description": "server-side api keys, backend secrets, database credentials, private configuration, build-time optimization, server endpoints, authentication tokens"
+}

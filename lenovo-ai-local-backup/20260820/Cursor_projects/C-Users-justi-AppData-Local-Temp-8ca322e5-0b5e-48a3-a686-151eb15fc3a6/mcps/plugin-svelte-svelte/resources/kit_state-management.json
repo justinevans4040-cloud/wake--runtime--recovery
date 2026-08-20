@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/state-management.md",
+  "name": "kit/state-management",
+  "description": "sveltekit, server-side rendering, ssr, state management, authentication, data persistence, load functions, context api, navigation, component lifecycle"
+}

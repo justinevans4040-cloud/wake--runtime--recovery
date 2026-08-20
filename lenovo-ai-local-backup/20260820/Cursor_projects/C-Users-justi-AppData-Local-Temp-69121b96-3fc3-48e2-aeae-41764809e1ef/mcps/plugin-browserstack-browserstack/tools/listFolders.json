@@ -1,0 +1,29 @@
+{
+  "name": "listFolders",
+  "description": "List folders in a BrowserStack Test Management project, returning each folder's id and name (plus case counts and sub-folder counts). Pass parent_id to list sub-folders under a specific folder instead of top-level folders.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project to fetch folders from (starts with PR- followed by a number)."
+      },
+      "parent_id": {
+        "description": "If provided, list sub-folders under this parent folder id. If omitted, lists top-level folders.",
+        "type": "number"
+      },
+      "p": {
+        "description": "Page number.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "project_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

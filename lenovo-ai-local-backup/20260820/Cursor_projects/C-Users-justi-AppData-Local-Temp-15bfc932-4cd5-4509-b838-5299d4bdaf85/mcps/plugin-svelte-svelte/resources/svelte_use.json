@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/use.md",
+  "name": "svelte/use",
+  "description": "custom directives, dom manipulation, third-party library integration, tooltips, click outside, gestures, focus management, element lifecycle hooks"
+}

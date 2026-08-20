@@ -1,0 +1,40 @@
+---
+pid: 18948
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Second pass: whole known IP trees (content-known keeps) + rg content hits outside prior set\n$ErrorActionPreference = 'Continue'\n$stage = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\01_STAGED_COPIES'\n$index = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\00_INDEX'\n$trees = @(\n  @{ Name='Miss_Vale_Personnel_Vault'; Src='C:\\Users\\justi\\Desktop\\Miss Vale Personnel Vault' },\n  @{ Name='Desktop_athere-mesh'; Src='C:\\Users\\justi\\Desktop\\athere-mesh' },\n  @{ Name='WAKE_Registry'; Src='C:\\Users\\justi\\Desktop\\WAKE_Registry' },\n  @{ Name='Agent-Upgrades'; Src='C:\\Users\\justi\\Agent-Upgrades' },\n  @{ Name='WORKSPACE_athere-mesh'; Src='C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-mesh' },\n  @{ Name='WORKSPACE_athere-titan'; Src='C:\\Users\\justi\\WORKSPACE\\Internal_Systems\\athere-titan' },\n  @{ Name='Hub_C_and_C_Athere'; Src='C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS' }\n)\n\n$treeLog = Join-Path $index 'TREE_COPY_LOG_20260727.txt'\nRemove-Item $treeLog -Force -EA SilentlyContinue\nforeach ($t in $trees) {\n  if (-not (Test-Path -LiteralPath $t.Src)) { Add-Content $treeLog \"MISSING $($t.Src)\"; continue }\n  $dest = Join-Path $stage \"KNOWN_TREES\\$($t.Name)\"\n  New-Item -ItemType Directory -Force -Path $dest | Out-Null\n  Write-Host \"ROBOCOPY $($t.Name)\"\n  # /XD node_modules .git — keep IP, skip junk; /NFL /NDL quieter\n  $args = @($t.Src, $dest, '/E', '/COPY:DAT', '/R:1', '/W:1', '/NFL', '/NDL', '/NJH', '/NJS', '/XD', 'node_modules', '.git', '__pycache__', '.venv', 'dist', 'build')\n  & robocopy @args | Out-Null\n  $code = $LASTEXITCODE\n  Add-Content $treeLog \"ROBOCOPY $($t.Name) exit=$code dest=$dest\"\n  Write-Host \"  exit=$code\"\n}\n\n# rg content sweep for off-named files (md/txt/json/ps1/py/ts) under key roots\nWrite-Host 'RG CONTENT SWEEP'\n$rgOut = Join-Path $index 'RG_CONTENT_HITS_20260727.txt'\n$rgPattern = 'athere\\s*mesh|aether\\s*mesh|\\bathere\\b|\\baether\\b|forgefront|miss\\s*vale|positronic|resonance\\s*bus|wake\\s*language\\s*model|tokenless\\s*sovereign|houston\\s+control|athere-titan|decentralizeai\\.tech'\n$rgRoots = @(\n  'C:\\Users\\justi\\Desktop',\n  'C:\\Users\\justi\\Documents',\n  'C:\\Users\\justi\\Downloads',\n  'C:\\Users\\justi\\Wake_Repository',\n  'C:\\Users\\justi\\Agent-Upgrades',\n  'D:\\WAKE',\n  'C:\\Users\\justi\\OneDrive'\n) | Where-Object { Test-Path $_ }\n\nRemove-Item $rgOut -Force -EA SilentlyContinue\nforeach ($r in $rgRoots) {\n  Write-Host \"rg $r\"\n  & rg -l -i -S --max-filesize 8M -g '!node_modules' -g '!.git' -g '!**/ATHERE_MESH_CONSOLIDATION/02_IP_HARVEST/**' -g '*.md' -g '*.txt' -g '*.json' -g '*.ps1' -g '*.py' -g '*.ts' -g '*.tsx' -g '*.js' -g '*.html' -g '*.yml' -g '*.yaml' -g '*.mdc' -g '*.cmd' $rgPattern $r 2>$null | Add-Content $rgOut\n}\n$uniq = @()\nif (Test-Path $rgOut) { $uniq = Get-Content $rgOut | Sort-Object -Unique; $uniq | Set-Content $rgOut }\nWrite-Host \"RG unique files: $($uniq.Count)\"\n\n# Copy any rg hits not already staged (by checking provenance source_path files)\n$existing = Get-ChildItem $stage -Recurse -Filter '_PROVENANCE.txt' -EA SilentlyContinue | ForEach-Object {\n  Select-String -Path $_.FullName -Pattern '^source_path: (.+)$' | ForEach-Object { $_.Matches.Groups[1].Value }\n}\n$existSet = [System.Collections.Generic.HashSet[string]]::new([string[]]$existing, [StringComparer]::OrdinalIgnoreCase)\n$extra = 0\nforeach ($p in $uniq) {\n  if ($existSet.Contains($p)) { continue }\n  if ($p -like '*\\ATHERE_MESH_CONSOLIDATION\\*') { continue }\n  if (-not (Test-Path -LiteralPath $p)) { continue }\n  $hash = [BitConverter]::ToString([System.Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($p))).Replace('-','').Substring(0,12)\n  $destDir = Join-Path $stage \"RG_EXTRA\\$hash\"\n  New-Item -ItemType Directory -Force -Path $destDir | Out-Null\n  Copy-Item -LiteralPath $p -Destination (Join-Path $destDir (Split-Path $p -Leaf)) -Force\n  @\"\nprovenance_label: mirror\nsource_channel: rg_content_sweep\nsource_path: $p\ncopied_utc: $([DateTime]::UtcNow.ToString('o'))\n\"@ | Set-Content (Join-Path $destDir '_PROVENANCE.txt') -Encoding UTF8\n  $extra++\n}\nWrite-Host \"RG_EXTRA_COPIED=$extra\"\nWrite-Host 'SECOND_PASS_DONE'\n"
+title: "Copy known IP trees + rg off-name content hits"
+status: failed   
+started_at: 2026-07-27T16:39:53.150Z
+running_for_ms: 6288     
+---
+ROBOCOPY Miss_Vale_Personnel_Vault
+  exit=1
+ROBOCOPY Desktop_athere-mesh
+  exit=1
+ROBOCOPY WAKE_Registry
+  exit=1
+ROBOCOPY Agent-Upgrades
+  exit=0
+ROBOCOPY WORKSPACE_athere-mesh
+  exit=1
+ROBOCOPY WORKSPACE_athere-titan
+  exit=0
+ROBOCOPY Hub_C_and_C_Athere
+  exit=1
+RG CONTENT SWEEP
+rg C:\Users\justi\Desktop
+rg C:\Users\justi\Documents
+rg C:\Users\justi\Downloads
+rg C:\Users\justi\Wake_Repository
+rg C:\Users\justi\Agent-Upgrades
+rg D:\WAKE
+rg C:\Users\justi\OneDrive
+RG unique files: 290
+RG_EXTRA_COPIED=1
+SECOND_PASS_DONE
+
+---
+exit_code: 2
+elapsed_ms: 6287
+ended_at: 2026-07-27T16:39:59.437Z
+---

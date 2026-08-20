@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\92341.txt\" -Raw | Out-File \"C:\\Users\\justi\\Desktop\\_term92341-out.txt\" -Encoding utf8; Get-ChildItem C:\\Users\\justi\\Desktop\\_shell*.txt,C:\\Users\\justi\\Desktop\\_tig* -ErrorAction SilentlyContinue | ForEach-Object { \"$($_.Name)=$($_.Length)\" } | Out-File C:\\Users\\justi\\Desktop\\_tig-status.txt -Encoding utf8; if (Test-Path C:\\Users\\justi\\Desktop\\_tig-release-list.txt) { Get-Content C:\\Users\\justi\\Desktop\\_tig-release-list.txt | Out-File C:\\Users\\justi\\Desktop\\_tig-status2.txt }; if (Test-Path C:\\Users\\justi\\Desktop\\_tig-releases.json) { Get-Content C:\\Users\\justi\\Desktop\\_tig-releases.json -Raw | Select-Object -First 1 | ForEach-Object { $_.Substring(0, [Math]::Min(3000, $_.Length)) } | Out-File C:\\Users\\justi\\Desktop\\_tig-json-head.txt -Encoding utf8 }"
+title: "Capture terminal and release file status"
+status: failed   
+started_at: 2026-08-16T11:57:37.977Z
+running_for_ms: 30       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 30
+ended_at: 2026-08-16T11:57:38.007Z
+---

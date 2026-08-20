@@ -1,0 +1,15 @@
+---
+pid: 19612
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\gdrive_zip_offload.ps1\" *> \"C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\GDRIVE_ZIP_OFFLOAD_CONSOLE_20260727.txt\""
+title: "Start zip-then-upload offload job"
+status: succeeded
+started_at: 2026-07-27T13:47:50.742Z
+running_for_ms: 1030037  
+---
+
+---
+exit_code: 0
+elapsed_ms: 1030037
+ended_at: 2026-07-27T14:05:00.779Z
+---

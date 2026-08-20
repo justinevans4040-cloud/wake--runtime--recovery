@@ -1,0 +1,31 @@
+---
+pid: 41780
+cwd: "C:\\Users\\justi"
+command: "gh search code --owner justinevans4040-cloud forensic_scanner --limit 20; Write-Host '---'; Get-ChildItem -Path 'C:\\Users\\justi','D:\\','C:\\Users\\Public\\Documents' -Recurse -Filter '*forensic*' -ErrorAction SilentlyContinue | Select-Object -First 40 FullName; Write-Host '---py---'; Get-ChildItem -Path 'C:\\Users\\justi','D:\\' -Recurse -Filter '*forensic_scanner*' -ErrorAction SilentlyContinue | Select-Object -First 20 FullName"
+title: "Find forensic scanner on disk and GitHub"
+status: succeeded
+started_at: 2026-08-19T12:05:42.171Z
+running_for_ms: 32525    
+---
+---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-103239c0-229e-459b-8b60-b50580ee1594.ps1:7 char:93
++ ... Host '---'; Get-ChildItem -Path 'C:\Users\justi','D:\','C:\Users\Publ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+---py---
+Get-ChildItem : The system cannot find the file specified
+At C:\Users\justi\AppData\Local\Temp\ps-script-103239c0-229e-459b-8b60-b50580ee1594.ps1:7 char:283
++ ... '---py---'; Get-ChildItem -Path 'C:\Users\justi','D:\' -Recurse -Filt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], Win32Exception
+    + FullyQualifiedErrorId : System.ComponentModel.Win32Exception,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+
+---
+exit_code: 0
+elapsed_ms: 32525
+ended_at: 2026-08-19T12:06:14.696Z
+---

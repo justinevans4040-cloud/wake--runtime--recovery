@@ -1,0 +1,12 @@
+{
+  "name": "atlassian-design-tokens",
+  "description": "Get a list of Atlassian Design System Tokens for UI Kit Box components that support XCSS.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

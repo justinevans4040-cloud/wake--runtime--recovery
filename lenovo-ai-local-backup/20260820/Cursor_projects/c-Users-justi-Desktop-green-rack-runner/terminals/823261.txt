@@ -1,0 +1,17 @@
+---
+pid: 6844
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "$destRoot = \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"\n$log = \"$destRoot\\robocopy.log\"\n$apps = @(\"Speakeasy\",\"python-pal\",\"terminal-forge\",\"green-rack-runner\")\nforeach ($name in $apps) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  $dst = \"$destRoot\\desktop-apps\\$name\"\n  Write-Host \"`n==== COPY $name ====\"\n  robocopy $src $dst /E /XD node_modules .venv venv /XF \"*.lnk\" /R:1 /W:1 /MT:8 /NFL /NDL /NP /TEE /LOG+:$log | Out-Null\n  $code = $LASTEXITCODE\n  $dstSize = (Get-ChildItem $dst -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum\n  $dstFiles = (Get-ChildItem $dst -Recurse -File -EA SilentlyContinue).Count\n  Write-Host (\"exit={0} ok={1} files={2} sizeMB={3:N1}\" -f $code, ($code -le 7), $dstFiles, ($dstSize/1MB))\n}\nWrite-Host \"`n==== OTHER DESKTOP ===\"\n$others = @(\"ATHERE_MESH_CONSOLIDATION\",\"Sovereign_Releases\",\"_TEMP_PULLS\",\"WAKE_Registry\",\"SpeakEasy-CERT-REPORT\")\nforeach ($name in $others) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  if (-not (Test-Path $src)) { continue }\n  $dst = \"$destRoot\\other-desktop\\$name\"\n  Write-Host \"COPY $name\"\n  robocopy $src $dst /E /XD node_modules /R:1 /W:1 /MT:8 /NFL /NDL /NP /LOG+:$log | Out-Null\n  Write-Host (\"  exit={0} sizeMB={1:N1}\" -f $LASTEXITCODE, ((Get-ChildItem $dst -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum/1MB))\n}\nWrite-Host \"`n==== PARTNER PACKS ===\"\n$packs = @(\"Python-Pal-DRAG-INTO-PARTNER-CENTER\",\"Green-Rack-Runner-DRAG-INTO-PARTNER-CENTER\")\nforeach ($name in $packs) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  if (-not (Test-Path $src)) { continue }\n  $dst = \"$destRoot\\partner-center-packs\\$name\"\n  robocopy $src $dst /E /R:1 /W:1 /MT:8 /NFL /NDL /NP /LOG+:$log | Out-Null\n  Write-Host (\"{0} exit={1} sizeMB={2:N1}\" -f $name, $LASTEXITCODE, ((Get-ChildItem $dst -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum/1MB))\n}\nWrite-Host \"`nDONE offload to $destRoot\"\nWrite-Host (\"D free={0:N2} GB\" -f ((Get-Volume D).SizeRemaining/1GB))\n"
+title: "Robocopy all Desktop apps to D: offload"
+status: failed   
+started_at: 2026-08-07T12:02:48.325Z
+running_for_ms: 954986   
+---
+
+==== COPY Speakeasy ====
+
+---
+exit_code: 4294967295
+elapsed_ms: 954985
+ended_at: 2026-08-07T12:18:43.310Z
+---

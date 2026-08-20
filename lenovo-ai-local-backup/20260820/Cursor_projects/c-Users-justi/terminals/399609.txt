@@ -1,0 +1,15 @@
+---
+pid: 33644
+cwd: "C:\\Users\\justi"
+command: "# Fast: only immediate children of Local AppData (one level recurse each, skip Packages if huge by using robocopy /L bytes)\n$local = 'C:\\Users\\justi\\AppData\\Local'\nGet-ChildItem $local -Directory -Force -ErrorAction SilentlyContinue | ForEach-Object {\n  $bytes = 0L\n  cmd /c \"robocopy `\"$($_.FullName)`\" NULL /L /S /NJH /NJS /NDL /NC /NS /NP /BYTES /XD\" 2>$null | Out-Null\n}\n# Use du-like: measure top folders with .NET enumeration timeout per folder\nfunction FolderBytes([string]$p) {\n  $n = 0L\n  try {\n    [IO.Directory]::EnumerateFiles($p, '*', [IO.SearchOption]::AllDirectories) | ForEach-Object {\n      try { $n += (New-Object IO.FileInfo $_).Length } catch {}\n    }\n  } catch {}\n  return $n\n}\n$targets = @(\n  'C:\\Users\\justi\\.gradle',\n  'C:\\Users\\justi\\.android',\n  'C:\\Users\\justi\\scoop',\n  'C:\\Users\\justi\\Apple',\n  'C:\\Users\\justi\\iCloudPhotos',\n  'C:\\Users\\justi\\CrossDevice',\n  'C:\\Users\\justi\\AppData\\Local\\Temp',\n  'C:\\Users\\justi\\AppData\\Local\\npm-cache',\n  'C:\\Users\\justi\\AppData\\Local\\pip',\n  'C:\\Users\\justi\\AppData\\Local\\Yarn',\n  'C:\\Users\\justi\\AppData\\Local\\pnpm-cache',\n  'C:\\Users\\justi\\AppData\\Local\\NuGet',\n  'C:\\Users\\justi\\AppData\\Local\\D3DSCache',\n  'C:\\Users\\justi\\AppData\\Local\\CrashDumps',\n  'C:\\Users\\justi\\AppData\\Local\\Temp'\n)\nforeach ($t in $targets) {\n  if (Test-Path $t) {\n    $b = FolderBytes $t\n    if ($b -gt 10MB) { '{0,8:N2} GB  {1}' -f ($b/1GB), $t }\n  }\n}\n\n# Immediate children of Local - count files at depth using robocopy list for each (faster than PS)\nGet-ChildItem 'C:\\Users\\justi\\AppData\\Local' -Directory -Force -EA SilentlyContinue | ForEach-Object {\n  $sum = 0L\n  Get-ChildItem $_.FullName -File -Force -EA SilentlyContinue | ForEach-Object { $sum += $_.Length }\n  # include one more level files only (not deep Packages)\n  Get-ChildItem $_.FullName -Directory -Force -EA SilentlyContinue | ForEach-Object {\n    Get-ChildItem $_.FullName -File -Force -EA SilentlyContinue | ForEach-Object { $sum += $_.Length }\n  }\n  if ($sum -gt 200MB) { '{0,8:N2} GB shallow  {1}' -f ($sum/1GB), $_.Name }\n}"
+title: "Fast-size caches and AppData Local children"
+status: failed   
+started_at: 2026-08-20T00:34:30.829Z
+running_for_ms: 59712    
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 59712
+ended_at: 2026-08-20T00:35:30.541Z
+---

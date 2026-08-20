@@ -1,0 +1,50 @@
+{
+  "name": "getFailureLogs",
+  "description": "Fetch various types of logs from a BrowserStack session. Supports both automate and app-automate sessions.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "sessionType": {
+        "type": "string",
+        "enum": [
+          "automate",
+          "app-automate"
+        ],
+        "description": "Type of BrowserStack session. Must be explicitly provided by the user."
+      },
+      "sessionId": {
+        "type": "string",
+        "description": "The BrowserStack session ID. Must be explicitly provided by the user."
+      },
+      "buildId": {
+        "description": "Required only when sessionType is 'app-automate'. If sessionType is 'app-automate', always ask the user to provide the build ID before proceeding.",
+        "type": "string"
+      },
+      "logTypes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "networkLogs",
+            "sessionLogs",
+            "consoleLogs",
+            "deviceLogs",
+            "appiumLogs",
+            "crashLogs"
+          ]
+        },
+        "description": "The types of logs to fetch."
+      }
+    },
+    "required": [
+      "sessionType",
+      "sessionId",
+      "logTypes"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

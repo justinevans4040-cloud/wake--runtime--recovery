@@ -1,0 +1,12 @@
+{
+  "name": "forge-ui-kit-developer-guide",
+  "description": "Developer guide for Forge UI Kit. Covers React components, hooks, bridge APIs, security, and best practices for building modern Forge UIs. Agents MUST call this before developing Forge UIs.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

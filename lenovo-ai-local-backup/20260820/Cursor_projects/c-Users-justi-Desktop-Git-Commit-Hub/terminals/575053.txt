@@ -1,0 +1,89 @@
+---
+pid: 10224
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "Write-Host '=== D:\\offload-review\\Odin v6 ==='\ncmd /c \"dir /a `\"D:\\offload-review\\Odin v6`\" 2>nul\" | Select-Object -First 25\ncmd /c \"dir /s /b `\"D:\\offload-review\\Odin v6\\*ODIN_LINEFORGE_CORE.py`\" 2>nul\" | Select-Object -First 10\ncmd /c \"dir /s /b `\"D:\\offload-review\\*ODIN_LINEFORGE_CORE.py`\" 2>nul\" | Select-Object -First 20\nWrite-Host '=== offload war room size ==='\n$wr='D:\\offload-review\\Desktop\\ODIN_LINEFORGE_WAR_ROOM'\ncmd /c \"dir /a `\"$wr`\" 2>nul\"\nif (Test-Path \"$wr\\exports\") { Get-ChildItem \"$wr\\exports\" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 15 Name,Length,LastWriteTime }\nif (Test-Path \"$wr\\sports_data\\odin_sports.sqlite3\") { Get-Item \"$wr\\sports_data\\odin_sports.sqlite3\" | Format-List FullName,Length,LastWriteTime }\nWrite-Host '=== search whole D for recent CORE ==='\ncmd /c \"dir /s /b D:\\*ODIN_LINEFORGE_CORE.py 2>nul\" | Select-Object -First 30\ncmd /c \"dir /s /b C:\\Users\\justi\\*ODIN_LINEFORGE_CORE.py 2>nul\" | Select-Object -First 30\n"
+started_at: 2026-07-25T01:00:35.146Z
+running_for_ms: 170360   
+---
+=== D:\offload-review\Odin v6 ===
+ Volume in drive D has no label.
+ Volume Serial Number is 1E99-9C2F
+
+ Directory of D:\offload-review\Odin v6
+
+07/07/2026  02:39 PM    <DIR>          .
+07/07/2026  02:39 PM    <DIR>          ..
+07/07/2026  02:40 PM    <DIR>          Codex
+               0 File(s)              0 bytes
+               3 Dir(s)  49,940,135,936 bytes free
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py
+=== offload war room size ===
+ Volume in drive D has no label.
+ Volume Serial Number is 1E99-9C2F
+
+ Directory of D:\offload-review\Desktop\ODIN_LINEFORGE_WAR_ROOM
+
+07/07/2026  02:34 PM    <DIR>          .
+07/07/2026  02:34 PM    <DIR>          ..
+07/07/2026  02:34 PM    <DIR>          agent
+07/07/2026  02:34 PM    <DIR>          approval_queue
+06/19/2026  12:13 PM    <DIR>          backtest
+07/07/2026  02:34 PM    <DIR>          bankroll
+06/19/2026  12:13 PM    <DIR>          data_archive
+06/19/2026  12:13 PM    <DIR>          data_inbox
+07/07/2026  02:35 PM    <DIR>          exports
+07/07/2026  02:35 PM    <DIR>          guardrails
+07/07/2026  02:35 PM    <DIR>          injury_cache
+07/07/2026  02:35 PM    <DIR>          logs
+07/07/2026  02:35 PM    <DIR>          node_status
+06/19/2026  12:13 PM    <DIR>          odds_cache
+07/07/2026  02:35 PM    <DIR>          performance
+06/19/2026  12:13 PM    <DIR>          picks
+07/07/2026  02:35 PM    <DIR>          plans
+07/07/2026  02:35 PM    <DIR>          rack-runner-windows-11-install-v30-hardened
+07/07/2026  02:35 PM    <DIR>          session_notes
+06/19/2026  12:13 PM    <DIR>          sheets_sync
+07/07/2026  02:35 PM    <DIR>          sports_data
+06/19/2026  12:13 PM    <DIR>          strategy_cards
+07/07/2026  02:35 PM    <DIR>          training
+07/07/2026  02:39 PM    <DIR>          weather_cache
+               0 File(s)              0 bytes
+              24 Dir(s)  49,940,135,936 bytes free
+
+Name                                                Length LastWriteTime       
+----                                                ------ -------------       
+ODIN_EVENT_DATASET_mlb_20260707T212337Z.csv          69985 7/7/2026 2:23:38 PM 
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T212337Z.xlsx  38974 7/7/2026 2:23:38 PM 
+ODIN_EVENT_DATASET_mlb_20260707T205254Z.csv          69974 7/7/2026 1:52:56 PM 
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T205254Z.xlsx  38926 7/7/2026 1:52:56 PM 
+ODIN_EVENT_DATASET_mlb_20260707T200318Z.csv          69975 7/7/2026 1:03:20 PM 
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T200318Z.xlsx  38924 7/7/2026 1:03:20 PM 
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T193755Z.xlsx  38886 7/7/2026 12:37:56 PM
+ODIN_EVENT_DATASET_mlb_20260707T193755Z.csv          69963 7/7/2026 12:37:56 PM
+ODIN_EVENT_DATASET_mlb_20260707T190715Z.csv          69963 7/7/2026 12:07:16 PM
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T190715Z.xlsx  38885 7/7/2026 12:07:16 PM
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T183632Z.xlsx  38910 7/7/2026 11:36:34 AM
+ODIN_EVENT_DATASET_mlb_20260707T183632Z.csv          69964 7/7/2026 11:36:34 AM
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T180550Z.xlsx  38911 7/7/2026 11:05:52 AM
+ODIN_EVENT_DATASET_mlb_20260707T180550Z.csv          69964 7/7/2026 11:05:52 AM
+ODIN_EXPORT_EVENT_DATASET_mlb_20260707T173506Z.xlsx  38914 7/7/2026 10:35:08 AM
+
+
+
+
+FullName      : D:\offload-review\Desktop\ODIN_LINEFORGE_WAR_ROOM\sports_data\odin_sports.sqlite3
+Length        : 24657920
+LastWriteTime : 7/7/2026 2:23:50 PM
+
+
+
+=== search whole D for recent CORE ===
+D:\offload-review\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py
+C:\Users\justi\Desktop\Odin v6\Codex\ODIN_v6_build\odin_lineforge\ODIN_LINEFORGE_CORE.py
+
+---
+exit_code: 0
+elapsed_ms: 171196
+ended_at: 2026-07-25T01:03:26.342Z
+---

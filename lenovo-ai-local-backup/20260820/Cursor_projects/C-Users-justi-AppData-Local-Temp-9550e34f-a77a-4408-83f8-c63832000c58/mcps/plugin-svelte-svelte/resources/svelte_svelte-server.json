@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-server.md",
+  "name": "svelte/svelte-server",
+  "description": "server-side rendering, ssr, static site generation, seo optimization, initial page load, pre-rendering, node.js server, custom server setup"
+}

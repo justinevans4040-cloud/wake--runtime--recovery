@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://ai/claude-plugin.md",
+  "name": "ai/claude-plugin",
+  "description": "use title and path to estimate use case"
+}

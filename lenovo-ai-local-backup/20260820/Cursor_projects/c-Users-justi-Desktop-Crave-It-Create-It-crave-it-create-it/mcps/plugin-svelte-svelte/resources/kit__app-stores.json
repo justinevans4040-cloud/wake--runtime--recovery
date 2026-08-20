@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-stores.md",
+  "name": "kit/$app-stores",
+  "description": "legacy projects, sveltekit pre-2.12, migration from stores to runes, maintaining older codebases, accessing page data, navigation state, app version updates"
+}

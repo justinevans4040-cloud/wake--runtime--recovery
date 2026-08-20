@@ -1,0 +1,1 @@
+MCP Proxy for AWS provides access to SigV4 protected MCP servers through a single interface. This proxy handles authentication and request routing to the appropriate backend services.

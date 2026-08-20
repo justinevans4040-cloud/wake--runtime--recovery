@@ -1,0 +1,17 @@
+---
+pid: 12336
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Get-ChildItem 'C:\\Users\\justi\\Desktop' -Directory | Select-Object Name; Write-Host '---'; @('forgefront','ForgeFront','ODIN','LineForge','rack-runner','store-submission') | ForEach-Object { Get-ChildItem 'C:\\Users\\justi\\Desktop','C:\\Users\\justi\\Documents','C:\\Users\\justi\\source','C:\\Users\\justi\\Projects' -Recurse -Directory -Filter $_ -ErrorAction SilentlyContinue -Depth 3 | Select-Object -First 5 FullName }"
+title: "Find ForgeFront Store packaging patterns"
+status: failed   
+started_at: 2026-08-06T17:36:33.723Z
+running_for_ms: 60526    
+---
+
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 60525
+ended_at: 2026-08-06T17:37:34.248Z
+---

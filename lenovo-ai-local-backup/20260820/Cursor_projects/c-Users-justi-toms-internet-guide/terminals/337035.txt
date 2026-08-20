@@ -1,0 +1,14 @@
+---
+pid: 24300
+cwd: "C:\\Users\\justi\\Desktop\\Speakeasy\\electron"
+command: "cmd /c \"dir /s /b /ad C:\\Users\\justi\\python-pal 2>nul & dir /b /ad C:\\Users\\justi | findstr /i pal & dir /b /ad C:\\Users\\justi\\Desktop | findstr /i pal & where /r C:\\Users\\justi python-pal 2>nul | findstr /i /v node_modules | more +0\"\nGet-ChildItem \"C:\\Users\\justi\" -Filter \"*python*\" -Directory -ErrorAction SilentlyContinue | Select-Object FullName\nGet-ChildItem \"C:\\Users\\justi\\Desktop\" -Filter \"*python*\" -Directory -ErrorAction SilentlyContinue | Select-Object FullName\nGet-ChildItem \"C:\\Users\\justi\\Desktop\" -Filter \"*Python*\" -Directory -ErrorAction SilentlyContinue | Select-Object FullName"
+status: failed   
+started_at: 2026-08-06T03:39:53.827Z
+running_for_ms: 40606    
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 40606
+ended_at: 2026-08-06T03:40:34.433Z
+---

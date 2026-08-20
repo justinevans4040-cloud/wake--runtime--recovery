@@ -1,0 +1,36 @@
+---
+pid: 17900
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "cd \"C:\\Users\\justi\\Desktop\\terminal-forge\"; npm run build 2>&1; node scripts/verify-term-links.mjs; node -e \"import { TRACKS } from './src/data/tracksCatalog.js'; import { LESSONS } from './src/data/curriculum.js'; console.log('live', TRACKS.filter(t=>t.status==='live').map(t=>t.id).join(',')); console.log('lessons', LESSONS.length);\"; Stop-Process -Id 22268 -Force -ErrorAction SilentlyContinue; Get-NetTCPConnection -LocalPort 4174 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }; Start-Sleep -Seconds 1; npm run preview -- --host 127.0.0.1 --port 4174"
+title: "Build, verify, restart preview server"
+status: failed   
+started_at: 2026-08-06T12:40:38.940Z
+running_for_ms: 1073751  
+---
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 45 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.38 kB
+dist/assets/index-v60hyNDs.css   16.34 kB │ gzip:  3.94 kB
+dist/assets/index-By5o8aDO.js   314.25 kB │ gzip: 99.54 kB
+✓ built in 872ms
+Term link integrity OK: 24 links → 52 symbols.
+live 1,2,3,4,5,6
+lessons 37
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4174
+
+  ➜  Local:   http://127.0.0.1:4174/
+
+---
+exit_code: 1073807364
+elapsed_ms: 1073750
+ended_at: 2026-08-06T12:58:32.690Z
+---

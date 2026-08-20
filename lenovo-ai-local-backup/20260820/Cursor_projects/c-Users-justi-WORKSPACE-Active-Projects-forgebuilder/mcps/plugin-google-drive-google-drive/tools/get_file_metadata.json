@@ -1,0 +1,100 @@
+{
+  "name": "get_file_metadata",
+  "description": "Call this tool to find general metadata about a user's Drive file.\n\nIf the file is not found, try using other tools like `search_files` to find the file the user is requesting.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "excludeContentSnippets": {
+        "description": "If true, the content snippet will be excluded from the response.",
+        "type": "boolean"
+      },
+      "fileId": {
+        "description": "Required. The ID of the file to retrieve.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "fileId"
+    ],
+    "description": "Request to get the file."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "canAddChildren": {
+        "description": "Whether the requester can add children to this folder. This is always false for non-folder types.",
+        "type": "boolean"
+      },
+      "contentSnippet": {
+        "description": "Generated snippet about the content of the file.",
+        "type": "string"
+      },
+      "createdTime": {
+        "description": "The time that the file was created.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "description": {
+        "description": "The description of the file.",
+        "type": "string"
+      },
+      "fileExtension": {
+        "description": "The original file extension of the file, this is only populated for files with content stored in Drive.",
+        "type": "string"
+      },
+      "fileSize": {
+        "description": "The size in bytes of the file.",
+        "format": "int64",
+        "type": "string"
+      },
+      "id": {
+        "description": "The id of the file that was fetched.",
+        "type": "string"
+      },
+      "mimeType": {
+        "description": "The mime type of the file.",
+        "type": "string"
+      },
+      "modifiedTime": {
+        "description": "The most recent time at which the file was modified.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "owner": {
+        "description": "The email address of the owner of the file.",
+        "type": "string"
+      },
+      "parentId": {
+        "description": "The (optional) id of the parent of the file.",
+        "type": "string"
+      },
+      "resourceUri": {
+        "description": "The resource URI of the file.",
+        "type": "string"
+      },
+      "sharedWithMeTime": {
+        "description": "The time that the file was shared with the requester.",
+        "format": "date-time",
+        "type": "string"
+      },
+      "title": {
+        "description": "The title of the file.",
+        "type": "string"
+      },
+      "viewUrl": {
+        "description": "The URL to view the file.",
+        "type": "string"
+      },
+      "viewedByMeTime": {
+        "description": "The most recent time at which the file was viewed by requester.",
+        "format": "date-time",
+        "type": "string"
+      }
+    },
+    "description": "A file resource."
+  },
+  "plugin": "google-drive",
+  "marketplace": "cursor-public",
+  "pluginId": "45893413",
+  "marketplaceId": "34"
+}

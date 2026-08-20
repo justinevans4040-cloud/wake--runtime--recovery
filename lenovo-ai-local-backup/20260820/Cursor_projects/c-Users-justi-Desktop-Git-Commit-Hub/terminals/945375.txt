@@ -1,0 +1,58 @@
+---
+pid: 10132
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "$os = Get-CimInstance Win32_OperatingSystem\n$total = [math]::Round($os.TotalVisibleMemorySize/1MB,2)\n$free = [math]::Round($os.FreePhysicalMemory/1MB,2)\n$used = [math]::Round($total-$free,2)\n$pct = [math]::Round(100*$used/$total,1)\n\"RAM_TOTAL_GB=$total\"\n\"RAM_USED_GB=$used\"\n\"RAM_FREE_GB=$free\"\n\"RAM_USED_PCT=$pct\"\n\"\"\n\"TOP_BY_WORKING_SET:\"\nGet-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 15 Name,Id,@{N='WS_MB';E={[math]::Round($_.WorkingSet64/1MB,0)}},@{N='PM_MB';E={[math]::Round($_.PagedMemorySize64/1MB,0)}} | Format-Table -AutoSize\n\"\"\n\"CURSOR_TOTAL:\"\n$c=@(Get-Process Cursor -EA SilentlyContinue)\n\"Cursor_procs=$($c.Count) Cursor_WS_GB=$([math]::Round(($c|Measure-Object WorkingSet64 -Sum).Sum/1GB,2))\"\n$n=@(Get-Process node -EA SilentlyContinue)\n\"node_procs=$($n.Count) node_WS_GB=$([math]::Round(($n|Measure-Object WorkingSet64 -Sum).Sum/1GB,2))\"\n\"\"\n\"DISK:\"\nGet-PSDrive C,D -EA SilentlyContinue | Select-Object Name,@{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}} | Format-Table -AutoSize\n\"Pages/sec sample:\"\n1..3 | ForEach-Object { $v=(Get-Counter '\\Memory\\Pages/sec' -EA SilentlyContinue).CounterSamples[0].CookedValue; \"  $([math]::Round($v,0))\"; Start-Sleep -Milliseconds 700 }\n"
+title: "Check RAM, top processes, disk free"
+status: succeeded
+started_at: 2026-07-27T15:26:59.336Z
+running_for_ms: 108146   
+---
+RAM_TOTAL_GB=15.73
+RAM_USED_GB=11.21
+RAM_FREE_GB=4.52
+RAM_USED_PCT=71.3
+
+TOP_BY_WORKING_SET:
+
+Name                        Id WS_MB PM_MB
+----                        -- ----- -----
+Cursor                   13872   821   795
+MsMpEng                   6192   559   516
+Cursor                    2448   522   487
+Memory Compression        2468   484     1
+Cursor                   10084   412   366
+PhoneExperienceHost      12976   405   209
+Creative Cloud UI Helper 18812   385   333
+explorer                 11460   360   225
+Cursor                   15112   336   309
+Cursor                    1560   316   323
+Cursor                   17532   208   177
+TextInputHost            15352   208   122
+StartMenuExperienceHost   8888   190   114
+MicrosoftSecurityApp     17028   181   127
+dwm                       1984   172   164
+
+
+
+CURSOR_TOTAL:
+Cursor_procs=15 Cursor_WS_GB=3.54
+node_procs=10 node_WS_GB=0.68
+
+DISK:
+
+Name FreeGB
+---- ------
+C     45.91
+D     46.51
+
+
+Pages/sec sample:
+  4075
+  2531
+  1687
+
+---
+exit_code: 0
+elapsed_ms: 108141
+ended_at: 2026-07-27T15:28:47.477Z
+---

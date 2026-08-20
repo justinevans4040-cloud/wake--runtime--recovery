@@ -1,0 +1,60 @@
+---
+pid: 104256
+cwd: "C:\\Users\\justi\\Antigravity.github.8.1.2026\\wakecodex"
+command: "$env:PYTHONUNBUFFERED=1; python -m http.server 8765 --bind 127.0.0.1"
+title: "Serve ForgeFront site bound to localhost"
+status: running  
+started_at: 2026-08-17T20:42:11.988Z
+running_for_ms: 12258276 
+---
+Serving HTTP on 127.0.0.1 port 8765 (http://127.0.0.1:8765/) ...
+127.0.0.1 - - [17/Aug/2026 13:42:23] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /assets/forgefront-home-forge-hero.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /assets/forgefront-winged-emblem.png?v=2 HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /forgefront-systems/css/hollow-force.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /assets/forgefront-animated-logo.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:24] "GET /forgefront-systems/css/site-nav.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:25] "GET /forgefront-systems/js/site-nav.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:25] "GET /forgefront-systems/js/hollow-force.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:48] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:57] "GET /forgefront-systems/learning-suite.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:57] "GET /assets/forgefront-globe-flare.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:57] "GET /assets/forgefront-winged-emblem.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:42:58] code 404, message File not found
+127.0.0.1 - - [17/Aug/2026 13:42:58] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [17/Aug/2026 13:46:38] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:46:38] "GET /assets/terminal-forge-omega-hero.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:46:38] "GET /assets/terminal-forge-emblem.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:54:08] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:54:42] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:54:42] "GET /forgefront-systems/learning-suite.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:54:42] "GET /forgefront-systems/products.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:57:20] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 13:57:49] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:01:04] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/terminal-forge.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/css/hollow-force.css HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /assets/wake-omega-sales-hero.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/css/site-nav.css HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/js/site-nav.js HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 14:10:37] "GET /forgefront-systems/js/hollow-force.js HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 14:15:25] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:19:55] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:22:45] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:24:57] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:24:57] "GET /forgefront-systems/js/site-nav.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:33:05] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/products.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/titan.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/learning-suite.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:01:37] "GET /forgefront-systems/athere-mesh.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:08:31] "GET /forgefront-systems/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:08:31] "GET /forgefront-systems/css/hollow-force.css HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 15:08:31] "GET /forgefront-systems/css/site-nav.css HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 15:08:31] "GET /forgefront-systems/js/site-nav.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:08:31] "GET /forgefront-systems/js/hollow-force.js HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 15:09:15] "GET /forgefront-systems/wake-engine-omega.html HTTP/1.1" 200 -

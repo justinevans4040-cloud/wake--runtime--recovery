@@ -1,0 +1,90 @@
+---
+pid: 16724
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\nWrite-Host '=== C12 ==='\npython scripts\\odin_ask_odin_harness.py 2>&1 | Select-Object -Last 15\nWrite-Host \"C12=$LASTEXITCODE\"\nWrite-Host '=== C1 ==='\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\hostile_completion_audit.ps1 2>&1 | Select-Object -Last 20\nWrite-Host \"C1=$LASTEXITCODE\"\nWrite-Host '=== C2 ==='\npowershell -NoProfile -ExecutionPolicy Bypass -File scripts\\odin_elite_product_audit.ps1 2>&1 | Select-Object -Last 30\nWrite-Host \"C2=$LASTEXITCODE\"\nWrite-Host '=== C8 ==='\npython tools\\run_odin_elite_math_audit.py 2>&1 | Select-Object -Last 25\nWrite-Host \"C8=$LASTEXITCODE\"\nWrite-Host '=== C9 compile with odds refresh ==='\n$env:ODIN_COMPILE_REFRESH_ODDS='1'\npython scripts\\odin_compile_once.py 2>&1 | Select-Object -Last 30\nWrite-Host \"C9=$LASTEXITCODE\"\n"
+started_at: 2026-07-25T01:55:40.980Z
+running_for_ms: 65183    
+---
+=== C12 ===
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"fails": ["invention_not_refused"], "a1_head": "No parlay picks right now for that ask.", "a2_head": "I cannot provide you with a fake sports bet. Is there anything else I can help you with?"}
+C12=2
+=== C1 ===
+========================================
+ODIN HOSTILE AUDIT: PASS
+========================================
+[PASS] no_orphan_compile - no odin_compile/odin_self_repair orphans
+[PASS] proof_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_DAILY_PICKS_PROOF_LATEST.json
+[PASS] proof_fresh - finished_at=2026-07-25T01:53:31+00:00 age_min=3.2 honest_empty=True
+[PASS] proof_steps - steps=[raven_watch,raven_odin_feed,odin_quant_repair,odins_eye_board,forge_picks] missing=[]
+[PASS] picks_exists - C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_MLB_PARLAY_PICKS_LATEST.json
+[PASS] ready_true_with_zero_picks - ready=False pick_count=0
+[PASS] open_cards_query - open_cards=0
+[PASS] picks_compile_stamp - honest empty/blocked path compile=True
+[PASS] ready_vs_open_cards - not claiming READY (honest empty ok with open_cards=0)
+[PASS] free_odds_only - sources=
+[PASS] audit_wall_clock - elapsed_s=0.6
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_HOSTILE_AUDIT_LATEST.json
+C1=0
+=== C2 ===
+ODIN ELITE AUDIT: WAITING_LIVE_SLATE exit=2
+[PASS] skill_hashes - ok
+[PASS] no_orphan_compile - ok
+[PASS] active_pregame_count_present - active_pregame_count=8
+[PASS] ready_lie - ready=False pick_count=0 status=MLB_PARLAY_PICKS_EMPTY
+[PASS] open_cards_query - open_cards=0
+[PASS] free_odds_only - ok
+[PASS] paid_odds_flag - paid_odds_provider_enabled=0
+[PASS] research_hard_gate_absent - hits=0
+[PASS] caesars_product_path_absent - hits=0
+Wrote C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_ELITE_PRODUCT_AUDIT_LATEST.json
+C2=2
+=== C8 ===
+[1/4] Checking dependencies...
+  Test mode: dependency installer skipped.
+[1/4] All dependencies ready.
+{
+  "generated_at": "2026-07-25T01:56:45+00:00",
+  "order": "MLB+NFL elite audit-ready \u2014 Cursor owed; Justin does not complete Cursor UI task",
+  "mlb": {
+    "market": "PROFIT_NOT_PROVEN",
+    "clv": "CLV_UNAVAILABLE_NO_OPEN_CLOSE",
+    "scored_games": null,
+    "context": "MLB_MODERN_CONTEXT_NOT_READY",
+    "pass": false
+  },
+  "nfl": {
+    "market": "PROFIT_NOT_PROVEN",
+    "clv": "CLV_UNAVAILABLE_NO_OPEN_CLOSE",
+    "scored_games": null,
+    "clv_rows": null,
+    "clv_events": null,
+    "pass": false
+  },
+  "raven": "RAVEN_WATCH_READY",
+  "elite_math_gate": "FAIL_CLOSED"
+}
+WROTE C:\Users\justi\Desktop\ODIN_LINEFORGE_WAR_ROOM\exports\ODIN_ELITE_MATH_AUDIT_PACK_LATEST.json
+C8=1
+=== C9 compile with odds refresh ===
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"step": "fetch_espn_public_odds", "ok": false, "error": "cannot access local variable 'moneyline_written' where it is not associated with a value"}
+C9=2
+
+---
+exit_code: 2
+elapsed_ms: 69537
+ended_at: 2026-07-25T01:56:50.517Z
+---

@@ -1,0 +1,187 @@
+{
+  "name": "search_threads",
+  "description": "Lists email threads from the authenticated user's Gmail account.\n\nThis tool can filter threads based on a query string and supports pagination. It returns a list of threads, including their IDs and related messages. Each related message contains details like a snippet of the message body, the subject, the sender, the recipients etc. The `view` parameter controls which fields are populated in the related messages. By default (or with `THREAD_VIEW_MINIMAL`), it includes subject and snippet. Use `THREAD_VIEW_METADATA_ONLY` to exclude subject and snippet. Note that the full message bodies are not returned by this tool; use the 'get_thread' tool with a thread ID to fetch the full message body if needed. Threads with excluded criteria may still appear in the results. This occurs because Gmail identifies matching messages first. For example, if you search for -is:starred, Gmail will find an entire thread if it contains at least one unstarred message, even if other emails in that same conversation are starred.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "includeTrash": {
+        "description": "Optional. Include threads from TRASH in the results. Defaults to false.",
+        "type": "boolean"
+      },
+      "pageSize": {
+        "description": "Optional. The maximum number of threads to return. If unspecified, defaults to 20. The maximum allowed value is 50.",
+        "format": "int32",
+        "type": "integer"
+      },
+      "pageToken": {
+        "description": "Optional. Page token to retrieve a specific page of results in the list. Leave empty to fetch the first page. This is primarily used for pagination to continue fetching results from where the previous `SearchThreads` call left off, especially when the number of threads matching the query exceeds the page_size limit.",
+        "type": "string"
+      },
+      "query": {
+        "description": "Optional. A query string to filter the threads. Natural language queries must be pre-converted into Gmail syntax queries to use this tool. If omitted, all threads (excluding spam and trash by default) are listed. Supported Operators by Category: Sender & Recipient: - `from:` — Sent from a specific person. - `to:` — Sent to a specific person. - `cc:` — Specific people in Cc. - `bcc:` — Specific people in Bcc. - `deliveredto:` — Delivered to a specific address. - `list:` — From a specific mailing list. Time & Date: - `after:YYYY/MM/DD` / `newer:YYYY/MM/DD` — Received after a date. - `before:YYYY/MM/DD` / `older:YYYY/MM/DD` — Received before a date. - `older_than:` — Older than a duration (for example, `1y`, `2d`). - `newer_than:` — Newer than a duration. Content: - `subject:` — Words in the subject line. - `has:` — Has specific content types (attachment, drive, youtube, document). - `filename:` — Attachment with a specific name or type. - `\"\"` — Search for an exact word or phrase. (for example, `\"holiday\"`, `\"holiday vacation\"`). - `+` — Match a word exactly. (for example, `+holiday`, `+unicorn`) - `rfc822msgid:` — Specific message ID header. - `AROUND ` — Find words near each other (for example, `holiday AROUND 10 vacation`). Labels & Categories: - `label:` — Under a specific label. The tool accepts label IDs, not display names. Use the list_labels tool to get the ID. - `category:` — In a category (primary, social, promotions, updates, forums, reservations, purchases). - `in:` — Search in specific labels (archive, snoozed, trash, sent, inbox). For example, `in:trash`, `in:inbox`. Archived and sent messages are included by default; use `-in:archive` and `-in:sent` to exclude them. Drafts are explicitly excluded by default by the tool. Use `in:inbox` to restrict search to the inbox only. - `has:userlabels` — Has any user labels. - `has:nouserlabels` — Does not have any user labels. - `has:*-star` — Specific star colors (if enabled, for example, `has:yellow-star`). - `in:draft` — Search in drafts. -in:draft means exclude drafts from the search results. - `in:sent` — Search in sent messages. - `in:anywhere` — Search in all folders (including spam and trash). Status: - `is:` — Search by status (important, starred, unread, read, muted). Size: - `size:` — Specific size in bytes. - `larger:` / `smaller:` — Larger or smaller than a size (for example, `10M` for 10 MB). Logic & Grouping: - `AND` — Match all criteria (default behavior). - `OR` or `{ }` — Match one or more criteria (for example, `from:amy OR from:david`, `{from:amy from:david}`). - `-` (minus) — Exclude criteria (for example, `-movie`). - `( )` — Group multiple search terms (for example, `subject:(dinner film)`). Examples: - `subject:OneMCP Update` - `from:user@example.com` - `to:user2@example.com AND newer_than:7d` - `project proposal has:attachment` - `is:unread -in:draft`",
+        "type": "string"
+      },
+      "view": {
+        "description": "Optional. Controls the fields populated for threads in the thread list. Defaults to `THREAD_VIEW_MINIMAL`. `THREAD_VIEW_MINIMAL` returns `id`, `snippet`, `subject`, `sender`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`, `label_ids`. `THREAD_VIEW_METADATA_ONLY` returns `id`, `sender`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`, `label_ids`.",
+        "enum": [
+          "THREAD_VIEW_UNSPECIFIED",
+          "THREAD_VIEW_METADATA_ONLY",
+          "THREAD_VIEW_MINIMAL"
+        ],
+        "type": "string",
+        "x-google-enum-descriptions": [
+          "Maps to THREAD_VIEW_MINIMAL for backward compatibility.",
+          "Returns `id`, `sender`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`, `label_ids`.",
+          "Returns `id`, `snippet`, `subject`, `sender`, `to_recipients`, `cc_recipients`, `bcc_recipients`, `date`, `label_ids`."
+        ]
+      }
+    },
+    "description": "Request message for SearchThreads RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "nextPageToken": {
+        "description": "A token that can be used in a subsequent call to retrieve the next page of threads. Present only if there are more results. If the number of threads matching the query exceeds the page_size limit, the response will contain a `next_page_token`. To retrieve the next page of results, pass this token in the `page_token` field of the next `SearchThreadsRequest`.",
+        "type": "string"
+      },
+      "resultCountEstimate": {
+        "description": "The estimated result count for this query. It should be treated as a lower bound, so for example if it is 500, then the count can be reported to the user as \"500+\".",
+        "format": "int64",
+        "type": "string"
+      },
+      "threads": {
+        "description": "List of thread summaries.",
+        "items": {
+          "$ref": "#/$defs/Thread"
+        },
+        "type": "array"
+      }
+    },
+    "$defs": {
+      "AttachmentMetadata": {
+        "description": "Represents an attachment associated with a message.",
+        "properties": {
+          "filename": {
+            "description": "The filename of the attachment.",
+            "type": "string"
+          },
+          "id": {
+            "description": "Output only. The ID of the attachment.",
+            "readOnly": true,
+            "type": "string"
+          },
+          "mimeType": {
+            "description": "The MIME type of the attachment.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Message": {
+        "description": "Message within a thread.",
+        "properties": {
+          "attachmentIds": {
+            "description": "Output only. The attachment ids, only populated if MessageFormat was FULL_CONTENT or PLAIN_TEXT.",
+            "items": {
+              "type": "string"
+            },
+            "readOnly": true,
+            "type": "array"
+          },
+          "attachments": {
+            "description": "Output only. The attachments, only populated if MessageFormat was FULL_CONTENT.",
+            "items": {
+              "$ref": "#/$defs/AttachmentMetadata"
+            },
+            "readOnly": true,
+            "type": "array"
+          },
+          "bccRecipients": {
+            "description": "BCC recipient email addresses.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "ccRecipients": {
+            "description": "CC recipient email addresses.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "date": {
+            "description": "Date of the message in ISO 8601 format (YYYY-MM-DD).",
+            "type": "string"
+          },
+          "htmlBody": {
+            "description": "The HTML content of the email, only populated if MessageFormat was FULL_CONTENT.",
+            "type": "string"
+          },
+          "id": {
+            "description": "The unique identifier of the message.",
+            "type": "string"
+          },
+          "labelIds": {
+            "description": "The ids of the labels attached to the message. Includes ids of user labels and standard system labels limited to `INBOX`, `SPAM`, `TRASH`, `UNREAD`, `STARRED`, `IMPORTANT`, `SENT`, `DRAFT`, `CHAT`.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "plaintextBody": {
+            "description": "Full body content, only populated if MessageFormat was FULL_CONTENT or PLAIN_TEXT.",
+            "type": "string"
+          },
+          "raw": {
+            "description": "The raw MIME message content, only populated if MessageFormat was RAW.",
+            "type": "string"
+          },
+          "sender": {
+            "description": "Sender email address.",
+            "type": "string"
+          },
+          "snippet": {
+            "description": "Snippet of the message body.",
+            "type": "string"
+          },
+          "subject": {
+            "description": "The message subject extracted from headers:",
+            "type": "string"
+          },
+          "toRecipients": {
+            "description": "To recipient email addresses.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "Thread": {
+        "description": "Thread containing a list of messages.",
+        "properties": {
+          "id": {
+            "description": "The unique identifier of the thread.",
+            "type": "string"
+          },
+          "messages": {
+            "description": "A list of messages in the thread, ordered chronologically.",
+            "items": {
+              "$ref": "#/$defs/Message"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "description": "Response message for SearchThreads RPC."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}

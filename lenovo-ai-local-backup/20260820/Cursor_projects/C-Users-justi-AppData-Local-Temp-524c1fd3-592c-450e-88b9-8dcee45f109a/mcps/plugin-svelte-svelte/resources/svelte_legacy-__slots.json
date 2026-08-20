@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/legacy-$$slots.md",
+  "name": "svelte/legacy-$$slots",
+  "description": "legacy mode, conditional slot rendering, optional content sections, checking if slots provided, migrating from legacy to runes"
+}

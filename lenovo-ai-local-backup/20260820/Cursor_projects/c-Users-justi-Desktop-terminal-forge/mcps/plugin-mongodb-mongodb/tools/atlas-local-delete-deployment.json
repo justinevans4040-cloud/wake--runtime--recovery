@@ -1,0 +1,38 @@
+{
+  "name": "atlas-local-delete-deployment",
+  "description": "Delete a MongoDB Atlas local deployment",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "deploymentName": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "deploymentName"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "deleted": {
+        "type": "boolean"
+      },
+      "deploymentName": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "deleted",
+      "deploymentName"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

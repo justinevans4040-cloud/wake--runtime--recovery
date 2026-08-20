@@ -1,0 +1,22 @@
+---
+pid: 21404
+cwd: "C:\\Users\\justi"
+command: "# Fast rg across likely homes for Crave strings\n$paths = @(\n  'C:\\Users\\justi\\WORKSPACE',\n  'C:\\Users\\justi\\Documents',\n  'C:\\Users\\justi\\Desktop',\n  'C:\\Users\\justi\\GoogleDrive',\n  'C:\\WAKE-Sovereign',\n  'C:\\Users\\justi\\.cursor\\projects'\n)\nforeach ($p in $paths) {\n  if (-not (Test-Path $p)) { Write-Host \"SKIP $p\"; continue }\n  Write-Host \"SEARCH $p\"\n  & rg -l -i --max-depth 6 -g '!node_modules' -g '!.git' -g '!**/AppData/**' \"Crave It|I Create It|live inventory|mobile kitchens|street corn\" $p 2>$null | Select-Object -First 25\n}\n"
+started_at: 2026-07-25T03:45:49.849Z
+running_for_ms: 30016    
+---
+SEARCH C:\Users\justi\WORKSPACE
+SEARCH C:\Users\justi\Documents
+SEARCH C:\Users\justi\Desktop
+SEARCH C:\Users\justi\GoogleDrive
+SEARCH C:\WAKE-Sovereign
+SEARCH C:\Users\justi\.cursor\projects
+C:\Users\justi\.cursor\projects\1783176955529\agent-transcripts\565c0a9c-f692-4f71-8ff9-367dd82efc31\565c0a9c-f692-4f71-8ff9-367dd82efc31.jsonl
+C:\Users\justi\.cursor\projects\C-Users-justi-AppData-Local-Temp-1fc9bd37-ce5f-4103-a24d-4f29fdaa9e1f\terminals\84469.txt
+C:\Users\justi\.cursor\projects\C-Users-justi-AppData-Local-Temp-1fc9bd37-ce5f-4103-a24d-4f29fdaa9e1f\terminals\84468.txt
+
+---
+exit_code: 0
+elapsed_ms: 31788
+ended_at: 2026-07-25T03:46:21.637Z
+---

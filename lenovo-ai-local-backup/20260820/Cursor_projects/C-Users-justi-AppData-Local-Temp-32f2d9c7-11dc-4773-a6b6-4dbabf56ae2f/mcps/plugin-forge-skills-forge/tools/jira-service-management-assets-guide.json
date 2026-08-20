@@ -1,0 +1,12 @@
+{
+  "name": "jira-service-management-assets-guide",
+  "description": "Developer guide for building JSM (Jira Service Management) apps that integrate with Assets CMDB. Covers Assets API patterns, AQL (Assets Query Language), object lifecycle management, required scopes, and JSM-specific modules. Agents MUST call this before developing JSM Assets applications.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

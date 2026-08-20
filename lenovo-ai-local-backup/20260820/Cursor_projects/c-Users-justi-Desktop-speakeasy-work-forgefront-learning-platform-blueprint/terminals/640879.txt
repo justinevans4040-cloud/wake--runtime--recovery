@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd.exe /c \"ping -n 45 127.0.0.1 >nul & echo WAIT_DONE & dir D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt & echo ---SCPLOG--- & type D:\\LENOVO_C_OFFLOAD\\scp_hash_log.txt 2>nul & echo ---TERM640878--- & type C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\640878.txt\""
+title: "Wait 45s then dump results"
+status: failed   
+started_at: 2026-08-16T13:14:54.126Z
+running_for_ms: 12       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 12
+ended_at: 2026-08-16T13:14:54.138Z
+---

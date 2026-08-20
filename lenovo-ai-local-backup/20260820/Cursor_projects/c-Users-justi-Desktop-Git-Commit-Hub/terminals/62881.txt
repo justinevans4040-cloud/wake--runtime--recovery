@@ -1,0 +1,86 @@
+---
+pid: 19160
+cwd: "C:\\Users\\justi\\Desktop\\Odin LineForge"
+command: "cd \"C:\\Users\\justi\\Desktop\\Odin LineForge\"\n$env:ODIN_TEST_MODE='1'\nWrite-Host '=== C4 board fuel ==='\npython odin_lineforge\\test_board_fuel_hardening.py -v 2>&1 | Select-Object -Last 25\nWrite-Host \"C4=$LASTEXITCODE\"\nWrite-Host '=== C5 math proof ==='\nif (Test-Path tools\\verify_mlb_parlay_math_audit_proof.py) {\n  python tools\\verify_mlb_parlay_math_audit_proof.py 2>&1 | Select-Object -Last 25\n  Write-Host \"C5=$LASTEXITCODE\"\n} else { Write-Host 'C5 MISSING SCRIPT'; Write-Host 'C5=2' }\nWrite-Host '=== C10 fuel dump ==='\npython scripts\\odin_fuel_vs_active_dump.py 2>&1 | Select-Object -Last 20\nWrite-Host \"C10=$LASTEXITCODE\"\nWrite-Host '=== C9 compile once (may take) ==='\npython scripts\\odin_compile_once.py 2>&1 | Select-Object -Last 40\nWrite-Host \"C9=$LASTEXITCODE\"\n"
+started_at: 2026-07-25T01:52:56.727Z
+running_for_ms: 35168    
+---
+=== C4 board fuel ===
+python : test_clean_matchup_rejects_totals_and_spreads 
+(__main__.BoardFuelHardeningTests.test_clean_matchup_rejects_totals_and_spreads) ... ok
+At C:\Users\justi\AppData\Local\Temp\ps-script-ce229a93-006a-4140-9917-c1945ea1698a.ps1:95 char:1
++ python odin_lineforge\test_board_fuel_hardening.py -v 2>&1 | Select-O ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_clean_matc...spreads) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_parse_american_odds (__main__.BoardFuelHardeningTests.test_parse_american_odds) ... ok
+test_save_agent_config_atomic_and_valid (__main__.BoardFuelHardeningTests.test_save_agent_config_atomic_and_valid) ... 
+ok
+test_sx_moneyline_type_gate (__main__.BoardFuelHardeningTests.test_sx_moneyline_type_gate) ... ok
+----------------------------------------------------------------------
+Ran 4 tests in 2.589s
+OK
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+C4=0
+=== C5 math proof ===
+        [
+          "BOARD_6",
+          0.0,
+          "FREE_ODDS_KELLY"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "claim": "Caesars args ignored \u2014 free product still FREE_ODDS_ACTIONABLE",
+      "verdict": "VERIFIED",
+      "detail": "FREE_ODDS_ACTIONABLE"
+    },
+    {
+      "id": 12,
+      "claim": "build_mlb_parlay_picker smoke export honest + chat refusal",
+      "verdict": "NOT VERIFIED",
+      "detail": {
+        "exists": false
+      }
+    }
+  ],
+  "all_verified": false,
+  "hostile_review_status": "PENDING_AGENT"
+}
+C5=1
+=== C10 fuel dump ===
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+{"wrote": "C:\\Users\\justi\\Desktop\\ODIN_LINEFORGE_WAR_ROOM\\exports\\ODIN_FUEL_VS_ACTIVE_DUMP_LATEST.json", "events_today": 0, "active_pregame_count": 9, "mismatch": true}
+C10=0
+=== C9 compile once (may take) ===
+============================================================
+  ODIN LINEFORGE WAR ROOM  v6.0.0
+  Runtime check... Please wait.
+============================================================
+
+[1/4] Checking dependencies...
+[1/4] All dependencies ready.
+[2026-07-24 18:53:12] [WARNING] ODIN REPAIR · MLB Quant self-heal start · slate=2026-07-24 · budget=45s · killable
+[2026-07-24 18:53:21] [WARNING] ODIN REPAIR · MLB Quant still blocked · name 'FREE_API_ADAPTERS' is not defined
+{"ok": true, "status": "MLB_PARLAY_PICKS_EMPTY", "pick_count": 0, "ready": false, "keys": ["blockers", "board_status", "candidate_legs", "created_at", "export_path", "grade_backfill", "odin_compile", "ok", "pick_count", "picks", "pipeline_reason_codes", "pipeline_status", "price_note", "raven_feed_used", "ready", "status", "ticket_count", "tickets", "used_existing_open_cards"]}
+C9=0
+
+---
+exit_code: 0
+elapsed_ms: 37623
+ended_at: 2026-07-25T01:53:34.350Z
+---

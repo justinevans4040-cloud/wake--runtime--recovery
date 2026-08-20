@@ -1,0 +1,26 @@
+{
+  "name": "extension_azqr",
+  "description": "Runs Azure Quick Review CLI (azqr) commands to generate compliance and security reports for Azure resources, identifying non-compliant configurations or areas for improvement. Requires a subscription id and optionally a resource group name. Returns the generated report file path. Note: azqr is different from Azure CLI (az).",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "resource-group": {
+        "type": "string",
+        "description": "The name of the Azure resource group. This is a logical container for Azure resources."
+      },
+      "subscription": {
+        "type": "string",
+        "description": "Specifies the Azure subscription to use. Accepts either a subscription ID (GUID) or display name. If not specified, the AZURE_SUBSCRIPTION_ID environment variable will be used instead."
+      },
+      "tenant": {
+        "type": "string",
+        "description": "The Microsoft Entra ID tenant ID or name. This can be either the GUID identifier or the display name of your Entra ID tenant."
+      }
+    },
+    "additionalProperties": false
+  },
+  "plugin": "azure",
+  "marketplace": "cursor-public",
+  "pluginId": "6392",
+  "marketplaceId": "34"
+}

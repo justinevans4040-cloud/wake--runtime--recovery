@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "Start-Sleep -Seconds 25; type \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618086.txt\"; Write-Host \"FINAL_READ_OK\""
+title: "Read poll terminal after longer wait"
+status: failed   
+started_at: 2026-07-29T01:10:56.552Z
+running_for_ms: 14       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 14
+ended_at: 2026-07-29T01:10:56.566Z
+---

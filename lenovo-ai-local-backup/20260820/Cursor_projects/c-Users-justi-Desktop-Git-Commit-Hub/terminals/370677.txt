@@ -1,0 +1,24 @@
+---
+pid: 6404
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "gh auth refresh -h github.com -s delete_repo 2>&1\n"
+title: "Request GitHub delete_repo OAuth scope"
+status: failed   
+started_at: 2026-07-29T00:39:29.425Z
+running_for_ms: 842403   
+---
+gh : 
+At C:\Users\justi\AppData\Local\Temp\ps-script-2c8d0453-d6fb-49c8-8903-66c7848fe37b.ps1:88 char:1
++ gh auth refresh -h github.com -s delete_repo 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+! First copy your one-time code: 6AC4-630D
+Open this URL to continue in your web browser: https://github.com/login/device
+
+---
+exit_code: 4294967295
+elapsed_ms: 842402
+ended_at: 2026-07-29T00:53:31.827Z
+---

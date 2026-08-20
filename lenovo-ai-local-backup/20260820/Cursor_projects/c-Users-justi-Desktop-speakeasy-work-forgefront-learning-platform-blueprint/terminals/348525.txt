@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "cmd /c \"echo PROBE_%TIME% > D:\\LENOVO_C_OFFLOAD\\shell_probe2.txt && dir D:\\LENOVO_C_OFFLOAD\\shell_probe2.txt && type D:\\LENOVO_C_OFFLOAD\\shell_probe2.txt\""
+title: "Background probe write to offload"
+status: failed   
+started_at: 2026-08-16T11:15:53.116Z
+running_for_ms: 19       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 19
+ended_at: 2026-08-16T11:15:53.135Z
+---

@@ -1,0 +1,569 @@
+---
+pid: 23892
+cwd: "D:\\LENOVO_C_OFFLOAD\\FROM_C\\Desktop\\_speakeasy-work\\forgebuilder\\examples\\ai-ml"
+command: "npm run dev"
+title: "Start real AIML Vite dev server"
+status: failed   
+started_at: 2026-08-17T08:38:26.083Z
+running_for_ms: 336282   
+---
+
+> ai-ml-app@0.1.0 dev
+> vite
+
+1:38:30 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v6.4.3  ready in 3013 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+Error: The following dependencies are imported but could not be resolved:
+
+  @forgefront/design-tokens/tokens.css (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/main.tsx)
+  @forgefront/ui-components (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/visual/GlossedText.tsx)
+  @forgefront/learner-state (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx)
+  @forgefront/localization (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx)
+  @forgefront/lesson-engine (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx)
+  @forgefront/terminal-forge-sdk (imported by D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts)
+
+Are they installed?
+    at file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:14849:15
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:47144:28
+1:39:17 AM [vite] Internal server error: Failed to resolve import "@forgefront/design-tokens/tokens.css" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/main.tsx:6:7
+  5  |  import App from "./App";
+  6  |  import { LearnerProvider } from "./state";
+  7  |  import "@forgefront/design-tokens/tokens.css";
+     |          ^
+  8  |  import "./styles.css";
+  9  |  ReactDOM.createRoot(document.getElementById("root")).render(
+      at TransformPluginContext._formatLog (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42658:41)
+      at TransformPluginContext.error (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42655:16)
+      at normalizeUrl (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40634:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40753:37
+      at async Promise.all (index 6)
+      at async TransformPluginContext.transform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40680:7)
+      at async EnvironmentPluginContainer.transform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42453:18)
+      at async loadAndTransform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+1:39:17 AM [vite] Pre-transform error: Failed to resolve import "@forgefront/design-tokens/tokens.css" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/main.tsx:6:7
+  5  |  import App from "./App";
+  6  |  import { LearnerProvider } from "./state";
+  7  |  import "@forgefront/design-tokens/tokens.css";
+     |          ^
+  8  |  import "./styles.css";
+  9  |  ReactDOM.createRoot(document.getElementById("root")).render(
+1:39:18 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/App.tsx:2:22
+  17 |  var _s = $RefreshSig$();
+  18 |  import { NavLink, Navigate, Route, Routes, Link, useLocation } from "react-router-dom";
+  19 |  import { Shell } from "@forgefront/ui-components";
+     |                         ^
+  20 |  import { useLearner } from "./state";
+  21 |  import { OnboardingPage } from "./pages/OnboardingPage";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/SettingsPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/SettingsPage.tsx:1:30
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button, Panel } from "@forgefront/ui-components";
+     |                                 ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function SettingsPage() {
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/OnboardingPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/OnboardingPage.tsx:1:23
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function OnboardingPage() {
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/CredentialPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/CredentialPage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useLearner } from "../state";
+  21 |  import { TrackArt } from "../visual/TrackArt";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/HomePage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/HomePage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Link, useLocation } from "react-router-dom";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useEffect, useState } from "react";
+  21 |  import { moduleExamPrereqsMet } from "@forgefront/lesson-engine";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/LessonPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:3:32
+  18 |  import { useEffect, useMemo, useState } from "react";
+  19 |  import { Link } from "react-router-dom";
+  20 |  import { Button, Callout } from "@forgefront/ui-components";
+     |                                   ^
+  21 |  import {
+  22 |    CERT_REFLECTION_MIN_CHARS,
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:20 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/visual/GlossedText.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/visual/GlossedText.tsx:2:22
+  15 |    window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+  16 |  }
+  17 |  import { Gloss } from "@forgefront/ui-components";
+     |                         ^
+  18 |  import { GLOSS_MATCH, glossCopy } from "./glossary";
+  19 |  function escapeRegExp(value) {
+1:39:21 AM [vite] (client) ✨ new dependencies optimized: react-dom/client, react-router-dom
+1:39:21 AM [vite] (client) ✨ optimized dependencies changed. reloading
+1:39:22 AM [vite] Pre-transform error: Failed to resolve import "@forgefront/design-tokens/tokens.css" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/main.tsx:6:7
+  5  |  import App from "./App";
+  6  |  import { LearnerProvider } from "./state";
+  7  |  import "@forgefront/design-tokens/tokens.css";
+     |          ^
+  8  |  import "./styles.css";
+  9  |  ReactDOM.createRoot(document.getElementById("root")).render(
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/App.tsx:2:22
+  17 |  var _s = $RefreshSig$();
+  18 |  import { NavLink, Navigate, Route, Routes, Link, useLocation } from "react-router-dom";
+  19 |  import { Shell } from "@forgefront/ui-components";
+     |                         ^
+  20 |  import { useLearner } from "./state";
+  21 |  import { OnboardingPage } from "./pages/OnboardingPage";
+1:39:22 AM [vite] Internal server error: Failed to resolve import "@forgefront/design-tokens/tokens.css" from "src/main.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/main.tsx:6:7
+  5  |  import App from "./App";
+  6  |  import { LearnerProvider } from "./state";
+  7  |  import "@forgefront/design-tokens/tokens.css";
+     |          ^
+  8  |  import "./styles.css";
+  9  |  ReactDOM.createRoot(document.getElementById("root")).render(
+      at TransformPluginContext._formatLog (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42658:41)
+      at TransformPluginContext.error (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42655:16)
+      at normalizeUrl (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40634:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40753:37
+      at async Promise.all (index 6)
+      at async TransformPluginContext.transform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:40680:7)
+      at async EnvironmentPluginContainer.transform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42453:18)
+      at async loadAndTransform (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+      at async viteTransformMiddleware (file:///D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:37369:24)
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/HomePage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/HomePage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Link, useLocation } from "react-router-dom";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useEffect, useState } from "react";
+  21 |  import { moduleExamPrereqsMet } from "@forgefront/lesson-engine";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/SettingsPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/SettingsPage.tsx:1:30
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button, Panel } from "@forgefront/ui-components";
+     |                                 ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function SettingsPage() {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/CredentialPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/CredentialPage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useLearner } from "../state";
+  21 |  import { TrackArt } from "../visual/TrackArt";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/OnboardingPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/OnboardingPage.tsx:1:23
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function OnboardingPage() {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/LessonPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:3:32
+  18 |  import { useEffect, useMemo, useState } from "react";
+  19 |  import { Link } from "react-router-dom";
+  20 |  import { Button, Callout } from "@forgefront/ui-components";
+     |                                   ^
+  21 |  import {
+  22 |    CERT_REFLECTION_MIN_CHARS,
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/visual/GlossedText.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/visual/GlossedText.tsx:2:22
+  15 |    window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+  16 |  }
+  17 |  import { Gloss } from "@forgefront/ui-components";
+     |                         ^
+  18 |  import { GLOSS_MATCH, glossCopy } from "./glossary";
+  19 |  function escapeRegExp(value) {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/App.tsx:2:22
+  17 |  var _s = $RefreshSig$();
+  18 |  import { NavLink, Navigate, Route, Routes, Link, useLocation } from "react-router-dom";
+  19 |  import { Shell } from "@forgefront/ui-components";
+     |                         ^
+  20 |  import { useLearner } from "./state";
+  21 |  import { OnboardingPage } from "./pages/OnboardingPage";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/HomePage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/HomePage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Link, useLocation } from "react-router-dom";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useEffect, useState } from "react";
+  21 |  import { moduleExamPrereqsMet } from "@forgefront/lesson-engine";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/SettingsPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/SettingsPage.tsx:1:30
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button, Panel } from "@forgefront/ui-components";
+     |                                 ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function SettingsPage() {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/CredentialPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/CredentialPage.tsx:2:23
+  17 |  var _s = $RefreshSig$();
+  18 |  import { useState } from "react";
+  19 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  20 |  import { useLearner } from "../state";
+  21 |  import { TrackArt } from "../visual/TrackArt";
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/OnboardingPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/OnboardingPage.tsx:1:23
+  16 |  }
+  17 |  var _s = $RefreshSig$();
+  18 |  import { Button } from "@forgefront/ui-components";
+     |                          ^
+  19 |  import { useLearner } from "../state";
+  20 |  export function OnboardingPage() {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/pages/LessonPage.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/pages/LessonPage.tsx:3:32
+  18 |  import { useEffect, useMemo, useState } from "react";
+  19 |  import { Link } from "react-router-dom";
+  20 |  import { Button, Callout } from "@forgefront/ui-components";
+     |                                   ^
+  21 |  import {
+  22 |    CERT_REFLECTION_MIN_CHARS,
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/terminal-forge-sdk" from "src/tfLaunch.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/tfLaunch.ts:5:7
+  2  |    createLaunchToken,
+  3  |    encodeLaunchUri
+  4  |  } from "@forgefront/terminal-forge-sdk";
+     |          ^
+  5  |  export async function launchOrPreviewTf(input) {
+  6  |    const token = await createLaunchToken(input);
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/ui-components" from "src/visual/GlossedText.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/visual/GlossedText.tsx:2:22
+  15 |    window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+  16 |  }
+  17 |  import { Gloss } from "@forgefront/ui-components";
+     |                         ^
+  18 |  import { GLOSS_MATCH, glossCopy } from "./glossary";
+  19 |  function escapeRegExp(value) {
+1:39:22 AM [vite] (client) Pre-transform error: Failed to resolve import "@forgefront/learner-state" from "src/state.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: D:/LENOVO_C_OFFLOAD/FROM_C/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml/src/state.tsx:8:7
+  22 |    LearnerStateStore,
+  23 |    storageKey
+  24 |  } from "@forgefront/learner-state";
+     |          ^
+  25 |  import { I18n } from "@forgefront/localization";
+  26 |  import en from "../content/i18n/en.json";
+npm error Lifecycle script `dev` failed with error:
+npm error code 4294967295
+npm error path D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml
+npm error workspace ai-ml-app@0.1.0
+npm error location D:\LENOVO_C_OFFLOAD\FROM_C\Desktop\_speakeasy-work\forgebuilder\examples\ai-ml
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vite
+
+---
+exit_code: 4294967295
+elapsed_ms: 336282
+ended_at: 2026-08-17T08:44:02.365Z
+---

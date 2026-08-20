@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "Write-Output \"ping-test-$(Get-Date -Format o)\" | Out-File -FilePath \"C:\\Users\\justi\\Desktop\\_shell-ping.txt\" -Encoding utf8; curl.exe -sL \"https://api.github.com/repos/justinevans4040-cloud/toms-internet-guide/releases\" -o \"C:\\Users\\justi\\Desktop\\_tig-releases.json\"; gh release list -R justinevans4040-cloud/toms-internet-guide 2>&1 | Out-File \"C:\\Users\\justi\\Desktop\\_tig-release-list.txt\" -Encoding utf8; \"done\" | Out-File \"C:\\Users\\justi\\Desktop\\_shell-done.txt\" -Encoding utf8"
+title: "Background fetch releases to Desktop files"
+status: failed   
+started_at: 2026-08-16T11:57:27.588Z
+running_for_ms: 17       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 17
+ended_at: 2026-08-16T11:57:27.605Z
+---

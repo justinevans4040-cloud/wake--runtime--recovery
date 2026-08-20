@@ -1,0 +1,26 @@
+{
+  "name": "getTestPlan",
+  "description": "Fetch a test plan by identifier (TP-*) from BrowserStack Test Management. Returns plan metadata, the full list of linked test runs, total test-case count across runs, and a status summary — suitable for generating test documentation or QA status reports.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project (starts with PR- followed by a number)."
+      },
+      "test_plan_identifier": {
+        "type": "string",
+        "description": "Identifier of the test plan (starts with TP- followed by a number)."
+      }
+    },
+    "required": [
+      "project_identifier",
+      "test_plan_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

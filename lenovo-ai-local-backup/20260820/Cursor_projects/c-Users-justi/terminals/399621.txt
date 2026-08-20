@@ -1,0 +1,2692 @@
+---
+pid: 47868
+cwd: "C:\\Users\\justi"
+command: "powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Public\\Documents\\ForgeFront\\forensics\\RESTORE_C_FROM_OFFLOAD_20260819.ps1\""
+title: "Run fixed full profile restore script"
+status: failed   
+started_at: 2026-08-20T03:07:11.219Z
+running_for_ms: 13444    
+---
+2026-08-19T20:07:11.9317539-07:00  ======== RESTORE START ========
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.0723430-07:00  RESTORE  -> C:\Users\justi\.android
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.android\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.0888487-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.0928484-07:00  RESTORE  -> C:\Users\justi\.aws
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.aws\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.1088498-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.1128486-07:00  RESTORE  -> C:\Users\justi\.browserstack
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.browserstack\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.1368507-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.1418485-07:00  RESTORE  -> C:\Users\justi\.cache
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.cache\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.1568487-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.1608486-07:00  RESTORE  -> C:\Users\justi\.chocolatey
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.chocolatey\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.1758523-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.1793592-07:00  RESTORE  -> C:\Users\justi\.claude
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.claude\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.1943596-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.1993598-07:00  RESTORE  -> C:\Users\justi\.codex
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.codex\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.2235138-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.2275134-07:00  RESTORE  -> C:\Users\justi\.gemini
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.gemini\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.2425132-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.2465136-07:00  RESTORE  -> C:\Users\justi\.gradle
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.gradle\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.2678389-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.2738308-07:00  RESTORE  -> C:\Users\justi\.localstack
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.localstack\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.2883368-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.2923367-07:00  RESTORE  -> C:\Users\justi\.mcp-auth
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.mcp-auth\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.3073369-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.3113364-07:00  RESTORE  -> C:\Users\justi\.ollama
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.ollama\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.3284506-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.3324502-07:00  RESTORE  -> C:\Users\justi\.playwright-mcp
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.playwright-mcp\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.3484507-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.3524509-07:00  RESTORE  -> C:\Users\justi\.venv
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\.venv\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.3714554-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.3755613-07:00  RESTORE  -> C:\Users\justi\00_HOME_INDEX
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\00_HOME_INDEX\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.3911894-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.3952902-07:00  RESTORE  -> C:\Users\justi\10_PROJECT_BIBLE_AND_LORE
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\10_PROJECT_BIBLE_AND_LORE\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.4094010-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.4145004-07:00  RESTORE  -> C:\Users\justi\11_ARCHIVE_BACKUPS
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\11_ARCHIVE_BACKUPS\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.4326712-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.4363113-07:00  RESTORE  -> C:\Users\justi\Agent-Upgrades
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Agent-Upgrades\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.4518645-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.4558648-07:00  RESTORE  -> C:\Users\justi\Antigravity.github.8.1.2026
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Antigravity.github.8.1.2026\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.4718710-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.4759603-07:00  RESTORE  -> C:\Users\justi\Apple
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Apple\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.4905630-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.4957191-07:00  RESTORE  -> C:\Users\justi\Contacts
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Contacts\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.5118509-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.5158506-07:00  RESTORE  -> C:\Users\justi\CrossDevice
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\CrossDevice\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.5298513-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.5338507-07:00  RESTORE  -> C:\Users\justi\Desktop
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Desktop\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.5520071-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.5601132-07:00  RESTORE  -> C:\Users\justi\Documents\antigravity
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Documents\antigravity\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.5771196-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.5806272-07:00  RESTORE  -> C:\Users\justi\Documents\ODIN Lineforge
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Documents\ODIN Lineforge\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.5976281-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.6016272-07:00  RESTORE  -> C:\Users\justi\Documents\repos
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Documents\repos\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.6176259-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.6216255-07:00  RESTORE  -> C:\Users\justi\Favorites
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Favorites\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.6377484-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.6417481-07:00  RESTORE  -> C:\Users\justi\first.py
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\first.py\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.6577486-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.6617491-07:00  RESTORE  -> C:\Users\justi\iCloudPhotos
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\iCloudPhotos\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.6792871-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.6832826-07:00  RESTORE  -> C:\Users\justi\IntelGraphicsProfiles
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\IntelGraphicsProfiles\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.6994165-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.7034148-07:00  RESTORE  -> C:\Users\justi\Links
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Links\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.7194158-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.7234142-07:00  RESTORE  -> C:\Users\justi\LOOSE_FILES
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\LOOSE_FILES\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.7397003-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.7608582-07:00  RESTORE  -> C:\Users\justi\Miss Vale Personnel Vault
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Miss Vale Personnel Vault\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.7813762-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.7855396-07:00  RESTORE  -> C:\Users\justi\Music
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Music\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.8045391-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.8085437-07:00  RESTORE  -> C:\Users\justi\New folder
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\New folder\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.8251713-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.8291716-07:00  RESTORE  -> C:\Users\justi\OAuth
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\OAuth\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.8459513-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.8489511-07:00  RESTORE  -> C:\Users\justi\OneDrive
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\OneDrive\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.8948916-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.8988919-07:00  RESTORE  -> C:\Users\justi\PC_TOOLS
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\PC_TOOLS\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.9138912-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.9178905-07:00  RESTORE  -> C:\Users\justi\Python-Pal-STORE-ASSETS
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Python-Pal-STORE-ASSETS\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.9318909-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.9358903-07:00  RESTORE  -> C:\Users\justi\rack-runner-spectator-host
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\rack-runner-spectator-host\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.9528917-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.9568908-07:00  RESTORE  -> C:\Users\justi\Saved Games
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\Saved Games\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.9738962-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.9768940-07:00  RESTORE  -> C:\Users\justi\scoop
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:12 PM
+   Source : C:\Users\justi\scoop\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:12.9935118-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:12.9965117-07:00  RESTORE  -> C:\Users\justi\Searches
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\Searches\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.0135907-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.0175919-07:00  RESTORE  -> C:\Users\justi\Speakeasy-TILES-PREVIEW
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\Speakeasy-TILES-PREVIEW\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.0345926-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.0385911-07:00  RESTORE  -> C:\Users\justi\TheBritt
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\TheBritt\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.0641181-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.0717788-07:00  RESTORE  -> C:\Users\justi\Tools
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\Tools\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.0973083-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.1023032-07:00  RESTORE  -> C:\Users\justi\Videos
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\Videos\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.1192985-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.1232987-07:00  RESTORE  -> C:\Users\justi\wakecodex-raffle-clone-redesign
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\wakecodex-raffle-clone-redesign\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.1422976-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.1462977-07:00  RESTORE  -> C:\Users\justi\WAKEFORGED_AGENT_PICS
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\WAKEFORGED_AGENT_PICS\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.1685463-07:00    robocopy exit=16
+Test-Path : Cannot bind argument to parameter 'LiteralPath' because it is an empty string.
+At C:\Users\Public\Documents\ForgeFront\forensics\RESTORE_C_FROM_OFFLOAD_20260819.ps1:17 char:38
++     if (-not (Test-Path -LiteralPath $Src)) {
++                                      ~~~~
+    + CategoryInfo          : InvalidData: (:) [Test-Path], ParameterBindingValidationException
+    + FullyQualifiedErrorId : ParameterArgumentValidationErrorEmptyStringNotAllowed,Microsoft.PowerShell.Commands.Test 
+   PathCommand
+ 
+2026-08-19T20:07:13.1715425-07:00  RESTORE  -> C:\Users\justi\WORKSPACE
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : C:\Users\justi\WORKSPACE\
+     Dest - 
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+ERROR : No Destination Directory Specified.
+
+       Simple Usage :: ROBOCOPY source destination /MIR
+
+             source :: Source Directory (drive:\path or \\server\share\path).
+        destination :: Destination Dir  (drive:\path or \\server\share\path).
+               /MIR :: Mirror a complete directory tree.
+
+    For more usage information run ROBOCOPY /?
+
+                                                          
+****  /MIR can DELETE files as well as copy them !
+2026-08-19T20:07:13.1882112-07:00    robocopy exit=16
+2026-08-19T20:07:13.2074448-07:00  RESTORE D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.antigravity -> C:\Users\justi\.antigravity
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Wednesday, August 19, 2026 8:07:13 PM
+   Source : D:\LENOVO_C_OFFLOAD\NOT_WAKE_FORGEFRONT\.antigravity\
+     Dest : C:\Users\justi\.antigravity\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /MOVE /NP /ETA /XJ /MT:8 /R:1 /W:1 
+
+------------------------------------------------------------------------------
+
+	  *EXTRA File 		     798	C:\Users\justi\.antigravity\argv.json
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\davidanson.vscode-markdownlint-0.61.2-universal\
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\golang.go-0.52.2-universal\
+	  *EXTRA File 		      56	C:\Users\justi\.antigravity\extensions\.obsolete
+	  *EXTRA File 		   22572	C:\Users\justi\.antigravity\extensions\extensions.json
+
+	  *EXTRA File 		    3094	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\.vsixmanifest	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\syntaxes\
+
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\templates\	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\contracts\
+
+	  *EXTRA File 		   38166	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\CHANGELOG.md	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\dist\	  *EXTRA File 		    3500	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\.vsixmanifest
+
+	  *EXTRA File 		   11358	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\LICENSE.txt
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\dist\
+
+
+	  *EXTRA File 		      79	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\.CodeQL.yml
+  *EXTRA File 		      79		*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\.storybook\
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\docs\
+	  *EXTRA File 		      92	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\NOTICE	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\icons\
+
+	  *EXTRA File 		   82370	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\CHANGELOG.md
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\media\	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\images\	  *EXTRA File 		   45387	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\package.json	  *EXTRA File 		    2848	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\.vsixmanifest
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\images\
+
+	  *EXTRA File 		    2141	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\agents.md
+	  *EXTRA File 		   50776	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\package.nls.json	  *EXTRA File 		   11358	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\LICENSE.txt	  *EXTRA File 		     537	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\.grenrc.js
+
+
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\scripts\	  *EXTRA File 		   20617	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\changelog.md
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\lib\
+	  *EXTRA File 		    4254	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\.vsixmanifest
+
+	  *EXTRA File 		     244	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.mcp.json	  *EXTRA File 		     119	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\.mcp.json	  *EXTRA File 		      92	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\NOTICE
+	  *EXTRA File 		    3142	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\quickStartVscode.html
+
+	  *EXTRA File 		  164510	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\package.json	  *EXTRA File 		       8	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\.nvmrc
+	  *EXTRA File 		    2823	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\README.md	  *EXTRA File 		    1667	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\esbuild.js	  *EXTRA File 		    9058	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\CHANGELOG.md
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\snippets\
+*EXTRA Dir        -1	
+
+C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\.vscode-agent.json	  *EXTRA File 		   51033	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\package.nls.json
+	  *EXTRA File 		   31940	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\eslint_icon.png
+
+	  *EXTRA File 		    6367	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\quickStartVscode.html	  *EXTRA File 		    2831	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\.vsixmanifest
+	  *EXTRA File 		    1119	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\License.txt	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\styles\
+	  *EXTRA File 		     152	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\.mocharc.json
+
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\syntaxes\
+	  *EXTRA File 		    5520	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\README.md	  *EXTRA File 		   14300	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\CHANGELOG.md
+  *EXTRA File 		   14300	
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\theme\
+	  *EXTRA File 		    1067	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\LICENSE.txt
+
+
+	  *EXTRA File 		     233	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\gitHistory.code-workspace	  *EXTRA File 		    2663	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.releaserc.json	  *EXTRA File 		    3456	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\.vsixmanifest	  *EXTRA File 		   12398	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\package.json
+
+	  *EXTRA File 		     138	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\.cursorrules	  *EXTRA File 		    2873	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\.vsixmanifest
+	  *EXTRA File 		    4584	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\README.md
+
+	  *EXTRA File 		    2760	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\.vsixmanifest	  *EXTRA File 		     272	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.snyk
+	  *EXTRA File 		    1632	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\rollup.config.js	  *EXTRA File 		      21	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\githistoryvscode_settings.json
+
+
+
+
+	  *EXTRA File 		  542521	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\changelog.md
+	  *EXTRA File 		    3540	C:\Users\justi\.antigravity\extensions\codemate.codemate-ai-2.9.2-universal\WORKING.md	  *EXTRA File 		     444	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\jest.config.js	  *EXTRA File 		     196	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\package-json-schema.json	  *EXTRA File 		   15370	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\changelog.md
+
+
+	  *EXTRA File 		    2904	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.vsixmanifest
+	  *EXTRA File 		    2448	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\LICENSE.plus	  *EXTRA File 		   19914	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\package.json	  *EXTRA File 		   32441	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\icon.png	  *EXTRA File 		    1020	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\jest.extension.config.js
+
+
+	  *EXTRA File 		      87	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\.gitmodules
+	  *EXTRA File 		    1079	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\LICENSE.txt
+	  *EXTRA File 		   12430	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\changelog.md
+
+
+	  *EXTRA File 		   14974	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\package.json
+	  *EXTRA File 		       3	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\.node-version	  *EXTRA File 		    1102	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\LICENSE.txt
+  *EXTRA File 		    1102		  *EXTRA File 		    2781	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\.vsixmanifest
+	  *EXTRA File 		    1466	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\LICENSE.txt	  *EXTRA File 		    1598	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\DEVELOPING.md	  *EXTRA File 		    2051	C:\Users\justi\.antigravity\extensions\donjayamanne.githistory-0.6.20-universal\README.md
+	  *EXTRA File 		    9219	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\changelog.md	  *EXTRA File 		   30498	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\readme.md
+	  *EXTRA File 		   20569	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\icon.png
+	  *EXTRA File 		   88738	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\changelog.md	  *EXTRA File 		    2779	C:\Users\justi\.antigravity\extensions\dbaeumer.vscode-eslint-3.0.24-universal\SECURITY.md
+  *EXTRA File 		    2779	
+
+
+
+	  *EXTRA File 		   12471	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\package.json
+	  *EXTRA File 		    3082	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\.vsixmanifest	  *EXTRA File 		    3069	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\.vsixmanifest	  *EXTRA File 		     706	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\index.html	  *EXTRA File 		    4731	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\readme.md	  *EXTRA File 		  974144	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\package.json
+
+
+
+	  *EXTRA File 		   26572	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\package.json	  *EXTRA File 		    5435	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\changelog.md
+	  *EXTRA File 		   34582	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\LICENSE.txt
+
+	  *EXTRA File 		   11355	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\LICENSE.txt
+  *EXTRA File 		   11355	
+	  *EXTRA File 		    4111	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\package.json	  *EXTRA File 		   40769	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\readme.md
+	  *EXTRA File 		    5601	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\.gitignore
+
+	  *EXTRA File 		     381	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\.vscode-test.mjs
+
+	  *EXTRA File 		    4952	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\package.jsonC:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\ThirdPartyNotices.txt
+	  *EXTRA File 		    2851	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\.vsixmanifest
+
+	  *EXTRA File 		   21539	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\readme.md	  *EXTRA File 		    1068	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\LICENSE.txt
+	  *EXTRA File 		    7592	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\readme.md	  *EXTRA File 		    9766	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\changelog.md	  *EXTRA File 		    1109	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\LICENSE.txt	  *EXTRA File 		   12641	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\package.json
+
+
+
+	  *EXTRA File 		    2555	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\README-CN.md
+
+	  *EXTRA File 		    9896	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\package.json	  *EXTRA File 		    4444	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\SECURITY.md	  *EXTRA File 		   11484	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\DEV_README.md	  *EXTRA File 		    3228	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\.vsixmanifest	  *EXTRA File 		  242996	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\pnpm-lock.yaml	  *EXTRA File 		    2655	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\.vsixmanifest
+	  *EXTRA File 		    2864	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\.vsixmanifest
+
+	  *EXTRA File 		    2625	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\README-TW.md
+
+
+
+
+	  *EXTRA File 		    7968	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\changelog.md	  *EXTRA File 		    2982	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\.vsixmanifest
+	  *EXTRA File 		     438	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\pnpm-workspace.yaml
+	  *EXTRA File 		    2911	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\README.md	  *EXTRA File 		    8420	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\changelog.md	  *EXTRA File 		     254	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\config.yml
+	  *EXTRA File 		    3217	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\readme.md	  *EXTRA File 		    2351	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\README.md
+
+
+
+	  *EXTRA File 		   11225	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\shortcut.md	  *EXTRA File 		   75627	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\changelog.md
+	  *EXTRA File 		    2981	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\dialect_select.html	  *EXTRA File 		    1137	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\LICENSE.md	  *EXTRA File 		   39127	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\icon.png	  *EXTRA File 		    1138	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\LICENSE.md
+	  *EXTRA File 		   23115	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\icon.png
+
+
+
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\.noConfigDebugAdapterEndpoints\	  *EXTRA File 		    3048	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\dialect_select.js
+
+	  *EXTRA File 		    3109	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\.vsixmanifest
+	  *EXTRA File 		    3321	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\.vsixmanifest	  *EXTRA File 		    1074	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\LICENSE.txt
+                         
+	  *EXTRA File 		   31772	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\changelog.md
+
+	  *EXTRA File 		    1077	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\main.js	  *EXTRA File 		    1387	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\LICENSE.txt
+	  *EXTRA File 		     278	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\.flake8	  *EXTRA File 		    1757	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\package.json
+	  *EXTRA File 		    3477	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\icon-dark.png	  *EXTRA File 		    8792	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\NOTICE.html
+  *EXTRA File 		    8792		  *EXTRA File 		     365	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\cgmanifest.json
+
+
+	  *EXTRA File 		   1.4 m	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\preview.png
+	  *EXTRA File 		  295149	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\NOTICE.html
+	  *EXTRA File 		     763	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\eslint.config.mjs
+	  *EXTRA File 		     965	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\readme.md
+	  *EXTRA File 		  614722	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\CHANGELOG.md	  *EXTRA File 		    2797	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\.vsixmanifest	  *EXTRA File 		     944	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\package.json
+
+
+
+	  *EXTRA File 		    5679	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\package.json	  *EXTRA File 		    1731	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\readme.md	  *EXTRA File 		     695	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\eslint.config_browser.mjs
+	  *EXTRA File 		   12273	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\icon.png
+	  *EXTRA File 		   19581	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\eslint.config.mjs	  *EXTRA File 		  104778	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\package.json
+
+
+	  *EXTRA File 		   48597	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\icon.png
+	  *EXTRA File 		    2279	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\contributing.md	  *EXTRA File 		  136516	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\extension.js
+	  *EXTRA File 		   42323	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\package.nls.json	  *EXTRA File 		    1794	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\LICENSE.txt
+	  *EXTRA File 		    1876	C:\Users\justi\.antigravity\extensions\monokai.theme-monokai-pro-vscode-2.0.13-universal\readme.md
+
+
+
+	  *EXTRA File 		    2781	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\SECURITY.md	  *EXTRA File 		    9011	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\readme.md	  *EXTRA File 		    1183	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\LICENSE.txt
+
+
+	  *EXTRA File 		      99	C:\Users\justi\.antigravity\extensions\miguelsolorio.fluent-icons-0.0.19-universal\util.sh	  *EXTRA File 		   23805	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\package.json	  *EXTRA File 		     509	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-docker-2.0.0-universal\SUPPORT.md	  *EXTRA File 		    6676	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\fast_load_utils.js
+
+	  *EXTRA File 		    2781	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\SECURITY.md	  *EXTRA File 		   48597	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\icon.png	  *EXTRA File 		      95	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\language-configuration.json
+
+
+	  *EXTRA File 		   58990	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\package.json	  *EXTRA File 		    1074	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\LICENSE.txt
+	  *EXTRA File 		       8	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\.nvmrc	  *EXTRA File 		    3085	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\.vsixmanifest
+
+
+
+	  *EXTRA File 		    1141	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\LICENSE.txt	  *EXTRA File 		    3877	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\.vsixmanifest
+	  *EXTRA File 		    3285	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\readme.md	  *EXTRA File 		   17021	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\package.json
+
+	  *EXTRA File 		  337447	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\changelog.md
+	  *EXTRA File 		    2759	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\.vsixmanifest	  *EXTRA File 		    2550	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rainbow_csv_logo.png
+  *EXTRA File 		    2550	
+	  *EXTRA File 		     568	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\CODE_OF_CONDUCT.md	  *EXTRA File 		  237714	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\changelog.md
+	  *EXTRA File 		     513	C:\Users\justi\.antigravity\extensions\ms-azuretools.vscode-containers-2.4.4-universal\SUPPORT.md
+
+	  *EXTRA File 		    1421	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\DCO	  *EXTRA File 		   63104	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rainbow_utils.js	  *EXTRA File 		   21021	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\package.nls.json
+
+	  *EXTRA File 		   20126	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\package.json	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\ms-edgedevtools.vscode-edge-devtools-2.1.10-universal\SECURITY.md
+
+
+	  *EXTRA File 		   10745	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\README.md	  *EXTRA File 		   14196	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\LICENSE.txt	  *EXTRA File 		    1128	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\eslint.config.mjs	  *EXTRA File 		     644	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\package.nls.json
+
+
+	  *EXTRA File 		    1095	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\LICENSE.txt	  *EXTRA File 		   23200	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_client.html	  *EXTRA File 		    5268	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\requirements.txt
+
+
+
+	  *EXTRA File 		   68742	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\package.json
+
+
+	  *EXTRA File 		       6	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\.eslintignore
+	  *EXTRA File 		   16688	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_client.js	  *EXTRA File 		    2825	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\SECURITY.md
+
+	  *EXTRA File 		    2614	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\.vsixmanifest	  *EXTRA File 		     141	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\packages.config	  *EXTRA File 		    3122	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\.vsixmanifest	  *EXTRA File 		   37994	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\NOTICE.txt
+
+	  *EXTRA File 		     712	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\SUPPORT.md	  *EXTRA File 		   48597	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\icon.png
+	  *EXTRA File 		   52905	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\package.json	  *EXTRA File 		    5086	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\readme.md
+	  *EXTRA File 		  122654	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_logo.svg
+
+
+	  *EXTRA File 		    1141	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\LICENSE.txt
+	  *EXTRA File 		   54856	C:\Users\justi\.antigravity\extensions\ms-python.python-2026.4.0-universal\ThirdPartyNotices-Repository.txt	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\SECURITY.md
+
+	  *EXTRA File 		   20634	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\package.json	  *EXTRA File 		    1945	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\package.nls.json	  *EXTRA File 		   12019	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_suggest.js
+
+	  *EXTRA File 		    7621	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\readme.md
+	  *EXTRA File 		   11091	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\readme.md	  *EXTRA File 		    5243	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\package.nls.json	  *EXTRA File 		     730	C:\Users\justi\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\SUPPORT.md
+	  *EXTRA File 		    3191	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\CHANGELOG.md
+	  *EXTRA File 		    2742	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\SECURITY.md
+                         
+	  *EXTRA File 		    1286	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\LICENSE.txt
+
+
+
+	  *EXTRA File 		   31325	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\readme.md
+	  *EXTRA File 		    2916	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\.vsixmanifest
+	  *EXTRA File 		     675	C:\Users\justi\.antigravity\extensions\ms-vscode.powershell-2025.4.0-universal\SUPPORT.md
+	  *EXTRA File 		    2071	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\package.nls.ko.json
+	  *EXTRA File 		     403	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\activation.rb	  *EXTRA File 		    2825	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\SECURITY.md
+	  *EXTRA File 		    2877	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\.vsixmanifest	  *EXTRA File 		    3033	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\package.json
+
+	*EXTRA Dir        -1	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\.noConfigDebugAdapterEndpoints\
+	  *EXTRA File 		   24308	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\changelog.md
+	  *EXTRA File 		    4335	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\changelog.md	  *EXTRA File 		    1700	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\package.nls.zh-cn.json	  *EXTRA File 		     723	C:\Users\justi\.antigravity\extensions\ms-python.vscode-python-envs-1.20.1-universal\SUPPORT.md
+	  *EXTRA File 		     574	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\gradle-language-configuration.json
+	  *EXTRA File 		     948	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\README.md
+
+
+
+	  *EXTRA File 		    6730	C:\Users\justi\.antigravity\extensions\tomoki1207.pdf-1.2.2-universal\vscode-pdf.png	  *EXTRA File 		    1071	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\LICENSE.md	  *EXTRA File 		    1650	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\package.nls.zh-tw.json
+	  *EXTRA File 		    2893	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\.vsixmanifest
+
+	  *EXTRA File 		   26215	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\package.json
+
+	  *EXTRA File 		     896	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\chruby_activation.rb	  *EXTRA File 		   25215	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\changelog.md	  *EXTRA File 		    3108	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\.vsixmanifest	  *EXTRA File 		   32106	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\readme.md
+
+	  *EXTRA File 		   23930	C:\Users\justi\.antigravity\extensions\vscjava.vscode-gradle-3.17.3-universal\readme.md
+
+
+
+	  *EXTRA File 		    1801	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\caption.dark.svg	  *EXTRA File 		    2848	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\.vsixmanifest	  *EXTRA File 		    1548	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\eslint.config.mjs	  *EXTRA File 		    1162	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\LICENSE.txt
+	  *EXTRA File 		    2877	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\.vsixmanifest
+
+
+
+
+	  *EXTRA File 		    3423	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\USAGE_DATA.md	  *EXTRA File 		    1803	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\caption.light.svg	  *EXTRA File 		   48550	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\changelog.md
+	  *EXTRA File 		    5818	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\logo.png	  *EXTRA File 		   32622	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\changelog.md	  *EXTRA File 		     152	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\.mocharc.json	  *EXTRA File 		   25338	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\changelog.md	  *EXTRA File 		   20871	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\Configuration.md
+
+
+
+
+	  *EXTRA File 		   57940	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\icon.png
+	  *EXTRA File 		    1162	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\LICENSE.txt	  *EXTRA File 		    1344	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\LICENSE.txt
+  *EXTRA File 		    1344		  *EXTRA File 		    2863	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\.vsixmanifest
+	  *EXTRA File 		    1326	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\LICENSE.txt
+	  *EXTRA File 		   15085	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\changelog.md
+
+	  *EXTRA File 		     485	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\main.jsC:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\changelog.md
+	  *EXTRA File 		    1335	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\LICENSE.txt
+
+	  *EXTRA File 		   17885	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\package.json	  *EXTRA File 		     485	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\main.js
+	  *EXTRA File 		    4371	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\logo.png	  *EXTRA File 		    1134	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\LICENSE.txt
+	  *EXTRA File 		    5818	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\logo.png
+
+	  *EXTRA File 		    7227	C:\Users\justi\.antigravity\extensions\redhat.java-1.54.0-win32-x64\vscode.proposed.documentPaste.d.ts
+  *EXTRA File 		    7227		  *EXTRA File 		    1814	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\LICENSE.txt
+
+	  *EXTRA File 		   37563	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\package.json	  *EXTRA File 		    1638	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\logo.svg
+	  *EXTRA File 		   22384	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\package.json	  *EXTRA File 		     485	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\main.js	  *EXTRA File 		    6300	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\package.nls.json
+	  *EXTRA File 		   10663	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\package.json
+	  *EXTRA File 		   23316	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\package.json	  *EXTRA File 		   37563	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\package.json
+  *EXTRA File 		   37563	
+	  *EXTRA File 		    1947	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\package.nls.json
+
+
+
+
+	  *EXTRA File 		    7139	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\package.nls.json	  *EXTRA File 		    7139	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\package.nls.json
+	  *EXTRA File 		   19019	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\readme.md
+	  *EXTRA File 		    5463	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\package.nls.zh.json	  *EXTRA File 		    5270	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\readme.md	  *EXTRA File 		    3610	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\.vsixmanifest
+	  *EXTRA File 		    4049	C:\Users\justi\.antigravity\extensions\shopify.ruby-lsp-0.10.3-universal\snippets.json
+
+
+
+	  *EXTRA File 		    7125	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\readme.md	  *EXTRA File 		    6683	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\package.nls.zh-cn.json
+	  *EXTRA File 		    4778	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\logo.png
+
+	  *EXTRA File 		    5980	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\package.nls.zh-tw.json	  *EXTRA Fi              C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\changelog.md
+	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\SECURITY.md	  *EXTRA File 		    3674	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1058.js
+
+	  *EXTRA File 		    6683	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\package.nls.zh-cn.json
+	  *EXTRA File 		    5019	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\package.nls.json	  *EXTRA File 		    4821	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\readme.md	  *EXTRA File 		    2780	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\SECURITY.md
+
+
+
+	  *EXTRA File 		   86887	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-test-0.45.0-universal\ThirdPartyNotices.txt	  *EXTRA File 		     629	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\Support.md	  *EXTRA File 		    4787	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\package.nls.zh-cn.json	  *EXTRA File 		    5980	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\package.nls.zh-tw.json	  *EXTRA File 		   45090	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.json
+	  *EXTRA File 		    6524	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1151.js	  *EXTRA File 		    8589	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\icon.png
+
+
+
+	  *EXTRA File 		    1494	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\icon.svg
+
+	  *EXTRA File 		   20230	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1174.js	  *EXTRA File 		   10618	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.nls.es.json
+	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\SECURITY.md
+
+	  *EXTRA File 		    4787	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\package.nls.zh-tw.json	  *EXTRA File 		    1234	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.nls.it.json
+	  *EXTRA File 		    1080	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\LICENSE.txt
+
+	  *EXTRA File 		   11681	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.nls.json
+  *EXTRA File 		   11681		  *EXTRA File 		   24986	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\ThirdPartyNotices.txt	  *EXTRA File 		    8106	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\package.json
+	  *EXTRA File 		   10008	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\readme.md	  *EXTRA File 		    1621	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1251.js	  *EXTRA File 		   33267	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.3-universal\ThirdPartyNotices.txt
+	  *EXTRA File 		     824	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\package.nls.json
+	  *EXTRA File 		    4821	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\readme.md	  *EXTRA File 		    6822	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1280.js
+	  *EXTRA File 		  658151	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-pack-0.30.5-universal\vscode.d.ts
+
+
+	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\SECURITY.md	  *EXTRA File 		    3916	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1290.js
+  *EXTRA File 		    3916		  *EXTRA File 		   10071	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.nls.zh-cn.json	  *EXTRA File 		    2780	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\SECURITY.md
+	  *EXTRA File 		     727	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\amazonq-logo.svg
+
+	  *EXTRA File 		    9409	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\package.nls.zh-tw.json
+
+
+
+
+	  *EXTRA File 		   33773	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1339.js
+  *EXTRA File 		   33773		  *EXTRA File 		     851	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\package.nls.zh-CN.json	  *EXTRA File 		     906	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\aws-cn-logo.svg	  *EXTRA File 		   19517	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\100.js
+	  *EXTRA File 		     727	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\amazonq-logo.svg
+
+	  *EXTRA File 		   33267	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-dependency-0.27.4-universal\ThirdPartyNotices.txt	  *EXTRA File 		   17774	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\readme.md
+
+	  *EXTRA File 		     169	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1345.js
+	  *EXTRA File 		     906	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\aws-cn-logo.svg	  *EXTRA File 		    3917	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1002.js
+	  *EXTRA File 		    2927	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\aws-logo.svg
+	  *EXTRA File 		    2757	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\SECURITY.md	  *EXTRA File 		     548	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\SUPPORT.md	  *EXTRA File 		    8215	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\readme.md
+	  *EXTRA File 		   12099	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1036.js
+	  *EXTRA File 		    3518	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\codecatalyst_connect	  *EXTRA File 		  134149	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\ThirdPartyNotices.txt
+	  *EXTRA File 		    9698	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\ThirdPartyNotices.txt	  *EXTRA File 		    2546	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\1423.js
+
+
+
+	  *EXTRA File 		    2796	C:\Users\justi\.antigravity\extensions\vscjava.vscode-maven-0.45.3-universal\Troubleshooting.md	  *EXTRA File 		    1277	C:\Users\justi\.antigravity\extensions\zhuangtongfa.material-theme-3.19.0-universal\releaseNote.md	  *EXTRA File 		    3716	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\codecatalyst_connect.ps1	  *EXTRA File 		   12228	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\172.js
+
+
+
+	  *EXTRA File 		    2927	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\aws-logo.svgC:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\Troubleshooting.md
+	  *EXTRA File 		    1679	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\ec2_connect
+	  *EXTRA File 		    3518	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\codecatalyst_connect
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1047.js
+	  *EXTRA File 		    4370	C:\Users\justi\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\Troubleshooting_encoding.md
+	  *EXTRA File 		    5738	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\189.js	  *EXTRA File 		   1.0 m	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\endpoints.json
+  *EXTRA File 		   1.0 m		  *EXTRA File 		    3716	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\codecatalyst_connect.ps1
+
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1105.js
+	  *EXTRA File 		 1031945	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\out\bundle.js
+
+
+
+	  *EXTRA File 		   45024	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\complete.png	  *EXTRA File 		   19078	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\images\gitlens-icon.png	  *EXTRA File 		    5746	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1108.js	  *EXTRA File 		    2801	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\hyperpod_connect	  *EXTRA File 		    1679	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\ec2_connect	  *EXTRA File 		  139011	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2006.js
+
+
+
+
+
+	  *EXTRA File 		    1634	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1111.js	  *EXTRA File 		     753	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2070.js	  *EXTRA File 		   1.0 m	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\endpoints.json	  *EXTRA File 		    5239	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\policychecks-tf-default.yaml
+
+	  *EXTRA File 		   36256	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\ai.js
+
+	  *EXTRA File 		   29566	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\diagnostics.png
+	  *EXTRA File 		     163	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2153.js
+  *EXTRA File 		     163	
+	  *EXTRA File 		   44682	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1134.js	  *EXTRA File 		   21101	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\extract.png	  *EXTRA File 		    4795	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\sagemaker_connect	  *EXTRA File 		  470975	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\dist\adapter.bundle.js
+
+	  *EXTRA File 		   23517	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\annotations.js
+	  *EXTRA File 		    6530	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1151.js	  *EXTRA File 		    1559	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2210.js
+
+
+	  *EXTRA File 		    4885	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\hyperpod_connect	  *EXTRA File 		     124	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2442.js	  *EXTRA File 		    2044	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1152.js
+	  *EXTRA File 		   23948	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\format.png
+  *EXTRA File 		   23948	
+
+	  *EXTRA File 		    5370	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\sagemaker_connect.ps1	  *EXTRA File 		   11918	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\codelens.js
+
+	  *EXTRA File 		     975	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\dist\adapter.bundle.js.LICENSE.txt	  *EXTRA File 		   62043	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\hover.png
+	  *EXTRA File 		   2.4 m	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\gitlens.js
+	  *EXTRA File 		    3866	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\hyperpod_connect.ps1	  *EXTRA File 		    2303	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1172.js
+
+
+	  *EXTRA File 		   60103	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\dist\extension.bundle.js	  *EXTRA File 		    3916	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2730.js
+  *EXTRA File 		    3916	
+	  *EXTRA File 		    3521	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\resources\vs-lambda-sample-request-manifest.xml	  *EXTRA File 		   21077	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\include.png	  *EXTRA File 		    5239	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\policychecks-tf-default.yaml
+
+	  *EXTRA File 		    7652	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\glicons.woff2
+
+	  *EXTRA File 		   20266	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1174.js	  *EXTRA File 		   29427	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\symbolsearch.png	  *EXTRA File 		  142945	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\sagemaker-ssh-kiro-0.2.0.vsix
+	  *EXTRA File 		   30505	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\dist\launcher.bundle.js
+
+	  *EXTRA File 		   52747	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2734.js
+	  *EXTRA File 		  206519	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\integrations.js
+	  *EXTRA File 		  114451	C:\Users\justi\.antigravity\extensions\llvm-vs-code-extensions.vscode-clangd-0.4.0-universal\doc-assets\xrefs.png	  *EXTRA File 		   48693	C:\Users\justi\.antigravity\extensions\firefox-devtools.vscode-firefox-debug-2.15.0-universal\dist\mappings.wasm
+	  *EXTRA File 		     204	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.github\dependabot.yml	  *EXTRA File 		    5559	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\mcp-cursor.js	  *EXTRA File 		    4819	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\sagemaker_connect
+  *EXTRA File 		    4819	
+
+	  *EXTRA File 		   20265	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1226.js
+
+
+
+	  *EXTRA File 		     134	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\.roo\mcp.json	  *EXTRA File 		  129632	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2737.js	  *EXTRA File 		   19519	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\124.js
+	  *EXTRA File 		    5394	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\sagemaker_connect.ps1	  *EXTRA File 		    5490	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\mcp.js	  *EXTRA File 		    2852	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\ai-editing-process-flow.md
+  *EXTRA File 		    2852	
+
+	  *EXTRA File 		  108294	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2824.js	  *EXTRA File 		    5549	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\smus-context-template.md	  *EXTRA File 		   51696	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\telemetry.js
+	  *EXTRA File 		    1627	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1251.js
+	  *EXTRA File 		    2328	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\ai-editing-skill-template.md
+	  *EXTRA File 		    2024	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\2985.js
+
+
+
+	  *EXTRA File 		   48150	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-commitDetails.js
+	  *EXTRA File 		  27.8 m	C:\Users\justi\.antigravity\extensions\meta.pyrefly-1.0.0-win32-x64\bin\pyrefly.exe	  *EXTRA File 		     297	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon-export.svg
+	  *EXTRA File 		    5739	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1271.js
+	  *EXTRA File 		   43272	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-composer.js	  *EXTRA File 		   25865	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3027.js	  *EXTRA File 		     422	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon-file-down.svg
+	  *EXTRA File 		    3521	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\resources\vs-lambda-sample-request-manifest.xml
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1274.js
+
+	  *EXTRA File 		  135956	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-graph.js
+	  *EXTRA File 		     301	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon-play.svg
+	  *EXTRA File 		     125	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3063.js
+	  *EXTRA File 		    6838	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1280.js	  *EXTRA File 		   51289	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-home.js	  *EXTRA File 		     412	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon-save.svg
+
+
+	  *EXTRA File 		  264914	C:\Users\justi\.antigravity\extensions\localstack.localstack-1.6.3-universal\out\extension.js	  *EXTRA File 		    8239	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3432.js	  *EXTRA File 		     562	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon-sparkles.svg
+
+
+
+	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1302.js	  *EXTRA File 		   43269	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3539.js	  *EXTRA File 		   49721	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\icon.png	  *EXTRA File 		   31431	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-patchDetails.js
+
+
+
+	  *EXTRA File 		   15266	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3584.js	  *EXTRA File 		     752	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\README.md	  *EXTRA File 		   26961	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-rebase.js
+
+
+	  *EXTRA File 		    1342	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3739.js	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1338.js
+	  *EXTRA File 		   50555	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\workflow-schema.json	  *EXTRA File 		    5892	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-settings.js
+
+
+	  *EXTRA File 		   33782	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1339.js	  *EXTRA File 		    2281	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3804.js
+
+
+	  *EXTRA File 		  336667	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\392.js	  *EXTRA File 		     172	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1345.js	  *EXTRA File 		   39411	C:\Users\justi\.antigravity\extensions\breaking-brake.cc-wf-studio-3.34.1-universal\resources\workflow-schema.toon	  *EXTRA File 		   1.9 m	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\out\extension.js
+
+
+	  *EXTRA File 		   19091	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-timeline.js	  *EXTRA File 		   25899	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1354.js	  *EXTRA File 		   13241	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3947.js
+	  *EXTRA File 		  207593	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\out\unrar.wasm
+
+	  *EXTRA File 		     124	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\3961.js	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1400.js	  *EXTRA File 		    2205	C:\Users\justi\.antigravity\extensions\eamodio.gitlens-17.12.2-universal\dist\webview-welcome.js
+
+	  *EXTRA File 		    2568	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1423.js	  *EXTRA File 		   21134	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4161.js
+
+	  *EXTRA File 		   1.4 m	C:\Users\justi\.antigravity\extensions\cweijan.vscode-office-3.5.4-universal\resource\java-decompiler.jar	  *EXTRA File 		    6138	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1454.js
+
+	  *EXTRA File 		   16195	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4171.js	  *EXTRA File 		    1342	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1467.js
+
+	  *EXTRA File 		     167	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\42.js	  *EXTRA File 		    5539	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1532.js
+
+	  *EXTRA File 		    5732	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4319.js	  *EXTRA File 		   69572	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1548.js
+
+	  *EXTRA File 		   15604	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4352.js	  *EXTRA File 		    5535	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\160.js
+
+	  *EXTRA File 		   20265	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1620.js	  *EXTRA File 		   31480	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4534.js
+
+	  *EXTRA File 		    7715	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\163.js	  *EXTRA File 		     313	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4649.js
+
+	  *EXTRA File 		    2044	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1671.js	  *EXTRA File 		   69196	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4700.js
+	  *EXTRA File 		   19521	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1714.js
+
+	  *EXTRA File 		   51938	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\4846.js	  *EXTRA File 		   12238	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\172.js
+
+	  *EXTRA File 		   26682	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1808.js	  *EXTRA File 		    7734	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5035.js
+
+	  *EXTRA File 		    6245	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5096.js	  *EXTRA                 C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1838.js
+
+	  *EXTRA File 		   16075	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5187.js	  *EXTRA File 		    7812	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1882.js
+
+	  *EXTRA File 		    6195	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5231.js	  *EXTRA File 		   19522	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1946.js
+
+	  *EXTRA File 		   10861	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5233.js	  *EXTRA File 		    7405	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\1974.js
+
+	  *EXTRA File 		   26019	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\20.js	  *EXTRA File 		   19232	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5279.js
+
+	  *EXTRA File 		  138879	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2006.js	  *EXTRA File 		     134	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5315.js
+
+	  *EXTRA File 		     756	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2070.js	  *EXTRA File 		    3676	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5524.js
+
+	  *EXTRA File 		    5739	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\208.js	  *EXTRA File 		   13243	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\5673.js
+
+	  *EXTRA File 		    1782	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2114.js	  *EXTRA File 		   79581	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\6244.js
+
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2124.js	  *EXTRA File 		   11356	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\638.js
+
+	  *EXTRA File 		     165	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2153.js	  *EXTRA File 		     124	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\6668.js
+
+	  *EXTRA File 		   12099	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2197.js	  *EXTRA File 		  146000	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7057.js
+
+	  *EXTRA File 		    1567	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2210.js	  *EXTRA File 		    7857	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7099.js
+
+	  *EXTRA File 		    5539	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2226.js	  *EXTRA File 		   10617	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7117.js
+
+	  *EXTRA File 		   15332	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2303.js	  *EXTRA File 		   10857	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7153.js
+
+	  *EXTRA File 		    1347	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2336.js	  *EXTRA File 		   10938	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\720.js
+
+	  *EXTRA File 		    1962	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql mock\rbql_mock.py	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2418.js
+
+	  *EXTRA File 		   15495	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7251.js	  *EXTRA File 		    1074	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_core\LICENSE
+	  *EXTRA File 		    5737	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2441.js
+  *EXTRA File 		    5737	
+	  *EXTRA File 		  113463	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_core\rbql_logo.png	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2442.js	  *EXTRA File 		   86820	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7322.js
+
+	  *EXTRA File 		   12121	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_core\README.md	  *EXTRA File 		    7451	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2544.js
+
+	  *EXTRA File 		    6267	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7416.js
+	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2545.js
+
+	  *EXTRA File 		     125	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7553.js	  *EXTRA File 		    5739	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\255.js	  *EXTRA File 		    1974	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\rbql_core\vscode_rbql.py
+
+	  *EXTRA File 		    1347	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2573.js	  *EXTRA File 		    6319	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\7745.js
+
+	  *EXTRA File 		    7810	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2701.js	  *EXTRA File 		    2247	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8042.js
+
+	  *EXTRA File 		   19519	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2730.js	  *EXTRA File 		    3911	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\83.js
+
+	  *EXTRA File 		  129250	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2737.js	  *EXTRA File 		    1391	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\csv.tmLanguage.json
+
+	  *EXTRA File 		   12812	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8307.js
+
+	  *EXTRA File 		    1373	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8547.js	  *EXTRA File 		     169	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\dynamic_csv.tmLanguage.json	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2806.js
+
+	  *EXTRA File 		    3488	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8642.js	  *EXTRA File 		     897	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\pipe_simple.tmLanguage.json
+
+	  *EXTRA File 		    1394	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\scsv.tmLanguage.json	  *EXTRA File 		   10859	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8643.js
+  *EXTRA File 		   10859	
+	  *EXTRA File 		  108419	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2824.js	  *EXTRA File 		     928	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\tsv.tmLanguage.json
+
+	  *EXTRA File 		    5738	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\283.js	  *EXTRA File 		    5366	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8661.js
+
+	  *EXTRA File 		   25893	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\284.js	  *EXTRA File 		     884	C:\Users\justi\.antigravity\extensions\mechatroner.rainbow-csv-3.24.1-universal\syntaxes\wspcsv.tmLanguage.json
+
+	  *EXTRA File 		   17365	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2842.js	  *EXTRA File 		    5365	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8900.js
+
+	  *EXTRA File 		    6532	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2877.js	  *EXTRA File 		    1621	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8909.js
+
+	  *EXTRA File 		    2304	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2894.js	  *EXTRA File 		   46228	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8927.js
+
+	  *EXTRA File 		   26683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2910.js	  *EXTRA File 		    6131	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8983.js
+
+	  *EXTRA File 		   12845	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2965.js	  *EXTRA File 		    3692	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\8986.js
+
+	  *EXTRA File 		    2043	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\2985.js	  *EXTRA File 		    1350	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9155.js
+
+	  *EXTRA File 		   25900	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3027.js
+	  *EXTRA File 		    5524	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9317.js	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3063.js
+
+	  *EXTRA File 		    7592	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9480.js	  *EXTRA File 		   12101	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3299.js
+	  *EXTRA File 		  856750	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9485.js
+
+	  *EXTRA File 		    5537	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3407.js	  *EXTRA File 		    6204	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9833.js
+
+	  *EXTRA File 		  103648	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\9845.js	  *EXTRA File 		    5738	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3418.js
+
+	  *EXTRA File 		     185	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\generated.buildinfo	  *EXTRA File 		    1566	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3428.js
+
+	  *EXTRA File 		  482816	C:\Users\justi\.antigravity\extensions\amazonwebservices.amazon-q-vscode-2.0.0-universal\dist\tsconfig.tsbuildinfo	  *EXTRA File 		    8262	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3432.js
+	  *EXTRA File 		    6023	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3451.js
+	  *EXTRA File 		    3917	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\349.js
+	  *EXTRA File 		    1901	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3492.js
+	  *EXTRA File 		   12100	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3511.js
+	  *EXTRA File 		   19520	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3529.js
+	  *EXTRA File 		   43305	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3539.js
+	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3561.js
+	  *EXTRA File 		   15291	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3584.js
+	  *EXTRA File 		    6211	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3586.js
+	  *EXTRA File 		   19520	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3613.js
+	  *EXTRA File 		    1378	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3635.js
+	  *EXTRA File 		    5740	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3721.js
+	  *EXTRA File 		    1347	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3739.js
+	  *EXTRA File 		    6532	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3753.js
+	  *EXTRA File 		    6026	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3776.js
+	  *EXTRA File 		    2301	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3804.js
+	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3805.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3813.js
+	  *EXTRA File 		   12845	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3820.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3857.js
+	  *EXTRA File 		   13291	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3947.js
+	  *EXTRA File 		   12600	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\396.js
+	  *EXTRA File 		     126	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\3961.js
+	  *EXTRA File 		   15904	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4133.js
+	  *EXTRA File 		   26680	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4136.js
+	  *EXTRA File 		    6532	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4152.js
+	  *EXTRA File 		   21169	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4161.js
+	  *EXTRA File 		   13373	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4188.js
+	  *EXTRA File 		     170	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\42.js
+	  *EXTRA File 		   10615	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4215.js
+	  *EXTRA File 		   20261	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4259.js
+	  *EXTRA File 		    5740	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4319.js
+	  *EXTRA File 		   15638	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4352.js
+	  *EXTRA File 		   12099	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4362.js
+	  *EXTRA File 		    6532	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4390.js
+	  *EXTRA File 		   19520	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4407.js
+	  *EXTRA File 		    2042	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4513.js
+	  *EXTRA File 		   31512	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4534.js
+	  *EXTRA File 		   12098	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4539.js
+	  *EXTRA File 		     318	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4649.js
+	  *EXTRA File 		    2568	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4663.js
+	  *EXTRA File 		   45371	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4668.js
+	  *EXTRA File 		   12841	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4694.js
+	  *EXTRA File 		   69225	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4700.js
+	  *EXTRA File 		    5741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4725.js
+	  *EXTRA File 		    5740	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4752.js
+	  *EXTRA File 		    5740	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4803.js
+	  *EXTRA File 		    1626	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4829.js
+	  *EXTRA File 		   52011	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4846.js
+	  *EXTRA File 		   12283	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\4875.js
+	  *EXTRA File 		    7741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5035.js
+	  *EXTRA File 		    7545	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5082.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5094.js
+	  *EXTRA File 		    6251	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5096.js
+	  *EXTRA File 		    6811	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5105.js
+	  *EXTRA File 		   44225	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\511.js
+	  *EXTRA File 		    2567	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\513.js
+	  *EXTRA File 		    1377	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5164.js
+	  *EXTRA File 		    6782	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5173.js
+	  *EXTRA File 		   15907	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5183.js
+	  *EXTRA File 		   16119	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5187.js
+	  *EXTRA File 		    1572	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5207.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5223.js
+	  *EXTRA File 		    6209	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5231.js
+	  *EXTRA File 		    6324	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\524.js
+	  *EXTRA File 		     137	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5315.js
+	  *EXTRA File 		    3683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5341.js
+	  *EXTRA File 		    1567	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5374.js
+	  *EXTRA File 		    4456	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5419.js
+	  *EXTRA File 		   12614	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5445.js
+	  *EXTRA File 		   69812	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5469.js
+	  *EXTRA File 		   58185	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5509.js
+	  *EXTRA File 		    5741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5516.js
+	  *EXTRA File 		    3683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5524.js
+	  *EXTRA File 		    1347	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5638.js
+	  *EXTRA File 		   13296	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5673.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5679.js
+	  *EXTRA File 		   26680	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5725.js
+	  *EXTRA File 		   12100	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5743.js
+	  *EXTRA File 		   25239	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5769.js
+	  *EXTRA File 		   14064	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5814.js
+	  *EXTRA File 		   20262	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5848.js
+	  *EXTRA File 		    6023	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5851.js
+	  *EXTRA File 		   25898	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5869.js
+	  *EXTRA File 		   15492	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5920.js
+	  *EXTRA File 		    5531	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5931.js
+	  *EXTRA File 		    5740	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5947.js
+	  *EXTRA File 		    6532	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5959.js
+	  *EXTRA File 		    2043	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5982.js
+	  *EXTRA File 		    5539	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5991.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\5997.js
+	  *EXTRA File 		     126	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6027.js
+	  *EXTRA File 		    5752	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6061.js
+	  *EXTRA File 		   12100	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6093.js
+	  *EXTRA File 		   26683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6220.js
+	  *EXTRA File 		    3271	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6256.js
+	  *EXTRA File 		    5539	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6378.js
+	  *EXTRA File 		    6959	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\638.js
+	  *EXTRA File 		    2170	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6575.js
+	  *EXTRA File 		    7814	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6603.js
+	  *EXTRA File 		   13508	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6642.js
+	  *EXTRA File 		     126	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6668.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6676.js
+	  *EXTRA File 		    5538	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6688.js
+	  *EXTRA File 		    1624	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\672.js
+	  *EXTRA File 		    6783	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6725.js
+	  *EXTRA File 		   12098	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6791.js
+	  *EXTRA File 		    6326	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6817.js
+	  *EXTRA File 		   26682	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6843.js
+	  *EXTRA File 		    1377	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6929.js
+	  *EXTRA File 		   13068	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\6939.js
+	  *EXTRA File 		   12100	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7014.js
+	  *EXTRA File 		    2302	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7044.js
+	  *EXTRA File 		  146053	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7057.js
+	  *EXTRA File 		    7889	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7099.js
+	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7116.js
+	  *EXTRA File 		   10626	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7117.js
+	  *EXTRA File 		    5741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7124.js
+	  *EXTRA File 		   10905	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7153.js
+	  *EXTRA File 		   15614	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7177.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7186.js
+	  *EXTRA File 		    6136	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7191.js
+	  *EXTRA File 		   10958	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\720.js
+	  *EXTRA File 		   19522	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7222.js
+	  *EXTRA File 		    1565	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\723.js
+	  *EXTRA File 		   15507	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7251.js
+	  *EXTRA File 		    3947	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7266.js
+	  *EXTRA File 		    5741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7318.js
+	  *EXTRA File 		   86554	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7322.js
+	  *EXTRA File 		    2302	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7369.js
+	  *EXTRA File 		   26684	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7382.js
+	  *EXTRA File 		   19519	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\739.js
+	  *EXTRA File 		    6272	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7416.js
+	  *EXTRA File 		    7079	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7486.js
+	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7503.js
+	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7553.js
+	  *EXTRA File 		    1345	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7711.js
+	  *EXTRA File 		    5534	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7713.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7747.js
+	  *EXTRA File 		    2008	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7800.js
+	  *EXTRA File 		   16560	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7868.js
+	  *EXTRA File 		   26681	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7873.js
+	  *EXTRA File 		    6330	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7927.js
+	  *EXTRA File 		   26684	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\7992.js
+	  *EXTRA File 		   16119	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8015.js
+	  *EXTRA File 		    2250	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8042.js
+	  *EXTRA File 		    5741	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8058.js
+	  *EXTRA File 		     126	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8060.js
+	  *EXTRA File 		    1572	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8101.js
+	  *EXTRA File 		   20743	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8110.js
+	  *EXTRA File 		    6024	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8153.js
+	  *EXTRA File 		    1346	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\819.js
+	  *EXTRA File 		    3915	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\83.js
+	  *EXTRA File 		   12846	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8307.js
+	  *EXTRA File 		    5523	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8309.js
+	  *EXTRA File 		   44637	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8336.js
+	  *EXTRA File 		   44229	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8466.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8490.js
+	  *EXTRA File 		   10625	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8515.js
+	  *EXTRA File 		   19520	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8609.js
+	  *EXTRA File 		    1347	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8624.js
+	  *EXTRA File 		    3699	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8639.js
+	  *EXTRA File 		    3497	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8642.js
+	  *EXTRA File 		   10910	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8643.js
+	  *EXTRA File 		    5372	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8661.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8662.js
+	  *EXTRA File 		   54158	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\87.js
+	  *EXTRA File 		    1627	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8701.js
+	  *EXTRA File 		    3684	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8738.js
+	  *EXTRA File 		    2570	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8791.js
+	  *EXTRA File 		   19521	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8798.js
+	  *EXTRA File 		   12842	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8809.js
+	  *EXTRA File 		    5748	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8845.js
+	  *EXTRA File 		    3683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8898.js
+	  *EXTRA File 		    5373	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8900.js
+	  *EXTRA File 		    3919	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8909.js
+	  *EXTRA File 		   46300	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8927.js
+	  *EXTRA File 		    8438	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\896.js
+	  *EXTRA File 		    1375	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8963.js
+	  *EXTRA File 		    7547	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8984.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\8986.js
+	  *EXTRA File 		     127	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9049.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9093.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9108.js
+	  *EXTRA File 		    1348	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9121.js
+	  *EXTRA File 		    1355	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9155.js
+	  *EXTRA File 		   49027	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\921.js
+	  *EXTRA File 		    6784	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9300.js
+	  *EXTRA File 		    5739	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9313.js
+	  *EXTRA File 		    5537	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9317.js
+	  *EXTRA File 		   13960	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9355.js
+	  *EXTRA File 		    6137	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9383.js
+	  *EXTRA File 		    3697	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\94.js
+	  *EXTRA File 		    3699	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\948.js
+	  *EXTRA File 		    7622	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9480.js
+	  *EXTRA File 		    3701	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9495.js
+	  *EXTRA File 		    7545	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9501.js
+	  *EXTRA File 		    6326	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9553.js
+	  *EXTRA File 		   12099	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9704.js
+	  *EXTRA File 		   10987	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9708.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9723.js
+	  *EXTRA File 		    1964	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9733.js
+	  *EXTRA File 		    2569	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9750.js
+	  *EXTRA File 		   12099	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9760.js
+	  *EXTRA File 		    6214	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9833.js
+	  *EXTRA File 		  103674	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9845.js
+	  *EXTRA File 		   26683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9863.js
+	  *EXTRA File 		   49542	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9909.js
+	  *EXTRA File 		   26683	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9913.js
+	  *EXTRA File 		    3702	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9934.js
+	  *EXTRA File 		    5537	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9935.js
+	  *EXTRA File 		   12588	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\9973.js
+	  *EXTRA File 		     185	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\generated.buildinfo
+	  *EXTRA File 		  404173	C:\Users\justi\.antigravity\extensions\amazonwebservices.aws-toolkit-vscode-4.5.0-universal\dist\tsconfig.tsbuildinfo
+---
+exit_code: 4294967295
+elapsed_ms: 13443
+ended_at: 2026-08-20T03:07:24.662Z
+---

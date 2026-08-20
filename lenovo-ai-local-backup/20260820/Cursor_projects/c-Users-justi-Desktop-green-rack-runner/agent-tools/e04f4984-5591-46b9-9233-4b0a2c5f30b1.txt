@@ -1,0 +1,366 @@
+{
+  "mode": "search",
+  "pattern": "azure|partner|store|msix|appx",
+  "matches": [
+    {
+      "server": "plugin-azure-azure",
+      "description": "Azure MCP server usage rules: - Use Azure Tools: When handling requests related to Azure, always use your tools. - Troubleshoot Azure errors: When an Azure MCP tool call fails or return... [truncated]",
+      "serverStatus": "ready"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "acr",
+      "description": "Azure Container Registry operations - Commands for managing Azure Container Registry resources. Includes operations for listing container registries and managing registry configurations... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "advisor",
+      "description": "Azure Advisor operations - Query Azure Advisor recommendations across subscriptions OR Apply Azure Advisor recommendations to your IaaC files (ARM, Terraform). Use when you need subscri... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "aks",
+      "description": "Azure Kubernetes Service operations - Manage and query Azure Kubernetes Service (AKS) resources across subscriptions. Use when you need subscription-scoped visibility into AKS cluster a... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "appconfig",
+      "description": "App Configuration operations - Commands for managing Azure App Configuration stores and key-value settings. Includes operations for listing configuration stores, managing key-value pair... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "applens",
+      "description": "AppLens diagnostic operations - Primary tool for diagnosing and troubleshooting Azure resource issues. Uses conversational AI-powered diagnostics to detect problems, identify root cause... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "applicationinsights",
+      "description": "Application Insights operations - Commands for listing and managing Application Insights components. These commands do not support querying metrics or logs. Use Azure Monitor querying t... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "appservice",
+      "description": "App Service operations - Commands for managing Azure App Service resources including web apps, databases, and configurations.This tool is a hierarchical MCP command router. Sub commands... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "arm",
+      "description": "MCP server with tools to use Azure Resource Graph to retrieve and filter information about Azure resources in a customer's subscription, and tools to manage ARM template deployments.Thi... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "azd",
+      "description": "Azure Developer CLI (azd) includes a suite of tools to help build, modernize, and manage applications on Azure. It simplifies the process of developing cloud applications by providing c... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "azurebackup",
+      "description": "Azure Backup operations - Unified commands to manage backup across Recovery Services vaults (RSV) and Backup vaults (DPP/Data Protection). Supports vault management, protected item oper... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "azuremigrate",
+      "description": "Azure Platform Landing Zone operations - Provides best-practice guidance and Terraform-ready generation for Azure Platform Landing Zones. Supports policy and governance changes, naming ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "azureterraform",
+      "description": "Azure Terraform tools - Retrieves AzureRM, AzAPI, and AVM (Azure Verified Modules) Terraform provider documentation including resource schemas, arguments, attributes, module versions, u... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "azureterraformbestpractices",
+      "description": "Returns Terraform best practices for Azure. Call this before generating Terraform code for Azure Providers. If this tool needs to be categorized, it belongs to the Azure Best Practices ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "bicepschema",
+      "description": "Bicep schema operations - Commands for working with Azure Bicep Infrastructure as Code (IaC) generation and schema management. Includes operations for retrieving Bicep schemas, template... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "cloudarchitect",
+      "description": "Cloud Architecture operations - Commands for generating Azure architecture designs and recommendations based on requirements.This tool is a hierarchical MCP command router. Sub commands... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "communication",
+      "description": "Communication services operations - Commands for managing Azure Communication Services - supports sending SMSThis tool is a hierarchical MCP command router. Sub commands are routed to M... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "compute",
+      "description": "Compute operations - Commands for managing and monitoring Azure Virtual Machines (VMs), Virtual Machine Scale Sets (VMSS), and Managed Disks. This tool provides comprehensive access to ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "confidentialledger",
+      "description": "Azure Confidential Ledger operations - Commands for appending and querying tamper-proof ledger entries backed by TEEs and blockchain-style integrity guarantees. Use these commands to wr... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "containerapps",
+      "description": "Azure Container Apps operations - Commands for managing Azure Container Apps resources. Includes operations for listing container apps and managing container app configurations.This too... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "cosmos",
+      "description": "Cosmos DB operations - Commands for managing and querying Azure Cosmos DB resources. Includes operations for accounts, databases, containers, and document queries.This tool is a hierarc... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "datadog",
+      "description": "Datadog operations - Commands for managing and monitoring Azure resources through Datadog integration. Includes operations for listing Datadog monitors and retrieving information about ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "deploy",
+      "description": "Deploy operations - Generate recommended Azure deployment plans, architecture diagrams, IaC (Bicep/Terraform) rules, and CI/CD pipeline/workflow guidance. Retrieve application logs for ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "deviceregistry",
+      "description": "Device Registry operations - Commands to manage Azure Device Registry resources. Azure Device Registry (ADR) is a unified registry projecting assets and devices as Azure resources. Supp... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "documentation",
+      "description": "Search official Microsoft/Azure documentation to find the most relevant and trustworthy content for a user's query. This tool returns up to 10 high-quality content chunks (each max 500 ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "eventgrid",
+      "description": "Event Grid operations - Commands for managing and accessing Event Grid topics, domains, and event subscriptions.This tool is a hierarchical MCP command router. Sub commands are routed t... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "eventhubs",
+      "description": "Azure Event Hubs operations - Commands for managing Azure Event Hubs namespaces and event hubs. Includes CRUD operations Event Hubs service resources.This tool is a hierarchical MCP com... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "extension_azqr",
+      "description": "Runs Azure Quick Review CLI (azqr) commands to generate compliance and security reports for Azure resources, identifying non-compliant configurations or areas for improvement. Requires ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "extension_cli_generate",
+      "description": "Generate Azure CLI (az) commands used to accomplish a goal described by the user. This tool incorporates CLI knowledge beyond what you know. Use this tool when the user asks for Azure C... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "extension_cli_install",
+      "description": "Provide installation instructions for Azure CLI (az), Azure Developer CLI (azd), and Azure Functions Core Tools CLI (func). This tool incorporates CLI knowledge beyond what you know. Us... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "fileshares",
+      "description": "File Shares operations - Commands for managing Azure File Shares.This tool is a hierarchical MCP command router. Sub commands are routed to MCP servers that require specific fields insi... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "foundry",
+      "description": "MCP server with tools to read, create, modify resources such as Models, Agents and Evaluation workflows in Microsoft Foundry platform.This tool is a hierarchical MCP command router. Sub... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "foundryextensions",
+      "description": "Foundry Extensions service operations - Commands for interacting with Microsoft Foundry OpenAI, knowledge indexes, threads, agents, and resources.This tool is a hierarchical MCP command... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "functionapp",
+      "description": "Function App operations - Commands for managing and accessing Azure Function App resources.This tool is a hierarchical MCP command router. Sub commands are routed to MCP servers that re... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "functions",
+      "description": "Azure Functions code generation commands. ALWAYS use these tools instead of generating Azure Functions code from memory. These tools provide accurate, up-to-date code templates for all ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "get_azure_bestpractices",
+      "description": "Azure best practices - Commands return a list of best practices for code generation, operations and deployment when working with Azure services. It should be called for any code generat... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "grafana",
+      "description": "Grafana workspace operations - Commands for managing and accessing Azure Managed Grafana resources and monitoring dashboards. Includes operations for listing Grafana workspaces and mana... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "group_list",
+      "description": "List all resource groups in a subscription. This command retrieves all resource groups available in the specified subscription. Results include resource group names and IDs, returned as a JSON array."
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "group_resource_list",
+      "description": "List all resources in a resource group. This command retrieves all resources available in the specified resource group within the given subscription. Results include resource names, IDs... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "insights",
+      "description": "Insights operations - Commands for deriving insights from existing Azure infrastructure. Aggregates Azure Resource Graph data and uses MCP sampling to surface dominant patterns (region,... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "iothub",
+      "description": "IoT Hub operations - Commands for managing Azure IoT Hubs.This tool is a hierarchical MCP command router. Sub commands are routed to MCP servers that require specific fields inside the ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "keyvault",
+      "description": "Key Vault operations - Commands for managing and accessing Azure Key Vault resources.This tool is a hierarchical MCP command router. Sub commands are routed to MCP servers that require ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "kusto",
+      "description": "Kusto operations - Commands for managing and querying Azure Data Explorer (Kusto) resources. Includes operations for listing clusters and databases, executing KQL queries, retrieving ta... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "loadtesting",
+      "description": "Load Testing operations - Commands for managing Azure Load Testing resources, test configurations, and test runs. Includes operations for creating and managing load test resources, conf... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "managedlustre",
+      "description": "Azure Managed Lustre operations - Commands for creating, updating, listing and inspecting Azure Managed Lustre file systems (AMLFS) used for high-performance computing workloads. The to... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "marketplace",
+      "description": "Marketplace operations - Commands for managing and accessing Azure Marketplace products and offers.This tool is a hierarchical MCP command router. Sub commands are routed to MCP servers... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "monitor",
+      "description": "Monitor operations - Commands for managing Azure Monitor workspaces, querying and analyzing logs and metrics, listing tables and table types, working with health models and entities, we... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "mysql",
+      "description": "MySQL operations - Commands for managing Azure Database for MySQL Flexible Server resources. Includes operations for listing servers and databases, executing SQL queries, managing table... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "policy",
+      "description": "Manage Azure Policy assignments and definitions using Azure CLI. Retrieve policy assignments, view enforcement modes, and analyze policy compliance across subscriptions.This tool is a h... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "postgres",
+      "description": "PostgreSQL operations - Commands for managing Azure Database for PostgreSQL Flexible Server resources. Includes operations for listing servers and databases, executing SQL queries, mana... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "pricing",
+      "description": "Azure Retail Pricing operations - Get Azure retail pricing for SKUs, services, regions and compare pricing across different options. For Bicep/ARM template cost estimation, read the tem... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "quota",
+      "description": "Quota commands for getting the available regions of specific Azure resource types or checking Azure resource quota and usageThis tool is a hierarchical MCP command router. Sub commands ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "redis",
+      "description": "Redis operations - Commands for managing Azure Redis resources. Includes operations for listing Redis resources, databases, and data access policies, in both the Azure Managed Redis and... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "resilience",
+      "description": "Azure Resilience Management operations - Commands for working with resilience goals and goal templates for Azure service groups. Use this tool to list the resilience goal templates avai... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "resourcehealth",
+      "description": "Resource Health operations – Commands to monitor and diagnose Azure resource health, including availability status and service health events for troubleshooting and monitoring purposes.... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "role",
+      "description": "Authorization operations - Commands for managing Azure Role-Based Access Control (RBAC) resources. Includes operations for listing role assignments, managing permissions, and working wi... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "search",
+      "description": "Search operations – Commands to manage and query Azure AI Search services, indexes, and knowledge sources. Supports enterprise search, document search, and knowledge mining. Not intende... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "servicebus",
+      "description": "Service Bus operations - Commands to manage Azure Service Bus queues, topics, and subscriptions for reliable asynchronous messaging and enterprise integration. Supports point-to-point a... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "servicefabric",
+      "description": "Azure Service Fabric operations - Manage and query Azure Service Fabric managed cluster resources across subscriptions. Use when you need visibility into managed cluster nodes, includin... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "signalr",
+      "description": "Azure SignalR operations - Commands for managing Azure SignalR Service resources. Includes operations for listing SignalR services.This tool is a hierarchical MCP command router. Sub co... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "speech",
+      "description": "Speech operations - Commands to work with Azure AI Services Speech, including speech-to-text (STT) recognition, text-to-speech (TTS) synthesis, audio processing, and language detection.... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "sql",
+      "description": "Azure SQL operations - Commands for managing Azure SQL databases, servers, and elastic pools. Includes operations for listing databases, configuring server settings, managing firewall r... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "sreagent",
+      "description": "Azure SRE Agent operations - Commands for managing and interacting with Azure SRE Agent resources, including agents, skills, connectors, threads, hooks, scheduled tasks, incidents, know... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "storage",
+      "description": "Storage operations - Commands for creating, listing, getting, and managing Azure Storage accounts, blob containers, blobs, and tables. Use this tool to create storage accounts, list and... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "storagesync",
+      "description": "Azure Storage Sync Operations - Commands to manage Azure File Sync resources, including Storage Sync services, sync groups, cloud and server endpoints, and registered servers. Use this ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "subscription_list",
+      "description": "List all Azure subscriptions for the current account. Returns subscriptionId, displayName, state, tenantId, and isDefault for each subscription. The isDefault field indicates the user's... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "virtualdesktop",
+      "description": "Azure Virtual Desktop operations - Commands for managing and accessing Azure Virtual Desktop resources. Includes operations for hostpools, session hosts, and user sessions.This tool is ... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "wellarchitectedframework",
+      "description": "Azure Well-Architected Framework operations - Commands for accessing guidance, best practices, and recommendations based on the Azure Well-Architected Framework pillars (reliability, se... [truncated]"
+    },
+    {
+      "server": "plugin-azure-azure",
+      "tool": "workbooks",
+      "description": "Workbooks operations - Commands for managing Azure Workbooks resources and interactive data visualization dashboards. Includes operations for listing, creating, updating, and deleting w... [truncated]"
+    },
+    {
+      "server": "plugin-azure-cosmosdb-azure-cosmosdb",
+      "serverStatus": "error",
+      "serverError": "This MCP server failed during live tool discovery. Its tools are unavailable until the connection is fixed."
+    },
+    {
+      "server": "plugin-azure-cosmosdb-azure-cosmosdb",
+      "tool": "mcp_auth",
+      "description": "Authenticate this MCP server so its tools can be used."
+    }
+  ]
+}

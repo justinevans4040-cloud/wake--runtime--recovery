@@ -1,0 +1,15 @@
+---
+pid: 20196
+cwd: "C:\\Users\\justi\\WORKSPACE\\Active_Projects\\forgebuilder\\examples\\ai-ml"
+command: "rclone size \"onedrive:Desktop/WAKE_IP_DUMP\"; Write-Output '---transfer---'; rclone size \"onedrive:Desktop/WAKE_Agent_Transfer\"; Write-Output '---drop---'; rclone size \"onedrive:Desktop/WAKE Drop Zone\"; Write-Output '---cnc---'; rclone size \"onedrive:Desktop/CNC_SWARM\"; Write-Output '---docs---'; rclone size \"onedrive:Documents\""
+title: "Size OneDrive IP-heavy cloud folders"
+status: failed   
+started_at: 2026-08-17T14:29:01.131Z
+running_for_ms: 237314   
+---
+
+---
+exit_code: 4294967295
+elapsed_ms: 237313
+ended_at: 2026-08-17T14:32:58.444Z
+---

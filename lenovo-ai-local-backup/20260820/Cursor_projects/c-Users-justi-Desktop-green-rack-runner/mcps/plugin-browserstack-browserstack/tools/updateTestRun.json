@@ -1,0 +1,79 @@
+{
+  "name": "updateTestRun",
+  "description": "Update a test run's metadata and/or add test cases to it.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project (Starts with 'PR-')"
+      },
+      "test_run_id": {
+        "type": "string",
+        "description": "Test run identifier (e.g., TR-678)"
+      },
+      "test_run": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "New name of the test run",
+            "type": "string"
+          },
+          "run_state": {
+            "description": "Updated state of the test run",
+            "type": "string",
+            "enum": [
+              "new_run",
+              "in_progress",
+              "under_review",
+              "rejected",
+              "done",
+              "closed"
+            ]
+          },
+          "add_test_cases": {
+            "description": "Test cases to add to the run",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "test_case_ids": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Test case IDs, e.g. TC-123"
+                },
+                "configuration_ids": {
+                  "description": "Configuration IDs to apply",
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": [
+                "test_case_ids"
+              ]
+            }
+          },
+          "preserve_existing_results": {
+            "description": "Keep existing results when adding cases (default true)",
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "required": [
+      "project_identifier",
+      "test_run_id",
+      "test_run"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

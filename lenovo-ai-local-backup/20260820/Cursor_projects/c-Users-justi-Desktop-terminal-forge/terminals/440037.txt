@@ -1,0 +1,15 @@
+---
+pid: 6840
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "npm run preview -- --host 127.0.0.1 --port 4174"
+title: "Start vite preview on 4174"
+status: running  
+started_at: 2026-08-06T13:58:21.751Z
+running_for_ms: 275423   
+---
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4174
+
+Port 4174 is in use, trying another one...
+  ➜  Local:   http://127.0.0.1:4175/

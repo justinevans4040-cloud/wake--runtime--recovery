@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\crave-it-create-it"
+command: "$out = @()\n$out += \"===618084===\"\nif (Test-Path \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618084.txt\") { $out += Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618084.txt\" -Raw } else { $out += \"MISSING\" }\n$out += \"===LOG===\"\nif (Test-Path \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\_agent_clone_log.txt\") { $out += Get-Content \"C:\\Users\\justi\\Desktop\\Crave-It-Create-It\\_agent_clone_log.txt\" -Raw } else { $out += \"NO_LOG\" }\n$out += \"===618083===\"\nif (Test-Path \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618083.txt\") { $out += Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618083.txt\" -Raw }\n$out += \"===618086===\"\nif (Test-Path \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618086.txt\") { $out += Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618086.txt\" -Raw }\n$out += \"===618087===\"\nif (Test-Path \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618087.txt\") { $out += Get-Content \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-Crave-It-Create-It-crave-it-create-it\\terminals\\618087.txt\" -Raw }\n$text = $out -join \"`n\"\nWrite-Output $text\nWrite-Output \"CAPTURE_MARKER_COMPLETE\""
+title: "Dump all captured shell outputs"
+status: failed   
+started_at: 2026-07-29T01:11:13.388Z
+running_for_ms: 16       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 15
+ended_at: 2026-07-29T01:11:13.404Z
+---

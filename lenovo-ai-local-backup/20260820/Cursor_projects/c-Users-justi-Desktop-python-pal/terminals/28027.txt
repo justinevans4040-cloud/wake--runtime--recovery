@@ -1,0 +1,75 @@
+---
+pid: 24684
+cwd: "C:\\Users\\justi\\Desktop\\terminal-forge"
+command: "npm run verify:links; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run smoketest; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm run smoketest:es; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; $p = (Get-NetTCPConnection -LocalPort 4174 -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty OwningProcess); if ($p) { Stop-Process -Id $p -Force -ErrorAction SilentlyContinue }; Start-Sleep -Seconds 1; npm run preview -- --host 127.0.0.1 --port 4174"
+title: "Verify links, smoke EN/ES, restart preview"
+status: failed   
+started_at: 2026-08-06T10:30:24.508Z
+running_for_ms: 249518   
+---
+
+> terminal-forge@1.0.0 verify:links
+> node scripts/verify-term-links.mjs
+
+Term link integrity OK: 24 links → 52 symbols.
+
+> terminal-forge@1.0.0 smoketest
+> node scripts/verify-term-links.mjs && node scripts/smoke.mjs
+
+Term link integrity OK: 24 links → 52 symbols.
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 40 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.38 kB
+dist/assets/index-CWVCJtfe.css   14.37 kB │ gzip:  3.55 kB
+dist/assets/index-ColQj2zc.js   256.50 kB │ gzip: 81.92 kB
+✓ built in 657ms
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4183
+
+  ➜  Local:   http://127.0.0.1:4183/
+
+Smoke test passed (en): core learning UX behaves correctly.
+
+> terminal-forge@1.0.0 smoketest:es
+> set SMOKE_LANG=es&& node scripts/verify-term-links.mjs && node scripts/smoke.mjs
+
+Term link integrity OK: 24 links → 52 symbols.
+
+> terminal-forge@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 40 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.38 kB
+dist/assets/index-CWVCJtfe.css   14.37 kB │ gzip:  3.55 kB
+dist/assets/index-ColQj2zc.js   256.50 kB │ gzip: 81.92 kB
+✓ built in 625ms
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4184
+
+  ➜  Local:   http://127.0.0.1:4184/
+
+Smoke test passed (es): core learning UX behaves correctly.
+
+> terminal-forge@1.0.0 preview
+> vite preview --host 127.0.0.1 --port 4174
+
+  ➜  Local:   http://127.0.0.1:4174/
+
+---
+exit_code: 4294967295
+elapsed_ms: 249518
+ended_at: 2026-08-06T10:34:34.026Z
+---

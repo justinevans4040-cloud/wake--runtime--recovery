@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "powershell -NoProfile -Command \"Start-Sleep 90; $out='C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint\\FOCUS_HASH_EXTRACT.txt'; $lines=@(); $lines+='===640876==='; if(Test-Path 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\640876.txt'){ $lines+=Get-Content 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\640876.txt' }; $lines+='===640878==='; if(Test-Path 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\640878.txt'){ $lines+=Get-Content 'C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\640878.txt' }; $lines+='===HASHFILE==='; if(Test-Path 'D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt'){ $lines+=Get-Content 'D:\\LENOVO_C_OFFLOAD\\FOCUS_CONTENT_HASH_20260816.txt' } else { $lines+='MISSING_HASH_FILE' }; $lines | Set-Content -Path $out -Encoding UTF8; Write-Output ('WROTE '+$out); Write-Output ($lines -join \\\"`n\\\")\""
+title: "After 90s write extract file"
+status: failed   
+started_at: 2026-08-16T13:15:30.589Z
+running_for_ms: 17       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 16
+ended_at: 2026-08-16T13:15:30.605Z
+---

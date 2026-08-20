@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/await-expressions.md",
+  "name": "svelte/await-expressions",
+  "description": "async data fetching, loading states, server-side rendering, awaiting promises in components, async validation, concurrent data loading"
+}

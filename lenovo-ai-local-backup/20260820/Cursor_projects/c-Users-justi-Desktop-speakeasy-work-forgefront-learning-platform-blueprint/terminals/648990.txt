@@ -1,0 +1,44 @@
+---
+pid: 46380
+cwd: "C:\\Users\\justi\\Desktop"
+command: "@'\nOFFLOAD_SITREP_20260816\nCollected: 2026-08-16 (local)\n\n=== EARLIER (02:49) ===\nC free ~13.28 GB | D free ~24.46 GB\nRobocopy PID 19244 RUNNING: scoop /MOVE C:\\Users\\justi\\scoop -> D:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop\nC scoop ~1.76 GB remaining; D scoop ~0.49 GB\n\n=== FINAL (03:17+ local) ===\nScoop robocopy PID 19244: ENDED (PROCESS_GONE at 2026-08-16T03:17:29-07:00)\nExit code: exit unknown — process ended (no \"Finished scoop exit=\" log line under D:\\LENOVO_C_OFFLOAD or Desktop/Documents; LIVE_MOVE.ps1 only contains the Write-Host template)\n\nC:\\Users\\justi\\scoop: still exists as shell; 0 files (dir /s), ~1 top-level entry / residual dirs+junction; effectively emptied by /MOVE\nD:\\LENOVO_C_OFFLOAD\\FROM_C\\scoop: exists; last full measure while move finishing ~1455421130 bytes (~1.35 GB, 21735 files) + remaining ~53MB from C — dest ~1.4 GB class (exact dir /s still slow under concurrent Downloads robocopy)\n\nFree space at scoop end sample:\nC AvailableFreeSpace=15250124800 (~14.20 GB)\nD AvailableFreeSpace=21447180288 (~19.97 GB)\nLater sample C=15242465280 (~14.19 GB) D=21447180288 (~19.97 GB)\n\nPost-scoop: new robocopy PID 45596 (NOT scoop):\n\"C:\\WINDOWS\\system32\\Robocopy.exe\" C:\\Users\\justi\\Downloads D:\\LENOVO_C_OFFLOAD\\FROM_C\\Downloads /E /MOVE /R:0 /W:0 /MT:4 /XJ /BYTES /ETA\n(Do not kill — LIVE_MOVE continuing)\n\nScoop status: done (src empty of files; scoop /MOVE process ended)\nExit: unknown — process ended\nForgeFront build: NOT started\n\nSUITE-READY: NO\nReason: C still tight (~14.2 GB free; plan requires ~20 GB+ headroom). Scoop move idle for scoop tree, but C free under ~20GB — wait for more C reclaim (Downloads /MOVE etc.); do not stamp ForgeBuilder.\n'@ | Set-Content -Path 'D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_20260816.txt' -Encoding UTF8; Get-Content 'D:\\LENOVO_C_OFFLOAD\\OFFLOAD_SITREP_20260816.txt'"
+status: succeeded
+started_at: 2026-08-16T10:24:22.814Z
+running_for_ms: 67997    
+---
+OFFLOAD_SITREP_20260816
+Collected: 2026-08-16 (local)
+
+=== EARLIER (02:49) ===
+C free ~13.28 GB | D free ~24.46 GB
+Robocopy PID 19244 RUNNING: scoop /MOVE C:\Users\justi\scoop -> D:\LENOVO_C_OFFLOAD\FROM_C\scoop
+C scoop ~1.76 GB remaining; D scoop ~0.49 GB
+
+=== FINAL (03:17+ local) ===
+Scoop robocopy PID 19244: ENDED (PROCESS_GONE at 2026-08-16T03:17:29-07:00)
+Exit code: exit unknown - process ended (no "Finished scoop exit=" log line under D:\LENOVO_C_OFFLOAD or Desktop/Documents; LIVE_MOVE.ps1 only contains the Write-Host template)
+
+C:\Users\justi\scoop: still exists as shell; 0 files (dir /s), ~1 top-level entry / residual dirs+junction; effectively emptied by /MOVE
+D:\LENOVO_C_OFFLOAD\FROM_C\scoop: exists; last full measure while move finishing ~1455421130 bytes (~1.35 GB, 21735 files) + remaining ~53MB from C - dest ~1.4 GB class (exact dir /s still slow under concurrent Downloads robocopy)
+
+Free space at scoop end sample:
+C AvailableFreeSpace=15250124800 (~14.20 GB)
+D AvailableFreeSpace=21447180288 (~19.97 GB)
+Later sample C=15242465280 (~14.19 GB) D=21447180288 (~19.97 GB)
+
+Post-scoop: new robocopy PID 45596 (NOT scoop):
+"C:\WINDOWS\system32\Robocopy.exe" C:\Users\justi\Downloads D:\LENOVO_C_OFFLOAD\FROM_C\Downloads /E /MOVE /R:0 /W:0 /MT:4 /XJ /BYTES /ETA
+(Do not kill - LIVE_MOVE continuing)
+
+Scoop status: done (src empty of files; scoop /MOVE process ended)
+Exit: unknown - process ended
+ForgeFront build: NOT started
+
+SUITE-READY: NO
+Reason: C still tight (~14.2 GB free; plan requires ~20 GB+ headroom). Scoop move idle for scoop tree, but C free under ~20GB - wait for more C reclaim (Downloads /MOVE etc.); do not stamp ForgeBuilder.
+
+---
+exit_code: 0
+elapsed_ms: 67997
+ended_at: 2026-08-16T10:25:30.811Z
+---

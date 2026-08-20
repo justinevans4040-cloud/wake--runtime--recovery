@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/writing-adapters.md",
+  "name": "kit/writing-adapters",
+  "description": "custom deployment, building adapters, unsupported platforms, adapter development, custom hosting environments"
+}

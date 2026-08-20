@@ -1,0 +1,48 @@
+---
+pid: 19668
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "Get-Content 'C:\\Users\\justi\\Desktop\\Git-Commit-Hub\\C&C COMS\\SMART_CACHE_PURGE_LOG_20260727.txt' -Tail 30\nWrite-Host '=== SPACE ==='\n[math]::Round((Get-PSDrive C).Free/1GB,2)\nWrite-Host '=== STILL EXIST? ==='\n@('uv','npm-cache','pip','pnpm','ms-playwright','Bytedance','moises-live-windows-updater') | ForEach-Object {\n  $p = \"C:\\Users\\justi\\AppData\\Local\\$_\"\n  if (Test-Path $p) {\n    $stats = & robocopy $p $p /L /E /BYTES /NFL /NDL /NJH /NP /XJ /R:0 /W:0 2>&1\n    $byteLine = $stats | Where-Object { $_ -match '^\\s*Bytes\\s*:' } | Select-Object -First 1\n    $parts = if ($byteLine) { ($byteLine -replace ',','') -split '\\s+' | Where-Object { $_ -match '^\\d+$' } } else { @() }\n    $gb = if ($parts.Count -ge 1) { [math]::Round([int64]$parts[0]/1GB,2) } else { '?' }\n    \"EXISTS $_ ${gb}GB\"\n  } else { \"GONE $_\" }\n}\nGet-Process -Id 14388 -EA SilentlyContinue | Select-Object Id,CPU\n"
+title: "Check purge log and remaining cache sizes"
+status: failed   
+started_at: 2026-07-27T14:37:19.660Z
+running_for_ms: 50775    
+---
+07:36:22 KILL node pid=11244
+07:36:22 KILL node pid=11820
+07:36:22 KILL node pid=12260
+07:36:22 KILL node pid=13160
+07:36:22 KILL node pid=13692
+07:36:22 KILL node pid=14340
+07:36:22 KILL node pid=16880
+07:36:22 KILL node pid=17928
+07:36:23 KILL node pid=18448
+07:36:23 KILL node pid=19364
+07:36:23 KILL node pid=20824
+07:36:23 KILL node pid=21596
+07:36:23 KILL node pid=22324
+07:36:23 KILL node pid=22840
+07:36:23 KILL node pid=23132
+07:36:23 KILL python pid=6420
+07:36:23 KILL python pid=10168
+07:36:23 KILL python pid=11256
+07:36:23 KILL python pid=14376
+07:36:23 KILL python pid=17944
+07:36:23 KILL python pid=19128
+07:36:23 KILL python pid=19852
+07:36:23 KILL python pid=19916
+07:36:23 KILL uv pid=20704
+07:36:23 KILL uv pid=22300
+07:36:23 KILL uv pid=23352
+07:36:23 KILL uv pid=24108
+07:36:25 === FORCE PURGE ===
+07:36:25 C_FREE_BEFORE_GB=29.6
+07:36:25 RENAME FAIL C:\Users\justi\AppData\Local\uv :: Access to the path 'C:\Users\justi\AppData\Local\uv' is denied. - trying direct rd
+=== SPACE ===
+29.64
+=== STILL EXIST? ===
+
+---
+exit_code: 4294967295
+elapsed_ms: 50774
+ended_at: 2026-07-27T14:38:10.434Z
+---

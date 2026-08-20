@@ -1,0 +1,12 @@
+{
+  "name": "forge-development-guide",
+  "description": "Comprehensive guide for Forge app development. Covers architecture, best practices, CLI usage, and deployment. Essential for all Forge developers.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

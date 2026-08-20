@@ -1,0 +1,30 @@
+{
+  "name": "fetchAccessibilityIssues",
+  "description": "Fetch accessibility issues from a completed scan with pagination support. Use cursor parameter to get subsequent pages of results.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "scanId": {
+        "type": "string",
+        "description": "The scan ID from a completed accessibility scan"
+      },
+      "scanRunId": {
+        "type": "string",
+        "description": "The scan run ID from a completed accessibility scan"
+      },
+      "cursor": {
+        "description": "Character offset for pagination (default: 0)",
+        "type": "number"
+      }
+    },
+    "required": [
+      "scanId",
+      "scanRunId"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

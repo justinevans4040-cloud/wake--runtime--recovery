@@ -1,0 +1,46 @@
+{
+  "name": "search_docs",
+  "description": "Searches all published Elastic documentation by meaning. Use when the user asks about Elastic product features, needs to find existing docs pages, verify published content, or research what documentation exists on a topic. Returns relevant documents with AI summaries, relevance scores, and navigation context.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "description": "The search query - can be a question or keywords",
+        "type": "string"
+      },
+      "pageNumber": {
+        "description": "Page number (1-based, default: 1)",
+        "type": "integer",
+        "default": 1
+      },
+      "pageSize": {
+        "description": "Number of results per page (default: 10, max: 50)",
+        "type": "integer",
+        "default": 10
+      },
+      "productFilter": {
+        "description": "Filter by product ID (e.g., 'elasticsearch', 'kibana')",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      },
+      "sectionFilter": {
+        "description": "Filter by navigation section (e.g., 'reference', 'getting-started')",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "plugin": "elastic",
+  "marketplace": "cursor-public",
+  "pluginId": "4331",
+  "marketplaceId": "34"
+}

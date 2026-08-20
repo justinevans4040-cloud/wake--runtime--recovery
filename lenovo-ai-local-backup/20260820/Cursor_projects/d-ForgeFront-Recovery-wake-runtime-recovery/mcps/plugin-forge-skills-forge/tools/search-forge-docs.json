@@ -1,0 +1,24 @@
+{
+  "name": "search-forge-docs",
+  "description": "Search the Forge documentation AND the Atlassian REST API specs and get focused results. Each result has a `kind`: \"doc\" (a guide-page chunk — `metadata.source` is the page URL) or \"api\" (a REST operation — has `route` + `method`, and its `pageContent` lists the required OAuth scopes; get the raw spec with fetch-api-operation). Use this to DISCOVER the right page or endpoint. For component props prefer get-ui-kit-component-reference; when you already know the exact endpoint prefer get-api-required-scopes. Forge specifics — scopes, module keys, API request/response schemas, and limits — change over time and are easy to misremember, so prefer these results over prior knowledge for such details.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250,
+        "description": "The query to search for in the knowledge fragments."
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

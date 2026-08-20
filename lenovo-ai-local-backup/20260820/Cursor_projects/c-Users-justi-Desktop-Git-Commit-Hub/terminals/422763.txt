@@ -1,0 +1,198 @@
+---
+pid: 132
+cwd: "C:\\Users\\justi\\Desktop\\Git-Commit-Hub"
+command: "# Fix em-dash path copy: copy from parent folder with include filter\n$ErrorActionPreference = 'Continue'\n$gDest = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST\\01_STAGED_COPIES\\gdrive_retry\\FOLDERS'\nNew-Item -ItemType Directory -Force -Path $gDest | Out-Null\n\n# Use rclone's ability to copy directory by listing ID or by wildcard folder\n# List dirs with JSON to get exact names\nrclone lsf \"gdrive:\" --dirs-only --format \"p\" 2>$null | Where-Object { $_ -match 'MISS VALE|ALL PYTHON|Miss Vale Daemon|Python Files' } | ForEach-Object { \"DIR: $_\" }\n\n# Copy using rclone copy with filter from root matching folder prefix\nforeach ($pattern in @(\n  'MISS VALE*',\n  'ALL PYTHON*',\n  'Miss Vale Daemon',\n  'Python Files'\n)) {\n  Write-Host \"SYNC pattern $pattern\"\n  $dest = Join-Path $gDest ($pattern -replace '\\*','' -replace '[^\\w\\.\\- ]','_')\n  New-Item -ItemType Directory -Force -Path $dest | Out-Null\n  rclone copy \"gdrive:\" $dest --include \"/$pattern/**\" --include \"/$pattern\" --retries 3 -v --stats 0 2>&1 | Select-Object -Last 15\n}\nWrite-Host 'EMDASH_FOLDER_COPY_DONE'\n\n# Verify key artifacts present somewhere in harvest\nWrite-Host '=== VERIFY KEY ARTIFACTS ==='\n$root = 'C:\\Users\\justi\\Desktop\\ATHERE_MESH_CONSOLIDATION\\02_IP_HARVEST'\n@(\n  'athere mesh.docx',\n  'miss_vale_prime_and_agents.zip',\n  'miss_vale_client.py.docx',\n  'forgefront_branded.png',\n  'Athere_Mesh_4.1',\n  'MASTER_AGENT_INVENTORY'\n) | ForEach-Object {\n  $n = $_\n  $hits = Get-ChildItem $root -Recurse -Filter \"*$n*\" -EA SilentlyContinue | Select-Object -First 3 FullName\n  if ($hits) { \"FOUND $n => $($hits.Count)+\" } else { \"MISSING $n\" }\n}\n"
+title: "Copy gdrive folders via include filter; verify artifacts"
+status: succeeded
+started_at: 2026-07-27T16:49:26.083Z
+running_for_ms: 82562    
+---
+DIR: ALL PYTHON FILES — CONSOLIDATED 2026-07-21/
+DIR: MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/
+DIR: Miss Vale Daemon/
+DIR: Python Files/
+SYNC pattern MISS VALE*
+2026/07/27 09:49:44 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of 
+setup_daemon_windows.bat.docx: Copied (Rcat, new)
+2026/07/27 09:49:45 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of test_daemon.py.docx: 
+Copied (Rcat, new)
+2026/07/27 09:49:45 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of The Forge - Complete 
+Edition - Two Stories.docx: Copied (Rcat, new)
+2026/07/27 09:49:46 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of The Forge - Complete 
+Edition - Two Stories.rtf.docx: Copied (Rcat, new)
+2026/07/27 09:49:46 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of Untitled 
+document.docx: Copied (Rcat, new)
+2026/07/27 09:49:46 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of THE 
+FORGE.........docx: Copied (Rcat, new)
+2026/07/27 09:49:47 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of WAKE Master Content 
+Engines Guide.docx: Copied (Rcat, new)
+2026/07/27 09:49:47 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/EVANS_MASTER_REPORT_2026.pdf: 
+Copied (new)
+2026/07/27 09:49:47 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 
+2026-07-21/Jarvis_2.0__The_Wake_Systems_Vanguard.pdf: Copied (new)
+2026/07/27 09:49:47 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of 
+WAKE_Master_Content_Engines_Guide.docx: Copied (Rcat, new)
+2026/07/27 09:49:48 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 
+2026-07-21/MISS_VALE_DAEMON_REFERENCE.txt: Copied (new)
+2026/07/27 09:49:48 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 
+2026-07-21/miss_vale_prime_and_agents.zip: Copied (new)
+2026/07/27 09:49:48 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/TECH_PAPER.md: Copied (new)
+2026/07/27 09:49:53 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21/Copy of athere mesh.docx: 
+Copied (Rcat, new)
+2026/07/27 09:49:53 INFO  : MISS VALE — VALE VEIL VAL VIEL — CONSOLIDATED 2026-07-21: Set directory modification 
+time (using DirSetModTime)
+SYNC pattern ALL PYTHON*
+2026/07/27 09:50:41 NOTICE: ALL PYTHON FILES — CONSOLIDATED 2026-07-21/swarm_consensus.py: Duplicate object found in 
+source - ignoring
+2026/07/27 09:50:41 NOTICE: ALL PYTHON FILES — CONSOLIDATED 2026-07-21/universal_executor.py: Duplicate object found 
+in source - ignoring
+2026/07/27 09:50:41 NOTICE: ALL PYTHON FILES — CONSOLIDATED 2026-07-21/zero_trust_mesh.py: Duplicate object found in 
+source - ignoring
+2026/07/27 09:50:41 ERROR : ALL PYTHON FILES — CONSOLIDATED 2026-07-21/==============================␊␊WAKE 
+AGENT — FULL REPO SETUP␊␊Copy this entire script and run in PowerShell or Bash (Git Bash)␊␊This generates 
+the FULL WORKING PROJECT␊␊==============================␊␊mkdir wake-agent && cd 
+wake-agent␊␊------------------------------␊␊1. BACKEND 
+(FastAPI)␊␊------------------------------␊␊mkdir -p apps／api cat > apps／api／main.py << 'EOF' from 
+fastapi import FastAPI, UploadFile import uuid␊␊app = FastAPI()␊␊jobs = {}␊␊@app.post("／jobs") async def 
+create_job(file: UploadFile): job_id = str(uuid.uuid4()) jobs[job_id] = {"status": "queued"} return {"job_id": 
+job_id}␊␊@app.get("／jobs／{job_id}") def get_job(job_id: str): return jobs.get(job_id, {"error": "not found"}) 
+EOF␊␊------------------------------␊␊2. WORKER (PIPELINE 
+SIMPLIFIED)␊␊------------------------------␊␊mkdir -p workers／pipeline cat > workers／pipeline／worker.py 
+<< 'EOF' import time␊␊print("Worker started...")␊␊while True: print("Processing jobs...") time.sleep(5) 
+EOF␊␊------------------------------␊␊3. FRONTEND (Next.js 
+minimal)␊␊------------------------------␊␊mkdir -p apps／web cat > apps／web／package.json << 'EOF' { 
+"name": "wake-web", "version": "1.0.0", "scripts": { "dev": "next dev" }, "dependencies": { "next": "latest", "react": 
+"latest", "react-dom": "latest" } } EOF␊␊mkdir -p apps／web／pages cat > apps／web／pages／index.js << 'EOF' 
+export default function Home() { return ( <div style={{padding:40}}> <h1>WAKE AGENT<／h1> <p>Upload UI coming 
+next...<／p> <／div> ); } EOF␊␊------------------------------␊␊4. 
+REQUIREMENTS␊␊------------------------------␊␊cat > apps／api／requirements.txt << 'EOF' fastapi uvicorn 
+EOF␊␊------------------------------␊␊5. DOCKER (OPTIONAL)␊␊------------------------------␊␊cat > 
+docker-compose.yml << 'EOF' version: '3' services: api: build: . command: uvicorn apps.api.main:app --host 0.0.0.0 
+--port 8000 ports: - "8000:8000" EOF␊␊------------------------------␊␊6. RUN 
+COMMANDS␊␊------------------------------␊␊echo "=================================" echo "INSTALLING BACKEND" 
+echo "================================="␊␊cd apps／api python -m venv venv source venv／Scripts／activate || 
+source venv／bin／activate pip install -r requirements.txt␊␊echo "=================================" echo 
+"STARTING API" echo "=================================" uvicorn main:app --reload &␊␊cd 
+..／..／workers／pipeline python worker.py &␊␊cd ..／..／apps／web npm install npm run dev &␊␊echo 
+"=================================" echo "WAKE AGENT RUNNING" echo "Frontend: http:／／localhost:3000" echo "API: 
+http:／／localhost:8000" echo "=================================" ␊␊␊␊␊analyze only. Offer ideas to make 
+better. only if it needs it.: Failed to copy: The filename, directory name, or volume label syntax is incorrect.
+2026/07/27 09:50:41 INFO  : ALL PYTHON FILES — CONSOLIDATED 2026-07-21/==============================␊␊WAKE 
+AGENT — FULL REPO SETUP␊␊Copy this entire script and run in PowerShell or Bash (Git Bash)␊␊This generates 
+the FULL WORKING PROJECT␊␊==============================␊␊mkdir wake-agent && cd 
+wake-agent␊␊------------------------------␊␊1. BACKEND 
+(FastAPI)␊␊------------------------------␊␊mkdir -p apps／api cat > apps／api／main.py << 'EOF' from 
+fastapi import FastAPI, UploadFile import uuid␊␊app = FastAPI()␊␊jobs = {}␊␊@app.post("／jobs") async def 
+create_job(file: UploadFile): job_id = str(uuid.uuid4()) jobs[job_id] = {"status": "queued"} return {"job_id": 
+job_id}␊␊@app.get("／jobs／{job_id}") def get_job(job_id: str): return jobs.get(job_id, {"error": "not found"}) 
+EOF␊␊------------------------------␊␊2. WORKER (PIPELINE 
+SIMPLIFIED)␊␊------------------------------␊␊mkdir -p workers／pipeline cat > workers／pipeline／worker.py 
+<< 'EOF' import time␊␊print("Worker started...")␊␊while True: print("Processing jobs...") time.sleep(5) 
+EOF␊␊------------------------------␊␊3. FRONTEND (Next.js 
+minimal)␊␊------------------------------␊␊mkdir -p apps／web cat > apps／web／package.json << 'EOF' { 
+"name": "wake-web", "version": "1.0.0", "scripts": { "dev": "next dev" }, "dependencies": { "next": "latest", "react": 
+"latest", "react-dom": "latest" } } EOF␊␊mkdir -p apps／web／pages cat > apps／web／pages／index.js << 'EOF' 
+export default function Home() { return ( <div style={{padding:40}}> <h1>WAKE AGENT<／h1> <p>Upload UI coming 
+next...<／p> <／div> ); } EOF␊␊------------------------------␊␊4. 
+REQUIREMENTS␊␊------------------------------␊␊cat > apps／api／requirements.txt << 'EOF' fastapi uvicorn 
+EOF␊␊------------------------------␊␊5. DOCKER (OPTIONAL)␊␊------------------------------␊␊cat > 
+docker-compose.yml << 'EOF' version: '3' services: api: build: . command: uvicorn apps.api.main:app --host 0.0.0.0 
+--port 8000 ports: - "8000:8000" EOF␊␊------------------------------␊␊6. RUN 
+COMMANDS␊␊------------------------------␊␊echo "=================================" echo "INSTALLING BACKEND" 
+echo "================================="␊␊cd apps／api python -m venv venv source venv／Scripts／activate || 
+source venv／bin／activate pip install -r requirements.txt␊␊echo "=================================" echo 
+"STARTING API" echo "=================================" uvicorn main:app --reload &␊␊cd 
+..／..／workers／pipeline python worker.py &␊␊cd ..／..／apps／web npm install npm run dev &␊␊echo 
+"=================================" echo "WAKE AGENT RUNNING" echo "Frontend: http:／／localhost:3000" echo "API: 
+http:／／localhost:8000" echo "=================================" ␊␊␊␊␊analyze only. Offer ideas to make 
+better. onl.b1de7a3d.partial: Failed to remove failed partial copy: CreateFile 
+\\?\C:\Users\justi\Desktop\ATHERE_MESH_CONSOLIDATION\02_IP_HARVEST\01_STAGED_COPIES\gdrive_retry\FOLDERS\ALL 
+PYTHON\ALL PYTHON FILES — CONSOLIDATED 2026-07-21\==============================␊␊WAKE AGENT — FULL REPO 
+SETUP␊␊Copy this entire script and run in PowerShell or Bash (Git Bash)␊␊This generates the FULL WORKING 
+PROJECT␊␊==============================␊␊mkdir wake-agent && cd 
+wake-agent␊␊------------------------------␊␊1. BACKEND 
+(FastAPI)␊␊------------------------------␊␊mkdir -p apps／api cat ＞ apps／api／main.py ＜＜ 'EOF' from 
+fastapi import FastAPI, UploadFile import uuid␊␊app = FastAPI()␊␊jobs = {}␊␊@app.post(＂／jobs＂) async 
+def create_job(file： UploadFile)： job_id = str(uuid.uuid4()) jobs[job_id] = {＂status＂： ＂queued＂} return 
+{＂job_id＂： job_id}␊␊@app.get(＂／jobs／{job_id}＂) def get_job(job_id： str)： return jobs.get(job_id, 
+{＂error＂： ＂not found＂}) EOF␊␊------------------------------␊␊2. WORKER (PIPELINE 
+SIMPLIFIED)␊␊------------------------------␊␊mkdir -p workers／pipeline cat ＞ 
+workers／pipeline／worker.py ＜＜ 'EOF' import time␊␊print(＂Worker started...＂)␊␊while True： 
+print(＂Processing jobs...＂) time.sleep(5) EOF␊␊------------------------------␊␊3. FRONTEND (Next.js 
+minimal)␊␊------------------------------␊␊mkdir -p apps／web cat ＞ apps／web／package.json ＜＜ 'EOF' { 
+＂name＂： ＂wake-web＂, ＂version＂： ＂1.0.0＂, ＂scripts＂： { ＂dev＂： ＂next dev＂ }, 
+＂dependencies＂： { ＂next＂： ＂latest＂, ＂react＂： ＂latest＂, ＂react-dom＂： ＂latest＂ } } 
+EOF␊␊mkdir -p apps／web／pages cat ＞ apps／web／pages／index.js ＜＜ 'EOF' export default function Home() 
+{ return ( ＜div style={{padding：40}}＞ ＜h1＞WAKE AGENT＜／h1＞ ＜p＞Upload UI coming next...＜／p＞ 
+＜／div＞ ); } EOF␊␊------------------------------␊␊4. 
+REQUIREMENTS␊␊------------------------------␊␊cat ＞ apps／api／requirements.txt ＜＜ 'EOF' fastapi 
+uvicorn EOF␊␊------------------------------␊␊5. DOCKER (OPTIONAL)␊␊------------------------------␊␊cat 
+＞ docker-compose.yml ＜＜ 'EOF' version： '3' services： api： build： . command： uvicorn 
+apps.api.main：app --host 0.0.0.0 --port 8000 ports： - ＂8000：8000＂ 
+EOF␊␊------------------------------␊␊6. RUN COMMANDS␊␊------------------------------␊␊echo 
+＂=================================＂ echo ＂INSTALLING BACKEND＂ echo 
+＂=================================＂␊␊cd apps／api python -m venv venv source venv／Scripts／activate ｜｜ 
+source venv／bin／activate pip install -r requirements.txt␊␊echo ＂=================================＂ echo 
+＂STARTING API＂ echo ＂=================================＂ uvicorn main：app --reload &␊␊cd 
+..／..／workers／pipeline python worker.py &␊␊cd ..／..／apps／web npm install npm run dev &␊␊echo 
+＂=================================＂ echo ＂WAKE AGENT RUNNING＂ echo ＂Frontend： 
+http：／／localhost：3000＂ echo ＂API： http：／／localhost：8000＂ echo 
+＂=================================＂ ␊␊␊␊␊analyze only. Offer ideas to make better. onl.b1de7a3d.partial: 
+The filename, directory name, or volume label syntax is incorrect.
+2026/07/27 09:50:41 INFO  : ALL PYTHON FILES — CONSOLIDATED 2026-07-21: Set directory modification time (using 
+SetModTime)
+2026/07/27 09:50:41 ERROR : Attempt 3/3 failed with 1 errors and: The filename, directory name, or volume label syntax 
+is incorrect.
+2026/07/27 09:50:41 INFO  : 
+Transferred:   	  194.015 KiB / 194.015 KiB, 100%, 19.288 KiB/s, ETA 0s
+Errors:                 1 (retrying may help)
+Checks:               138 / 138, 100%, Listed 947
+Transferred:           73 / 73, 100%
+Elapsed time:        47.5s
+2026/07/27 09:50:41 NOTICE: Failed to copy: The filename, directory name, or volume label syntax is incorrect.
+SYNC pattern Miss Vale Daemon
+rclone : 2026/07/27 09:50:41 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is being 
+retired and will stop working during 2026. Create your own client_id to avoid interruption: 
+https://rclone.org/drive/#making-your-own-client-id
+At C:\Users\justi\AppData\Local\Temp\ps-script-d730193d-d761-48aa-925d-5c5ae3c27ea5.ps1:114 char:3
++   rclone copy "gdrive:" $dest --include "/$pattern/**" --include "/$p ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/07/27 09:5...r-own-client-id:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026/07/27 09:50:43 INFO  : Miss Vale Daemon/miss_vale_client.py.docx: Copied (Rcat, new)
+2026/07/27 09:50:43 INFO  : Miss Vale Daemon/INSTALL_README.md.docx: Copied (Rcat, new)
+2026/07/27 09:50:43 INFO  : Miss Vale Daemon/DESKTOP_AGENT.md.docx: Copied (Rcat, new)
+2026/07/27 09:50:43 INFO  : Miss Vale Daemon/GOOGLE_DRIVE_SETUP.md.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/miss_vale_daemon.py.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/requirements.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/setup_daemon_windows.bat.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/VALE DAEMON PY/Untitled document.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/test_daemon.py.docx: Copied (Rcat, new)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon/VALE DAEMON PY: Set directory modification time (using DirSetModTime)
+2026/07/27 09:50:44 INFO  : Miss Vale Daemon: Set directory modification time (using DirSetModTime)
+SYNC pattern Python Files
+rclone : 2026/07/27 09:50:44 NOTICE: gdrive: This remote uses rclone's shared Google Drive client_id, which is being 
+retired and will stop working during 2026. Create your own client_id to avoid interruption: 
+https://rclone.org/drive/#making-your-own-client-id
+At C:\Users\justi\AppData\Local\Temp\ps-script-d730193d-d761-48aa-925d-5c5ae3c27ea5.ps1:114 char:3
++   rclone copy "gdrive:" $dest --include "/$pattern/**" --include "/$p ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026/07/27 09:5...r-own-client-id:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026/07/27 09:50:45 INFO  : There was nothing to transfer
+EMDASH_FOLDER_COPY_DONE
+=== VERIFY KEY ARTIFACTS ===
+FOUND athere mesh.docx => 3+
+FOUND miss_vale_prime_and_agents.zip => 3+
+FOUND miss_vale_client.py.docx => 3+
+FOUND forgefront_branded.png => 2+
+MISSING Athere_Mesh_4.1
+FOUND MASTER_AGENT_INVENTORY => 2+
+
+---
+exit_code: 0
+elapsed_ms: 82562
+ended_at: 2026-07-27T16:50:48.645Z
+---

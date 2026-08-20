@@ -1,0 +1,21 @@
+---
+pid: 23480
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "Get-Process robocopy -EA SilentlyContinue | Stop-Process -Force\nStart-Sleep 1\nGet-Process robocopy -EA SilentlyContinue\n# Wipe incomplete Speakeasy partial\nRemove-Item \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\desktop-apps\\Speakeasy\" -Recurse -Force -EA SilentlyContinue\nWrite-Host \"cleared partial Speakeasy\"\nWrite-Host (\"C free={0:N2} GB D free={1:N2} GB\" -f ((Get-Volume C).SizeRemaining/1GB), ((Get-Volume D).SizeRemaining/1GB))\n"
+title: "Force-kill robocopy; clear partial Speakeasy"
+status: succeeded
+started_at: 2026-08-07T12:18:58.999Z
+running_for_ms: 39388    
+---
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                  
+-------  ------    -----      -----     ------     --  -- -----------                                                  
+      0       8     2168       7296       0.58   6660   1 Robocopy                                                     
+cleared partial Speakeasy
+C free=16.94 GB D free=44.41 GB
+
+---
+exit_code: 0
+elapsed_ms: 39388
+ended_at: 2026-08-07T12:19:38.387Z
+---

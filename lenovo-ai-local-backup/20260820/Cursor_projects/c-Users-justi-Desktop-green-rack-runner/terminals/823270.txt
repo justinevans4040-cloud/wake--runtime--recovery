@@ -1,0 +1,82 @@
+---
+pid: 20832
+cwd: "C:\\Users\\justi\\Desktop\\green-rack-runner"
+command: "$stamp = \"20260807-0558\"\n$remoteRoot = \"/mnt/storage/lenovo-offload-$stamp\"\nssh -o BatchMode=yes ichabodcrane \"mkdir -p $remoteRoot/desktop-apps $remoteRoot/store-builds $remoteRoot/partner-center-packs $remoteRoot/other-desktop && echo READY && df -h /mnt/storage | tail -1\"\n\n# Manifest\n$apps = @(\n  @{ name=\"Speakeasy\"; src=\"C:\\Users\\justi\\Desktop\\Speakeasy\"; dest=\"desktop-apps/Speakeasy\"; xd=@(\"node_modules\",\".venv\",\"venv\") },\n  @{ name=\"python-pal\"; src=\"C:\\Users\\justi\\Desktop\\python-pal\"; dest=\"desktop-apps/python-pal\"; xd=@(\"node_modules\",\".venv\",\"venv\") },\n  @{ name=\"terminal-forge\"; src=\"C:\\Users\\justi\\Desktop\\terminal-forge\"; dest=\"desktop-apps/terminal-forge\"; xd=@(\"node_modules\",\".venv\",\"venv\") },\n  @{ name=\"green-rack-runner\"; src=\"C:\\Users\\justi\\Desktop\\green-rack-runner\"; dest=\"desktop-apps/green-rack-runner\"; xd=@(\"node_modules\",\".venv\",\"venv\") }\n)\n$others = @(\n  \"ATHERE_MESH_CONSOLIDATION\",\"Sovereign_Releases\",\"_TEMP_PULLS\",\"WAKE_Registry\",\"SpeakEasy-CERT-REPORT\",\"Screenshots\"\n)\n\nfunction Stream-Dir($src, $remoteRel, $excludeDirs) {\n  if (-not (Test-Path $src)) { Write-Host \"SKIP missing $src\"; return 0 }\n  Write-Host \"`n==== STREAM $remoteRel ====\"\n  $parent = Split-Path $src -Parent\n  $leaf = Split-Path $src -Leaf\n  $exArgs = @()\n  foreach ($d in $excludeDirs) { $exArgs += \"--exclude=$d\" }\n  # tar from parent so archive contains leaf folder name\n  Push-Location $parent\n  $tarArgs = @(\"-cf\",\"-\") + $exArgs + @($leaf)\n  # remote extracts into remoteRoot/remoteRel's parent - we pass dest parent\n  $remoteParent = \"$remoteRoot/$(Split-Path $remoteRel -Parent)\".Replace('\\','/')\n  if ($remoteParent.EndsWith('/')) { }\n  ssh -o BatchMode=yes ichabodcrane \"mkdir -p '$remoteParent'\"\n  & tar @tarArgs 2>$null | ssh -o BatchMode=yes ichabodcrane \"tar -xf - -C '$remoteParent'\"\n  $ec = $LASTEXITCODE\n  Pop-Location\n  Write-Host \"exit=$ec\"\n  return $ec\n}\n\n$fail = 0\nforeach ($a in $apps) {\n  $ec = Stream-Dir $a.src $a.dest $a.xd\n  if ($ec -ne 0) { $fail++ }\n}\n\nforeach ($name in $others) {\n  $src = \"C:\\Users\\justi\\Desktop\\$name\"\n  $ec = Stream-Dir $src \"other-desktop/$name\" @(\"node_modules\")\n  if ($ec -ne 0) { $fail++ }\n}\n\n# Also push already-verified store builds from D if present (fast enough via tar from D)\n$dStore = \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\store-builds\"\nif (Test-Path $dStore) {\n  Write-Host \"`n==== STREAM store-builds from D ====\"\n  Push-Location \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"\n  tar -cf - store-builds 2>$null | ssh -o BatchMode=yes ichabodcrane \"tar -xf - -C '$remoteRoot'\"\n  Write-Host \"store-builds exit=$LASTEXITCODE\"\n  Pop-Location\n}\n$dPacks = \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\\partner-center-packs\"\nif (Test-Path $dPacks) {\n  Write-Host \"`n==== STREAM partner packs from D ====\"\n  Push-Location \"D:\\GITHUB_APPS_OFFLOAD_20260807-050047\"\n  tar -cf - partner-center-packs 2>$null | ssh -o BatchMode=yes ichabodcrane \"tar -xf - -C '$remoteRoot'\"\n  Write-Host \"packs exit=$LASTEXITCODE\"\n  Pop-Location\n}\n\nWrite-Host \"`n==== REMOTE SUMMARY ====\"\nssh -o BatchMode=yes ichabodcrane \"du -sh $remoteRoot/*/* 2>/dev/null | sort -h; echo '---'; du -sh $remoteRoot; df -h /mnt/storage | tail -1\"\nWrite-Host \"FAILS=$fail ROOT=$remoteRoot\"\nSet-Content -Path \"C:\\Users\\justi\\Desktop\\_OFFLOAD_UBUNTU_PATH.txt\" -Value $remoteRoot\n"
+title: "Stream Desktop apps to Ubuntu /mnt/storage"
+status: failed   
+started_at: 2026-08-07T13:02:49.730Z
+running_for_ms: 616382   
+---
+READY
+/dev/mapper/ubuntu--vg-ubuntu--lv  914G   17G  859G   2% /mnt/storage
+
+==== STREAM desktop-apps/Speakeasy ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM desktop-apps/python-pal ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM desktop-apps/terminal-forge ====
+tar: Skipping to next header
+tar: A lone zero block at 12733
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM desktop-apps/green-rack-runner ====
+tar: Skipping to next header
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/ATHERE_MESH_CONSOLIDATION ====
+tar: Skipping to next header
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Skipping to next header
+tar: Archive contains ‘g000666 ’ where numeric mode_t value expected
+tar: Substituting `.' for empty member name
+tar: .: Unknown file type ' ', extracted as normal file
+tar: .: Cannot open: File exists
+tar: Skipping to next header
+tar: A lone zero block at 388978
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/Sovereign_Releases ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/_TEMP_PULLS ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/WAKE_Registry ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/SpeakEasy-CERT-REPORT ====
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM other-desktop/Screenshots ====
+tar: This does not look like a tar archive
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+exit=2
+
+==== STREAM store-builds from D ====
+
+---
+exit_code: 4294967295
+elapsed_ms: 616382
+ended_at: 2026-08-07T13:13:06.112Z
+---

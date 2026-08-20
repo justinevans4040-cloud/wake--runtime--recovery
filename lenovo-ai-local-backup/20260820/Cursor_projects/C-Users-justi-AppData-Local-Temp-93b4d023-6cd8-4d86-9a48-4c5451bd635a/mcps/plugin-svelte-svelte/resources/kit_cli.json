@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/cli.md",
+  "name": "kit/cli",
+  "description": "project setup, typescript configuration, generated types, ./$types imports, initial project configuration"
+}

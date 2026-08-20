@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-options.md",
+  "name": "svelte/svelte-options",
+  "description": "migration, custom elements, web components, legacy mode compatibility, runes mode setup, svg components, mathml components, css injection control"
+}

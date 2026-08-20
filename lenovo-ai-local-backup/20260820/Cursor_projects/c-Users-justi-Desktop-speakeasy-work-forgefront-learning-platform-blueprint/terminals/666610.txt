@@ -1,0 +1,14 @@
+---
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgefront-learning-platform-blueprint"
+command: "ping -n 35 127.0.0.1 >nul & echo READY666609 & type \"C:\\Users\\justi\\.cursor\\projects\\c-Users-justi-Desktop-speakeasy-work-forgefront-learning-platform-blueprint\\terminals\\666609.txt\""
+title: "Wait 35s then type 666609"
+status: failed   
+started_at: 2026-08-16T10:24:37.921Z
+running_for_ms: 11       
+---
+
+---
+error: "spawn C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe ENOENT"
+elapsed_ms: 11
+ended_at: 2026-08-16T10:24:37.932Z
+---

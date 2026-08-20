@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/web-standards.md",
+  "name": "kit/web-standards",
+  "description": "always, any sveltekit project, data fetching, forms, api routes, server-side rendering, deployment to various platforms"
+}

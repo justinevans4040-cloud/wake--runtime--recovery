@@ -1,0 +1,37 @@
+{
+  "name": "listTestCases",
+  "description": "List test cases in a project, optionally scoped to a specific folder. Omit folder_id to list all test cases in the project; provide folder_id (discoverable via listFolders) to list only that folder's cases. Supports filters: case_type, priority, pagination.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "project_identifier": {
+        "type": "string",
+        "description": "Identifier of the project to fetch test cases from. This id starts with a PR- and is followed by a number."
+      },
+      "folder_id": {
+        "description": "Optional. If provided, only return test cases in this folder. If omitted, returns all test cases in the project. Folder ids can be discovered via listFolders.",
+        "type": "string"
+      },
+      "case_type": {
+        "description": "Comma-separated list of case types (e.g. functional,regression).",
+        "type": "string"
+      },
+      "priority": {
+        "description": "Comma-separated list of priorities (e.g. critical,medium,low).",
+        "type": "string"
+      },
+      "p": {
+        "description": "Page number.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "project_identifier"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

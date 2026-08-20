@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://cli/sv-add.md",
+  "name": "cli/sv-add",
+  "description": "project setup, adding features to existing projects, integrating tools, testing setup, styling setup, authentication, database setup, deployment adapters"
+}

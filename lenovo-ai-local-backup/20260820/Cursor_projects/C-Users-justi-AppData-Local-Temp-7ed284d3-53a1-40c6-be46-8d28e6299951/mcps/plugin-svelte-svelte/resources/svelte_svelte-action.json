@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/svelte-action.md",
+  "name": "svelte/svelte-action",
+  "description": "typescript types, actions, use directive, dom manipulation, element lifecycle, custom behaviors, third-party library integration"
+}

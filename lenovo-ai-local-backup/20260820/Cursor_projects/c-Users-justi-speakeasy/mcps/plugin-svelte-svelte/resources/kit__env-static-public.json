@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$env-static-public.md",
+  "name": "kit/$env-static-public",
+  "description": "environment variables, public config, client-side data, api endpoints, build-time configuration, public constants"
+}

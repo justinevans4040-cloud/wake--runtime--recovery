@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/@const.md",
+  "name": "svelte/@const",
+  "description": "computed values in loops, derived calculations in blocks, local variables in each iterations, complex list rendering"
+}

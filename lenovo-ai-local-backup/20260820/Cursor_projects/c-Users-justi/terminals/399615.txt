@@ -1,0 +1,50 @@
+---
+pid: 52400
+cwd: "C:\\Users\\justi"
+command: "cmd /c \"dir /s /b D:\\LENOVO_C_OFFLOAD 2>nul\" | findstr /i \"ChatGPT Programs\\\\ChatGPT\" | Select-Object -First 20\ncmd /c \"dir /s /ad D:\\LENOVO_C_OFFLOAD 2>nul\" | findstr /i \"ChatGPT\" | Select-Object -First 15\n# ChatGPT desktop data often in LocalAppData\\ChatGPT or Roaming\\com.openai.chat\ncmd /c \"if exist C:\\Users\\justi\\AppData\\Local\\ChatGPT dir /s C:\\Users\\justi\\AppData\\Local\\ChatGPT\"\ncmd /c \"if exist C:\\Users\\justi\\AppData\\Roaming\\com.openai.chat dir /s C:\\Users\\justi\\AppData\\Roaming\\com.openai.chat\"\ncmd /c \"dir /b C:\\Users\\justi\\AppData\\Roaming\" | findstr /i \"openai chat\""
+title: "Find ChatGPT app and data on D offload and Roaming"
+status: failed   
+started_at: 2026-08-20T02:52:42.951Z
+running_for_ms: 464427   
+---
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\.metadata
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\g-p-6a6afc224a348191848758d1b2a111aa
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\.metadata\g-p-6a6afc224a348191848758d1b2a111aa.json
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\g-p-6a6afc224a348191848758d1b2a111aa\AGENTS.md
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\g-p-6a6afc224a348191848758d1b2a111aa\sources
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\bundled-marketplaces\openai-bundled\plugins\sites\skills\sites-building\templates\vinext-starter\app\chatgpt-auth.ts
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\daloopa\scripts\package_chatgpt_skills.py
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\chatgpt-app-submission
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\agents
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\LICENSE.txt
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\scripts
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\SKILL.md
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\agents\openai.yaml
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references\app-archetypes.md
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references\apps-sdk-docs-workflow.md
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references\interactive-state-sync-patterns.md
+D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references\repo-contract-and-validation.md
+08/01/2026  05:46 PM    <DIR>          .chatgpt-projects
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\.metadata
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\g-p-6a6afc224a348191848758d1b2a111aa
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.chatgpt-projects\g-p-6a6afc224a348191848758d1b2a111aa\sources
+08/19/2026  06:49 PM    <DIR>          build-chatgpt-app
+08/19/2026  06:49 PM    <DIR>          chatgpt-app-submission
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\agents
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\references
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\build-chatgpt-app\scripts
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\.tmp\plugins\plugins\openai-developers\skills\chatgpt-app-submission
+08/19/2026  06:50 PM    <DIR>          build-chatgpt-app
+08/19/2026  06:50 PM    <DIR>          chatgpt-app-submission
+ Directory of D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.codex\plugins\cache\openai-curated\openai-developers\bd2122cb\skills\build-chatgpt-app
+
+---
+exit_code: 1
+elapsed_ms: 464427
+ended_at: 2026-08-20T03:00:27.378Z
+---

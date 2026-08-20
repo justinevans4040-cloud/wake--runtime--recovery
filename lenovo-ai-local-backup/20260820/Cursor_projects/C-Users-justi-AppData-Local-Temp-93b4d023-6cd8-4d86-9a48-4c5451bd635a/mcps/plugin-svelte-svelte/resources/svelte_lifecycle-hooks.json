@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/lifecycle-hooks.md",
+  "name": "svelte/lifecycle-hooks",
+  "description": "component initialization, cleanup tasks, timers, subscriptions, dom measurements, chat windows, autoscroll features, migration from svelte 4"
+}

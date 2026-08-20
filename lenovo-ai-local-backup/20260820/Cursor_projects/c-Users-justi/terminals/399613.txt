@@ -1,0 +1,30 @@
+---
+pid: 61332
+cwd: "C:\\Users\\justi"
+command: "# Where AI-related data lives NOW\n$paths = @(\n  'C:\\Users\\justi\\.ollama',\n  'C:\\Users\\justi\\.cursor',\n  'C:\\Users\\justi\\.codex',\n  'C:\\Users\\justi\\.gemini',\n  'C:\\Users\\justi\\.claude',\n  'C:\\Users\\justi\\.openai',\n  'C:\\Users\\justi\\AppData\\Local\\OpenAI',\n  'C:\\Users\\justi\\AppData\\Local\\Programs\\ChatGPT',\n  'C:\\Users\\justi\\AppData\\Roaming\\OpenAI',\n  'C:\\Users\\justi\\AppData\\Local\\Ollama',\n  'C:\\Users\\justi\\AppData\\Local\\AnthropicClaude',\n  'C:\\Users\\justi\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\IndexedDB',\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW\\.ollama',\n  'D:\\LENOVO_C_OFFLOAD\\OFF_C_NOW\\WORKSPACE',\n  'D:\\LENOVO_C_OFFLOAD\\WAKE_FORGEFRONT_VAULT'\n)\nforeach ($p in $paths) {\n  if (Test-Path $p) {\n    if ((Get-Item $p -Force).PSIsContainer) {\n      $cnt = (Get-ChildItem $p -Recurse -File -EA SilentlyContinue | Measure-Object).Count\n      $gb = [math]::Round((Get-ChildItem $p -Recurse -File -EA SilentlyContinue | Measure-Object Length -Sum).Sum/1GB,2)\n      \"EXISTS $gb GB $cnt files  $p\"\n    } else {\n      \"EXISTS file $p\"\n    }\n  } else {\n    \"MISSING $p\"\n  }\n}"
+title: "Find AI app data on C vs D offload"
+status: succeeded
+started_at: 2026-08-20T02:50:31.753Z
+running_for_ms: 282585   
+---
+MISSING C:\Users\justi\.ollama
+EXISTS 0.88 GB 97656 files  C:\Users\justi\.cursor
+EXISTS 0.54 GB 9472 files  C:\Users\justi\.codex
+EXISTS 0.02 GB 442 files  C:\Users\justi\.gemini
+MISSING C:\Users\justi\.claude
+MISSING C:\Users\justi\.openai
+EXISTS 1.04 GB 3646 files  C:\Users\justi\AppData\Local\OpenAI
+MISSING C:\Users\justi\AppData\Local\Programs\ChatGPT
+MISSING C:\Users\justi\AppData\Roaming\OpenAI
+EXISTS 1.53 GB 16 files  C:\Users\justi\AppData\Local\Ollama
+MISSING C:\Users\justi\AppData\Local\AnthropicClaude
+MISSING C:\Users\justi\AppData\Local\Google\Chrome\User Data\Default\IndexedDB
+EXISTS 11.97 GB 25 files  D:\LENOVO_C_OFFLOAD\OFF_C_NOW\.ollama
+EXISTS 3.75 GB 120213 files  D:\LENOVO_C_OFFLOAD\OFF_C_NOW\WORKSPACE
+EXISTS 1.31 GB 6202 files  D:\LENOVO_C_OFFLOAD\WAKE_FORGEFRONT_VAULT
+
+---
+exit_code: 0
+elapsed_ms: 282585
+ended_at: 2026-08-20T02:55:14.338Z
+---

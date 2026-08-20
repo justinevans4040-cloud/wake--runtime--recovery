@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://svelte/scoped-styles.md",
+  "name": "svelte/scoped-styles",
+  "description": "always, styling components, scoped css, component-specific styles, preventing style conflicts, animations, keyframes"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "browser_screenshot",
+  "description": "Capture the current page and return it as an image. Prefer this over capture_screenshot() in browser_exec.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "full": {
+        "type": "boolean",
+        "description": "Capture beyond the viewport (full page)",
+        "default": false
+      },
+      "max_dim": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Downscale so no side exceeds this many pixels (e.g. 1800 for 2x displays)"
+      }
+    }
+  },
+  "plugin": "browser-use",
+  "marketplace": "cursor-public",
+  "pluginId": "47477538",
+  "marketplaceId": "34"
+}

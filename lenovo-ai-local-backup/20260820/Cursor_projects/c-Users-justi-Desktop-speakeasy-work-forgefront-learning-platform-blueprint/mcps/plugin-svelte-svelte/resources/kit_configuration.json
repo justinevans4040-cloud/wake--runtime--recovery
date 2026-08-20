@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/configuration.md",
+  "name": "kit/configuration",
+  "description": "project setup, configuration, adapters, deployment, build settings, environment variables, routing customization, prerendering, csp security, csrf protection, path configuration, typescript setup"
+}

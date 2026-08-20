@@ -1,0 +1,42 @@
+---
+pid: 27452
+cwd: "C:\\Users\\justi\\Desktop\\_speakeasy-work\\forgebuilder\\examples\\ai-ml"
+command: "npx tsc -b --pretty false; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; npm test -w ai-ml-app -- src/i18n.parity.test.ts; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Set-Location ..\\..; Remove-Item Env:CI -ErrorAction SilentlyContinue; npx playwright test tests/e2e/smoke.spec.ts"
+title: "Typecheck, i18n parity, full e2e smoke"
+status: succeeded
+started_at: 2026-08-12T12:01:43.107Z
+running_for_ms: 36471    
+---
+
+> ai-ml-app@0.1.0 test
+> vitest run src/i18n.parity.test.ts
+
+
+ RUN  v3.2.7 C:/Users/justi/Desktop/_speakeasy-work/forgebuilder/examples/ai-ml
+
+ ✓ src/i18n.parity.test.ts (1 test) 3ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  05:02:00
+   Duration  1.34s (transform 56ms, setup 0ms, collect 81ms, tests 3ms, environment 0ms, prepare 658ms)
+
+
+Running 6 tests using 1 worker
+
+(node:46328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\e2e\smoke.spec.ts:16:7 › ForgeFront subject-app learning loop › onboarding → Spanish → lesson → check → TF launch URI → progress persists (3.1s)
+  ok 2 [chromium] › tests\e2e\smoke.spec.ts:29:7 › ForgeFront subject-app learning loop › lesson picture has a plain caption; gold terms still explain on hover (1.1s)
+  ok 3 [chromium] › tests\e2e\smoke.spec.ts:41:7 › ForgeFront subject-app learning loop › content loader renders a second foundations lesson (1.1s)
+  ok 4 [chromium] › tests\e2e\smoke.spec.ts:46:7 › ForgeFront subject-app learning loop › settings can switch language after onboarding (829ms)
+  ok 5 [chromium] › tests\e2e\smoke.spec.ts:56:7 › ForgeFront subject-app learning loop › sidebar honesty: all AI/ML modules live, Labs focuses TF (1.5s)
+  ok 6 [chromium] › tests\e2e\smoke.spec.ts:120:7 › ForgeFront subject-app learning loop › capstone pass mints a local completion credential (3.3s)
+
+  6 passed (12.1s)
+
+---
+exit_code: 0
+elapsed_ms: 36471
+ended_at: 2026-08-12T12:02:19.578Z
+---

@@ -1,0 +1,30 @@
+{
+  "name": "fetchAutomationScreenshots",
+  "description": "Fetch and process screenshots from a BrowserStack Automate session",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "sessionId": {
+        "type": "string",
+        "description": "The BrowserStack session ID to fetch screenshots from"
+      },
+      "sessionType": {
+        "type": "string",
+        "enum": [
+          "automate",
+          "app-automate"
+        ],
+        "description": "Type of BrowserStack session"
+      }
+    },
+    "required": [
+      "sessionId",
+      "sessionType"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "browserstack",
+  "marketplace": "cursor-public",
+  "pluginId": "546",
+  "marketplaceId": "34"
+}

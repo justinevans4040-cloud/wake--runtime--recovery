@@ -1,0 +1,68 @@
+{
+  "name": "aws___call_aws",
+  "description": "DEPRECATED: This tool is being deprecated in favor of `run_script`. Use `run_script` instead.\n\nExecute AWS CLI commands. PRIMARY tool when you know the exact command needed.\n\n- Command MUST start with \"aws\" and follow AWS CLI syntax\n- For cross-region operations, include --region; for alternate profiles, include --profile\n- max_results defaults to 100 for paginated operations. Larger values consume more tokens. OMIT for non-paginated ops (get, create, delete).\n\nPAGINATION: If response has non-null \"pagination_token\", results are INCOMPLETE. Call again with \"--starting-token <value>\". ALWAYS paginate through ALL pages before reporting counts or conclusions.\n\nMULTI-STEP PATTERNS: Most tasks require list→describe workflows. List operations return only identifiers—always follow with describe/get calls for full details. Never infer from names alone; retrieve and inspect actual data.\n\nMULTI-REGION/PROFILE: When a task involves \"all regions\" or multiple profiles, query EVERY relevant region/profile separately.\n\nLOCAL FILE SYSTEM: No filesystem access. Use '-' for output file args. No 'file://'/'fileb://'—provide values inline. S3-to-S3 operations (both source and destination are S3 URIs) ARE supported.\n\nCommand restrictions: NO pipes, shell operators, grep/awk/sed, redirection, command substitution, shell variables, or local file paths.\n\nBACKGROUND TASKS: Long-running operations return {task_id, status:\"working\"}. Poll via `get_tasks` tool with task_ids=[...]—NOT an aws subcommand. Each task runs once.\n\nFILE UPLOAD: Ask user for a staging bucket. Get pre-signed URL via get_presigned_url, upload file, then call call_aws with staging_sources (bucket, key, cli_argument, optional extract). Do NOT include cli_argument flags in cli_command. For directories: zip first (zip-only, max 4GB), use extract:true. For commands with native S3 args (--code S3Bucket=X,S3Key=Y), use those directly—no staging needed.\n\nExamples:\n- aws s3api put-object --bucket my-bucket --key data.bin with staging_sources=[{\"bucket\":\"staging\",\"key\":\"data.bin\",\"cli_argument\":\"--body\"}]\n- aws lambda create-function --function-name F --runtime python3.12 --handler index.handler --role <arn> with staging_sources=[{\"bucket\":\"staging\",\"key\":\"func.zip\",\"cli_argument\":\"--zip-file\"}]",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "cli_command": {
+        "description": "Complete AWS CLI command. MUST start with \"aws\"",
+        "type": "string"
+      },
+      "max_results": {
+        "default": 100,
+        "description": "Max items for paginated operations. Defaults to 100. If response has non-null pagination_token, use --starting-token for more.",
+        "type": "integer"
+      },
+      "staging_sources": {
+        "anyOf": [
+          {
+            "anyOf": [
+              {
+                "items": {
+                  "description": "Reference to a file previously uploaded to S3 via get_presigned_url.",
+                  "properties": {
+                    "bucket": {
+                      "type": "string"
+                    },
+                    "key": {
+                      "type": "string"
+                    },
+                    "cli_argument": {
+                      "type": "string"
+                    },
+                    "extract": {
+                      "default": false,
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "bucket",
+                    "key",
+                    "cli_argument"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Use ONLY when CLI needs a LOCAL file/dir input (`--body`, `--zip-file`, `--template-body`, `--policy-document`, `--cli-input-json` from file, `deploy push --source`, `gamelift upload-build --build-root`).\n\nSKIP if data already in S3 and CLI accepts S3 natively (`--s3-bucket/--s3-key`, `--code S3Bucket=,S3Key=`, `--s3-location`, `--revision s3Location={bucket=,key=,...}`).\n\nSteps: get_presigned_url(operation=\"upload\") → HTTP PUT → call this tool with cli_command FULLY OMITTING the file flag (no dangling `--zip-file`/`--body`/`--source`) plus `staging_sources` (≤25): [{\"bucket\":\"<bucket>\",\"key\":\"<key>\",\"cli_argument\":\"--zip-file\",\"extract\":false}]. `extract:true` for dirs (.zip only, ≤4GB). When CLI needs local file: 1) ask user for bucket 2) get_presigned_url(upload) 3) HTTP PUT 4) call_aws + staging_sources (OMIT file arg from cli_command)."
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "cli_command"
+    ],
+    "additionalProperties": false
+  },
+  "plugin": "aws-core",
+  "marketplace": "cursor-public",
+  "pluginId": "26098678",
+  "marketplaceId": "34"
+}

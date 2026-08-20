@@ -1,0 +1,33 @@
+{
+  "name": "ads_get_lint_rules",
+  "description": "Returns documentation for **Constellation** (Atlassian Design System) ESLint rules shipped with this MCP—rule purpose, examples, and fixes where available.\n\nWHAT YOU GET:\n- No `terms`: JSON array of all rule payloads.\n- With `terms`: fuzzy search (or exact rule name when `exactName` is true); JSON for one or more matching rules.\n\nWHEN TO USE:\nExplaining or fixing an ESLint message from ADS rules (e.g. `icon-label`, `ensure-proper-xcss-usage`, `no-deprecated-apis`), or browsing rule docs without opening the repo. Prefer this over guessing from rule id alone.\n\nThis tool does not run ESLint; it only returns bundled documentation.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "terms": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "default": [],
+        "description": "Search terms matched against rule name, description, and docs body (fuzzy unless `exactName` is true). Example: `[\"icon-label\", \"xcss\", \"design token\"]`. Omit or empty: return **all** rules as JSON."
+      },
+      "limit": {
+        "type": "number",
+        "default": 1,
+        "description": "Max matches **per term** when searching (default 1). Not used when returning all rules."
+      },
+      "exactName": {
+        "type": "boolean",
+        "default": false,
+        "description": "If true, resolve each term by **exact** ESLint rule name (case-insensitive). If false, fuzzy search across name, description, and content."
+      }
+    },
+    "additionalProperties": false,
+    "$schema": "http://json-schema.org/draft-07/schema#"
+  },
+  "plugin": "forge-skills",
+  "marketplace": "cursor-public",
+  "pluginId": "6391",
+  "marketplaceId": "34"
+}

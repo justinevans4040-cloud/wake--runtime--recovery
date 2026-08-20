@@ -1,0 +1,405 @@
+BRAND HITS 3
+check.foundations-05.q5.a => Kaggle
+check.data-exam-01.q6.b => scikit-learn
+lesson.train-06.theory.body => XGBoost
+\n=== THEORY FIRST PARAS ===
+\n[sample-lesson-01]
+Machine learning is not a library and it is not magic. It is a way to improve a decision using examples instead of writing every rule by hand. You still have to say what is being decided, what counts as wrong, and which information you are allowed to use at decision time. If you cannot name those three, downloading software will not save you.
+
+The model only sees what you feed it. If the feed is the wrong problem, the fit is a confident wrong answer. Classical software fails loudly when a branch is missing. ML can fail quietly while still printing a score. That is why the problem statement is the first artifact, not the fifth.
+
+Treat the score as a claim about the world, not a grade on your notebook. If you cannot say who pays when the decision is wrong, you are not ready to train. You are decorating a guess.
+
+Machine learning is not “install a library and hope.” It is software that improves a decision by looking at past examples — cases where you already know what happened — instead of writing every rule by hand.
+
+You still own the hard parts. You choose the decision (approve / deny, show / no-show, reorder / wait). You choose which inputs were honestly knowable before that decision. You choose how you will know the call was wrong in the real world. The tool only fits a pattern inside the history you gave it.
+
+If you cannot name those three things — decision, inputs, check — you do not have machine learning yet. You have a score on a screen. Scores feel smart. Decisions pay the bill.
+\n[types-of-ml]
+There are three common jobs under the “machine learning” umbrella, and they answer different questions.
+
+Supervised learning: you already have labeled answers for past cases. The program learns a mapping from inputs to those answers so it can guess on new cases. Unsupervised learning: you do not have labels. You ask the program to find structure — groups, oddballs, patterns — in the data as it is. Reinforcement learning: the program takes a sequence of actions and gets a delayed reward from the world, then adjusts.
+
+People mix these up because slides use one logo for all three. If someone says “use AI” without saying which job, ask which feedback comes back after you act. A known label, hidden structure, or a delayed reward are not interchangeable.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[foundations-03]
+Sometimes the honest answer is: do not use machine learning this week.
+
+A clear handwritten rule that already works is not a failure. It is a win. ML is for when examples beat branches — messy judgment calls with enough honest history. If you cannot observe the outcome, you cannot learn from it. If yesterday’s labels encode yesterday’s injustice, a model will learn to automate that injustice faster. If nobody can contest an automated hit, you have built a wall, not a decision system.
+
+Refusing ML is a professional skill. Prestige pressure to “use AI” is not a reason to ship harm.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[foundations-04]
+The simplest useful model in this field is a straight-line guess. You pick numbers called weights. For one feature it looks like:
+
+prediction = intercept + (weight × feature)
+
+The intercept is the guess when the feature is zero. The weight is how much the guess moves when the feature goes up by one.
+
+Worked example. A shop wants a same-day sales guess from “hours open so far.” Intercept = 40 (they usually have $40 even at hour 0 from pre-orders). Weight = 12 (each extra hour of being open has been worth about $12). At hour 5: 40 + 12×5 = 100. That is the model’s guess. Not a vibe. A number you can check against the register.
+
+Two features is the same idea with more terms: intercept + w1×hours + w2×is_weekend. If is_weekend is 1 on Saturday and 0 otherwise, and w2 is 30, Saturday at hour 5 is 40 + 12×5 + 30×1 = 130.
+
+Training is how those weights get chosen: show past days, see how wrong the guess was, nudge the weights. You will do that loop in Model Training. Today you only need this: a linear model is not a personality. It is arithmetic you can write on a napkin.
+
+Logistic regression is the same weighted sum, then a squash that forces the answer into a 0–1 range so you can treat it as “chance of yes.” The squash does not make it a mind. It makes a number you can threshold.
+
+If you cannot write the napkin formula for your problem — even with fake weights — you do not understand the model yet. The library is just doing this arithmetic at scale.
+\n[foundations-05]
+Once you can write a weighted sum, you still have to say what kind of answer the world needs.
+
+Regression: the answer is a number with units — dollars, minutes, milligrams, how many units to reorder. You check it with error in those units (how far off), not with “accuracy percent.”
+
+Classification: the answer is a category — spam / not, defect / not, which of three routes. Under the hood you often still get a number (a score or a probability-ish value). The decision is the category you pick after a threshold or an argmax. Accuracy can lie when one class is rare.
+
+Ranking: the answer is an order — which ten products to show first, which résumé to read next. Being “right” on item #47 may not matter if the top three are wrong.
+
+People wreck projects by mixing these. They train a classifier and then report “the model predicted 73.2” as if that were a dollar forecast. They train a regressor on 0/1 labels and then wonder why 0.47 is not a policy. They optimize click-through on a ranked list and call it “accuracy.”
+
+Pick the output type from the decision, not from the first tutorial you found. If the warehouse needs a count, that is regression. If the clinic needs call / don’t call, that is classification plus a threshold you own. If the store needs a shelf order, that is ranking.
+\n[foundations-06]
+Base rate is how common the thing is before you look at a test. If 1% of people have a condition, a “90% accurate” test is not a 90% chance you have it when the test fires.
+
+Work 1,000 people. 10 are sick (1%). A test that catches 90% of the sick finds 9 of them. The same test that wrongly flags 10% of the healthy flags 99 of the 990 healthy people. Now you have 9 true alarms and 99 false alarms. Of the 108 people who tested positive, only 9/108 ≈ 8% are actually sick.
+
+That is Bayes in a napkin: start with how common it is, then update with how the test behaves on the sick and on the healthy. Sensitivity (catch rate on the sick) and specificity (quiet rate on the healthy) are two different numbers. Marketing that collapses them into “90% accurate” is hiding the 99 false alarms.
+
+This is why rare fraud, rare disease, and rare no-shows make pretty tests look smarter than they are. The model is not lying about the test. You are lying to yourself about the base rate.
+
+If you cannot write the four counts — sick, healthy, true positives, false positives — you do not own the test yet.
+\n[data-features-01]
+Every column must survive two questions. Would I have this value at the moment I must decide? If no, it is not a feature. Did this column get computed using the label or using information from after the decision? If yes, it is leakage. Fitting on leaked columns looks brilliant in the notebook and dies in production because production does not get to peek. Numeric type, missingness, and 'it correlated hard' do not make a column legal. Timing does. The label wearing another name — default_flag copied into risk_score_final — is still the label.
+
+A feature is one piece of information you feed the model that was knowable before the decision. A label is what actually happened — the answer you are trying to learn to predict. Leakage is when the answer, or something that only exists after the outcome, sneaks into the inputs.
+
+Leakage makes notebooks look brilliant and production look cursed. The model “knew” because you cheated, not because it learned. Sorting every column into FEATURE, LABEL, or LEAK before you train is the cheapest high-value hour in the whole project.
+\n[data-02]
+A test set is not a random handful of rows you already stared at. It is a stand-in for tomorrow. If tomorrow is later in time, split by time. If tomorrow is a new hospital, new store, or new user, split by that group — otherwise the model memorizes the group and you call it generalization. Shuffling all rows and taking 20% is only honest when each row is an independent draw from the same future. Credit, medicine, sensors, and accounts almost never are. Leakage also sneaks in through the split: the same person in train and test, or a future week in train.
+
+How you split data is part of the decision system. The unit that arrives in production — a patient, a store-day, a shipment, an account — should be the unit you split on. If the same person appears in both train and test, the test is contaminated. If you tune on the test set, it is no longer a test. It is homework you already peeked at.
+
+Honest splits feel wasteful. They are the only way a score means something when you ship.
+\n[data-03]
+Missingness can mean 'the applicant refused', 'the sensor died', or 'we only measure this after we already decided'. Those are different stories. Filling nulls with the label mean, or with a field that only exists after approval, teaches the model the decision you already made. Median-impute inside the full table before splitting leaks test information into train. The honest order: split first, then learn imputation only from train, then apply that rule to test. A missingness indicator is often a legal feature if you would know it was missing at decision time.
+
+Missing values are not just empty cells. They are a story: someone skipped a field, a sensor failed, a form changed mid-year. Blindly filling averages can invent a fake world. Sometimes the fact that a field is missing is itself a useful signal — an indicator. Sometimes you must impute, but only using information from the training slice, never from the label or from the future.
+
+If you cannot write the null story in one sentence, drop the column until you can.
+\n[data-04]
+A linear model adds weight × feature. If one column is income in cents (1_200_000) and another is “number of kids” (2), a weight of 0.001 on income can dominate a weight of 4 on kids — or the opposite — for reasons that have nothing to do with the world. Scaling puts features on a comparable footing so the weights are not just “who had the bigger raw number.”
+
+A common scale: subtract the train mean, divide by the train spread (standard deviation). Do that with numbers computed on train only. If you compute the mean on the whole table including test, you leaked test into the recipe.
+
+Categories are not numbers. “City = Austin” is not 3.2. One-hot encoding makes a 0/1 column per category you actually see in train. A new city at apply-time is not a secret extra column you invent from test. It is “unknown” — handle it on purpose (a dedicated unknown bucket, or a refusal).
+
+Trees (later) care less about scale. Linear models and neural nets care a lot. If you skip this and the linear model “doesn’t work,” you may have fed it a unit war, not a mystery.
+
+Write the recipe: which columns get scaled, which get one-hot, and “fit on train, apply to test.” If that sentence is missing, the pipeline is a vibe.
+\n[data-05]
+Clustering groups rows that look similar. Nobody handed it a label. “These five customers sit near each other in the numbers” is not “this customer will churn.” If you later name a cluster “high risk” because it feels spicy, you invented a label without a check.
+
+PCA (and cousins) compress correlated numbers into fewer axes. If height and inseam move together, one axis can carry most of that story. Compression is not understanding, and it is not permission to drop the original meaning. If you cannot say what the first axis is in human units, you have a pretty plot, not a feature you own.
+
+Use these tools to explore: “are there obvious groups? are ten dollar-columns really two stories?” Then go back to a labeled decision if you need a yes/no. Mixing the explore step with the ship step is how “segment 3” becomes a silent policy.
+
+Distance in clustering cares about scale — the same unit war as linear models. PCA on raw cents vs counts will worship the biggest raw number.
+\n[model-training-01]
+Training (fitting) updates internal weights so predictions match training labels better. That is practice on history. It is not understanding and it is not magic. If the model only repeats the training rows, it memorized. You only know it learned something useful if it still works on examples it did not train on.
+
+Hold out a test slice before you fit. Fitting on everything and then “testing” on a slice you already used is theater. High train score with a weak test score is overfitting — memorization. Low scores on both often mean weak features or the wrong model class — underfitting.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[train-02]
+A loss function is a score of how far predictions sit from labels. Gradient-style updates nudge parameters to reduce that score on the train batch. That is mechanics. It does not mean the model learned the causal story, the legal constraint, or the thing you care about in production. Zero train loss can mean it memorized noise. A pretty loss curve without a held-out check is a screensaver. If you change the loss, you change what 'wrong' means — that is a product choice, not a math afterthought.
+
+Loss is how you defined “wrong” on the training set — a number the optimizer tries to shrink. An update is a small nudge to the weights to reduce that loss. A check is whether the decision is still wrong on data you did not train on.
+
+Teams confuse these three. A falling loss curve feels like progress even when the real-world check is getting worse. Loss is the practice drill. The check is the game.
+\n[train-03]
+Hyperparameters are the knobs you set before a fit: depth, regularization strength, learning rate, class weights. Searching those knobs on the test set teaches you which knob memorizes that particular test. That is not science. The honest pattern: train / validation / test. Fit and tune using train+validation only. Touch test once at the end. If you burn test, get a new sealed slice or admit you only have validation. Time-aware problems need time-aware validation, not random k-fold that leaks the future.
+
+Hyperparameters are knobs: tree depth, learning rate, regularization strength. You may search them on a validation slice cut from train. You get one honest look at the sealed test set. If you peek twice and keep adjusting, the test is no longer a test.
+
+Write the knobs you tried and the validation scores. Discipline is part of the skill.
+\n[train-04]
+You already know a linear guess: intercept + weight × feature. Training is how those numbers move.
+
+Loss is a score for “how wrong.” For a number-guess (regression), a simple loss is squared error: (prediction − truth)². If you guessed 6 and the truth is 10, error is −4, squared loss is 16. Guess 9, loss is 1. Smaller is better on that row.
+
+Gradient descent is a stubborn nudge. Look at how loss changes if you wiggle a weight. Move the weight a little in the direction that would have made loss smaller. Repeat. The “little” is the learning rate. Too big: you jump over the good region. Too small: you crawl forever.
+
+Tiny walk. Feature x=3, truth y=10, current weight w=2, intercept=0. Prediction = 6. Loss = (6−10)² = 16. The guess is too low, so you want a bigger weight. After a nudge, w might become 2.4. New prediction 7.2. Still low, still nudging. That is the loop. A library is this loop on a lot of rows.
+
+This loop does not know your warehouse. It only sees the loss you defined on the rows you fed it. If the loss ignores the expensive error, descent will happily optimize the cheap one.
+
+You still split first. Descent on all rows including test is not training. It is peeking with extra steps.
+\n[train-05]
+If a linear model has lots of features, it can assign a wild weight to a noisy column and “explain” train perfectly. Regularization adds a tax on large weights so the cheap story is “keep weights smaller unless they really help.”
+
+L2 (ridge) taxes the square of weights — it shrinks them toward zero but rarely makes them exactly zero. L1 (lasso) taxes the absolute value — it can drive some weights to exactly zero, which is a built-in “ignore this column.” Elastic net mixes both.
+
+The tax strength is a hyperparameter. Too weak: you still memorize. Too strong: everything shrinks toward a dull guess (underfit). You pick it on a validation slice, not on the sealed test.
+
+Regularization is not ethics. A shrunk model can still be unfair or leaked. It is a capacity brake.
+
+Neural nets use cousins of this idea (weight decay, dropout). Same job: make memorizing the training file more expensive.
+\n[train-06]
+A decision tree is a flowchart the data wrote. At each split it asks a question like “hours_open > 4?” Yes goes left, no goes right, until a leaf. The leaf’s answer is usually the average (regression) or the majority class (classification) of the training rows that landed there.
+
+Trees can model “if weekend AND after 5pm” without you multiplying those columns by hand. They also overfit: a deep tree can give each row its own leaf. That is memorization with branches.
+
+A random forest grows many trees on different slices/columns and averages their votes. One overfit tree is loud. Fifty slightly different trees are a committee.
+
+Boosting (gradient boosting, XGBoost-class tools) builds trees in sequence. The next tree is trained to fix what the current committee still gets wrong. It is powerful and easy to overfit if you add trees forever. You still need a validation slice and a sealed test.
+
+Trees care less about scaling than linear models. They still care about leakage, honest splits, and the decision. A boosted leak is a faster leak.
+
+When to prefer trees: mixed types, messy interactions, you want a strong tabular baseline before you reach for a net. When to prefer linear: you need a napkin formula, a tiny data set, or a story like “each extra hour adds about $12.”
+\n[evaluation-01]
+Evaluation asks: on examples the model did not train on, which mistakes did it make? A single score collapses that. False positive: you acted when you should not have. False negative: you missed something you should have caught. Which one costs more depends on the job, not the library. Majority classes inflate accuracy. If 95% of patients show up, a model that always says 'will show' looks accurate and still fails staffing. Name the four cells in plain language before you pick a metric.
+
+Classification errors are not one number. They land in four cells: true positive, false positive, true negative, false negative. Each cell is a human story — a caught fraud, a false alarm that wasted a night shift, a quiet correct deny, a miss that cost money or safety.
+
+Pick metrics after you can narrate the cells. Accuracy alone hides who pays.
+\n[eval-02]
+Precision asks: when we sounded the alarm, how often were we right? Recall asks: of the things that were really true, how many alarms did we raise? You usually cannot max both. Moving the threshold trades them. A lower threshold catches more (higher recall) and usually more false alarms (lower precision). That trade is who waits, who is delayed, who is searched, who is funded. 0.5 is not a moral law. It is a starting point that you must justify with costs.
+
+Precision asks: of the alarms we raised, how many were real? Recall asks: of the real events, how many did we catch? Moving a score threshold slides that trade. Lower the bar, catch more, alarm more. Raise the bar, stay quiet, miss more.
+
+There is no free threshold. Someone pays for each slide. Write who.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[eval-03]
+Class imbalance is normal. Fraud, failure, disease, churn — the interesting class is often rare. Accuracy then becomes a trap. The first comparator is a dummy: always predict the majority, or always predict last week's number. If your model cannot beat that dummy on the errors that matter, you have a science fair project, not a product. Report the dummy next to the model. Hide the dummy and you are performing.
+
+Always beat a dumb baseline before you celebrate. A dummy that always predicts the majority class, or always says “no,” often looks surprisingly strong on skewed problems. If your fancy model cannot beat that on the costly error, you have not earned a ship decision. Change features, threshold, or the decision itself — not the press release.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[eval-04]
+Write four numbers. Nothing else is a confusion matrix.
+
+True positive (TP): you said yes, it was yes.
+False positive (FP): you said yes, it was no.
+False negative (FN): you said no, it was yes.
+True negative (TN): you said no, it was no.
+
+100 people, 10 actually sick. The model flags 20. Of those 20, 8 are really sick. Then:
+TP = 8
+FP = 12 (the other flags)
+FN = 2 (10 sick minus 8 caught)
+TN = 78 (80 healthy minus 12 false flags)
+Check: 8+12+2+78 = 100.
+
+Accuracy = (TP+TN)/all = 86/100 = 0.86
+Precision = TP/(TP+FP) = 8/20 = 0.40  (when we alarm, how often right)
+Recall = TP/(TP+FN) = 8/10 = 0.80  (of the sick, how many we caught)
+
+The 0.86 looks fine. The 0.40 says most alarms are wrong. If you only quote accuracy, you are performing.
+
+Specificity = TN/(TN+FP) = 78/90 ≈ 0.87 (of the healthy, how many we left alone).
+
+If any cell is missing, stop. A library that prints F1 from a mystery matrix is not a substitute for the four counts.
+\n[eval-05]
+Every threshold is a different confusion matrix. ROC is the trail of those matrices: x = false positive rate = FP/(FP+TN), y = true positive rate = recall = TP/(TP+FN).
+
+A coin-flip model hugs the diagonal. A useful model bows toward the top-left (catch more without flooding false alarms). AUC is the area under that curve — roughly, the chance a random real-yes scores higher than a random real-no.
+
+AUC 0.90 can still be a terrible product. It averages over every threshold, including ones you will never use. If your desk can only handle 12 false alarms a day, you live at one point on the curve, not in the area.
+
+ROC also ignores how rare the event is. Two problems with 1% vs 40% base rate can share an AUC and have wildly different precision at the threshold you actually pick.
+
+Read the curve at the operating point you can staff. If you cannot name that point, AUC is a trophy.
+\n[eval-06]
+If you tell a nurse “this patient is 0.70 likely to no-show,” then among many patients with scores near 0.70, about 70% should actually no-show. If only 40% do, the number is a costume. That mismatch is miscalibration.
+
+ROC/AUC can look great while calibration is rotten: the model ranks the risky people above the safe ones, but every number is too cocky (or too shy). Ranking helps you sort a list. Calibration matters when a human treats the number as a chance — staffing, cash, informed consent.
+
+Check: dump scores into buckets (0.0–0.1, 0.1–0.2, …). In the 0.6–0.7 bucket, what fraction actually happened? Plot predicted vs observed. A diagonal is honest. A bow above the diagonal is overconfident.
+
+Fixing calibration (Platt scaling, isotonic, or just not quoting the raw score as a percent) is a product choice. Do it on validation, not by peeking at test until the plot looks cute.
+
+If the UI says “70%” and you never bucket-checked, you shipped a vibe.
+\n[eval-07]
+F1 is the harmonic mean of precision and recall: 2 × P × R / (P + R). It punishes you if either side is terrible. That is useful as a single homework number. It is not a cost.
+
+From 4.4: P=0.40, R=0.80. F1 = 2×0.40×0.80 / (0.40+0.80) = 0.64/1.20 ≈ 0.53. A teammate can say “F1 is 0.53, not bad.” Meanwhile each false negative costs $10,000 and each false positive costs $50. You are optimizing a blend that treats those as cousins.
+
+Weighted F1, class weights, and “just maximize F1 on validation” still do not name dollars or harm. If the costly cell is FN, you may accept ugly precision to buy recall. If the costly cell is FP (a freeze on a good customer), you may accept missed fraud to keep the desk sane. F1 will scold both choices even when they are right.
+
+Report F1 if you want a compact homework score. Next to it, report the costly cell’s count and a dummy. If F1 improved while the costly cell got worse, you optimized the wrong number.
+\n[neural-01]
+Think of a neural net like a stack of simple math steps. Stuff goes in (numbers you already have). Stuff comes out (a decision you can act on — like “defect / no defect”).
+
+The middle steps build a rough sketch of patterns from past examples. That sketch is called a representation. Fancy word. Simple idea: an internal sketch of “what usually goes with what.”
+
+More layers means more room to copy patterns — including bad ones or noise in your file. More layers does not mean the computer “understands” the world like a person.
+
+Before you add another layer, write down: what goes in, what decision comes out, and how you will check you were wrong on new cases.
+\n[neural-02]
+“Capacity” means how flexible the model is — how many different patterns it can copy from your training file.
+
+More flexibility sounds good. It also means the model can memorize quirks that will not show up tomorrow. That is overfit: great on homework, weak on the next real day.
+
+Simple brakes help: stop training early, keep the model smaller, or add rules that punish wild fits. Those brakes are not magic. You still need a sealed test set you do not peek at while you tune.
+
+If you keep changing settings until the test looks pretty, you burned the test. You no longer have an honest grade.
+\n[neural-03]
+A representation is just the compressed pattern the model built from training data — like an internal sketch of “what usually goes with what.”
+
+That sketch is useful only if it helps a decision you named (for example: “will this package be late?”). A pretty pattern that does not improve the call is decoration.
+
+It also has to survive a check: it still works on new cases you did not train on. If it only looks smart on the homework file, it failed.
+
+It is not a soul. The model did not “understand” the world. And it does not invent missing labels. If you never labeled what “theft” or “good hire” means honestly, the sketch cannot magically create that truth.
+
+One-liner: a useful pattern for a specific decision you can test — not magic intelligence, and not a substitute for real answers in your data.
+
+People sometimes call a number-list version of that sketch an “embedding.” Same rule: useful only for a named decision you can check. It still cannot invent labels you never collected.
+\n[neural-04]
+A single neuron is the linear model you already computed, plus a bend called an activation. Weighted sum first: z = intercept + w1×x1 + w2×x2. Then activation: a common one is ReLU — if z is positive, keep it; if z is negative, emit 0. That bend is why stacked neurons can draw curves instead of one straight line.
+
+A layer is a bunch of neurons looking at the same inputs with different weights. Stack layers and you get a net. The last layer’s numbers become the decision (a guess, or a squash toward classes).
+
+Backpropagation is gradient descent with extra bookkeeping. You compute loss at the output, then send “how much this was wrong” backward through each layer so every weight gets a nudge. Same idea as the tiny walk in 3.4 — just more weights.
+
+None of this is understanding. It is a pile of nudges. If the labels are leaked or the loss ignores the expensive error, backprop will diligently learn the wrong job.
+
+Vanishing/exploding gradients are what it feels like when the backward signal dies or blows up in a deep stack. People pick activations, normalization, and residual links to keep that signal usable. That is engineering, not sentience.
+\n[neural-05]
+Pixels are a grid. If you flatten a 200×200 photo into 40,000 separate features, a plain linear model has to relearn “scratch” in every location. That is a waste, and it memorizes lighting in one corner.
+
+A convolutional filter is a tiny patch of weights (say 3×3) that slides across the image. At each stop it does a weighted sum of the local pixels. If the filter is a “dark line” detector, it can fire wherever that pattern appears. Weight sharing: the same 9 numbers are reused everywhere.
+
+Stack convolutional layers and later filters can combine “edge” into “scratch-shaped blob.” Pooling (taking a max in a small window) makes the sketch a little robust to a shift of a few pixels.
+
+CNNs still need labels, an honest split (by part, by shift, by camera — not by random pixel row), and a check on the lighting you will actually see. A net that only saw daylight will not “understand night.” It never saw night.
+
+If your problem is not a grid (most spreadsheets), a CNN is the wrong tool. Use tables tools for tables.
+\n[neural-06]
+Text is chopped into tokens — pieces of words, not mystical thoughts. A language model’s training job, at heart, is: given the tokens so far, guess the next one. Do that on a huge pile of text and you get a system that can continue a sentence. That is not a database of facts. It is a fluent guesser.
+
+Attention is a way for each token to look at other tokens and decide which ones matter right now. In “The deposit was returned because the customer never _” the blank cares more about “never” and “returned” than about “the.” Transformers are the architecture that stacks attention + feed-forward layers and scales it up. “Transformer” is not a synonym for “smart.”
+
+An LLM (large language model) is a transformer language model trained at large scale, often then nudged with extra human preference data so it answers more like a helpful assistant. It can draft, summarize, and write code-shaped text. It can also invent citations, ignore your policy, and sound sure while being wrong.
+
+If the job is a warehouse reorder number, an LLM is usually the wrong core model. If the job is “draft a reply the human will edit,” it can be a tool — with a human check. Retrieval (giving it documents to look at) can ground it; it still can misread them.
+
+Do not confuse next-token fluency with a classification you can threshold, a regression in units, or a ranking you can audit. You can wrap an LLM around those jobs. You still need the job.
+\n[mlops-01]
+MLOps is the work after the notebook: who runs the model, how you know it still matches reality, and what you do when it does not. Drift is when the world moves and the fit does not. That is not a training-script bug. It is operations.
+
+A monitor that only watches train loss is watching the wrong room. Train loss lives in the past experiment. Production lives in today’s inputs, today’s decision volume, and today’s outcomes. If any owner is “nobody,” the system will fail in silence while the dashboard still looks green.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[mlops-02]
+Useful monitors look like production. Are today’s inputs unlike train? Did decision volume spike or die? Did the outcome rate (default, no-show, fraud catch, click) move? Those are drift candidates. Logging predictions without joining outcomes is a museum, not a monitor. An alert that pages nobody is decoration. Define thresholds with the decision owner, not only the data scientist.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[mlops-03]
+Retraining on a schedule can help if new labeled outcomes exist and the split stays honest. Retraining on garbage labels or leaked columns just refreshes the failure. Rollback means you can restore the last known-good model or a documented rule in minutes, not a quarter. Pull-the-plug authority must sit with a named role before the incident, not in a group chat during the incident. If legal/ops cannot stop the model, you did not ship a system — you shipped a dare.
+
+Retrain on honest new labels, not on vibes. Keep a last-good model and a simple rule fallback. Name who can disable the scorer. Practice the rollback once before you need it at 2 a.m. A retrain pipeline without a rollback is a one-way door.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[mlops-04]
+Data drift (covariate shift): the mix of inputs changes. More weekend shoppers. A new clinic site. Income in the file is suddenly in cents. The relationship from inputs to label might still be the same — you are just seeing a different crowd. Detection: watch input distributions (means, missingness, new categories). Fix: maybe reweight, maybe retrain on the new mix, maybe refuse rows you have never seen.
+
+Concept drift: the meaning changed. The same income now predicts default differently because a new scam or a new law showed up. Inputs look “normal.” Outcomes do not. Detection: watch the label vs prediction over time, not just the input histogram. Fix: new labels, new training window, maybe a different decision. Retraining on last year’s labels will polish the old concept.
+
+A monitor that only watches feature means will miss concept drift. A monitor that only watches accuracy will miss a slow input shift until the costly cell blows.
+
+Write which fire you think you have before you hit retrain. Retrain is not a personality. It is a response to a named fire.
+\n[mlops-05]
+Train/serve skew is when the live system does not compute the same features, in the same units, with the same missingness rules, as the training table. The model is not “drifting.” You are feeding it a different language.
+
+Classic hits: train used log(income), serve sends raw income. Train filled missing travel with train-median 22, serve fills with 0. Train one-hot had 12 states, serve invented a 13th column and shifted the rest. Train clocks were local time, serve is UTC. Train dropped bots, serve scores bots.
+
+This is not concept drift. The world did not change. Your two pipelines did. Detection: log a sample of live feature vectors next to what training would have produced for the same raw event. Diff them. If you cannot replay a production event through the training recipe, you do not have one system. You have a dare.
+
+Fix: one feature code path, or a frozen recipe file both sides read. Tests that fail the build when a column moves. “We’ll remember” is not a recipe.
+\n[mlops-06]
+Batch scoring: you run the model on a table on a clock (hourly, nightly). Good when the decision can wait — tomorrow’s staffing list, a weekly risk ranking. Failure mode: the job did not run, and nobody noticed until the list was yesterday. You need a freshness SLA (“scores older than 26 hours are invalid”) and a page if the job dies.
+
+Online scoring: each request gets a score now. Good when the decision is in the click — freeze this charge, route this ticket. Failure mode: timeout, fallback, or silently scoring with a stale feature. You need a latency budget, a named fallback (deny, allow, last batch score), and a kill switch that does not require a nightly job.
+
+Do not “just put the notebook in an API” without the fallback. Do not “just batch it” if a human is waiting on the other end of the request.
+
+Hybrid is common: batch the heavy features nightly, online the last-mile score. That hybrid is two clocks. Write both. If either clock is “whenever,” you will page at 3 a.m. without a runbook.
+\n[mlops-07]
+Shadow: the new model scores live traffic but the old decision still ships. You compare. Nobody is hurt by the new scores yet. You are checking skew, latency, and “would we have frozen this card?” If you cannot shadow, you are guessing.
+
+Canary: a small slice of live decisions (1%, 5%) uses the new model. You watch the costly cell, not only AUC. If false freezes spike, you stop the bleed. Canary without a metric on the costly cell is a party.
+
+Rollback: you can put the previous model (or the rule fallback) back in minutes, with a named person, without a vendor in another timezone. If rollback is “file a ticket,” you do not have rollback.
+
+Order: shadow until the diffs look honest → canary until the costly cell is not worse → then more traffic. Skipping to 100% because the notebook won is how incidents get names.
+
+Practice the rollback once on a quiet day. An unrehearsed rollback is a wish.
+\n[ethics-01]
+Ethics here is not a slogan. It is: who is affected, who consented, who can appeal, and which error you chose to tolerate. A model can be 'accurate' and still concentrate harm on one group. If you cannot name that, you are not evaluating — you are exporting risk. The person who cannot contest is paying for your convenience.
+
+Every automated decision allocates benefit and harm. Ethics here is operational: who is helped when you are right, who is hurt when you are wrong, and whether they can contest. A fairness slide without those names is marketing. Metrics that ignore the hurt party are incomplete by design.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[ethics-02]
+Consent is not a checkbox buried in a 40-page PDF nobody reads. It is whether a person can reasonably know a consequential automated decision is happening and what kinds of data feed it. Documentation is the trail a reviewer can follow: problem card, allowed inputs, split, metrics that name harm, owners, rollback. Appeal is a real human path with a deadline, not a void email. If you cannot explain a rejection in language the rejected person can use, you are not ready to automate it.
+
+High-stakes automation needs a minimum loop: people know a model is involved, they can learn what data was used at a useful level, and a human appeal exists with a real clock. Missing any one is a reason not to ship high stakes — not a paperwork detail to finish later.
+
+Before you move on, explain the idea without tool names. If you need a library name to sound smart, you do not own the idea yet. Connect it to a decision, the inputs you are allowed to use, and how you will know you were wrong.
+\n[ethics-03]
+Fairness metrics compare error rates across groups. They can catch obvious gaps. They cannot fix a label that already encodes injustice, and they can be gamed. Zip code, first name, school, and 'distance to office' often proxy race or class. Optimizing a fairness metric on a rotten label launders the rot. The adult move is: remove the proxy if it is not a legitimate decision input, fix the labeling process, keep contest, and report group harms in plain language — not just a single 'fairness score' on a slide.
+
+Proxies can smuggle harm: ZIP code standing in for race, schedule gaps standing in for caregiving, browser language standing in for class. Ask whether an input is legitimate for the decision, whether labels already encode injustice, whether a metric can be gamed, and whether contest still exists after the score. Ugly answers mean stop — a fairness score cannot bleach them.
+\n[ethics-04]
+A protected attribute is a category the law (and basic decency) treats as off-limits for the decision: race, sex, religion, disability, and similar. Deleting the column is not a fix if the rest of the table still encodes it.
+
+A proxy is a stand-in. Postcode, commute time, first name, school, “distance from downtown,” even a credit-file field that tracks neighborhood. If the proxy is highly correlated with the protected attribute, the model can still sort people the same way. You did not remove the harm. You hid the column.
+
+Disparate impact is a rate comparison, not a vibe. Selection rate = selected / eligible in that group. The four-fifths rule of thumb: if group B’s selection rate is less than 80% of group A’s, that is a red flag to investigate — not a courtroom verdict by itself, and not a license to ignore it.
+
+Worked example. 100 people in group A, 80 selected → 80%. 100 in group B, 40 selected → 40%. Ratio = 40/80 = 0.50. That is below 0.80. You now owe an investigation: is the difference the job, or a proxy, or rotten labels from last decade’s biased promotions?
+
+Demographic parity says “select at similar rates.” Equalized odds says “among people who actually could do the job (or actually defaulted), error rates should be similar.” Those two can disagree. A metric can look green while the labels are last year’s discrimination. Math on rotten labels launders harm.
+
+If you cannot compute the two rates on a napkin, you do not have a fairness check. You have a slide.
+\n[ethics-05]
+PII is information that points at a person: name, email, phone, government ID, exact address, a photo of a face, a device ID. If you do not need it for the decision, do not collect it. That is data minimization. Purpose limitation: use it for the job you stated, not a second project you thought of later.
+
+Quasi-identifiers are fields that are not a name but still pick someone out in combination. Famous result (Latanya Sweeney): zip code + birth date + sex was enough to uniquely identify a large share of the U.S. population. A “de-identified” hospital file with those three can still be a person. Joining with a public voter roll is how re-identification actually happens.
+
+Aggregates can leak too. “There is 1 person in this zip with this rare diagnosis” is a pointing finger. Small cells in a table are a privacy bug.
+
+Differential privacy is a recipe that adds carefully designed noise so one person’s presence barely changes the published statistic. It is not a sticker you slap on a CSV. It is a math budget (epsilon): smaller epsilon = more privacy, less exact stats. If someone says “we used DP” and cannot say what was noised and what the budget was, treat it as marketing.
+
+Access control is still the boring half: who can pull the raw file, whether it is encrypted at rest, whether logs of access exist. A model trained on a dump in a Slack channel is a privacy incident with extra steps.
+
+Consent is not a 40-page PDF checkbox nobody reads. It is: they knew this use, they could refuse without losing a service they were entitled to, and you can prove what you collected.
+\n[ethics-06]
+People will ask “why did I get denied?” You need an answer in the same units as the decision, not a 200-layer diagram.
+
+A linear model is already a story: “each extra prior miss added 0.4 to the score.” That is why the napkin in 1.4 matters for ethics, not just for math class.
+
+For trees and nets, people use attribution tools (the family that includes SHAP-style explanations): they estimate how much each feature pushed this one prediction up or down versus a baseline. That is useful. It is also easy to misuse. Attribution is not causality. “Income was important” does not mean “raising income would have changed the world.” It means “in this model, on this row, that feature moved the number.”
+
+Explanations can be gamed. If you drop race and the explanation highlights commute time, you may have explained a proxy. A pretty force plot does not make the proxy legal.
+
+Global importance (“income matters most on average”) can hide that the model uses a proxy only for one group. Always look at a few real denied rows, not just a bar chart.
+
+If a human cannot tell the person, in plain language, which inputs were used and how to contest, you do not have an explanation process. You have a notebook screenshot.
+
+High-stakes denials (credit, housing, jobs, benefits, medical routing) need: the data used, a reason you could defend, a human who can override on a clock. “The model said so” is not a reason.
+\n[ethics-07]
+A model card (the idea popularized by Mitchell et al.) is a one- to few-page record: what the model is for, what it is not for, what data it saw, known failure slices, metrics with the dummy baseline, who to call. It is not a marketing one-pager. If “not for” is empty, the card is a costume.
+
+Data lineage: where the table came from, when it was pulled, who can access the raw file, how long you keep it, whether it includes PII. “The CSV on my laptop” is not lineage. It is a future incident report.
+
+Owners: a named human (or role) for the model after it ships, a named human who can disable it, an on-call path. If those names are “the vendor,” you do not own the decision.
+
+Kill switch: a practiced way to stop the automated decision and fall back to a rule or a human queue. If you have never rehearsed it, you do not have it.
+
+Retention: how long scores and inputs are stored, and whether a person can get a copy or a deletion where the law requires it.
+
+This packet is what a serious cert exam and a serious regulator both poke at. A fairness slide without a card, lineage, owner, and kill switch is still theater.

@@ -1,0 +1,38 @@
+{
+  "name": "disconnect",
+  "description": "Close a MongoDB connection and revoke its connectionId.",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "connectionId": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "connectionId"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "outcome": {
+        "type": "string",
+        "enum": [
+          "removed",
+          "disconnected"
+        ]
+      }
+    },
+    "required": [
+      "outcome"
+    ],
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": false
+  },
+  "plugin": "mongodb",
+  "marketplace": "cursor-public",
+  "pluginId": "3277",
+  "marketplaceId": "34"
+}

@@ -1,0 +1,5 @@
+{
+  "uri": "svelte://kit/$app-navigation.md",
+  "name": "kit/$app-navigation",
+  "description": "routing, navigation, multi-page apps, programmatic navigation, data reloading, preloading, shallow routing, navigation lifecycle, scroll handling, view transitions"
+}

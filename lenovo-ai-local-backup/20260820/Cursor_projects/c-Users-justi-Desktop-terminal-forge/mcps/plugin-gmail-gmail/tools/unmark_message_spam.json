@@ -1,0 +1,26 @@
+{
+  "name": "unmark_message_spam",
+  "description": "Unmarks a specific message as Spam in the authenticated user's Gmail account.\n\nTo find the message ID, use tools like `search_threads` or `get_thread`.\n",
+  "arguments": {
+    "type": "object",
+    "properties": {
+      "messageId": {
+        "description": "Required. The ID of the message to unmark as Spam.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "messageId"
+    ],
+    "description": "Request message for UnmarkMessageSpam RPC."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {},
+    "description": "Response message for UnmarkMessageSpam RPC."
+  },
+  "plugin": "gmail",
+  "marketplace": "cursor-public",
+  "pluginId": "45893410",
+  "marketplaceId": "34"
+}
